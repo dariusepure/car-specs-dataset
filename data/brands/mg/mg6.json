@@ -1,0 +1,122 @@
+{
+  "brand": "mg",
+  "model": "MG6",
+  "generations": {
+    "Mk1 (2011+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "4651",
+        "width": "1826",
+        "height": "1473",
+        "wheelbase": "2705",
+        "weight": "1485",
+        "bootSpace": "498",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "225/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 TCI": [
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "1796",
+            "tq": "216",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Manual Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7",
+            "city": "8.5",
+            "hwy": "4.8",
+            "co2": "174",
+            "top": "193",
+            "acc": "8.4",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L TCI 5MT FWD (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "1796",
+            "tq": "216",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "6.2",
+            "city": "8.5",
+            "hwy": "4.8",
+            "co2": "174",
+            "top": "193",
+            "acc": "8.4",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L TCI 5MT FWD (160 HP)"
+          }
+        ],
+        "1.9 DTi": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1849",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Manual Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "4.4",
+            "city": "5.1",
+            "hwy": "4",
+            "co2": "139",
+            "top": "193",
+            "acc": "8.9",
+            "fsys": "Common Rail",
+            "name": "1.9L DTi FWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1849",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "4.4",
+            "city": "5.1",
+            "hwy": "4",
+            "co2": "139",
+            "top": "193",
+            "acc": "8.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.9L DTi 6MT FWD (150 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

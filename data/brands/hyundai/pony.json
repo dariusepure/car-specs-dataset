@@ -1,0 +1,98 @@
+{
+  "brand": "hyundai",
+  "model": "Pony",
+  "generations": {
+    "Mk1 (1989-1994)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4100",
+        "width": "1610",
+        "height": "1379",
+        "wheelbase": "2380",
+        "weight": "970",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.5i": [
+          {
+            "hp": "84",
+            "kw": "62",
+            "cc": "1468",
+            "tq": "121",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "co2": "198",
+            "top": "170",
+            "acc": "11",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i"
+          },
+          {
+            "hp": "84",
+            "kw": "62",
+            "cc": "1468",
+            "tq": "120",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "6.4",
+            "co2": "152",
+            "top": "170",
+            "acc": "12",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i"
+          }
+        ],
+        "1.5L": [
+          {
+            "hp": "72",
+            "kw": "53",
+            "cc": "1468",
+            "tq": "119",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 4 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "7.6",
+            "top": "160",
+            "acc": "12.8",
+            "fsys": "Carburetor",
+            "name": "1.5"
+          }
+        ]
+      }
+    }
+  }
+}

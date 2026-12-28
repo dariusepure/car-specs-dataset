@@ -1,0 +1,66 @@
+{
+  "brand": "koenigsegg",
+  "model": "CCX",
+  "generations": {
+    "Mk1 (2006-2010)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "dimensions": {
+        "length": "4293",
+        "width": "1996",
+        "height": "1120",
+        "wheelbase": "2659",
+        "weight": "1280",
+        "bootSpace": "119",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "335",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "335/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.7 V8": [
+          {
+            "hp": "817",
+            "kw": "601",
+            "cc": "4700",
+            "tq": "921",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "17",
+            "city": "21",
+            "hwy": "13.1",
+            "top": "394",
+            "acc": "3.2",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "4.7 V8 6MT (817 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

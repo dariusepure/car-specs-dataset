@@ -1,0 +1,116 @@
+{
+  "brand": "nissan",
+  "model": "Quest",
+  "generations": {
+    "Mk2 (2009+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5100",
+        "width": "1971",
+        "height": "1816",
+        "wheelbase": "3000",
+        "weight": "1937",
+        "bootSpace": "323",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "235",
+            "kw": "173",
+            "cc": "3494",
+            "tq": "329",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2011",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.2",
+            "top": "185",
+            "acc": "9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5 V6 5AT (235 HP)"
+          }
+        ],
+        "3.5L": [
+          {
+            "hp": "260",
+            "kw": "191",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Xtronic Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "city": "12.4",
+            "hwy": "9.8",
+            "fsys": "Direct Injection",
+            "name": "3.5L CVT (260 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2004-2008)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5184",
+        "width": "1971",
+        "height": "1826",
+        "wheelbase": "3150",
+        "weight": "1833",
+        "bootSpace": "926",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "3500",
+            "tq": "241",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "9",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 4AT (243 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

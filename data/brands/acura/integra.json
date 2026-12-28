@@ -1,0 +1,341 @@
+{
+  "brand": "acura",
+  "model": "Integra",
+  "generations": {
+    "Mk3 (2023+)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4724",
+        "width": "1900",
+        "height": "1407",
+        "wheelbase": "2736",
+        "weight": "1460",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "215/50 R17"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "265/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 VTEC": [
+          {
+            "hp": "200",
+            "kw": "147.1",
+            "tq": "260",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L VTEC CVT (200 HP)",
+            "cc": "1500"
+          }
+        ],
+        "2.0 VTEC": [
+          {
+            "hp": "324",
+            "kw": "238.6",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "2.0L VTEC 6MT FWD (324 HP)",
+            "cc": "2000"
+          }
+        ]
+      }
+    },
+    "Mk2 (1994-2001)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4379",
+        "width": "1709",
+        "height": "1290",
+        "wheelbase": "2570",
+        "weight": "1120",
+        "bootSpace": "377",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.8 GS-R": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1797",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "8.7",
+            "city": "9.4",
+            "hwy": "7.6",
+            "tank": "50.0",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L GS-R 4AT FWD (170 HP)"
+          },
+          {
+            "hp": "171",
+            "kw": "126",
+            "cc": "1797",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "city": "9.4",
+            "hwy": "7.6",
+            "tank": "50.0",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L GS-R 5MT FWD (170 HP)"
+          }
+        ],
+        "1.8 RS": [
+          {
+            "hp": "141",
+            "kw": "103.7",
+            "cc": "1834",
+            "tq": "172",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "9",
+            "city": "9.8",
+            "hwy": "7.6",
+            "co2": "207",
+            "tank": "50.0",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L RS 4AT FWD (141 HP)"
+          },
+          {
+            "hp": "141",
+            "kw": "103.7",
+            "cc": "1834",
+            "tq": "172",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "8.7",
+            "city": "9.4",
+            "hwy": "7.6",
+            "co2": "207",
+            "tank": "50.0",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L RS 5MT FWD (141 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "141",
+            "kw": "103.7",
+            "cc": "1834",
+            "tq": "172",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "9",
+            "city": "9.8",
+            "hwy": "7.6",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 4AT FWD (141 HP)"
+          },
+          {
+            "hp": "141",
+            "kw": "103.7",
+            "cc": "1834",
+            "tq": "172",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "8.6",
+            "city": "9.4",
+            "hwy": "7.6",
+            "co2": "204",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 5MT FWD (141 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1797",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "comb": "8.7",
+            "city": "9.4",
+            "hwy": "7.6",
+            "top": "209",
+            "acc": "7.2",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 5MT FWD (170 HP)"
+          },
+          {
+            "hp": "196",
+            "kw": "144.2",
+            "cc": "1797",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2001",
+            "euro": "Euro 1",
+            "city": "9.7",
+            "hwy": "7.8",
+            "top": "233",
+            "acc": "6.7",
+            "tank": "50.0",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L 5MT FWD (196 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1986-1994)": {
+      "manufacturingCountries": [
+        "Japan",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4392",
+        "width": "1715",
+        "height": "1270",
+        "wheelbase": "2550",
+        "weight": "1160",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "14",
+            "raw": "195/60 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "113",
+            "kw": "85",
+            "cc": "1590",
+            "tq": "134",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1989",
+            "euro": "Non-Euro",
+            "comb": "8.6",
+            "city": "9",
+            "hwy": "7.8",
+            "co2": "204",
+            "fsys": "Electronic Injection",
+            "name": "1.6L 5MT (113 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1834",
+            "tq": "171",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "7.6",
+            "co2": "215",
+            "fsys": "Electronic Fuel Injection",
+            "name": "1.8L 5MT (140 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

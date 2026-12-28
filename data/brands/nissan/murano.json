@@ -1,0 +1,352 @@
+{
+  "brand": "nissan",
+  "model": "Murano",
+  "generations": {
+    "Mk5 (2025+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.0 VC-Turbo": [
+          {
+            "hp": "244",
+            "kw": "179.7",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "name": "2.0L VC-Turbo 9AT i-AWD (244 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "244.3",
+            "kw": "179.7",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "name": "2.0L VC-Turbo 9AT FWD (244 HP)",
+            "cc": "2000"
+          }
+        ]
+      }
+    },
+    "Mk4 (2019-2025)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4897",
+        "width": "1915",
+        "height": "1722",
+        "wheelbase": "2824",
+        "weight": "",
+        "bootSpace": "881",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "260",
+            "kw": "191.2",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt Xtronic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT AWD (260 HP)"
+          },
+          {
+            "hp": "260",
+            "kw": "191.2",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt Xtronic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT FWD (260 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2015-2018)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4887",
+        "width": "1915",
+        "height": "1692",
+        "wheelbase": "2824",
+        "weight": "1778",
+        "bootSpace": "1121",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "cc": "2488",
+            "tq": "329",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "city": "9",
+            "hwy": "7.8",
+            "top": "209",
+            "acc": "8.3",
+            "tank": "71.9",
+            "fsys": "Direct Injection",
+            "name": "2.5L CVT AWD (250 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "264",
+            "kw": "194",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.4",
+            "tank": "71.9",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 DOHC CVT AWD (260 HP)"
+          },
+          {
+            "hp": "264",
+            "kw": "194",
+            "cc": "3498",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.4",
+            "tank": "71.9",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 DOHC CVT FWD (260 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2015)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4788",
+        "width": "1882",
+        "height": "1702",
+        "wheelbase": "2824",
+        "weight": "1865",
+        "bootSpace": "895",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "2488",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6 Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2015",
+            "euro": "Euro 4",
+            "comb": "8",
+            "city": "10.1",
+            "hwy": "6.8",
+            "co2": "210",
+            "top": "196",
+            "acc": "10.5",
+            "fsys": "Common Rail Direct Injection",
+            "name": "2.5L 6AT AWD (190 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "256",
+            "kw": "188",
+            "cc": "3498",
+            "tq": "334",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt(Continuous Variable Transmission)",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2015",
+            "euro": "Euro 4",
+            "comb": "10.6",
+            "city": "14.8",
+            "hwy": "8.3",
+            "co2": "248",
+            "top": "209",
+            "acc": "8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT AWD (256 HP)"
+          },
+          {
+            "hp": "256",
+            "kw": "188",
+            "cc": "3498",
+            "tq": "334",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt(Continuous Variable Transmission)",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2015",
+            "euro": "Euro 4",
+            "city": "13.1",
+            "hwy": "9.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 FWD CVT (256 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2003-2007)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1880",
+        "height": "1699",
+        "wheelbase": "2819",
+        "weight": "1870",
+        "bootSpace": "439",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "248",
+            "kw": "182.4",
+            "cc": "3498",
+            "tq": "333",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "12.3",
+            "city": "17.2",
+            "hwy": "9.5",
+            "co2": "295",
+            "top": "200",
+            "acc": "8.4",
+            "tank": "82.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT (248 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "brand": "infiniti",
+  "model": "QX56",
+  "generations": {
+    "Mk1 (2004-2010)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5255",
+        "width": "2002",
+        "height": "1976",
+        "wheelbase": "3129",
+        "weight": "2431",
+        "bootSpace": "566",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "18",
+            "raw": "265/70 R18"
+          }
+        ]
+      },
+      "engines": {
+        "5.6 V8": [
+          {
+            "hp": "315",
+            "kw": "232",
+            "cc": "5552",
+            "tq": "390",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "15.3",
+            "city": "22",
+            "hwy": "11.5",
+            "co2": "373",
+            "tank": "106.0",
+            "fsys": "Electronic Injection",
+            "name": "5.6L V8 5AT AWD (315 HP)"
+          },
+          {
+            "hp": "315",
+            "kw": "232",
+            "cc": "5552",
+            "tq": "390",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2004",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "12.4",
+            "co2": "373",
+            "tank": "106.0",
+            "fsys": "Electronic Injection",
+            "name": "5.6L V8 5AT RWD (315 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

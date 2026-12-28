@@ -1,0 +1,49 @@
+{
+  "brand": "bmw",
+  "model": "i7",
+  "generations": {
+    "Mk1 (2023+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "5390",
+        "width": "1951",
+        "height": "1544",
+        "wheelbase": "3216",
+        "weight": "",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "245/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "xDrive 60": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "acc": "4.7",
+            "fsys": "Electric",
+            "name": "xDrive 60"
+          }
+        ]
+      }
+    }
+  }
+}

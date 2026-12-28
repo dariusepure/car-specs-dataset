@@ -1,0 +1,324 @@
+{
+  "brand": "lexus",
+  "model": "LX",
+  "generations": {
+    "Mk4 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "2845",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.3 V6": [
+          {
+            "hp": "295",
+            "kw": "217",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.3L V6 10AT (295 HP)",
+            "cc": "3300"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "409",
+            "kw": "300.8",
+            "tq": "649",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L V6 10AT (409 HP)",
+            "cc": "3500"
+          }
+        ]
+      }
+    },
+    "Mk3 (2012-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5065",
+        "width": "1981",
+        "height": "1910",
+        "wheelbase": "2850",
+        "weight": "2740",
+        "bootSpace": "439",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "285/60 R18"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "285/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "450d": [
+          {
+            "hp": "272",
+            "kw": "200",
+            "cc": "4461",
+            "tq": "650",
+            "fuel": "Diesel",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9.5",
+            "city": "11.2",
+            "hwy": "8.5",
+            "co2": "250",
+            "top": "209",
+            "acc": "8.6",
+            "tank": "93.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "450d 6AT AWD (272 HP)"
+          }
+        ],
+        "570": [
+          {
+            "hp": "367",
+            "kw": "269.9",
+            "cc": "5663",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic (Ect)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "14.4",
+            "city": "20.3",
+            "hwy": "10.9",
+            "co2": "334",
+            "top": "220",
+            "acc": "7.7",
+            "tank": "93.1",
+            "fsys": "Multipoint Injection",
+            "name": "570 8AT AWD (367 HP)"
+          },
+          {
+            "hp": "388",
+            "kw": "285.6",
+            "cc": "5663",
+            "tq": "546",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic (Ect)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "13.1",
+            "top": "220",
+            "acc": "7.5",
+            "tank": "93.1",
+            "fsys": "Multipoint Injection",
+            "name": "570 8AT AWD (383 HP)"
+          }
+        ],
+        "570 V8": [
+          {
+            "hp": "388.3",
+            "kw": "285.6",
+            "cc": "5663",
+            "tq": "546",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "16.8",
+            "city": "19.6",
+            "hwy": "13.8",
+            "top": "220",
+            "acc": "7.5",
+            "fsys": "Multipoint Injection",
+            "name": "570 V8 6AT AWD (383 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4991",
+        "width": "1971",
+        "height": "1864",
+        "wheelbase": "2850",
+        "weight": "2719",
+        "bootSpace": "439",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "285/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "570": [
+          {
+            "hp": "383",
+            "kw": "283",
+            "cc": "5663",
+            "tq": "546",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "15.7",
+            "city": "19.6",
+            "hwy": "13.1",
+            "top": "220",
+            "acc": "7.4",
+            "fsys": "Multipoint Injection",
+            "name": "570 6AT (380 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1996-2007)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4890",
+        "width": "1941",
+        "height": "1849",
+        "wheelbase": "2850",
+        "weight": "2370",
+        "bootSpace": "2560",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "255/70 R16"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "275/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "450 V8": [
+          {
+            "hp": "215",
+            "kw": "158",
+            "cc": "4477",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1996",
+            "y1": "1997",
+            "euro": "Euro 2",
+            "city": "17.2",
+            "hwy": "15",
+            "fsys": "Multipoint Injection",
+            "name": "450 V8 5MT (215 HP)"
+          }
+        ],
+        "470 V8": [
+          {
+            "hp": "235",
+            "kw": "173",
+            "cc": "4664",
+            "tq": "422",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "y1": "2007",
+            "euro": "Euro 2",
+            "comb": "16.6",
+            "city": "22.4",
+            "hwy": "13.3",
+            "co2": "394",
+            "top": "175",
+            "acc": "11.7",
+            "fsys": "Multipoint Injection",
+            "name": "470 V8 4AT (235 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

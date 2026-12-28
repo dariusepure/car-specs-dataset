@@ -1,0 +1,90 @@
+{
+  "brand": "bmw",
+  "model": "iX",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4953",
+        "width": "1966",
+        "height": "1694",
+        "wheelbase": "3000",
+        "weight": "2584",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "20",
+            "raw": "235/60 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "21",
+            "raw": "255/50 R21"
+          }
+        ]
+      },
+      "engines": {
+        "111": [
+          {
+            "fuel": "Electric",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "3.8",
+            "fsys": "Electric",
+            "name": "111.5 KWh (619 HP)"
+          }
+        ],
+        "M60": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "3.8",
+            "fsys": "Electric",
+            "name": "M60 AWD 111.5 KWh (619 HP)"
+          }
+        ],
+        "xDrive40": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "6.1",
+            "fsys": "Electric",
+            "name": "xDrive40 AWD 76.6 KWh (326 HP)"
+          }
+        ],
+        "xDrive50": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "4.6",
+            "fsys": "Electric",
+            "name": "xDrive50 AWD 111.5 KWh (523 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

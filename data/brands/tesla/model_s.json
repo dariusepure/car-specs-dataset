@@ -1,0 +1,297 @@
+{
+  "brand": "tesla",
+  "model": "Model S",
+  "generations": {
+    "Mk2 (2016+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4978",
+        "width": "1963",
+        "height": "1445",
+        "wheelbase": "2959",
+        "weight": "2110",
+        "bootSpace": "858",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "245/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "100D": [
+          {
+            "tq": "0",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "4.4",
+            "fsys": "100 Kwh Li-Ion Battery Pack",
+            "name": "100D"
+          }
+        ],
+        "70": [
+          {
+            "hp": "319.4",
+            "kw": "234.9",
+            "tq": "441",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.7",
+            "fsys": "70 Kwh Li-Ion Battery Pack",
+            "name": "70 AWD (315 HP)"
+          }
+        ],
+        "70D": [
+          {
+            "hp": "332.5",
+            "kw": "244.6",
+            "tq": "525",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.4",
+            "fsys": "70 Kwh Li-Ion Battery Pack",
+            "name": "70D AWD (328 HP)"
+          }
+        ],
+        "90D": [
+          {
+            "hp": "422.8",
+            "kw": "311",
+            "tq": "658",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "4.3",
+            "fsys": "90 Kwh Li-Ion Battery Pack",
+            "name": "90D AWD (417 HP)"
+          }
+        ],
+        "P100D": [
+          {
+            "hp": "613",
+            "kw": "450.9",
+            "tq": "1074",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "2.5",
+            "fsys": "100 Kwh Li-Ion Battery Pack",
+            "name": "P100D AWD (613 HP)"
+          }
+        ],
+        "P90D": [
+          {
+            "hp": "539",
+            "kw": "396.7",
+            "tq": "967",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "2.9",
+            "fsys": "90 Kwh Li-Ion Battery Pack",
+            "name": "P90D AWD (532 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2012-2016)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4976",
+        "width": "1963",
+        "height": "1435",
+        "wheelbase": "2959",
+        "weight": "2239",
+        "bootSpace": "895",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "355 Mm X 32 Mm Ventilated Discs",
+        "rearBrakes": "365 Mm X 28 Mm Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "245/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "60": [
+          {
+            "hp": "385",
+            "kw": "283",
+            "tq": "441",
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "193",
+            "acc": "6.1",
+            "fsys": "Electric",
+            "name": "60 RWD (380 HP)"
+          }
+        ],
+        "70": [
+          {
+            "hp": "387.5",
+            "kw": "285",
+            "tq": "441",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.8",
+            "fsys": "70 Kwh Li-Ion Battery Pack",
+            "name": "70 RWD (387 HP)"
+          }
+        ],
+        "70D": [
+          {
+            "hp": "525",
+            "kw": "386.1",
+            "tq": "525",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.4",
+            "fsys": "70 Kwh Li-Ion Battery Pack",
+            "name": "70D RWD (525 HP)"
+          }
+        ],
+        "85": [
+          {
+            "hp": "385",
+            "kw": "283",
+            "tq": "441",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "201",
+            "acc": "5.6",
+            "fsys": "85 Kwh Li-Ion Battery Pack",
+            "name": "85 RWD (380 HP)"
+          }
+        ],
+        "85D": [
+          {
+            "hp": "381",
+            "kw": "280",
+            "tq": "441",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "5.4",
+            "fsys": "85 Kwh Li-Ion Battery Pack",
+            "name": "85D RWD (376 HP)"
+          }
+        ],
+        "90D": [
+          {
+            "hp": "525",
+            "kw": "386.1",
+            "tq": "658",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "4.4",
+            "fsys": "90 Kwh Li-Ion Battery Pack",
+            "name": "90D AWD (525 HP)"
+          }
+        ],
+        "P85D": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "3.3",
+            "fsys": "Electric",
+            "name": "P85D AWD (691 HP)"
+          }
+        ],
+        "P90D": [
+          {
+            "hp": "762",
+            "kw": "560.5",
+            "tq": "967",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "3",
+            "fsys": "Electric",
+            "name": "P90D AWD (762 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

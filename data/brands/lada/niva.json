@@ -1,0 +1,117 @@
+{
+  "brand": "lada",
+  "model": "Niva",
+  "generations": {
+    "Mk1 (1976+)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "dimensions": {
+        "length": "3739",
+        "width": "1679",
+        "height": "1641",
+        "wheelbase": "2200",
+        "weight": "1210",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "77",
+            "kw": "57",
+            "cc": "1568",
+            "tq": "120",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1976",
+            "euro": "Non-Euro",
+            "comb": "11.6",
+            "co2": "276",
+            "top": "132",
+            "acc": "23",
+            "tank": "45.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 5MT AWD (77 HP)"
+          }
+        ],
+        "1.7i": [
+          {
+            "hp": "80",
+            "kw": "59",
+            "cc": "1690",
+            "tq": "133",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1976",
+            "euro": "Non-Euro",
+            "comb": "10.6",
+            "city": "11.4",
+            "hwy": "9",
+            "co2": "282",
+            "top": "137",
+            "acc": "19",
+            "tank": "45.0",
+            "fsys": "Monopoint Injection",
+            "name": "1.7i 5MT AWD (80 HP)"
+          },
+          {
+            "hp": "84",
+            "kw": "62",
+            "cc": "1690",
+            "tq": "137",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1976",
+            "euro": "Non-Euro",
+            "comb": "10.6",
+            "city": "13.2",
+            "hwy": "9",
+            "co2": "264",
+            "top": "137",
+            "acc": "22",
+            "tank": "45.0",
+            "fsys": "Monopoint Injection",
+            "name": "1.7i 5MT AWD (84 HP)"
+          }
+        ],
+        "1.9 D": [
+          {
+            "hp": "65",
+            "kw": "48",
+            "cc": "1905",
+            "tq": "122",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1976",
+            "euro": "Non-Euro",
+            "comb": "7.8",
+            "co2": "186",
+            "top": "125",
+            "acc": "25",
+            "tank": "45.0",
+            "fsys": "Indirect Injection",
+            "name": "1.9L D 5MT AWD (65 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

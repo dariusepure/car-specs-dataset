@@ -1,0 +1,175 @@
+{
+  "brand": "tesla",
+  "model": "Model 3",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "United States",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4719",
+        "width": "1933",
+        "height": "1440",
+        "wheelbase": "2875",
+        "weight": "",
+        "bootSpace": "682",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "235/45 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "235/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "Dual Motor": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Dual Motor Standard Range AWD (444 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Dual Motor Standard Range RWD (279 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2018-2024)": {
+      "manufacturingCountries": [
+        "United States",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4694",
+        "width": "1849",
+        "height": "1443",
+        "wheelbase": "2875",
+        "weight": "1847",
+        "bootSpace": "425",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "235/45 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "235/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "Long Range": [
+          {
+            "hp": "283",
+            "kw": "208.1",
+            "tq": "450",
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5",
+            "fsys": "Electric",
+            "name": "Long Range 75 KWh RWD (283 HP)"
+          },
+          {
+            "hp": "346",
+            "kw": "254.5",
+            "tq": "510",
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "233",
+            "acc": "4.4",
+            "fsys": "Electric",
+            "name": "Long Range 75 KWh AWD (346 HP)"
+          }
+        ],
+        "Mid Range": [
+          {
+            "hp": "283",
+            "kw": "208.1",
+            "tq": "450",
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.4",
+            "fsys": "Electric",
+            "name": "Mid Range 62 KWh RWD (283 HP)"
+          }
+        ],
+        "Performance 75": [
+          {
+            "hp": "450",
+            "kw": "331",
+            "tq": "639",
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "261",
+            "acc": "3.2",
+            "fsys": "Electric",
+            "name": "Performance 75 KWh AWD (450 HP)"
+          }
+        ],
+        "Standard Range": [
+          {
+            "hp": "283",
+            "kw": "208.1",
+            "tq": "450",
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "209",
+            "acc": "5.6",
+            "fsys": "Electric",
+            "name": "Standard Range 50 KWh RWD (283 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

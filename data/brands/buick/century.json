@@ -1,0 +1,210 @@
+{
+  "brand": "buick",
+  "model": "Century",
+  "generations": {
+    "Mk3 (1996-2005)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4950",
+        "width": "1847",
+        "height": "1438",
+        "wheelbase": "2769",
+        "weight": "1526",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.1 V6": [
+          {
+            "hp": "162.2",
+            "kw": "119.3",
+            "cc": "3136",
+            "tq": "251",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1996",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.1",
+            "fsys": "Electronic Injection",
+            "name": "3.1L V6 4AT (160 HP)"
+          },
+          {
+            "hp": "177.4",
+            "kw": "130.5",
+            "cc": "3136",
+            "tq": "264",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1996",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "9.7",
+            "city": "11.7",
+            "hwy": "7.2",
+            "co2": "231",
+            "top": "195",
+            "fsys": "Electronic Injection",
+            "name": "3.1L V6 4AT (175 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1989-1996)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4801",
+        "width": "1763",
+        "height": "1364",
+        "wheelbase": "2664",
+        "weight": "1301",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "75",
+            "diameter": "14",
+            "raw": "185/75 R14"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "111",
+            "kw": "82",
+            "cc": "2471",
+            "tq": "183",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "3-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "euro": "Non-Euro",
+            "comb": "11.5",
+            "tank": "62.8",
+            "fsys": "Monopoint Injection",
+            "name": "2.5L 3AT FWD (110 HP)"
+          }
+        ],
+        "3.3 V6": [
+          {
+            "hp": "162",
+            "kw": "119",
+            "cc": "3340",
+            "tq": "251",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "3-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "euro": "Non-Euro",
+            "comb": "12.3",
+            "tank": "62.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 3AT FWD (160 HP)"
+          },
+          {
+            "hp": "162",
+            "kw": "119",
+            "cc": "3340",
+            "tq": "251",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "euro": "Non-Euro",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9.4",
+            "co2": "280",
+            "top": "193",
+            "tank": "62.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 4AT FWD (160 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1939-1942)": {
+      "manufacturingCountries": [
+        "United States",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5169",
+        "width": "1829",
+        "height": "",
+        "wheelbase": "3188",
+        "weight": "1780",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.2L": [
+          {
+            "hp": "143",
+            "kw": "105",
+            "cc": "5231",
+            "fuel": "Gasoline",
+            "cyl": "L8",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1939",
+            "y1": "1942",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.2L 3MT (143 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

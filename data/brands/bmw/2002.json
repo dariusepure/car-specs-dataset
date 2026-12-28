@@ -1,0 +1,111 @@
+{
+  "brand": "bmw",
+  "model": "2002",
+  "generations": {
+    "Mk1 (1968-1975)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4229",
+        "width": "1590",
+        "height": "1410",
+        "wheelbase": "2499",
+        "weight": "960",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.0 Tii": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1991",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1975",
+            "euro": "Non-Euro",
+            "comb": "8.8",
+            "top": "193",
+            "acc": "9.4",
+            "tank": "50.0",
+            "fsys": "Mechanical Injection",
+            "name": "2.0L Tii 4MT RWD (130 HP)"
+          },
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1991",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1975",
+            "euro": "Non-Euro",
+            "comb": "8.8",
+            "top": "187",
+            "acc": "9.4",
+            "tank": "50.0",
+            "fsys": "Mechanical Injection",
+            "name": "2.0L Tii 5MT RWD (130 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "100",
+            "kw": "73.5",
+            "cc": "1991",
+            "tq": "144",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1975",
+            "euro": "Non-Euro",
+            "comb": "12.8",
+            "top": "167",
+            "acc": "12",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "2.0L 3AT RWD (100 HP)"
+          },
+          {
+            "hp": "100",
+            "kw": "73.5",
+            "cc": "1991",
+            "tq": "144",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1975",
+            "euro": "Non-Euro",
+            "comb": "11",
+            "top": "171",
+            "acc": "10.2",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "2.0L 4MT RWD (100 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

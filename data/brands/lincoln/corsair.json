@@ -1,0 +1,127 @@
+{
+  "brand": "lincoln",
+  "model": "Corsair",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4608",
+        "width": "1935",
+        "height": "1628",
+        "wheelbase": "2710",
+        "weight": "1740",
+        "bootSpace": "782",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "8.1",
+            "tank": "60.9",
+            "fsys": "Direct Injection",
+            "name": "2.0L 8AT FWD (250 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Selectshift Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "tank": "61.3",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT AWD (250 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Selectshift Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "tank": "61.3",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT FWD (250 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.3L": [
+          {
+            "hp": "280",
+            "kw": "205.9",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "tank": "60.9",
+            "fsys": "Direct Injection",
+            "name": "2.3L 8AT AWD (280 HP)",
+            "cc": "2300"
+          }
+        ],
+        "2.5 i-VCT": [
+          {
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "tank": "42.0",
+            "fsys": "Direct Injection",
+            "name": "2.5L i-VCT Atkinson CVT AWD (266 HP)",
+            "cc": "2500"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "266",
+            "kw": "195.6",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "2.5L CVT AWD (266 HP)",
+            "cc": "2500"
+          }
+        ]
+      }
+    }
+  }
+}

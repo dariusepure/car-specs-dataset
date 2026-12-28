@@ -1,0 +1,100 @@
+{
+  "brand": "ford",
+  "model": "Windstar",
+  "generations": {
+    "Mk1 (1998-2004)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5118",
+        "width": "1910",
+        "height": "1656",
+        "wheelbase": "3066",
+        "weight": "1822",
+        "bootSpace": "4089",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "215/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "hp": "152",
+            "kw": "111.8",
+            "cc": "2998",
+            "tq": "252",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "city": "13.8",
+            "hwy": "10.2",
+            "top": "180",
+            "acc": "13.5",
+            "tank": "95.0",
+            "fsys": "Electronic Injection",
+            "name": "3.0L V6 4AT (152 HP)"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "3802",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "city": "13.8",
+            "hwy": "10.2",
+            "top": "166",
+            "tank": "95.0",
+            "fsys": "Electronic Injection",
+            "name": "3.8L V6 4AT (155 HP)"
+          },
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "3802",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "city": "13.8",
+            "hwy": "10.2",
+            "top": "175",
+            "tank": "95.0",
+            "fsys": "Electronic Injection",
+            "name": "3.8L V6 4AT (200 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

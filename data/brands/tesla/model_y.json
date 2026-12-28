@@ -1,0 +1,47 @@
+{
+  "brand": "tesla",
+  "model": "Model Y",
+  "generations": {
+    "Mk1 (2019+)": {
+      "manufacturingCountries": [
+        "United States",
+        "China",
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4775",
+        "width": "1849",
+        "height": "1600",
+        "wheelbase": "2875",
+        "weight": "1700",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "Y Standard": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "tq": "350",
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "200",
+            "acc": "6.2",
+            "name": "Y Standard Range 60 KWh (204 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

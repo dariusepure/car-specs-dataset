@@ -1,0 +1,134 @@
+{
+  "brand": "citroen",
+  "model": "C6",
+  "generations": {
+    "Mk1 (2005+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "4910",
+        "width": "1859",
+        "height": "1461",
+        "wheelbase": "2901",
+        "weight": "1791",
+        "bootSpace": "419",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.2 HDiF": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2179",
+            "tq": "370",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "comb": "6.6",
+            "city": "8.7",
+            "hwy": "5.4",
+            "co2": "175",
+            "top": "217",
+            "acc": "10.3",
+            "tank": "71.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L HDiF 6MT FWD (170 HP)"
+          }
+        ],
+        "2.7 HDiF": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2720",
+            "tq": "440",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "comb": "8.7",
+            "city": "12",
+            "hwy": "6.8",
+            "co2": "230",
+            "top": "230",
+            "acc": "9.3",
+            "tank": "71.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.7L HDiF 6AT FWD (204 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "211",
+            "kw": "155.2",
+            "cc": "2946",
+            "tq": "290",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "16.3",
+            "hwy": "8.2",
+            "co2": "266",
+            "top": "230",
+            "acc": "10",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L V6 6AT FWD (211 HP)"
+          },
+          {
+            "hp": "241",
+            "kw": "177.3",
+            "cc": "2993",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "comb": "7.4",
+            "city": "10.2",
+            "hwy": "5.8",
+            "co2": "195",
+            "top": "235",
+            "acc": "8.5",
+            "tank": "71.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L V6 HDiF 6AT FWD (241 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

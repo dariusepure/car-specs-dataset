@@ -1,0 +1,149 @@
+{
+  "brand": "lincoln",
+  "model": "Aviator",
+  "generations": {
+    "Mk2 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5062",
+        "width": "2022",
+        "height": "1773",
+        "wheelbase": "3025",
+        "weight": "",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "tank": "76.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 10AT AWD (400 HP)",
+            "cc": "3000"
+          },
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "tank": "76.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 10AT RWD (400 HP)",
+            "cc": "3000"
+          }
+        ],
+        "3.0 V6 PHEV": [
+          {
+            "hp": "399",
+            "kw": "293.5",
+            "tq": "563",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 PHEV 10 AT AWD (494 HP)",
+            "cc": "3000"
+          }
+        ]
+      }
+    },
+    "Mk1 (2003-2020)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4910",
+        "width": "1877",
+        "height": "1801",
+        "wheelbase": "2888",
+        "weight": "2193",
+        "bootSpace": "351",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "4.6 V8": [
+          {
+            "hp": "306.2",
+            "kw": "225.2",
+            "cc": "4605",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "euro": "Euro 3",
+            "comb": "16.8",
+            "city": "19.6",
+            "hwy": "13.8",
+            "co2": "400",
+            "fsys": "Multipoint Injection",
+            "name": "4.6L V8 5AT (302 HP)"
+          },
+          {
+            "hp": "306.2",
+            "kw": "225.2",
+            "cc": "4605",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "euro": "Euro 3",
+            "comb": "18.1",
+            "city": "21.4",
+            "hwy": "14.7",
+            "fsys": "Multipoint Injection",
+            "name": "4.6L V8 5AT AWD (302 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

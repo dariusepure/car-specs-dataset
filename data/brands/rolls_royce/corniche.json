@@ -1,0 +1,98 @@
+{
+  "brand": "rolls_royce",
+  "model": "Corniche",
+  "generations": {
+    "Mk2 (2000-2003)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "5405",
+        "width": "1908",
+        "height": "1476",
+        "wheelbase": "3043",
+        "weight": "2735",
+        "bootSpace": "374",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "hp": "325",
+            "kw": "239",
+            "cc": "6750",
+            "tq": "738",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "y1": "2003",
+            "euro": "Euro 3",
+            "comb": "19",
+            "city": "27.4",
+            "hwy": "14.2",
+            "co2": "452.2",
+            "top": "225",
+            "acc": "8.5",
+            "fsys": "Multipoint Injection",
+            "name": "6.75L V8 4AT RWD (325 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1971-1996)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "5197",
+        "width": "1836",
+        "height": "1519",
+        "wheelbase": "3061",
+        "weight": "2430",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.75L V8": [
+          {
+            "hp": "218",
+            "kw": "160",
+            "cc": "6750",
+            "tq": "440",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1971",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "top": "209",
+            "acc": "10",
+            "fsys": "Mechanical Injection",
+            "name": "6.75L V8 3AT RWD (218 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

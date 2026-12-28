@@ -1,0 +1,109 @@
+{
+  "brand": "audi",
+  "model": "RS Q3",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "Hungary",
+        "Spain"
+      ],
+      "dimensions": {
+        "length": "4409",
+        "width": "1839",
+        "height": "1580",
+        "wheelbase": "5603",
+        "weight": "1630",
+        "bootSpace": "357",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 TFSI": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "2480",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "L5",
+            "gb": "7-Speed, Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "8.8",
+            "city": "12.2",
+            "hwy": "6.9",
+            "co2": "206",
+            "top": "249",
+            "acc": "5.5",
+            "fsys": "Direct Injection",
+            "name": "2.5L TFSI Quattro 7AT (310 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "2480",
+            "tq": "450",
+            "fuel": "Gasoline",
+            "cyl": "L5",
+            "gb": "7-Speed Automatic (S-Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "city": "11.6",
+            "hwy": "6.6",
+            "co2": "198",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "64.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.5L TFSI quattro 7AT AWD (340 HP)"
+          },
+          {
+            "hp": "367",
+            "kw": "269.9",
+            "cc": "2480",
+            "tq": "465",
+            "fuel": "Gasoline",
+            "cyl": "L5",
+            "gb": "7-Speed Automatic (S-Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "8.6",
+            "city": "11.8",
+            "hwy": "6.8",
+            "co2": "203",
+            "top": "270",
+            "acc": "4.4",
+            "tank": "64.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.5L TFSI quattro 7AT AWD (367 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

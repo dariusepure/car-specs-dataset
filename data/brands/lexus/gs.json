@@ -1,0 +1,703 @@
+{
+  "brand": "lexus",
+  "model": "GS",
+  "generations": {
+    "Mk3 (2013+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4879",
+        "width": "1839",
+        "height": "1455",
+        "wheelbase": "2850",
+        "weight": "1726",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "235/50 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "245/40 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "235/40 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "265/35 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "275/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "200t": [
+          {
+            "hp": "244",
+            "kw": "179.5",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "9",
+            "city": "10.7",
+            "hwy": "7.1",
+            "top": "230",
+            "acc": "7.6",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "200t 8AT RWD (244 HP)"
+          }
+        ],
+        "250": [
+          {
+            "hp": "209",
+            "kw": "154",
+            "cc": "2500",
+            "tq": "254",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Ect-I)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "8.9",
+            "city": "12.9",
+            "hwy": "6.9",
+            "co2": "207",
+            "top": "225",
+            "acc": "8.6",
+            "tank": "65.9",
+            "fsys": "Direct Injection",
+            "name": "250 6AT RWD (209 HP)"
+          }
+        ],
+        "300h eCVT": [
+          {
+            "hp": "181",
+            "kw": "133.1",
+            "cc": "2494",
+            "tq": "221",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "5",
+            "city": "5",
+            "hwy": "4.9",
+            "co2": "115",
+            "top": "190",
+            "acc": "9.2",
+            "fsys": "Direct Injection",
+            "name": "300h eCVT RWD (223 HP)"
+          },
+          {
+            "hp": "181",
+            "kw": "133",
+            "cc": "2494",
+            "tq": "221",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "4.7",
+            "city": "4.8",
+            "hwy": "4.5",
+            "co2": "109",
+            "top": "190",
+            "acc": "9.2",
+            "tank": "65.9",
+            "fsys": "Direct Injection",
+            "name": "300h eCVT RWD (223 HP)"
+          }
+        ],
+        "350": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "3456",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Ect-I)",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "19.6",
+            "city": "18.1",
+            "hwy": "26.1",
+            "top": "211",
+            "acc": "6.2",
+            "tank": "65.9",
+            "fsys": "Direct Injection",
+            "name": "350 AWD 6AT (310 HP)"
+          },
+          {
+            "hp": "315",
+            "kw": "231.7",
+            "cc": "3456",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "8.7",
+            "top": "209",
+            "acc": "6",
+            "fsys": "Direct Injection",
+            "name": "350 8AT AWD (315 HP)"
+          },
+          {
+            "hp": "315",
+            "kw": "231.7",
+            "cc": "3456",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "230",
+            "acc": "5.9",
+            "tank": "65.9",
+            "fsys": "Direct Injection",
+            "name": "350 8AT RWD (315 HP)"
+          }
+        ],
+        "450h eCVT": [
+          {
+            "hp": "290",
+            "kw": "213",
+            "cc": "3500",
+            "tq": "344",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "6.1",
+            "city": "6.7",
+            "hwy": "5.5",
+            "co2": "141",
+            "top": "249",
+            "acc": "5.9",
+            "tank": "65.9",
+            "fsys": "Direct Injection",
+            "name": "450h eCVT RWD (345 HP)"
+          }
+        ],
+        "450h V6": [
+          {
+            "hp": "293",
+            "kw": "215.5",
+            "cc": "3456",
+            "tq": "352",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "E-Cvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "6.2",
+            "city": "6.9",
+            "hwy": "5.7",
+            "co2": "145",
+            "top": "249",
+            "acc": "5.9",
+            "fsys": "Direct Injection",
+            "name": "450h V6 eCVT RWD (345 HP)"
+          }
+        ],
+        "460": [
+          {
+            "hp": "347",
+            "kw": "255",
+            "cc": "4608",
+            "tq": "460",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic (Ect-I)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "19.6",
+            "city": "16.8",
+            "hwy": "23.5",
+            "co2": "258",
+            "top": "249",
+            "acc": "5.8",
+            "tank": "6.1",
+            "fsys": "Direct Injection",
+            "name": "460 8AT RWD (347 HP)"
+          }
+        ],
+        "5.0 V8": [
+          {
+            "hp": "467",
+            "kw": "344",
+            "cc": "4969",
+            "tq": "527",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "5.0L V8 8AT RWD (467 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2006-2013)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4826",
+        "width": "1821",
+        "height": "1425",
+        "wheelbase": "2850",
+        "weight": "1695",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "245/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "300 V6": [
+          {
+            "hp": "231",
+            "kw": "170",
+            "cc": "2994",
+            "tq": "300",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "7.2",
+            "co2": "232",
+            "top": "230",
+            "acc": "7.2",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "300 V6 6AT RWD (231 HP)"
+          },
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "2995",
+            "tq": "309",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "9.6",
+            "city": "14.2",
+            "hwy": "7",
+            "co2": "232",
+            "top": "240",
+            "acc": "7.2",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "300 V6 6AT RWD (249 HP)"
+          },
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "2995",
+            "tq": "300",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "7.2",
+            "co2": "233",
+            "top": "230",
+            "acc": "6.8",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "300 V6 6AT RWD (249 HP)"
+          }
+        ],
+        "350 V6": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3456",
+            "tq": "367",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "10.6",
+            "city": "14.9",
+            "hwy": "7",
+            "top": "245",
+            "acc": "5.6",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 6AT AWD (305 HP)"
+          },
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3456",
+            "tq": "367",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "11.1",
+            "city": "14.7",
+            "hwy": "7.5",
+            "top": "249",
+            "acc": "5.7",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 6AT RWD (305 HP)"
+          },
+          {
+            "hp": "315",
+            "kw": "232",
+            "cc": "3456",
+            "tq": "377",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "10",
+            "city": "13.1",
+            "hwy": "10.2",
+            "co2": "232",
+            "top": "240",
+            "acc": "5.6",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 6AT RWD (315 HP)"
+          }
+        ],
+        "350H V6": [
+          {
+            "hp": "292",
+            "kw": "214.8",
+            "cc": "3456",
+            "tq": "362",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "city": "8.7",
+            "hwy": "7.8",
+            "top": "211",
+            "acc": "5.4",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "350H V6 CVT RWD (339 HP)"
+          }
+        ],
+        "430 V8": [
+          {
+            "hp": "282.9",
+            "kw": "208.1",
+            "cc": "4292",
+            "tq": "417",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "11.4",
+            "city": "16.3",
+            "hwy": "8.6",
+            "co2": "269",
+            "top": "249",
+            "acc": "6.1",
+            "tank": "71.2",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "430 V8 6AT RWD (305 HP)"
+          },
+          {
+            "hp": "283",
+            "kw": "208",
+            "cc": "4292",
+            "tq": "417",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "11.4",
+            "city": "13.1",
+            "hwy": "8.6",
+            "co2": "269",
+            "top": "240",
+            "acc": "6.1",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "430 V8 6AT RWD (283 HP)"
+          }
+        ],
+        "450h V6": [
+          {
+            "hp": "296",
+            "kw": "218",
+            "cc": "3456",
+            "tq": "367",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "7.9",
+            "city": "9.1",
+            "hwy": "7.1",
+            "co2": "180",
+            "top": "249",
+            "acc": "5.9",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "450h V6 eCVT RWD (345 HP)"
+          }
+        ],
+        "460 V8": [
+          {
+            "hp": "347",
+            "kw": "255",
+            "cc": "4608",
+            "tq": "460",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "11",
+            "city": "13.8",
+            "hwy": "9.8",
+            "co2": "258",
+            "top": "249",
+            "acc": "5.8",
+            "tank": "71.2",
+            "fsys": "Multipoint Injection",
+            "name": "460 V8 8AT RWD (347 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1998-2006)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4801",
+        "width": "1801",
+        "height": "1440",
+        "wheelbase": "2799",
+        "weight": "1730",
+        "bootSpace": "515",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "235/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "300": [
+          {
+            "hp": "220",
+            "kw": "161.8",
+            "cc": "2997",
+            "tq": "294",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "comb": "11.1",
+            "city": "13.1",
+            "hwy": "8.6",
+            "top": "230",
+            "acc": "7.6",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection Naturally Aspirated",
+            "name": "300 5AT RWD (220 HP)"
+          },
+          {
+            "hp": "222",
+            "kw": "163",
+            "cc": "2997",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1998",
+            "euro": "Euro 2",
+            "comb": "11.4",
+            "city": "16",
+            "hwy": "8.8",
+            "co2": "272",
+            "top": "230",
+            "acc": "8.2",
+            "fsys": "Multipoint Injection",
+            "name": "300 5AT RWD (222 HP)"
+          }
+        ],
+        "400 V8": [
+          {
+            "hp": "294",
+            "kw": "216.2",
+            "cc": "3969",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1998",
+            "euro": "Euro 2",
+            "comb": "11.4",
+            "city": "13.8",
+            "hwy": "10.2",
+            "co2": "272",
+            "top": "249",
+            "acc": "5.7",
+            "fsys": "Multipoint Injection",
+            "name": "400 V8 5AT RWD (294 HP)"
+          }
+        ],
+        "430 V8": [
+          {
+            "hp": "283",
+            "kw": "208",
+            "cc": "4293",
+            "tq": "417",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "comb": "12.3",
+            "city": "17.3",
+            "hwy": "9.4",
+            "co2": "296",
+            "top": "250",
+            "acc": "6.3",
+            "tank": "75.0",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "430 V8 5AT RWD (283 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

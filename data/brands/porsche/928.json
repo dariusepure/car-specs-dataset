@@ -1,0 +1,235 @@
+{
+  "brand": "porsche",
+  "model": "928",
+  "generations": {
+    "Mk3 (1992-1995)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4521",
+        "width": "1890",
+        "height": "1283",
+        "wheelbase": "2499",
+        "weight": "1620",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "255/40 R17"
+          }
+        ]
+      },
+      "engines": {
+        "5.4 V8": [
+          {
+            "hp": "350",
+            "kw": "257.4",
+            "cc": "5397",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1995",
+            "euro": "Euro 1",
+            "top": "275",
+            "acc": "5.9",
+            "tank": "85.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.4L V8 4AT (350 HP)"
+          },
+          {
+            "hp": "350",
+            "kw": "257.4",
+            "cc": "5397",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1995",
+            "euro": "Euro 1",
+            "top": "275",
+            "acc": "5.7",
+            "tank": "85.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.4L V8 5MT (350 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1986-1991)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4521",
+        "width": "1836",
+        "height": "1283",
+        "wheelbase": "2499",
+        "weight": "1714",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "5.0 V8": [
+          {
+            "hp": "320",
+            "kw": "235.4",
+            "cc": "4957",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "top": "266",
+            "tank": "85.9",
+            "fsys": "Direct Injection",
+            "name": "5.0L V8 4AT (320 HP)"
+          },
+          {
+            "hp": "320",
+            "kw": "235.4",
+            "cc": "4957",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "top": "270",
+            "acc": "5.9",
+            "tank": "85.9",
+            "fsys": "Direct Injection",
+            "name": "5.0L V8 5MT (320 HP)"
+          },
+          {
+            "hp": "330",
+            "kw": "242.7",
+            "cc": "4957",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1989",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "top": "274",
+            "acc": "6.1",
+            "tank": "85.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.0L V8 5MT (330 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1978-1986)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4448",
+        "width": "1836",
+        "height": "1283",
+        "wheelbase": "2499",
+        "weight": "1450",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "225/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "4.4 V8": [
+          {
+            "hp": "240",
+            "kw": "176.5",
+            "cc": "4474",
+            "tq": "365",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1978",
+            "y1": "1982",
+            "euro": "Non-Euro",
+            "comb": "13",
+            "top": "230",
+            "acc": "6.8",
+            "tank": "85.9",
+            "fsys": "Direct Injection",
+            "name": "4.4L V8 5MT (240 HP)"
+          }
+        ],
+        "4.6 V8": [
+          {
+            "hp": "300",
+            "kw": "220.6",
+            "cc": "4664",
+            "tq": "385",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "6.6",
+            "tank": "85.9",
+            "fsys": "Direct Injection",
+            "name": "4.6L V8 5MT (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "brand": "mercedes_benz",
+  "model": "CL",
+  "generations": {
+    "C216 (2006-2013)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "5095",
+        "width": "1872",
+        "height": "1417",
+        "wheelbase": "2954",
+        "weight": "2185",
+        "bootSpace": "490",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "255/45 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "275/45 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "255/40 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "275/40 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "275/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "5.5 V8": [
+          {
+            "hp": "544",
+            "kw": "400",
+            "cc": "5461",
+            "tq": "800",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Amg Speedshift Mct 7-Speed Sports Transmission",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "10.5",
+            "city": "14.4",
+            "hwy": "8.2",
+            "co2": "244",
+            "top": "249",
+            "acc": "4.5",
+            "fsys": "Direct Injection",
+            "name": "5.5L V8 7AT RWD (544 HP)"
+          }
+        ],
+        "500 V8": [
+          {
+            "hp": "387",
+            "kw": "285",
+            "cc": "5461",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "12.1",
+            "city": "18.1",
+            "hwy": "8.5",
+            "co2": "288",
+            "top": "250",
+            "acc": "5.4",
+            "fsys": "Multipoint Injection",
+            "name": "500 V8 7AT RWD (387 HP)"
+          },
+          {
+            "hp": "435",
+            "kw": "320",
+            "cc": "4663",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed, Automatic (7G-Tronic Plus)",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "comb": "10.1",
+            "city": "14",
+            "hwy": "7.9",
+            "co2": "242",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "82.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "500 V8 BlueEFFICIENCY 4MATIC 7AT AWD (435 HP)"
+          },
+          {
+            "hp": "435",
+            "kw": "320",
+            "cc": "4663",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed, Automatic (7G-Tronic Plus)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "comb": "9.9",
+            "city": "13.9",
+            "hwy": "7.6",
+            "co2": "232",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "82.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "500 V8 BlueEFFICIENCY 7AT RWD (435 HP)"
+          }
+        ],
+        "6.0 V12": [
+          {
+            "hp": "612",
+            "kw": "450",
+            "cc": "5980",
+            "tq": "1000",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2007",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "14.8",
+            "city": "23.1",
+            "hwy": "10",
+            "co2": "355",
+            "top": "250",
+            "acc": "4.4",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "6.0 V12 5AT (612 HP)"
+          },
+          {
+            "hp": "612",
+            "kw": "450",
+            "cc": "5980",
+            "tq": "1000",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic (Amg Speedshift)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2007",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "comb": "14.8",
+            "city": "23.1",
+            "hwy": "10",
+            "co2": "355",
+            "top": "250",
+            "acc": "4.4",
+            "fsys": "Multipoint Injection",
+            "name": "6.0 V12 5AT (612 HP)"
+          },
+          {
+            "hp": "630",
+            "kw": "463",
+            "cc": "5980",
+            "tq": "1001",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "14.3",
+            "city": "21.8",
+            "hwy": "9.9",
+            "co2": "334",
+            "top": "249",
+            "acc": "4.4",
+            "fsys": "Direct Injection",
+            "name": "6.0L V12 5AT RWD (630 HP)"
+          }
+        ],
+        "6.2 V8": [
+          {
+            "hp": "525",
+            "kw": "386",
+            "cc": "6208",
+            "tq": "630",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic (Amg Speedshift)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2007",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "14.9",
+            "city": "23.3",
+            "hwy": "10.2",
+            "co2": "355",
+            "top": "250",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "6.2 V8 7AT (525 HP)"
+          }
+        ],
+        "600 V12": [
+          {
+            "hp": "517",
+            "kw": "380",
+            "cc": "5513",
+            "tq": "830",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "comb": "13.8",
+            "city": "21.8",
+            "hwy": "10",
+            "co2": "242",
+            "top": "249",
+            "acc": "4.6",
+            "tank": "82.9",
+            "fsys": "Direct Injection",
+            "name": "600 V12 5AT RWD (517 HP)"
+          },
+          {
+            "hp": "517",
+            "kw": "380",
+            "cc": "5513",
+            "tq": "830",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "14.3",
+            "city": "21.8",
+            "hwy": "10",
+            "co2": "340",
+            "top": "250",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "600 V12 5AT RWD (517 HP)"
+          }
+        ]
+      }
+    },
+    "W215 (2000+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4994",
+        "width": "1857",
+        "height": "1397",
+        "wheelbase": "2885",
+        "weight": "2080",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "255/45 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "265/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "420": [
+          {
+            "hp": "279",
+            "kw": "205",
+            "cc": "5786",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "12.6",
+            "city": "16.6",
+            "hwy": "9.8",
+            "co2": "321",
+            "top": "249",
+            "acc": "8.6",
+            "tank": "87.8",
+            "fsys": "Multipoint Injection",
+            "name": "420 5AT RWD (280 HP)"
+          }
+        ],
+        "500": [
+          {
+            "hp": "306",
+            "kw": "225",
+            "cc": "4966",
+            "tq": "460",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "11.9",
+            "city": "17.3",
+            "hwy": "8",
+            "co2": "320",
+            "top": "250",
+            "acc": "6.5",
+            "tank": "87.8",
+            "fsys": "Multipoint Injection",
+            "name": "500 5AT RWD (306 HP)"
+          }
+        ],
+        "600": [
+          {
+            "hp": "367",
+            "kw": "270",
+            "cc": "5786",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "13.9",
+            "city": "21.4",
+            "hwy": "9.8",
+            "co2": "321",
+            "top": "250",
+            "acc": "6.1",
+            "tank": "87.8",
+            "fsys": "Multipoint Injection",
+            "name": "600 5AT RWD (367 HP)"
+          }
+        ]
+      }
+    },
+    "C215 (2000-2006)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4994",
+        "width": "1857",
+        "height": "1397",
+        "wheelbase": "2885",
+        "weight": "2055",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "265/40 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "275/40 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "245/35 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "255/40 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "275/30 R19"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "285/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "5.4 V8": [
+          {
+            "hp": "360",
+            "kw": "265",
+            "cc": "5439",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "13",
+            "city": "19.6",
+            "hwy": "9.2",
+            "co2": "320",
+            "top": "250",
+            "acc": "5.2",
+            "fsys": "Multipoint Injection Naturally Aspirated",
+            "name": "5.4L V8 5AT RWD (360 HP)"
+          },
+          {
+            "hp": "360",
+            "kw": "265",
+            "cc": "5439",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "12.3",
+            "city": "18.8",
+            "hwy": "8.7",
+            "co2": "320",
+            "top": "250",
+            "acc": "5.7",
+            "fsys": "Multipoint Injection",
+            "name": "5.4 V8"
+          },
+          {
+            "hp": "500",
+            "kw": "368",
+            "cc": "5439",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2002",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "13.2",
+            "city": "19.8",
+            "hwy": "9.5",
+            "co2": "317",
+            "top": "250",
+            "acc": "4.8",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "5.4 V8 5AT (500 HP)"
+          }
+        ],
+        "500": [
+          {
+            "hp": "306",
+            "kw": "225",
+            "cc": "4966",
+            "tq": "460",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2002",
+            "euro": "Euro 3",
+            "comb": "11.9",
+            "city": "17.3",
+            "hwy": "8",
+            "co2": "285",
+            "top": "250",
+            "acc": "6.5",
+            "fsys": "Multipoint Injection",
+            "name": "500 5AT RWD (306 HP)"
+          }
+        ],
+        "6.0 V12": [
+          {
+            "hp": "612",
+            "kw": "450",
+            "cc": "5980",
+            "tq": "1000",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "13.2",
+            "city": "19.8",
+            "hwy": "9.5",
+            "co2": "317",
+            "top": "250",
+            "acc": "4.4",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "6.0 V12 5AT (612 HP)"
+          }
+        ],
+        "600": [
+          {
+            "hp": "500",
+            "kw": "368",
+            "cc": "5513",
+            "tq": "800",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2002",
+            "euro": "Euro 3",
+            "comb": "14.7",
+            "city": "23.1",
+            "hwy": "10.1",
+            "co2": "350",
+            "top": "250",
+            "acc": "4.8",
+            "fsys": "Multipoint Injection",
+            "name": "600 5AT RWD (500 HP)"
+          }
+        ]
+      }
+    },
+    "C140 (1996-1998)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "5065",
+        "width": "1913",
+        "height": "1445",
+        "wheelbase": "2944",
+        "weight": "2040",
+        "bootSpace": "504",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "235/60 R16"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "235/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "420": [
+          {
+            "hp": "279",
+            "kw": "205",
+            "cc": "4196",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1996",
+            "y1": "1998",
+            "euro": "Euro 2",
+            "comb": "12.6",
+            "city": "16.6",
+            "hwy": "9.8",
+            "co2": "355",
+            "top": "250",
+            "acc": "8.5",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "420 5AT RWD (279 HP)"
+          }
+        ],
+        "420 SEC": [
+          {
+            "hp": "280",
+            "kw": "205.9",
+            "cc": "4196",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "euro": "Euro 1",
+            "comb": "12.6",
+            "city": "16.4",
+            "hwy": "9.7",
+            "co2": "300",
+            "top": "250",
+            "acc": "8.3",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "420 SEC 5AT (280 HP)"
+          }
+        ],
+        "500": [
+          {
+            "hp": "320",
+            "kw": "235",
+            "cc": "4973",
+            "tq": "470",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1996",
+            "y1": "1998",
+            "euro": "Euro 2",
+            "comb": "13.8",
+            "city": "18",
+            "hwy": "10.1",
+            "co2": "365",
+            "top": "250",
+            "acc": "7.5",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "500 5AT RWD (320 HP)"
+          }
+        ],
+        "500 SEC": [
+          {
+            "hp": "320",
+            "kw": "235",
+            "cc": "4973",
+            "tq": "470",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "euro": "Euro 1",
+            "comb": "13.2",
+            "city": "17.7",
+            "hwy": "10",
+            "co2": "314",
+            "top": "250",
+            "acc": "7.3",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "500 SEC 5AT (320 HP)"
+          }
+        ],
+        "600": [
+          {
+            "hp": "394",
+            "kw": "290",
+            "cc": "5987",
+            "tq": "570",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1996",
+            "y1": "1998",
+            "euro": "Euro 2",
+            "comb": "15.6",
+            "city": "20.8",
+            "hwy": "11.9",
+            "co2": "400",
+            "top": "250",
+            "acc": "6.6",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "600 5AT RWD (394 HP)"
+          }
+        ],
+        "600 SEC": [
+          {
+            "hp": "394",
+            "kw": "290",
+            "cc": "5987",
+            "tq": "570",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "euro": "Euro 1",
+            "comb": "15.4",
+            "city": "20.6",
+            "hwy": "11.8",
+            "co2": "366",
+            "top": "250",
+            "acc": "6.6",
+            "tank": "99.9",
+            "fsys": "Multipoint Injection",
+            "name": "600 SEC 5AT (394 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

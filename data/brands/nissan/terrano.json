@@ -1,0 +1,560 @@
+{
+  "brand": "nissan",
+  "model": "Terrano",
+  "generations": {
+    "Mk4 (2013+)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4331",
+        "width": "1821",
+        "height": "1671",
+        "wheelbase": "2672",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 dCI": [
+          {
+            "hp": "86",
+            "kw": "63",
+            "cc": "1461",
+            "tq": "201",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "4.9",
+            "tank": "50.0",
+            "fsys": "Common Rail Direct Injection",
+            "name": "1.5L dCI 2WD 5MT (85 HP)"
+          },
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "1461",
+            "tq": "248",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "5.3",
+            "tank": "50.0",
+            "fsys": "Common Rail Direct Injection",
+            "name": "1.5L dCI 2WD 6MT (105 HP)"
+          }
+        ],
+        "1.6 MPI": [
+          {
+            "hp": "103",
+            "kw": "76",
+            "cc": "1598",
+            "tq": "145",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "7.6",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L MPI 2WD 5MT (85 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2000-2006)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4249",
+        "width": "1760",
+        "height": "1808",
+        "wheelbase": "2449",
+        "weight": "1685",
+        "bootSpace": "334",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "235/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "hp": "118",
+            "kw": "87",
+            "cc": "2389",
+            "tq": "191",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "y1": "2002",
+            "euro": "Euro 3",
+            "comb": "11.9",
+            "city": "15.2",
+            "hwy": "10.1",
+            "co2": "308",
+            "top": "160",
+            "acc": "13.7",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT (118 HP)"
+          }
+        ],
+        "2.7 TD": [
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "2664",
+            "tq": "278",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "8.6",
+            "co2": "260",
+            "top": "154",
+            "acc": "15.7",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TD 5MT (125 HP)"
+          }
+        ],
+        "2.7 TDi": [
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "2664",
+            "tq": "278",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "euro": "Euro 3",
+            "comb": "9.9",
+            "city": "11.9",
+            "hwy": "8.7",
+            "co2": "263",
+            "top": "155",
+            "acc": "16.7",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TDi 5MT (125 HP)"
+          }
+        ],
+        "3.0 TDi": [
+          {
+            "hp": "154",
+            "kw": "113",
+            "cc": "2953",
+            "tq": "304",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "8.8",
+            "city": "11.3",
+            "hwy": "7.4",
+            "co2": "232",
+            "top": "171",
+            "acc": "13.3",
+            "tank": "79.9",
+            "fsys": "Direct Injection",
+            "name": "3.0L TDi 5MT (154 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1993-2000)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4181",
+        "width": "1760",
+        "height": "1829",
+        "wheelbase": "2449",
+        "weight": "1595",
+        "bootSpace": "334",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.4i 12V": [
+          {
+            "hp": "124",
+            "kw": "91",
+            "cc": "2389",
+            "tq": "197",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "11.1",
+            "city": "13.1",
+            "hwy": "8.5",
+            "co2": "264",
+            "top": "159",
+            "acc": "13.2",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4i 12V 5MT AWD (124 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "118",
+            "kw": "87",
+            "cc": "2389",
+            "tq": "191",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1996",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "11.9",
+            "city": "15.2",
+            "hwy": "10.1",
+            "co2": "308",
+            "top": "160",
+            "acc": "13.7",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT AWD (118 HP)"
+          },
+          {
+            "hp": "124",
+            "kw": "91",
+            "cc": "2389",
+            "tq": "197",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "11.4",
+            "city": "13.3",
+            "hwy": "8.7",
+            "co2": "271",
+            "top": "159",
+            "acc": "14",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT (124 HP)"
+          }
+        ],
+        "2.7 D": [
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "2664",
+            "tq": "221",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "10.1",
+            "co2": "267",
+            "top": "145",
+            "acc": "19.9",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L D 5MT (101 HP)"
+          }
+        ],
+        "2.7 TD": [
+          {
+            "hp": "100",
+            "kw": "73.5",
+            "cc": "2663",
+            "tq": "221",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "10.9",
+            "city": "12",
+            "hwy": "8.5",
+            "co2": "262",
+            "top": "145",
+            "acc": "19",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TD 5MT AWD (100 HP)"
+          },
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "2664",
+            "tq": "278",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1996",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "10.1",
+            "city": "12.4",
+            "hwy": "8.8",
+            "co2": "267",
+            "top": "155",
+            "acc": "15.7",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TD 5MT AWD (125 HP)"
+          }
+        ],
+        "2.7 TDi": [
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "2664",
+            "tq": "278",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1996",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "10.5",
+            "city": "12.5",
+            "hwy": "9.3",
+            "co2": "278",
+            "top": "155",
+            "acc": "16.7",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TDi 5MT (125 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1988-1993)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4359",
+        "width": "1689",
+        "height": "1689",
+        "wheelbase": "2649",
+        "weight": "1630",
+        "bootSpace": "750",
+        "numberOfSeats": "",
+        "numberOfDoors": "5",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.4i": [
+          {
+            "hp": "103",
+            "kw": "75.8",
+            "cc": "2388",
+            "tq": "186",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "comb": "12.5",
+            "city": "16",
+            "hwy": "9.6",
+            "top": "154",
+            "tank": "79.9",
+            "fsys": "Monopoint Injection",
+            "name": "2.4i 5MT AWD (103 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "103",
+            "kw": "76",
+            "cc": "2372",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1988",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "comb": "12.7",
+            "co2": "302",
+            "top": "150",
+            "acc": "16.6",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT AWD (103 HP)"
+          }
+        ],
+        "2.7 TD": [
+          {
+            "hp": "99",
+            "kw": "73",
+            "cc": "2664",
+            "tq": "220",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "top": "150",
+            "acc": "18",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.7L TD 5MT AWD (99 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "2960",
+            "tq": "239",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "comb": "14.3",
+            "city": "15.4",
+            "hwy": "10.6",
+            "co2": "320",
+            "top": "166",
+            "acc": "12.6",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 5MT AWD (148 HP)"
+          },
+          {
+            "cc": "2664",
+            "tq": "239",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "comb": "14.3",
+            "city": "15.4",
+            "hwy": "10.6",
+            "top": "166",
+            "acc": "12.6",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 4AT AWD (148 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

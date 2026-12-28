@@ -1,0 +1,178 @@
+{
+  "brand": "dodge",
+  "model": "Grand Caravan",
+  "generations": {
+    "Mk2 (2007-2014)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5304",
+        "width": "2228",
+        "height": "1750",
+        "wheelbase": "3078",
+        "weight": "2046",
+        "bootSpace": "2350",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "225/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.3 V6": [
+          {
+            "hp": "175",
+            "kw": "129",
+            "cc": "3301",
+            "tq": "278",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 4AT FWD (175 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "287",
+            "kw": "211",
+            "cc": "3605",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Automatic Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "city": "13.8",
+            "hwy": "9.4",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 6AT FWD (287 HP)"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "hp": "197",
+            "kw": "145",
+            "cc": "3301",
+            "tq": "230",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Automatic Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "12.7",
+            "city": "18.8",
+            "hwy": "9.1",
+            "top": "193",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.8L V6 6AT FWD (197 HP)"
+          }
+        ],
+        "4.0 V6": [
+          {
+            "hp": "252",
+            "kw": "185",
+            "cc": "3301",
+            "tq": "351",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Automatic Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.2",
+            "top": "179",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V6 6AT FWD (251 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1987-1990)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "hp": "98",
+            "kw": "72",
+            "tq": "161",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1987",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "2.2L 5MT FWD (98 HP)",
+            "cc": "2200"
+          }
+        ],
+        "2.6L": [
+          {
+            "hp": "114",
+            "kw": "83.8",
+            "tq": "193",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1987",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "2.6L 5MT FWD (114 HP)",
+            "cc": "2600"
+          }
+        ]
+      }
+    }
+  }
+}

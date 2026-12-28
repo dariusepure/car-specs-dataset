@@ -1,0 +1,68 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.4",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Germany",
+        "United States",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4582",
+        "width": "1852",
+        "height": "1615",
+        "wheelbase": "2766",
+        "weight": "2149",
+        "bootSpace": "544",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "235/50 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "77 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "77 KWh (299 HP) 4MOTION"
+          }
+        ],
+        "82 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "82 KWh (201 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

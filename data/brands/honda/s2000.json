@@ -1,0 +1,82 @@
+{
+  "brand": "honda",
+  "model": "S2000",
+  "generations": {
+    "Mk1 (1999-2009)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4135",
+        "width": "1750",
+        "height": "1270",
+        "wheelbase": "2400",
+        "weight": "1260",
+        "bootSpace": "142",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "239",
+            "kw": "176",
+            "cc": "1997",
+            "tq": "208",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2009",
+            "euro": "Euro 2",
+            "comb": "9.9",
+            "city": "13.2",
+            "hwy": "7.9",
+            "co2": "237",
+            "top": "241",
+            "acc": "6.2",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 6MT RWD (240 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "184",
+            "cc": "1997",
+            "tq": "208",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2009",
+            "euro": "Euro 2",
+            "comb": "9.9",
+            "city": "13.2",
+            "hwy": "7.9",
+            "co2": "236",
+            "top": "241",
+            "acc": "6.2",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 6MT RWD (250 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

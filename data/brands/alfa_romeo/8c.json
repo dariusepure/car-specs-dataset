@@ -1,0 +1,143 @@
+{
+  "brand": "alfa_romeo",
+  "model": "8C",
+  "generations": {
+    "Mk3 (2007-2009)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4382",
+        "width": "1895",
+        "height": "1341",
+        "wheelbase": "2596",
+        "weight": "1510",
+        "bootSpace": "328",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.7 V8": [
+          {
+            "hp": "450",
+            "kw": "331",
+            "cc": "4691",
+            "tq": "470",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2007",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "15.8",
+            "co2": "377",
+            "top": "293",
+            "acc": "4.2",
+            "fsys": "Multipoint Injection",
+            "name": "4.7L V8 6AT (450 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1936-1939)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4166",
+        "width": "1676",
+        "height": "",
+        "wheelbase": "2794",
+        "weight": "1195",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.9L": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "2905",
+            "fuel": "Gasoline",
+            "cyl": "L8",
+            "gb": "Manual, 4 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1936",
+            "y1": "1939",
+            "euro": "Non-Euro",
+            "top": "185",
+            "fsys": "Carburetor",
+            "name": "2.9"
+          }
+        ]
+      }
+    },
+    "Mk1 (1931-1935)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "2741",
+        "weight": "991",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.3L": [
+          {
+            "hp": "180",
+            "kw": "132.5",
+            "cc": "2336",
+            "fuel": "Gasoline",
+            "cyl": "L8",
+            "gb": "Manual, 4 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1931",
+            "y1": "1935",
+            "euro": "Non-Euro",
+            "top": "185",
+            "fsys": "Carburetor",
+            "name": "2.3"
+          }
+        ]
+      }
+    }
+  }
+}

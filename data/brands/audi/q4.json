@@ -1,0 +1,123 @@
+{
+  "brand": "audi",
+  "model": "Q4",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4587",
+        "width": "1864",
+        "height": "1613",
+        "wheelbase": "2764",
+        "weight": "2215",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "255/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "35 52": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "9",
+            "fsys": "Electric",
+            "name": "35 52 KWh RWD (170 HP)"
+          }
+        ],
+        "35 e-tron": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "35 e-tron 52 KWh (170 HP)"
+          }
+        ],
+        "40 77": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "8.5",
+            "fsys": "Electric",
+            "name": "40 77 KWh RWD (204 HP)"
+          }
+        ],
+        "40 e-tron": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "40 e-tron 77 KWh (204 HP)"
+          }
+        ],
+        "45": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6.9",
+            "fsys": "Electric",
+            "name": "45 quattro 82 KWh AWD (265 HP)"
+          }
+        ],
+        "50": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "50 quattro 82 KWh AWD (299 HP)"
+          }
+        ],
+        "50 e-tron": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "50 e-tron quattro 82 KWh (299 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

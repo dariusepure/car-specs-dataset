@@ -1,0 +1,84 @@
+{
+  "brand": "ferrari",
+  "model": "GTC4Lusso",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4991",
+        "width": "1981",
+        "height": "1382",
+        "wheelbase": "2990",
+        "weight": "1790",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "295/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.9 V8": [
+          {
+            "hp": "610",
+            "kw": "448.7",
+            "cc": "3855",
+            "tq": "760",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "11.6",
+            "co2": "265",
+            "top": "320",
+            "acc": "3.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.9 V8 7AT (610 HP)"
+          }
+        ],
+        "6.3 V12": [
+          {
+            "hp": "690",
+            "kw": "507.5",
+            "cc": "6262",
+            "tq": "697",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "15.3",
+            "co2": "350",
+            "top": "335",
+            "acc": "3.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "6.3L V12 7AT AWD (690 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

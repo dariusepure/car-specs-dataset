@@ -1,0 +1,555 @@
+{
+  "brand": "audi",
+  "model": "A6 Allroad",
+  "generations": {
+    "C8 (2019+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4950",
+        "width": "1900",
+        "height": "1501",
+        "wheelbase": "2931",
+        "weight": "1645",
+        "bootSpace": "566",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6 TFSI": [
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "tq": "500",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 TFSI 7AT AWD (335 HP)",
+            "cc": "3000"
+          }
+        ],
+        "45 TDI": [
+          {
+            "hp": "231",
+            "kw": "169.9",
+            "cc": "2967",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "6.6",
+            "hwy": "5.6",
+            "co2": "156",
+            "top": "249",
+            "acc": "6.7",
+            "tank": "62.8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "45 TDI 8AT AWD (231 HP)"
+          }
+        ],
+        "50 TDI": [
+          {
+            "hp": "286",
+            "kw": "210.4",
+            "cc": "2967",
+            "tq": "620",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Automatic Speed Triptonic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "6.6",
+            "hwy": "5.6",
+            "co2": "156",
+            "top": "249",
+            "acc": "5.9",
+            "tank": "62.8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "50 TDI 8AT AWD (286 HP)"
+          }
+        ],
+        "55 TDI": [
+          {
+            "hp": "349",
+            "kw": "256.7",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Automatic Speed Triptonic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "6.6",
+            "co2": "172",
+            "acc": "5.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "55 TDI 8AT AWD (349 HP)",
+            "cc": "2967"
+          }
+        ]
+      }
+    },
+    "C7 (2012-2018)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4940",
+        "width": "1897",
+        "height": "1511",
+        "wheelbase": "2906",
+        "weight": "1930",
+        "bootSpace": "566",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0T": [
+          {
+            "hp": "211",
+            "kw": "155",
+            "cc": "1984",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "9",
+            "hwy": "6.3",
+            "co2": "170",
+            "top": "130",
+            "acc": "6.7",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0T quattro 8AT AWD (211 HP)"
+          }
+        ],
+        "3.0 Bi TDI": [
+          {
+            "hp": "321",
+            "kw": "236",
+            "cc": "2967",
+            "tq": "649",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Automatic Speed Dual Clutch",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.5",
+            "city": "7.7",
+            "hwy": "5.8",
+            "co2": "172",
+            "top": "249",
+            "acc": "5.5",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L Bi TDI quattro 8AT AWD (320 HP)"
+          }
+        ],
+        "3.0 eTDI": [
+          {
+            "hp": "245",
+            "kw": "180",
+            "cc": "2967",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (S Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.3",
+            "city": "7.4",
+            "hwy": "5.6",
+            "co2": "165",
+            "top": "237",
+            "acc": "6.7",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L eTDI quattro 7AT AWD (245 HP)"
+          }
+        ],
+        "3.0 TDI": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2967",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Automatic Speed Dual Clutch",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.1",
+            "city": "7",
+            "hwy": "5.5",
+            "co2": "159",
+            "top": "224",
+            "acc": "7.5",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI quattro 7AT AWD (204 HP)"
+          },
+          {
+            "hp": "245",
+            "kw": "180",
+            "cc": "2967",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (S Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.3",
+            "city": "7.4",
+            "hwy": "5.6",
+            "co2": "165",
+            "top": "237",
+            "acc": "6.7",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI quattro 7AT AWD (245 HP)"
+          },
+          {
+            "hp": "313",
+            "kw": "230",
+            "cc": "2967",
+            "tq": "649",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic Transmission",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.7",
+            "city": "7.9",
+            "hwy": "6",
+            "co2": "176",
+            "top": "249",
+            "acc": "5.6",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI quattro 8AT AWD (313 HP)"
+          }
+        ],
+        "3.0 TFSI": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "2995",
+            "tq": "441",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Automatic Speed (S Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "8.9",
+            "city": "11.8",
+            "hwy": "7.1",
+            "co2": "206",
+            "top": "249",
+            "acc": "5.9",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L TFSI quattro 7AT AWD (310 HP)"
+          }
+        ]
+      }
+    },
+    "C6 (2006-2011)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4935",
+        "width": "1862",
+        "height": "1519",
+        "wheelbase": "2832",
+        "weight": "1880",
+        "bootSpace": "566",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.7 TDI": [
+          {
+            "hp": "179",
+            "kw": "132",
+            "cc": "2698",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8.7",
+            "city": "11.5",
+            "hwy": "7",
+            "co2": "229",
+            "top": "215",
+            "acc": "9.3",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.7L TDI 6AT (180 HP)"
+          },
+          {
+            "hp": "193",
+            "kw": "141.7",
+            "cc": "2698",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "6.2",
+            "city": "8.3",
+            "hwy": "5.2",
+            "co2": "199",
+            "top": "217",
+            "acc": "8.8",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.7L TDI 6AT (190 HP)"
+          }
+        ],
+        "3.0 TDI": [
+          {
+            "hp": "232",
+            "kw": "171",
+            "cc": "2967",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8.8",
+            "city": "11.8",
+            "hwy": "7",
+            "co2": "232",
+            "top": "230",
+            "acc": "7.8",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI 6AT (233 HP)"
+          },
+          {
+            "hp": "232",
+            "kw": "171",
+            "cc": "2967",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8.4",
+            "city": "11.5",
+            "hwy": "6.6",
+            "co2": "221",
+            "top": "231",
+            "acc": "7.5",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI 6MT (233 HP)"
+          },
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "2967",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Tiptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "6.2",
+            "city": "8.1",
+            "hwy": "5.2",
+            "co2": "199",
+            "top": "232",
+            "acc": "7.4",
+            "tank": "79.9",
+            "fsys": "Common Rail",
+            "name": "3.0L TDI (240 HP)"
+          }
+        ],
+        "3.0 TFSI": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "2995",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8.1",
+            "city": "11",
+            "hwy": "6.3",
+            "co2": "225",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L TFSI 6AT (290 HP)"
+          }
+        ],
+        "3.2 FSI": [
+          {
+            "hp": "256",
+            "kw": "188",
+            "cc": "3123",
+            "tq": "330",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "11",
+            "city": "15.8",
+            "hwy": "8.2",
+            "co2": "264",
+            "top": "240",
+            "acc": "7.7",
+            "tank": "79.9",
+            "fsys": "Direct Injection",
+            "name": "3.2L FSI 6AT (255 HP)"
+          },
+          {
+            "hp": "256",
+            "kw": "188",
+            "cc": "3123",
+            "tq": "330",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "11",
+            "city": "15.6",
+            "hwy": "8.4",
+            "co2": "262",
+            "top": "250",
+            "acc": "7.2",
+            "tank": "79.9",
+            "fsys": "Direct Injection",
+            "name": "3.2L FSI 6MT (255 HP)"
+          }
+        ],
+        "4.2 FSI": [
+          {
+            "hp": "349",
+            "kw": "257",
+            "cc": "4163",
+            "tq": "440",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "15.7",
+            "hwy": "8.6",
+            "co2": "267",
+            "top": "250",
+            "acc": "6.3",
+            "tank": "79.9",
+            "fsys": "Direct Injection",
+            "name": "4.2L FSI 6AT (350 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

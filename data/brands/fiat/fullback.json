@@ -1,0 +1,109 @@
+{
+  "brand": "fiat",
+  "model": "Fullback",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "Thailand"
+      ],
+      "dimensions": {
+        "length": "5194",
+        "width": "1786",
+        "height": "1781",
+        "wheelbase": "3000",
+        "weight": "1825",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.4L 5AT AWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.4L 6MT AWD (150 HP)"
+          },
+          {
+            "hp": "180",
+            "kw": "132.4",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "top": "179",
+            "acc": "13",
+            "tank": "75.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.4L 5AT AWD (180 HP)"
+          },
+          {
+            "hp": "180",
+            "kw": "132.4",
+            "cc": "2442",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "6.6",
+            "co2": "173",
+            "top": "179",
+            "acc": "13",
+            "fsys": "Turbocharge Common Rail",
+            "name": "2.4L 6MT AWD (180 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

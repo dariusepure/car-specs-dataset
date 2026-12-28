@@ -1,0 +1,185 @@
+{
+  "brand": "lotus",
+  "model": "Europa",
+  "generations": {
+    "Mk2 (2006-2010)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3899",
+        "width": "1709",
+        "height": "1120",
+        "wheelbase": "2329",
+        "weight": "995",
+        "bootSpace": "153",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "175/55 R17"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "195/45 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 Turbo": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "272",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "9.3",
+            "city": "12.7",
+            "hwy": "7.3",
+            "co2": "220",
+            "top": "242",
+            "acc": "5.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.0 Turbo 6MT (200 HP)"
+          },
+          {
+            "hp": "222",
+            "kw": "165",
+            "cc": "1998",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "9.8",
+            "city": "13.4",
+            "hwy": "7.7",
+            "co2": "229",
+            "top": "235",
+            "acc": "5.3",
+            "fsys": "Multipoint Injection",
+            "name": "2.0 Turbo 6MT (222 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1965-2006)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3993",
+        "width": "1638",
+        "height": "1067",
+        "wheelbase": "2311",
+        "weight": "660",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "155",
+            "aspectRatio": "80",
+            "diameter": "13",
+            "raw": "155/80 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "79",
+            "kw": "58",
+            "cc": "1470",
+            "tq": "103",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "top": "185",
+            "tank": "43.9",
+            "fsys": "Carburetor",
+            "name": "1.5L 4MT RWD (79 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "106",
+            "kw": "78",
+            "cc": "1558",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "top": "195",
+            "tank": "43.9",
+            "fsys": "Carburetor",
+            "name": "1.6L 4MT RWD (107 HP)"
+          },
+          {
+            "hp": "128",
+            "kw": "94",
+            "cc": "1558",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "top": "204",
+            "acc": "7.2",
+            "tank": "43.9",
+            "fsys": "Carburetor",
+            "name": "1.6L 5MT RWD (128 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

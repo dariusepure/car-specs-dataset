@@ -1,0 +1,180 @@
+{
+  "brand": "peugeot",
+  "model": "Partner",
+  "generations": {
+    "Mk1 (2002-2008)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Portugal"
+      ],
+      "dimensions": {
+        "length": "4140",
+        "width": "1720",
+        "height": "1801",
+        "wheelbase": "2692",
+        "weight": "1242",
+        "bootSpace": "623",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1360",
+            "tq": "121",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "7.5",
+            "city": "9.7",
+            "hwy": "6.2",
+            "co2": "176",
+            "top": "150",
+            "acc": "14.5",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (75 HP)"
+          }
+        ],
+        "1.6 16V": [
+          {
+            "hp": "109",
+            "kw": "80",
+            "cc": "1587",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "7.5",
+            "city": "9.7",
+            "hwy": "6.2",
+            "co2": "177",
+            "top": "172",
+            "acc": "11.2",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 16V 5MT FWD (109 HP)"
+          }
+        ],
+        "1.6 HDi": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1560",
+            "tq": "175",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "5.4",
+            "city": "6.7",
+            "hwy": "4.7",
+            "co2": "143",
+            "top": "150",
+            "tank": "60.2",
+            "fsys": "Common Rail",
+            "name": "1.6L HDi 5MT FWD (75 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1560",
+            "tq": "216",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "5.4",
+            "city": "6.7",
+            "hwy": "4.7",
+            "co2": "143",
+            "top": "159",
+            "acc": "12.9",
+            "tank": "60.2",
+            "fsys": "Common Rail",
+            "name": "1.6L HDi 5MT FWD (90 HP)"
+          }
+        ],
+        "1.9L": [
+          {
+            "hp": "69",
+            "kw": "51",
+            "cc": "1868",
+            "tq": "125",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "6.9",
+            "city": "8.8",
+            "hwy": "5.7",
+            "co2": "181",
+            "top": "142",
+            "acc": "16.9",
+            "tank": "60.2",
+            "fsys": "Direct Injection",
+            "name": "1.9L 5MT FWD (69 HP)"
+          }
+        ],
+        "2.0 HDi": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1997",
+            "tq": "205",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "5.7",
+            "city": "7.2",
+            "hwy": "4.9",
+            "co2": "152",
+            "top": "160",
+            "acc": "13.4",
+            "tank": "60.2",
+            "fsys": "Common Rail",
+            "name": "2.0L HDi 5MT FWD (90 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

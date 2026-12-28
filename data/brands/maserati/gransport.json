@@ -1,0 +1,121 @@
+{
+  "brand": "maserati",
+  "model": "GranSport",
+  "generations": {
+    "Mk1 (2004+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4303",
+        "width": "1821",
+        "height": "1306",
+        "wheelbase": "2441",
+        "weight": "1630",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "265/35 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "235/35 R19"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "265/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "4.2 GT V8": [
+          {
+            "hp": "390",
+            "kw": "287",
+            "cc": "4244",
+            "tq": "451",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "545",
+            "top": "283",
+            "acc": "5",
+            "fsys": "Multipoint Injection",
+            "name": "4.2L GT V8 6MT RWD (390 HP)"
+          }
+        ],
+        "4.2 V8": [
+          {
+            "hp": "390",
+            "kw": "287",
+            "cc": "4244",
+            "tq": "451",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "545",
+            "top": "283",
+            "acc": "4.9",
+            "fsys": "Multipoint Injection",
+            "name": "4.2L V8 Cambiocorsa 6AT RWD (390 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "298",
+            "cc": "4244",
+            "tq": "452",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2004",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "18.7",
+            "city": "28.3",
+            "hwy": "13",
+            "co2": "430",
+            "top": "290",
+            "acc": "4.8",
+            "fsys": "Multipoint Injection",
+            "name": "4.2L V8 6AT (400 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

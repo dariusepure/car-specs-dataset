@@ -1,0 +1,293 @@
+{
+  "brand": "nissan",
+  "model": "GT-R",
+  "generations": {
+    "Mk4 (2024+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4709",
+        "width": "1895",
+        "height": "1369",
+        "wheelbase": "2779",
+        "weight": "1785",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "255/40 R20"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "285/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "hp": "573",
+            "kw": "421.3",
+            "cc": "3799",
+            "tq": "633",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Automatic Speed Gr6 Dual Clutch",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "tank": "73.8",
+            "fsys": "Sequential Multi-Point Electronic Fuel Injection",
+            "name": "3.8L V6 6AT 4WD (570 HP)"
+          },
+          {
+            "hp": "600",
+            "kw": "441.3",
+            "cc": "3799",
+            "tq": "652",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual Gr6 Dual Clutch",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "10.7",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V6 6AT 4WD (600 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2017-2024)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4689",
+        "width": "1895",
+        "height": "1369",
+        "wheelbase": "2779",
+        "weight": "1740",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "hp": "572.8",
+            "kw": "421.3",
+            "cc": "3799",
+            "tq": "633",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "16.9",
+            "city": "22.2",
+            "hwy": "11.4",
+            "top": "320",
+            "acc": "3.4",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.8L V6 6AT AWD (565 HP)"
+          },
+          {
+            "hp": "600",
+            "kw": "441.3",
+            "cc": "3799",
+            "tq": "652",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V6 6AT AWD (600 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2011-2016)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4671",
+        "width": "1895",
+        "height": "1369",
+        "wheelbase": "2779",
+        "weight": "1740",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "390 Mm Ventilated Discs",
+        "rearBrakes": "380 Mm Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "hp": "529.9",
+            "kw": "389.8",
+            "cc": "3799",
+            "tq": "612",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "12",
+            "city": "17.3",
+            "hwy": "8.9",
+            "co2": "279",
+            "top": "315",
+            "acc": "2.9",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.8L V6 6AT AWD (530 HP)"
+          },
+          {
+            "hp": "550",
+            "kw": "404.5",
+            "cc": "3799",
+            "tq": "632",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "8.7",
+            "city": "14.7",
+            "hwy": "10.2",
+            "top": "315",
+            "acc": "2.84",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.8L V6 6AT AWD (550 HP)"
+          },
+          {
+            "hp": "600",
+            "kw": "441",
+            "cc": "3799",
+            "tq": "652",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "10.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V6 6AT AWD (600 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2007-2011)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4656",
+        "width": "1895",
+        "height": "1369",
+        "wheelbase": "2779",
+        "weight": "1730",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8 V6": [
+          {
+            "hp": "480",
+            "kw": "353",
+            "cc": "3799",
+            "tq": "588",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2007",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "12.7",
+            "city": "14.7",
+            "hwy": "11.2",
+            "co2": "298",
+            "top": "311",
+            "acc": "3.9",
+            "fsys": "Electronic Fuel Injection",
+            "name": "3.8L V6 TT 6AT (480 HP)"
+          },
+          {
+            "hp": "485",
+            "kw": "361.7",
+            "cc": "3799",
+            "tq": "588",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Sequential, 6 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2007",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "10.3",
+            "city": "15.3",
+            "hwy": "7.6",
+            "co2": "298",
+            "top": "311",
+            "acc": "3.5",
+            "fsys": "Electronic Fuel Injection",
+            "name": "3.8L V6 TT 6AT (485 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

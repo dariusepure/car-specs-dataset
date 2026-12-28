@@ -1,0 +1,536 @@
+{
+  "brand": "nissan",
+  "model": "Serena",
+  "generations": {
+    "Mk5 (2016+)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4689",
+        "width": "1694",
+        "height": "1864",
+        "wheelbase": "2860",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.2 e-Power": [
+          {
+            "hp": "84",
+            "kw": "61.8",
+            "cc": "1198",
+            "tq": "103",
+            "fuel": "Mild Hybrid",
+            "cyl": "L3",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "3.8",
+            "tank": "54.9",
+            "fsys": "Direct Injection",
+            "name": "1.2L e-Power FWD (136 HP)"
+          }
+        ],
+        "2.0 S-": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1997",
+            "tq": "200",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "6.3",
+            "tank": "54.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L S- CVT AWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1997",
+            "tq": "200",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "tank": "54.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L S- CVT FWD (150 HP)"
+          }
+        ]
+      }
+    },
+    "Mk4 (2010-2016)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1725",
+        "height": "1849",
+        "wheelbase": "2860",
+        "weight": "1700",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "129",
+            "kw": "94.9",
+            "cc": "1997",
+            "tq": "187",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT FWD (129 HP)"
+          },
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "1997",
+            "tq": "210",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "171",
+            "acc": "13",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT FWD (147 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2005-2010)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "137",
+            "kw": "100.7",
+            "cc": "1997",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT AWD (137 HP)"
+          },
+          {
+            "hp": "137",
+            "kw": "100.7",
+            "cc": "1997",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT FWD (137 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1999-2006)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4521",
+        "width": "1694",
+        "height": "1829",
+        "wheelbase": "2695",
+        "weight": "1610",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "145",
+            "kw": "106.6",
+            "cc": "1998",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2012",
+            "euro": "Euro 2",
+            "comb": "8.3",
+            "top": "166",
+            "acc": "15",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT FWD (145 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2488",
+            "tq": "280",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "Cvt (Xtronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2012",
+            "euro": "Euro 2",
+            "comb": "7.8",
+            "top": "171",
+            "acc": "13",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.5L CVT FWD (150 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1991-2000)": {
+      "manufacturingCountries": [
+        "Spain",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4321",
+        "width": "1709",
+        "height": "1839",
+        "wheelbase": "2741",
+        "weight": "1485",
+        "bootSpace": "351",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "195/70 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 16V": [
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "1952",
+            "tq": "145",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "city": "10.8",
+            "hwy": "6.9",
+            "co2": "220",
+            "top": "135",
+            "acc": "26.5",
+            "tank": "60.2",
+            "fsys": "Indirect Injection",
+            "name": "1.6L 16V 4AT RWD (97 HP)"
+          },
+          {
+            "hp": "97",
+            "kw": "71",
+            "cc": "1597",
+            "tq": "132",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "9.9",
+            "co2": "236",
+            "top": "150",
+            "acc": "18.1",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 16V 5MT RWD (97 HP)"
+          }
+        ],
+        "2.0 16V": [
+          {
+            "hp": "126",
+            "kw": "93",
+            "cc": "1998",
+            "tq": "169",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "10",
+            "city": "12",
+            "hwy": "8",
+            "co2": "254",
+            "top": "171",
+            "acc": "13",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 16V 5MT RWD (126 HP)"
+          },
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1998",
+            "tq": "181",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "11.1",
+            "city": "12.4",
+            "hwy": "8.3",
+            "co2": "254",
+            "top": "171",
+            "acc": "12.2",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 16V 4AT RWD (140 HP)"
+          },
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1998",
+            "tq": "181",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "11.1",
+            "city": "12.4",
+            "hwy": "8.3",
+            "co2": "254",
+            "top": "171",
+            "acc": "12.2",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 16V 5MT AWD (140 HP)"
+          },
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1998",
+            "tq": "181",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "11.1",
+            "city": "12.4",
+            "hwy": "8.3",
+            "co2": "254",
+            "top": "171",
+            "acc": "12.2",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 16V 5MT RWD (140 HP)"
+          }
+        ],
+        "2.0 D": [
+          {
+            "hp": "67",
+            "kw": "49",
+            "cc": "1952",
+            "tq": "169",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "co2": "220",
+            "top": "130",
+            "acc": "31",
+            "tank": "60.2",
+            "fsys": "Indirect Injection",
+            "name": "2.0L D 5MT FWD (67 HP)"
+          },
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "1952",
+            "tq": "145",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "city": "10.8",
+            "hwy": "6.9",
+            "co2": "220",
+            "top": "135",
+            "acc": "26.5",
+            "tank": "60.2",
+            "fsys": "Indirect Injection",
+            "name": "2.0L D 4AT RWD (75 HP)"
+          },
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "1952",
+            "tq": "145",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "city": "10.8",
+            "hwy": "6.9",
+            "co2": "220",
+            "top": "135",
+            "acc": "26.5",
+            "tank": "60.2",
+            "fsys": "Indirect Injection",
+            "name": "2.0L D 5MT AWD (75 HP)"
+          },
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "1952",
+            "tq": "145",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1991",
+            "y1": "2001",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "city": "10.8",
+            "hwy": "6.9",
+            "co2": "220",
+            "top": "135",
+            "acc": "23.5",
+            "tank": "60.2",
+            "fsys": "Indirect Injection",
+            "name": "2.0L D 5MT FWD (75 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

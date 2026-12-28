@@ -1,0 +1,101 @@
+{
+  "brand": "buick",
+  "model": "Rainier",
+  "generations": {
+    "Mk1 (2003-2007)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4912",
+        "width": "1915",
+        "height": "1826",
+        "wheelbase": "2870",
+        "weight": "2015",
+        "bootSpace": "1127",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "4.2L": [
+          {
+            "hp": "279",
+            "kw": "205",
+            "cc": "4160",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "11.2",
+            "co2": "311",
+            "top": "175",
+            "acc": "8.2",
+            "fsys": "Electronic Injection",
+            "name": "4.2L 4AT RWD (279 HP)"
+          }
+        ],
+        "5.3L": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "5328",
+            "tq": "447",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "city": "16.8",
+            "hwy": "13.1",
+            "top": "177",
+            "fsys": "Electronic Injection",
+            "name": "5.3L 4AT AWD (305 HP)"
+          },
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "5328",
+            "tq": "447",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "12.4",
+            "co2": "329",
+            "top": "180",
+            "fsys": "Electronic Injection",
+            "name": "5.3L 4AT RWD (305 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

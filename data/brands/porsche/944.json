@@ -1,0 +1,198 @@
+{
+  "brand": "porsche",
+  "model": "944",
+  "generations": {
+    "Mk2 (1985-1991)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4229",
+        "width": "1735",
+        "height": "1275",
+        "wheelbase": "2400",
+        "weight": "1350",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "225/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 Turbo": [
+          {
+            "hp": "220",
+            "kw": "161.8",
+            "cc": "2479",
+            "tq": "330",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1985",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "9.2",
+            "top": "245",
+            "acc": "6.3",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.5L Turbo 5MT (220 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "2497",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1985",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "10",
+            "top": "261",
+            "acc": "5.7",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.5L Turbo S 5MT (250 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "2479",
+            "tq": "230",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1986",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "9.2",
+            "co2": "219",
+            "top": "229",
+            "acc": "7.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L 5MT (190 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "211",
+            "kw": "155",
+            "cc": "2990",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1988",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "10.3",
+            "co2": "245.1",
+            "top": "240",
+            "acc": "7.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.0 5MT (211 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1981-1986)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4201",
+        "width": "1735",
+        "height": "1275",
+        "wheelbase": "2400",
+        "weight": "1240",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "cc": "2479",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1981",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "8.6",
+            "co2": "204.7",
+            "top": "220",
+            "acc": "8.4",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L 5MT (163 HP)"
+          }
+        ],
+        "2.7L": [
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "2681",
+            "tq": "225",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1981",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "co2": "228.5",
+            "top": "220",
+            "acc": "8.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L 5MT (165 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

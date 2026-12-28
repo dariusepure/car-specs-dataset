@@ -1,0 +1,265 @@
+{
+  "brand": "infiniti",
+  "model": "QX60",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5128",
+        "width": "2004",
+        "height": "1768",
+        "wheelbase": "2901",
+        "weight": "2150",
+        "bootSpace": "326",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "255/60 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "255/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.0T": [
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1997",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic Transmission With Paddle Shifters And Shift By Wire Gear Selector",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "9.6",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0T 9AT AWD (252 HP)"
+          },
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1997",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic Transmission With Paddle Shifters And Shift By Wire Gear Selector",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "9.6",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0T 9AT FWD (252 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3498",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic Transmission With Paddle Shifters And Shift By Wire Gear Selector",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "3.5L V6 9AT FWD (295 HP)"
+          },
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3498",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic Transmission With Paddle Shifters And Shift By Wire Gear Selector",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "3.5L V6 9AT iAWD (295 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2013-2021)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4989",
+        "width": "1961",
+        "height": "1742",
+        "wheelbase": "2901",
+        "weight": "2048",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 ECCV": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "2488",
+            "tq": "336",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Electronically Controlled Continuously Variable",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "8.4",
+            "tank": "76.1",
+            "fsys": "Direct Injection, Supercharged",
+            "name": "2.5L ECCV AWD (250 HP)"
+          }
+        ],
+        "2.5 L4": [
+          {
+            "hp": "230",
+            "kw": "169.2",
+            "cc": "2488",
+            "tq": "329",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "13.1",
+            "hwy": "8.4",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L L4 CVT FWD (230 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "2488",
+            "tq": "329",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "13.1",
+            "hwy": "8.4",
+            "tank": "73.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L L4 CVT AWD (250 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "265",
+            "kw": "194.9",
+            "cc": "3498",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt D-Step Logic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "9",
+            "top": "193",
+            "acc": "8.5",
+            "tank": "76.1",
+            "fsys": "Sequential Multi-Point Fuel Injection",
+            "name": "3.5L V6 CVT AWD (265 HP)"
+          },
+          {
+            "hp": "268",
+            "kw": "197",
+            "cc": "3498",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.8",
+            "top": "190",
+            "acc": "8",
+            "tank": "73.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT AWD (268 HP)"
+          },
+          {
+            "hp": "268",
+            "kw": "197",
+            "cc": "3498",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.8",
+            "top": "190",
+            "acc": "8",
+            "tank": "73.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 CVT FWD (268 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "brand": "ferrari",
+  "model": "456",
+  "generations": {
+    "Mk2 (1998-2003)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4729",
+        "width": "1920",
+        "height": "1300",
+        "wheelbase": "2601",
+        "weight": "1690",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "285/40 R17"
+          }
+        ]
+      },
+      "engines": {
+        "5.5 V12": [
+          {
+            "hp": "442",
+            "kw": "325",
+            "cc": "5474",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "Manual, 6 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1998",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "18.5",
+            "co2": "442",
+            "top": "299",
+            "acc": "5.2",
+            "fsys": "Multipoint Injection",
+            "name": "5.5 V12"
+          }
+        ]
+      }
+    },
+    "Mk1 (1992-1997)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4729",
+        "width": "1920",
+        "height": "1300",
+        "wheelbase": "2601",
+        "weight": "1890",
+        "bootSpace": "317",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "255/45 R17"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "285/40 R17"
+          }
+        ]
+      },
+      "engines": {
+        "5.5 V12": [
+          {
+            "hp": "442",
+            "kw": "325",
+            "cc": "5474",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "22.4",
+            "city": "35.1",
+            "hwy": "14.7",
+            "co2": "470",
+            "top": "298",
+            "acc": "5.5",
+            "fsys": "Multipoint Injection",
+            "name": "5.5L V12 4AT RWD (442 HP)"
+          },
+          {
+            "hp": "442",
+            "kw": "325",
+            "cc": "5474",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "18",
+            "city": "29.8",
+            "hwy": "12.7",
+            "co2": "442",
+            "top": "303",
+            "acc": "5.2",
+            "fsys": "Multipoint Injection",
+            "name": "5.5L V12 6MT RWD (442 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

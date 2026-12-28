@@ -1,0 +1,100 @@
+{
+  "brand": "subaru",
+  "model": "SVX",
+  "generations": {
+    "Mk1 (1992-1997)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4620",
+        "width": "1770",
+        "height": "1300",
+        "wheelbase": "2609",
+        "weight": "1610",
+        "bootSpace": "241",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "225/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.3L": [
+          {
+            "hp": "220",
+            "kw": "161.8",
+            "cc": "3319",
+            "tq": "304",
+            "fuel": "Gasoline",
+            "cyl": "B6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "10.3",
+            "co2": "245.1",
+            "top": "230",
+            "acc": "8.7",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L 4AT AWD (220 HP)"
+          },
+          {
+            "hp": "230",
+            "kw": "169",
+            "cc": "3319",
+            "tq": "309",
+            "fuel": "Gasoline",
+            "cyl": "B6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "10.3",
+            "co2": "245.1",
+            "top": "235",
+            "acc": "8.6",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L 4AT AWD (230 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "3319",
+            "tq": "294",
+            "fuel": "Gasoline",
+            "cyl": "B6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "city": "16",
+            "hwy": "9",
+            "top": "225",
+            "acc": "7.6",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L 4AT AWD (250 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

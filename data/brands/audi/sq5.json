@@ -1,0 +1,205 @@
+{
+  "brand": "audi",
+  "model": "SQ5",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4671",
+        "width": "1892",
+        "height": "1636",
+        "wheelbase": "2824",
+        "weight": "1995",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 TDI V6": [
+          {
+            "hp": "341",
+            "kw": "250.8",
+            "tq": "700",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "V6",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "top": "249",
+            "acc": "5.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI V6 8AT AWD (341 HP)",
+            "cc": "2967"
+          },
+          {
+            "hp": "341",
+            "kw": "250.8",
+            "cc": "2967",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic (Tiptronic)",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7",
+            "city": "8.7",
+            "hwy": "6",
+            "co2": "185",
+            "top": "249",
+            "acc": "5.1",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L TDI V6 MHEV quattro tiptronic 8AT AWD (341 HP)"
+          },
+          {
+            "hp": "347",
+            "kw": "255.2",
+            "cc": "2995",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "6.8",
+            "city": "7.7",
+            "hwy": "6.2",
+            "co2": "177",
+            "top": "249",
+            "acc": "5.4",
+            "tank": "70.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L TDI V6 8AT AWD (347 HP)"
+          }
+        ],
+        "3.0 TFSI": [
+          {
+            "hp": "354",
+            "kw": "260.4",
+            "cc": "2995",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic (Tiptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "8.3",
+            "city": "10.8",
+            "hwy": "6.8",
+            "co2": "189",
+            "top": "249",
+            "acc": "5.4",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L TFSI quattro 8AT AWD (354 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2013-2017)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4648",
+        "width": "1910",
+        "height": "1659",
+        "wheelbase": "2807",
+        "weight": "1995",
+        "bootSpace": "538",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "255/45 R21"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 biTDi": [
+          {
+            "hp": "313",
+            "kw": "230",
+            "cc": "2967",
+            "tq": "649",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "6.7",
+            "city": "7.6",
+            "hwy": "6.4",
+            "co2": "179",
+            "top": "249",
+            "acc": "5.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L biTDi Quattro 8AT AWD (313 HP)"
+          }
+        ],
+        "3.0 TFSI": [
+          {
+            "hp": "359",
+            "kw": "264",
+            "cc": "2995",
+            "tq": "470",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.2",
+            "co2": "199",
+            "top": "249",
+            "acc": "5.1",
+            "fsys": "Supercharged Direct Injection",
+            "name": "3.0L TFSI Quattro 8AT AWD (354 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

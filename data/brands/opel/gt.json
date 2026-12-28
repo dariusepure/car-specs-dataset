@@ -1,0 +1,129 @@
+{
+  "brand": "opel",
+  "model": "GT",
+  "generations": {
+    "Mk2 (2007-2009)": {
+      "manufacturingCountries": [
+        "United States",
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4100",
+        "width": "1811",
+        "height": "1270",
+        "wheelbase": "2421",
+        "weight": "1306",
+        "bootSpace": "142",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Disc",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 16V": [
+          {
+            "hp": "264",
+            "kw": "194",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2007",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "9.2",
+            "city": "13",
+            "hwy": "6.9",
+            "co2": "218",
+            "top": "229",
+            "acc": "5.7",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 16V Turbo 5MT (264 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1968-1973)": {
+      "manufacturingCountries": [
+        "United States",
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4112",
+        "width": "1580",
+        "height": "1224",
+        "wheelbase": "2431",
+        "weight": "845",
+        "bootSpace": "110",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "hp": "60",
+            "kw": "44",
+            "cc": "1078",
+            "tq": "85",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1973",
+            "euro": "Non-Euro",
+            "comb": "9.2",
+            "city": "9.5",
+            "hwy": "7.4",
+            "top": "158",
+            "acc": "17.7",
+            "fsys": "Carburetor",
+            "name": "1.1L 4MT (60 HP)"
+          }
+        ],
+        "1.9L": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1897",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "y1": "1973",
+            "euro": "Non-Euro",
+            "top": "187",
+            "acc": "11",
+            "fsys": "Carburetor",
+            "name": "1.9L 4MT (90 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

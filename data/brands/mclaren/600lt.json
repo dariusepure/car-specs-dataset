@@ -1,0 +1,62 @@
+{
+  "brand": "mclaren",
+  "model": "600LT",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4580",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "1247",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "235/35 R19"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V8": [
+          {
+            "hp": "600",
+            "kw": "441.3",
+            "cc": "3799",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "top": "333",
+            "acc": "3.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V8 7AT (600 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

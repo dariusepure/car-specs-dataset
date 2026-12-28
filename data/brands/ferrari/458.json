@@ -1,0 +1,137 @@
+{
+  "brand": "ferrari",
+  "model": "458",
+  "generations": {
+    "Mk1 (2009+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4526",
+        "width": "1938",
+        "height": "1212",
+        "wheelbase": "2649",
+        "weight": "1445",
+        "bootSpace": "229",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Carbon-Ceramic Ventilated Discs",
+        "rearBrakes": "Carbon-Ceramic Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "235/35 R20"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "295/35 R20"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.5 V8": [
+          {
+            "hp": "570",
+            "kw": "419",
+            "cc": "4497",
+            "tq": "540",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic (Getrag)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "13.7",
+            "city": "19.8",
+            "hwy": "9.7",
+            "co2": "307",
+            "top": "325",
+            "acc": "3.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.5 V8 7AT (570 HP)"
+          },
+          {
+            "hp": "605",
+            "kw": "445",
+            "cc": "4497",
+            "tq": "540",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "11.8",
+            "co2": "275",
+            "top": "320",
+            "acc": "3",
+            "fsys": "Direct Injection",
+            "name": "4.5L V8 7AT RWD (605 HP)"
+          },
+          {
+            "hp": "605",
+            "kw": "445",
+            "cc": "4497",
+            "tq": "540",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed F1 Dual-Clutch Automatic Transmission",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "co2": "275",
+            "top": "325",
+            "acc": "3",
+            "fsys": "Direct Injection",
+            "name": "4.5L V8 7AT (605 HP)"
+          }
+        ],
+        "4.5L": [
+          {
+            "hp": "570",
+            "kw": "419",
+            "cc": "4497",
+            "tq": "540",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "co2": "275",
+            "top": "320",
+            "acc": "3.4",
+            "fsys": "Direct Injection",
+            "name": "4.5 7AT (570 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

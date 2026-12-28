@@ -1,0 +1,101 @@
+{
+  "brand": "opel",
+  "model": "Monterey",
+  "generations": {
+    "Mk1 (1992-1998)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4539",
+        "width": "1740",
+        "height": "1839",
+        "wheelbase": "2761",
+        "weight": "1930",
+        "bootSpace": "1464",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "245/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.1 LTD": [
+          {
+            "hp": "114",
+            "kw": "84",
+            "cc": "3059",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "11.3",
+            "co2": "299.5",
+            "top": "150",
+            "acc": "16.6",
+            "fsys": "Indirect Injection",
+            "name": "3.1L LTD 5MT (114 HP)"
+          }
+        ],
+        "3.1 TD": [
+          {
+            "hp": "114",
+            "kw": "84",
+            "cc": "3059",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "11.3",
+            "co2": "551.2",
+            "top": "150",
+            "acc": "16.6",
+            "fsys": "Indirect Injection",
+            "name": "3.1L TD 5MT (114 HP)"
+          }
+        ],
+        "3.2 V6 24V": [
+          {
+            "hp": "177",
+            "kw": "130",
+            "cc": "3165",
+            "tq": "260",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "14.4",
+            "co2": "342.7",
+            "top": "171",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 24V 5MT (177 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

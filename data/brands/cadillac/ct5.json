@@ -1,0 +1,215 @@
+{
+  "brand": "cadillac",
+  "model": "CT5",
+  "generations": {
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4928",
+        "width": "1882",
+        "height": "1453",
+        "wheelbase": "2946",
+        "weight": "1665",
+        "bootSpace": "337",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 Turbo": [
+          {
+            "hp": "240",
+            "kw": "176.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "tank": "65.9",
+            "fsys": "Direct Injection With Electronic Throttle Control",
+            "name": "2.0L Turbo 10AT AWD (240 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "240",
+            "kw": "176.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "tank": "65.9",
+            "fsys": "Direct Injection With Electronic Throttle Control",
+            "name": "2.0L Turbo 10AT RWD (240 HP)",
+            "cc": "2000"
+          }
+        ],
+        "3.0 Turbo V6": [
+          {
+            "hp": "340",
+            "kw": "249.8",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "tank": "65.9",
+            "fsys": "Direct Injection With Electronic Throttle Control",
+            "name": "3.0L Turbo V6 10AT AWD (340 HP)",
+            "cc": "3000"
+          },
+          {
+            "hp": "340",
+            "kw": "249.8",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "tank": "65.9",
+            "fsys": "Direct Injection With Electronic Throttle Control",
+            "name": "3.0L Turbo V6 10AT RWD (340 HP)",
+            "cc": "3000"
+          }
+        ]
+      }
+    },
+    "Mk1 (2020-2025)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4925",
+        "width": "1882",
+        "height": "1453",
+        "wheelbase": "2946",
+        "weight": "1660",
+        "bootSpace": "337",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "245/40 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "275/35 R19"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "305/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "237",
+            "kw": "174.3",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 10AT RWD (237 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 10AT RWD (335 HP)",
+            "cc": "3000"
+          },
+          {
+            "hp": "355",
+            "kw": "261.1",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Automatic Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 10 AT (355 HP)",
+            "cc": "3000"
+          }
+        ],
+        "6.2 Supercharged V8": [
+          {
+            "hp": "668",
+            "kw": "491.3",
+            "tq": "893",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "322",
+            "acc": "3.8",
+            "name": "6.2L Supercharged V8 10AT (668 HP)",
+            "cc": "6200"
+          }
+        ]
+      }
+    }
+  }
+}

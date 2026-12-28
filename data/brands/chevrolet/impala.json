@@ -1,0 +1,369 @@
+{
+  "brand": "chevrolet",
+  "model": "Impala",
+  "generations": {
+    "Mk4 (2013+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5113",
+        "width": "1854",
+        "height": "1496",
+        "wheelbase": "2837",
+        "weight": "1724",
+        "bootSpace": "532",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4 Ecotec": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "2384",
+            "tq": "233",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "6 Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "8.1",
+            "city": "9.4",
+            "hwy": "6.7",
+            "tank": "60.2",
+            "fsys": "Direct Injection",
+            "name": "2.4L Ecotec eAssist 6AT RWD (184 HP)"
+          }
+        ],
+        "2.5 Ecotec": [
+          {
+            "hp": "197",
+            "kw": "145",
+            "cc": "2457",
+            "tq": "254",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "9.4",
+            "city": "11.2",
+            "hwy": "7.6",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "2.5L Ecotec 6AT RWD (197 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "260",
+            "kw": "191.2",
+            "cc": "3564",
+            "tq": "335",
+            "fuel": "Natural Gas",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 6AT RWD (260 HP)"
+          },
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3564",
+            "tq": "358",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "8.1",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 6AT RWD (309 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2003-2005)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5090",
+        "width": "1852",
+        "height": "1491",
+        "wheelbase": "2807",
+        "weight": "1612",
+        "bootSpace": "527",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "225/60 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "213",
+            "kw": "157",
+            "cc": "3500",
+            "tq": "290",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "11.2",
+            "hwy": "7.6",
+            "tank": "65.9",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT (211 HP)"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "hp": "240",
+            "kw": "176.5",
+            "cc": "3791",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "8.4",
+            "top": "208",
+            "acc": "6.7",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "3.8L V6 4AT (240 HP)"
+          }
+        ],
+        "3.9 V6": [
+          {
+            "hp": "246",
+            "kw": "181",
+            "cc": "3900",
+            "tq": "328",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "10.2",
+            "city": "12.4",
+            "hwy": "8.7",
+            "tank": "65.9",
+            "fsys": "Electronic Injection",
+            "name": "3.9L V6 4AT (249 HP)"
+          }
+        ],
+        "5.3 V8": [
+          {
+            "hp": "307",
+            "kw": "226",
+            "cc": "5670",
+            "tq": "438",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "10.2",
+            "city": "13.1",
+            "hwy": "8.4",
+            "tank": "65.9",
+            "fsys": "Electronic Injection",
+            "name": "5.3L V8 4AT (303 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1999-2004)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5080",
+        "width": "1854",
+        "height": "1455",
+        "wheelbase": "2807",
+        "weight": "1572",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "225/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "3.4L": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "3343",
+            "tq": "271",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "9.2",
+            "city": "11.1",
+            "hwy": "6.8",
+            "top": "180",
+            "acc": "10",
+            "fsys": "Electronic Injection",
+            "name": "3.4L 4AT (182 HP)"
+          }
+        ],
+        "3.8L": [
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "3791",
+            "tq": "305",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "11.9",
+            "hwy": "7.3",
+            "top": "200",
+            "acc": "8.5",
+            "fsys": "Electronic Injection",
+            "name": "3.8L 4AT (203 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1965-1970)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5415",
+        "width": "2007",
+        "height": "1382",
+        "wheelbase": "3023",
+        "weight": "1740",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "7": [
+          {
+            "hp": "390",
+            "kw": "287",
+            "cc": "6999",
+            "tq": "610",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "7"
+          }
+        ],
+        "7.0 V8": [
+          {
+            "hp": "390",
+            "kw": "287",
+            "cc": "6999",
+            "tq": "610",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1966",
+            "y1": "1970",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "7.0L V8 3AT (390 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

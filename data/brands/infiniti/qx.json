@@ -1,0 +1,80 @@
+{
+  "brand": "infiniti",
+  "model": "QX",
+  "generations": {
+    "Mk1 (2010-2014)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5291",
+        "width": "2029",
+        "height": "1925",
+        "wheelbase": "3076",
+        "weight": "2538",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "60",
+            "diameter": "20",
+            "raw": "275/60 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "50",
+            "diameter": "22",
+            "raw": "275/50 R22"
+          }
+        ]
+      },
+      "engines": {
+        "5.6 V8": [
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "5552",
+            "tq": "560",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed, Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "city": "16.8",
+            "hwy": "11.8",
+            "fsys": "Direct Injection Gasoline",
+            "name": "5.6L V8 2WD (400 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "5552",
+            "tq": "560",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed, Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "city": "16.8",
+            "hwy": "11.8",
+            "fsys": "Direct Injection Gasoline",
+            "name": "5.6L V8 4WD (400 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

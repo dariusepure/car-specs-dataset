@@ -1,0 +1,87 @@
+{
+  "brand": "alfa_romeo",
+  "model": "4C",
+  "generations": {
+    "Mk1 (2013+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "3988",
+        "width": "1864",
+        "height": "1184",
+        "wheelbase": "2380",
+        "weight": "940",
+        "bootSpace": "105",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Disc",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "205/45 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.7 VVT": [
+          {
+            "hp": "240",
+            "kw": "177",
+            "cc": "1749",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "city": "9.8",
+            "hwy": "6.9",
+            "top": "257",
+            "acc": "4.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.7L VVT 6AT RWD (240 HP)"
+          }
+        ],
+        "1.8 Turbo": [
+          {
+            "hp": "240",
+            "kw": "177",
+            "cc": "1742",
+            "tq": "320",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Alfa Tct (Dual Dry Clutch) 6 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "6.8",
+            "city": "9.8",
+            "hwy": "5",
+            "co2": "157",
+            "top": "257",
+            "acc": "4.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.8L Turbo 6AT (240 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

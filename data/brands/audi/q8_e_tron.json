@@ -1,0 +1,62 @@
+{
+  "brand": "audi",
+  "model": "Q8 e-tron",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Belgium"
+      ],
+      "dimensions": {
+        "length": "4915",
+        "width": "1938",
+        "height": "1633",
+        "wheelbase": "2929",
+        "weight": "2510",
+        "bootSpace": "569",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "255/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "50 95": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6",
+            "fsys": "Electric",
+            "name": "50 95 kWh quattro (340 Hp)"
+          }
+        ],
+        "55 114": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "5.6",
+            "fsys": "Electric",
+            "name": "55 114 kWh quattro (408 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

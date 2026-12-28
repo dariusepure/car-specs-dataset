@@ -1,0 +1,65 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.7",
+  "generations": {
+    "Mk1 (2024+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4961",
+        "width": "1862",
+        "height": "1534",
+        "wheelbase": "2972",
+        "weight": "2253",
+        "bootSpace": "532",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "235/50 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "255/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "86 KWh": [
+          {
+            "fuel": "Electric",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "86 KWh 4MOTION"
+          }
+        ],
+        "91 kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "5.4",
+            "fsys": "Electric",
+            "name": "91 kWh AWD (340 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

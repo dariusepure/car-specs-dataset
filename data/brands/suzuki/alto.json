@@ -1,0 +1,141 @@
+{
+  "brand": "suzuki",
+  "model": "Alto",
+  "generations": {
+    "Mk2 (2009-2013)": {
+      "manufacturingCountries": [
+        "Japan",
+        "India"
+      ],
+      "dimensions": {
+        "length": "3500",
+        "width": "1600",
+        "height": "1471",
+        "wheelbase": "2360",
+        "weight": "880",
+        "bootSpace": "130",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "165/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.0L": [
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "997",
+            "tq": "89",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "5.2",
+            "city": "6.7",
+            "hwy": "4.5",
+            "co2": "122",
+            "top": "150",
+            "acc": "17",
+            "tank": "34.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.0L 4AT (68 HP)"
+          },
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "997",
+            "tq": "89",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "4.4",
+            "city": "5.5",
+            "hwy": "3.8",
+            "co2": "103",
+            "top": "154",
+            "acc": "14",
+            "tank": "34.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.0L 5MT (68 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2002-2006)": {
+      "manufacturingCountries": [
+        "Japan",
+        "India"
+      ],
+      "dimensions": {
+        "length": "3495",
+        "width": "1476",
+        "height": "1455",
+        "wheelbase": "2360",
+        "weight": "805",
+        "bootSpace": "178",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "155",
+            "aspectRatio": "65",
+            "diameter": "13",
+            "raw": "155/65 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "hp": "63",
+            "kw": "46",
+            "cc": "1061",
+            "tq": "85",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "4.9",
+            "city": "6.5",
+            "hwy": "4",
+            "co2": "119",
+            "top": "154",
+            "acc": "14.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.1L 5MT (63 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

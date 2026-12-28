@@ -1,0 +1,127 @@
+{
+  "brand": "buick",
+  "model": "Park Avenue",
+  "generations": {
+    "Mk2 (1997-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5253",
+        "width": "1897",
+        "height": "1458",
+        "wheelbase": "2891",
+        "weight": "1713",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8 Supercharged V6": [
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "3791",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1997",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "11.1",
+            "city": "13.4",
+            "hwy": "8.2",
+            "co2": "264",
+            "top": "220",
+            "tank": "70.0",
+            "fsys": "Electronic Injection",
+            "name": "3.8L Supercharged V6 4AT (243 HP)"
+          }
+        ],
+        "3.8 V6": [
+          {
+            "hp": "208",
+            "kw": "153",
+            "cc": "3791",
+            "tq": "312",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1997",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "11.9",
+            "hwy": "7.3",
+            "co2": "233",
+            "top": "200",
+            "acc": "9.5",
+            "tank": "68.1",
+            "fsys": "Electronic Injection",
+            "name": "3.8L V6 4AT (208 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1991-1996)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5215",
+        "width": "1869",
+        "height": "1400",
+        "wheelbase": "2812",
+        "weight": "1650",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "3.8L": [
+          {
+            "hp": "208",
+            "kw": "153",
+            "cc": "3791",
+            "tq": "260",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 4 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "fsys": "Electronic Injection",
+            "name": "3.8"
+          }
+        ]
+      }
+    }
+  }
+}

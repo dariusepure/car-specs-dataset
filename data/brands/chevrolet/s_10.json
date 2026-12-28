@@ -1,0 +1,101 @@
+{
+  "brand": "chevrolet",
+  "model": "S-10",
+  "generations": {
+    "Mk1 (1997-2004)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5202",
+        "width": "1725",
+        "height": "1593",
+        "wheelbase": "3122",
+        "weight": "1457",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "205/75 R15"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "235/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "hp": "121",
+            "kw": "89",
+            "cc": "2189",
+            "tq": "190",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1997",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "8.4",
+            "fsys": "Electronic Injection",
+            "name": "2.2"
+          }
+        ],
+        "4.3 V6": [
+          {
+            "hp": "193",
+            "kw": "142",
+            "cc": "4293",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "fsys": "Electronic Injection",
+            "name": "4.3L V6 5MT (193 HP)"
+          }
+        ],
+        "4.3L": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "4293",
+            "tq": "332",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Manual, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1997",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "12.4",
+            "city": "13.8",
+            "hwy": "10.7",
+            "fsys": "Electronic Injection",
+            "name": "4.3"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "brand": "bmw",
+  "model": "i8",
+  "generations": {
+    "Mk2 (2018-2020)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4689",
+        "width": "1943",
+        "height": "1293",
+        "wheelbase": "2799",
+        "weight": "1610",
+        "bootSpace": "153",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "195/50 R20"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "215/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "231",
+            "kw": "169.9",
+            "cc": "1499",
+            "tq": "320",
+            "fuel": "Hybrid",
+            "cyl": "L3",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "1.9",
+            "co2": "42",
+            "top": "249",
+            "acc": "4.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 6AT (374 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2014-2018)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4689",
+        "width": "1943",
+        "height": "1293",
+        "wheelbase": "2799",
+        "weight": "1560",
+        "bootSpace": "153",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "195/50 R20"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "215/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "362",
+            "kw": "266",
+            "cc": "1499",
+            "tq": "569",
+            "fuel": "Hybrid",
+            "cyl": "L3",
+            "gb": "6-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "2.1",
+            "co2": "49",
+            "top": "249",
+            "acc": "4.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 6AT (362 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

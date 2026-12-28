@@ -1,0 +1,82 @@
+{
+  "brand": "audi",
+  "model": "SQ2",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4216",
+        "width": "1801",
+        "height": "1496",
+        "wheelbase": "2593",
+        "weight": "1510",
+        "bootSpace": "354",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "235/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "hp": "300",
+            "kw": "220.6",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic S-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "7.2",
+            "city": "8.8",
+            "hwy": "6.2",
+            "co2": "163",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "54.9",
+            "fsys": "Direct Injection",
+            "name": "2.0L TFSI quattro S tronic 7AT AWD (300 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "300",
+            "kw": "220.6",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Automatic Speed Dual Clutch",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.7",
+            "co2": "176",
+            "top": "249",
+            "acc": "4.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

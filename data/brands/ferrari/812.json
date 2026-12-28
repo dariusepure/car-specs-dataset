@@ -1,0 +1,80 @@
+{
+  "brand": "ferrari",
+  "model": "812",
+  "generations": {
+    "Mk1 (2017+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4694",
+        "width": "1971",
+        "height": "1275",
+        "wheelbase": "2720",
+        "weight": "1600",
+        "bootSpace": "210",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "275/35 R20"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "315/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.5 V12": [
+          {
+            "hp": "799.5",
+            "kw": "588",
+            "cc": "6496",
+            "tq": "718",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "14.9",
+            "co2": "340",
+            "top": "340",
+            "acc": "2.9",
+            "fsys": "Direct Injection",
+            "name": "6.5L V12 7AT RWD (800 HP)"
+          },
+          {
+            "hp": "800",
+            "kw": "588.4",
+            "cc": "6496",
+            "tq": "718",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Automatic Speed Dual Clutch",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "top": "340",
+            "acc": "3",
+            "fsys": "Direct Injection",
+            "name": "6.5L V12 7AT (800 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

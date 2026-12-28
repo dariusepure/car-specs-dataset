@@ -1,0 +1,189 @@
+{
+  "brand": "tvr",
+  "model": "Griffith",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4313",
+        "width": "1849",
+        "height": "1240",
+        "wheelbase": "2601",
+        "weight": "1250",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "235/35 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "275/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "5.0 V8": [
+          {
+            "cc": "4951",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "top": "322",
+            "acc": "4",
+            "fsys": "Direct Injection",
+            "name": "5.0 V8 6MT"
+          }
+        ]
+      }
+    },
+    "Mk1 (1992-2002)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3891",
+        "width": "1720",
+        "height": "1204",
+        "wheelbase": "2286",
+        "weight": "1060",
+        "bootSpace": "309",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "225/55 R15"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "16",
+            "raw": "245/45 R16"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "241",
+            "kw": "177",
+            "cc": "3948",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "15.5",
+            "city": "19",
+            "hwy": "12",
+            "co2": "369",
+            "top": "254",
+            "acc": "5.2",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "4.0L V8 5MT RWD (240 HP)"
+          }
+        ],
+        "4.3 V8": [
+          {
+            "hp": "280",
+            "kw": "206",
+            "cc": "4280",
+            "tq": "414",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "top": "256",
+            "acc": "4.7",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "4.3L V8 5MT RWD (280 HP)"
+          }
+        ],
+        "5.0 V8": [
+          {
+            "hp": "326",
+            "kw": "239.8",
+            "cc": "4997",
+            "tq": "434",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "15.5",
+            "city": "19",
+            "hwy": "12",
+            "co2": "369",
+            "top": "259",
+            "acc": "4.2",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "5.0L V8 5MT RWD (326 HP)"
+          }
+        ],
+        "500 V8": [
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "4997",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "15.5",
+            "city": "19",
+            "hwy": "12",
+            "co2": "369",
+            "top": "259",
+            "acc": "4.2",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "500 V8 5MT RWD (340 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

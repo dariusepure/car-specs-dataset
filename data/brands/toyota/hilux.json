@@ -1,0 +1,663 @@
+{
+  "brand": "toyota",
+  "model": "Hilux",
+  "generations": {
+    "Mk3 (2015+)": {
+      "manufacturingCountries": [
+        "Thailand",
+        "South Africa",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5329",
+        "width": "1854",
+        "height": "1816",
+        "wheelbase": "3086",
+        "weight": "2080",
+        "bootSpace": "1127",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "265/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4 D-4D": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "9.5",
+            "hwy": "6.7",
+            "co2": "204",
+            "top": "171",
+            "acc": "12.75",
+            "tank": "79.9",
+            "fsys": "Fuel Injection With Common Rail",
+            "name": "2.4L D-4D 6AT AWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.8",
+            "co2": "233",
+            "top": "175",
+            "acc": "13.2",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L D-4D Single Cab 6MT (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.9",
+            "co2": "235",
+            "top": "171",
+            "acc": "13.2",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L D-4D Single Cab 6MT AWD (150 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L 5MT RWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "co2": "204",
+            "top": "171",
+            "acc": "12.8",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L 6AT 4WD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "6.8",
+            "co2": "178",
+            "top": "175",
+            "acc": "13.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L 6MT 2WD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "2393",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "7.1",
+            "co2": "187",
+            "top": "171",
+            "acc": "13.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.4L 6MT 4WD (150 HP)"
+          }
+        ],
+        "2.7L": [
+          {
+            "hp": "166",
+            "kw": "122.1",
+            "cc": "2698",
+            "tq": "245",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L 5MT RWD (166 HP)"
+          },
+          {
+            "hp": "166",
+            "kw": "122.1",
+            "cc": "2698",
+            "tq": "245",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L 6AT RWD (166 HP)"
+          },
+          {
+            "hp": "166",
+            "kw": "122.1",
+            "cc": "2694",
+            "tq": "245",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "0",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L 6AT 2WD (166 HP)"
+          }
+        ],
+        "2.8 D-4D": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2755",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.8",
+            "co2": "233",
+            "top": "175",
+            "acc": "10.7",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L D-4D 6AT Double Cab AWD (204 HP)"
+          },
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2755",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "co2": "204",
+            "top": "175",
+            "acc": "10.1",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L D-4D 6MT Double Cab AWD (204 HP)"
+          }
+        ],
+        "2.8L": [
+          {
+            "hp": "170",
+            "kw": "125.1",
+            "cc": "2755",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 5MT 4WD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2755",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "0",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 6AT 2WD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125.1",
+            "cc": "2755",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 5MT 2WD (170 HP)"
+          },
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "2755",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "0",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 6AT 4WD (177 HP)"
+          },
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "2755",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "0",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 6MT 4WD (177 HP)"
+          },
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2755",
+            "tq": "500",
+            "fuel": "Hybrid Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.9",
+            "co2": "235",
+            "top": "175",
+            "acc": "10.7",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 48V 6AT Double Cab 4x4 (204 HP)"
+          }
+        ],
+        "4.0 V6": [
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "3956",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "0",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V6 6AT 2WD (238 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2011-2015)": {
+      "manufacturingCountries": [
+        "Thailand",
+        "South Africa",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5260",
+        "width": "1834",
+        "height": "1849",
+        "wheelbase": "3086",
+        "weight": "1960",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "80",
+            "diameter": "16",
+            "raw": "205/80 R16"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "265/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 D-4D": [
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "2498",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "8.6",
+            "hwy": "6.6",
+            "co2": "193",
+            "top": "171",
+            "acc": "14",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.5L D-4D 5MT 2WD (144 HP)"
+          },
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "2498",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "8.6",
+            "hwy": "6.6",
+            "co2": "194",
+            "top": "171",
+            "acc": "13.3",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.5L D-4D 5MT 4WD (144 HP)"
+          },
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "2494",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "8.6",
+            "hwy": "6.6",
+            "co2": "194",
+            "top": "171",
+            "acc": "13.3",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.5L D-4D 5MT 4WD (144 HP)"
+          },
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "2494",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "8.6",
+            "hwy": "6.6",
+            "co2": "194",
+            "top": "171",
+            "acc": "13.3",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.5L D-4D 5MT 2WD (144 HP)"
+          }
+        ],
+        "3.0 D-4D": [
+          {
+            "hp": "171",
+            "kw": "126",
+            "cc": "2982",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "8.6",
+            "city": "10.9",
+            "hwy": "7.3",
+            "co2": "227",
+            "top": "175",
+            "acc": "12",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L D-4D 5AT 4WD (171 HP)"
+          },
+          {
+            "hp": "171",
+            "kw": "126",
+            "cc": "2982",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "7.7",
+            "city": "9.5",
+            "hwy": "6.7",
+            "co2": "203",
+            "top": "171",
+            "acc": "12.1",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L D-4D 5MT 4WD (171 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2005-2011)": {
+      "manufacturingCountries": [
+        "Thailand",
+        "South Africa",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5255",
+        "width": "1760",
+        "height": "1679",
+        "wheelbase": "3086",
+        "weight": "1896",
+        "bootSpace": "898",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "205/70 R16"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "265/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 TD": [
+          {
+            "hp": "100",
+            "kw": "75",
+            "cc": "2494",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "top": "150",
+            "acc": "17.5",
+            "fsys": "Common Rail",
+            "name": "2.5L TD 5MT (100 HP)"
+          },
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "2494",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "top": "150",
+            "acc": "18.2",
+            "fsys": "Common Rail",
+            "name": "2.5L TD 5MT (102 HP)"
+          }
+        ],
+        "2.7 VVTi": [
+          {
+            "hp": "160",
+            "kw": "119",
+            "cc": "2694",
+            "tq": "241",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2005",
+            "euro": "Euro 4",
+            "top": "150",
+            "acc": "16.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L VVTi 5MT RWD (160 HP)"
+          }
+        ],
+        "3.0 D-4D": [
+          {
+            "cc": "2982",
+            "tq": "343",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "fsys": "Common-Rail",
+            "name": "3.0L D-4D"
+          }
+        ]
+      }
+    }
+  }
+}

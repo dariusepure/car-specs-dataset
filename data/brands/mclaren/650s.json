@@ -1,0 +1,89 @@
+{
+  "brand": "mclaren",
+  "model": "650S",
+  "generations": {
+    "Mk1 (2014-2017)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4509",
+        "width": "1895",
+        "height": "1199",
+        "wheelbase": "2670",
+        "weight": "1330",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "235/35 R19"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "305/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V8": [
+          {
+            "hp": "650",
+            "kw": "478",
+            "cc": "3800",
+            "tq": "678",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "11.7",
+            "city": "17.6",
+            "hwy": "8.5",
+            "co2": "275",
+            "top": "333",
+            "acc": "2.9",
+            "tank": "71.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V8 7AT (650 HP)"
+          },
+          {
+            "hp": "650",
+            "kw": "478.1",
+            "cc": "3799",
+            "tq": "678",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic (Ssg)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "10.7",
+            "co2": "275",
+            "top": "333",
+            "acc": "3",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V8 7AT RWD (650 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

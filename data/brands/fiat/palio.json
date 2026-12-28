@@ -1,0 +1,173 @@
+{
+  "brand": "fiat",
+  "model": "Palio",
+  "generations": {
+    "Mk1 (2011-2019)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4252",
+        "width": "1659",
+        "height": "1588",
+        "wheelbase": "2464",
+        "weight": "1091",
+        "bootSpace": "462",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "175/70 R14"
+          },
+          {
+            "width": "178",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "178/65 R14"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "185/65 R14"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.4 Fire": [
+          {
+            "hp": "85",
+            "kw": "63",
+            "cc": "1368",
+            "tq": "122",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "5-Speed, Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "171",
+            "acc": "12.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L Fire 5MT FWD (85 HP)"
+          }
+        ],
+        "1.4L": [
+          {
+            "hp": "86",
+            "kw": "63",
+            "cc": "1598",
+            "tq": "122",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "top": "166",
+            "acc": "13.5",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (85 HP)"
+          }
+        ],
+        "1.6 16v": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1598",
+            "tq": "159",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "top": "182",
+            "acc": "10",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 16v 5MT FWD (115 HP)"
+          }
+        ],
+        "1.6 Dualogic": [
+          {
+            "hp": "115",
+            "kw": "85",
+            "cc": "1598",
+            "tq": "159",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "Dualogic - 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "190",
+            "acc": "9.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L Dualogic FWD (115 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "115",
+            "kw": "85",
+            "cc": "1598",
+            "tq": "159",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "5-Speed, Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "190",
+            "acc": "9.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT FWD (115 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1747",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "top": "182",
+            "acc": "10.9",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 5MT Dualogic FWD (130 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

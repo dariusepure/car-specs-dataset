@@ -1,0 +1,702 @@
+{
+  "brand": "gmc",
+  "model": "Yukon",
+  "generations": {
+    "Mk5 (2025+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5339",
+        "width": "2057",
+        "height": "1941",
+        "wheelbase": "3071",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "60",
+            "diameter": "20",
+            "raw": "275/60 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "50",
+            "diameter": "22",
+            "raw": "275/50 R22"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 Duramax": [
+          {
+            "hp": "309",
+            "kw": "227.4",
+            "cc": "2993",
+            "tq": "671",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L Duramax 10AT AWD (309 HP)"
+          },
+          {
+            "hp": "309.2",
+            "kw": "227.4",
+            "cc": "2993",
+            "tq": "671",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L Duramax 10AT RWD (309 HP)"
+          }
+        ],
+        "6.2 V8": [
+          {
+            "hp": "425.8",
+            "kw": "313.2",
+            "cc": "6162",
+            "tq": "624",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "6.2L V8 10AT AWD (426 HP)"
+          },
+          {
+            "hp": "425.8",
+            "kw": "313.2",
+            "cc": "6162",
+            "tq": "624",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "6.2L V8 10AT RWD (426 HP)"
+          }
+        ]
+      }
+    },
+    "Mk4 (2020-2025)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5334",
+        "width": "2057",
+        "height": "1943",
+        "wheelbase": "3071",
+        "weight": "",
+        "bootSpace": "722",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "5,3L V8": [
+          {
+            "hp": "355",
+            "kw": "261.1",
+            "cc": "5328",
+            "tq": "519",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "5,3L V8 VVT DI 10AT (355 HP)"
+          },
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "5328",
+            "tq": "623",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "5,3L V8 VVT DI 10AT AWD (355 HP)"
+          }
+        ],
+        "5.3 V8": [
+          {
+            "hp": "355",
+            "kw": "261.1",
+            "cc": "5328",
+            "tq": "519",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "5.3L V8 VVT DI 10AT (355 HP)"
+          },
+          {
+            "hp": "355",
+            "kw": "261.1",
+            "cc": "5328",
+            "tq": "519",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "5.3L V8 VVT DI 10AT AWD (355 HP)"
+          }
+        ],
+        "6.2 V8": [
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "5328",
+            "tq": "623",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "6.2L V8 VVT DI 10AT (420 HP)"
+          },
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "5328",
+            "tq": "623",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "6.2L V8 VVT DI 10AT AWD (420 HP)"
+          },
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "6162",
+            "tq": "623",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "14.7",
+            "city": "16.8",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "6.2L V8 VVT DI 10AT (420 HP)"
+          },
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "6162",
+            "tq": "623",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "14.7",
+            "city": "16.8",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "6.2L V8 VVT DI 10AT AWD (420 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2014-2020)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5179",
+        "width": "2045",
+        "height": "1890",
+        "wheelbase": "2946",
+        "weight": "2529",
+        "bootSpace": "1464",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "5.3 EcoTec3 V8": [
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "5328",
+            "tq": "519",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Hydra-Matic 6L80 6-Speed Auto",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2020",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "10.7",
+            "top": "182",
+            "tank": "98.0",
+            "fsys": "Direct Fuel Injection With Active Fuel Management",
+            "name": "5.3L EcoTec3 V8 AWD 6AT (340 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "5328",
+            "tq": "519",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Hydra-Matic 6L80 6-Speed Auto",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "y1": "2020",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "10.2",
+            "top": "182",
+            "tank": "98.0",
+            "fsys": "Direct Fuel Injection With Active Fuel Management",
+            "name": "5.3L EcoTec3 V8 RWD 6AT (340 HP)"
+          }
+        ],
+        "6.2 EcoTec3 V8": [
+          {
+            "hp": "426",
+            "kw": "313",
+            "cc": "6162",
+            "tq": "610",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Hydra-Matic 6L80 6-Speed Auto",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2020",
+            "euro": "Euro 5",
+            "city": "15.7",
+            "hwy": "11.2",
+            "top": "182",
+            "tank": "98.0",
+            "fsys": "Direct Fuel Injection With Active Fuel Management",
+            "name": "6.2L EcoTec3 V8 AWD 6AT (426 HP)"
+          },
+          {
+            "hp": "426",
+            "kw": "313",
+            "cc": "6162",
+            "tq": "610",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Hydra-Matic 6L80 6-Speed Auto",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "y1": "2020",
+            "euro": "Euro 5",
+            "city": "15.7",
+            "hwy": "10.7",
+            "top": "182",
+            "tank": "98.0",
+            "fsys": "Direct Fuel Injection With Active Fuel Management",
+            "name": "6.2L EcoTec3 V8 RWD 6AT (426 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2014)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5131",
+        "width": "2007",
+        "height": "1953",
+        "wheelbase": "2946",
+        "weight": "2404",
+        "bootSpace": "479",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.8 V8": [
+          {
+            "hp": "294",
+            "kw": "216",
+            "cc": "4807",
+            "tq": "393",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "14.3",
+            "city": "16.8",
+            "hwy": "12.4",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "4.8L V8 4AT (290 HP)"
+          },
+          {
+            "hp": "294",
+            "kw": "216",
+            "cc": "4807",
+            "tq": "393",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "13.1",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "4.8L V8 4AT AWD (290 HP)"
+          }
+        ],
+        "5.3 V8": [
+          {
+            "hp": "324",
+            "kw": "238",
+            "cc": "5328",
+            "tq": "461",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "11.8",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "5.3L V8 4AT (320 HP)"
+          },
+          {
+            "hp": "324",
+            "kw": "238",
+            "cc": "5328",
+            "tq": "461",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "12.4",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "5.3L V8 4AT AWD (320 HP)"
+          }
+        ],
+        "6.0 V8": [
+          {
+            "hp": "332",
+            "kw": "244.2",
+            "cc": "5967",
+            "tq": "498",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "10.9",
+            "city": "11.2",
+            "hwy": "10.7",
+            "tank": "92.7",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V8 Hybrid 4AT (333 HP)"
+          },
+          {
+            "hp": "332",
+            "kw": "244.2",
+            "cc": "5967",
+            "tq": "498",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "10.9",
+            "city": "11.2",
+            "hwy": "10.7",
+            "tank": "92.7",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V8 Hybrid 4AT AWD (333 HP)"
+          }
+        ],
+        "6.2 V8": [
+          {
+            "hp": "385",
+            "kw": "283",
+            "cc": "6162",
+            "tq": "563",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "12.4",
+            "city": "19.6",
+            "hwy": "15.2",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "6.2L V8 6AT (380 HP)"
+          },
+          {
+            "hp": "385",
+            "kw": "283",
+            "cc": "6162",
+            "tq": "563",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "16.2",
+            "city": "19.6",
+            "hwy": "13.8",
+            "tank": "98.0",
+            "fsys": "Multipoint Injection",
+            "name": "6.2L V8 6AT (380 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1999-2006)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5070",
+        "width": "2004",
+        "height": "1869",
+        "wheelbase": "3302",
+        "weight": "2257",
+        "bootSpace": "3693",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "245/75 R16"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "265/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "4.8 V8": [
+          {
+            "hp": "275",
+            "kw": "202",
+            "cc": "4807",
+            "tq": "393",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2006",
+            "euro": "Euro 2",
+            "city": "15.7",
+            "hwy": "11.8",
+            "top": "160",
+            "tank": "98.0",
+            "fsys": "Electronic Injection",
+            "name": "4.8L V8 4AT RWD (275 HP)"
+          },
+          {
+            "hp": "290",
+            "kw": "213",
+            "cc": "4807",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2006",
+            "euro": "Euro 2",
+            "comb": "13.2",
+            "city": "15.1",
+            "hwy": "10.8",
+            "co2": "314",
+            "top": "156",
+            "acc": "806",
+            "tank": "98.0",
+            "fsys": "Electronic Injection",
+            "name": "4.8L V8 4AT RWD (290 HP)"
+          }
+        ],
+        "5.3 V8": [
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "5328",
+            "tq": "463",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2006",
+            "euro": "Euro 2",
+            "comb": "14.4",
+            "city": "16.3",
+            "hwy": "12",
+            "co2": "343",
+            "top": "156",
+            "acc": "8.8",
+            "tank": "98.0",
+            "fsys": "Electronic Injection",
+            "name": "5.3L V8 4AT RWD (300 HP)"
+          }
+        ],
+        "6.0 V8": [
+          {
+            "hp": "329",
+            "kw": "242",
+            "cc": "5967",
+            "tq": "495",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2006",
+            "euro": "Euro 2",
+            "tank": "98.0",
+            "fsys": "Electronic Injection",
+            "name": "6.0L V8 4AT RWD (329 HP)"
+          }
+        ],
+        "8.1 V8": [
+          {
+            "hp": "325",
+            "kw": "239",
+            "cc": "8128",
+            "tq": "597",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2006",
+            "euro": "Euro 2",
+            "tank": "98.0",
+            "fsys": "Electronic Injection",
+            "name": "8.1L V8 4AT RWD (329 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

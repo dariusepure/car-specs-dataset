@@ -1,0 +1,229 @@
+{
+  "brand": "subaru",
+  "model": "BRZ",
+  "generations": {
+    "Mk3 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4265",
+        "width": "1775",
+        "height": "1311",
+        "wheelbase": "2576",
+        "weight": "1288",
+        "bootSpace": "195",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "hp": "231",
+            "kw": "170",
+            "cc": "2487",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "B4",
+            "gb": "6-Automatic Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "city": "9.8",
+            "hwy": "7.1",
+            "tank": "50.0",
+            "fsys": "Toyota D-4S Direct Fuel Injection And Port Injection System",
+            "name": "2.4L 6AT RWD (231 HP)"
+          },
+          {
+            "hp": "231.2",
+            "kw": "170",
+            "cc": "2387",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "B4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "tank": "50.0",
+            "fsys": "Toyota D-4S Direct Fuel Injection And Port Injection System",
+            "name": "2.4L 6MT RWD (231 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2016-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4234",
+        "width": "1775",
+        "height": "1285",
+        "wheelbase": "2570",
+        "weight": "1286",
+        "bootSpace": "195",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "200",
+            "kw": "147.1",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "H4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "city": "9.8",
+            "hwy": "7.1",
+            "top": "209",
+            "acc": "8.2",
+            "tank": "50.0",
+            "fsys": "Direct Injection",
+            "name": "2.0L 6AT RWD (200 HP)"
+          },
+          {
+            "hp": "200",
+            "kw": "147.1",
+            "cc": "1998",
+            "tq": "212",
+            "fuel": "Gasoline",
+            "cyl": "H4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "co2": "180",
+            "top": "225",
+            "acc": "7.6",
+            "tank": "50.0",
+            "fsys": "Direct Injection",
+            "name": "2.0L 6MT RWD (200 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2012-2016)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4239",
+        "width": "1775",
+        "height": "1300",
+        "wheelbase": "2570",
+        "weight": "1253",
+        "bootSpace": "244",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "H4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "164",
+            "top": "209",
+            "acc": "8.2",
+            "fsys": "Direct Injection",
+            "name": "2.0L 6AT RWD (200 HP)"
+          },
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "1998",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "H4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7.8",
+            "city": "10.4",
+            "hwy": "6.4",
+            "co2": "181",
+            "top": "225",
+            "acc": "7.6",
+            "fsys": "Direct Injection",
+            "name": "2.0L 6MT RWD (200 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

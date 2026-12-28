@@ -1,0 +1,75 @@
+{
+  "brand": "renault",
+  "model": "14",
+  "generations": {
+    "Mk1 (1976-1983)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "4026",
+        "width": "1623",
+        "height": "1405",
+        "wheelbase": "2530",
+        "weight": "836",
+        "bootSpace": "374",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "hp": "60",
+            "kw": "44.1",
+            "cc": "1361",
+            "tq": "102",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1976",
+            "y1": "1983",
+            "euro": "Non-Euro",
+            "comb": "8.1",
+            "city": "9.3",
+            "hwy": "8.5",
+            "co2": "176.1",
+            "top": "148",
+            "acc": "14.8",
+            "fsys": "Carburetor",
+            "name": "1.4L 4MT RWD (60 HP)"
+          },
+          {
+            "hp": "70",
+            "kw": "51",
+            "cc": "1361",
+            "tq": "104",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1976",
+            "y1": "1983",
+            "euro": "Non-Euro",
+            "comb": "8.1",
+            "city": "9.1",
+            "hwy": "8.7",
+            "co2": "185.6",
+            "top": "156",
+            "acc": "13",
+            "fsys": "Carburetor",
+            "name": "1.4L 4MT RWD (70 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

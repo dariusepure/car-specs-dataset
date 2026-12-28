@@ -1,0 +1,581 @@
+{
+  "brand": "kia",
+  "model": "Soul",
+  "generations": {
+    "Mk4 (2022+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "145",
+            "kw": "106.6",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L (145 HP)",
+            "cc": "1999"
+          }
+        ]
+      }
+    },
+    "Mk3 (2018-2022)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4196",
+        "width": "1801",
+        "height": "1600",
+        "wheelbase": "2601",
+        "weight": "1377",
+        "bootSpace": "674",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "201",
+            "kw": "147.8",
+            "cc": "1591",
+            "tq": "264",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dual Clutch",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "1.6L 7AT FWD (201 HP)"
+          }
+        ],
+        "2.0 IVT": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "1999",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "I-Vt- Intelligent Variable Transmission",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "fsys": "Multi-Port Injection",
+            "name": "2.0L IVT FWD (147 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "1999",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "fsys": "Multi-Port Injection",
+            "name": "2.0L 6MT FWD (147 HP)"
+          }
+        ],
+        "EV 201": [
+          {
+            "hp": "201",
+            "kw": "147.8",
+            "tq": "395",
+            "fuel": "Electric",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "167",
+            "acc": "7.6",
+            "fsys": "Electric",
+            "name": "EV 201 HP FWD (150 Kw)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2012-2018)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4120",
+        "width": "1786",
+        "height": "1610",
+        "wheelbase": "2550",
+        "weight": "1260",
+        "bootSpace": "547",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "1591",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Automatic Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "comb": "7.6",
+            "city": "9.6",
+            "hwy": "6.5",
+            "co2": "176",
+            "top": "180",
+            "acc": "11.7",
+            "tank": "54.1",
+            "fsys": "Gasoline Direct Injection",
+            "name": "1.6L 6AT (138 HP)"
+          },
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "1591",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "9.1",
+            "hwy": "6.3",
+            "co2": "170",
+            "top": "185",
+            "acc": "11",
+            "tank": "54.1",
+            "fsys": "Gasoline Direct Injection",
+            "name": "1.6L 6MT (138 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1999",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Automatic Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "city": "9.8",
+            "hwy": "8.1",
+            "tank": "54.1",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "2.0L 6AT Eco (164 HP)"
+          },
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1999",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "city": "10.2",
+            "hwy": "8.4",
+            "tank": "54.1",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "2.0L 6AT (164 HP)"
+          },
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1999",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "city": "9.8",
+            "hwy": "8.1",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "2.0L 6MT (164 HP)"
+          }
+        ],
+        "EV 27": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Non-Euro",
+            "top": "145",
+            "acc": "11.2",
+            "fsys": "Electric",
+            "name": "EV 27 KWh (110 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2008-2013)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4105",
+        "width": "1786",
+        "height": "1610",
+        "wheelbase": "2550",
+        "weight": "1260",
+        "bootSpace": "221",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 CRDi": [
+          {
+            "hp": "126",
+            "kw": "93",
+            "cc": "1582",
+            "tq": "255",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "5.1",
+            "co2": "137",
+            "top": "182",
+            "acc": "11.3",
+            "tank": "48.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 5MT (126 HP)"
+          },
+          {
+            "hp": "128",
+            "kw": "94",
+            "cc": "1582",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "5.9",
+            "city": "7.5",
+            "hwy": "5.2",
+            "co2": "155",
+            "top": "174",
+            "acc": "11.9",
+            "tank": "48.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 4AT (128 HP)"
+          },
+          {
+            "hp": "128",
+            "kw": "94",
+            "cc": "1582",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "5.2",
+            "city": "6.3",
+            "hwy": "4.6",
+            "co2": "137",
+            "top": "179",
+            "acc": "11.3",
+            "tank": "48.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 5MT (128 HP)"
+          },
+          {
+            "hp": "128",
+            "kw": "94",
+            "cc": "1582",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "5.9",
+            "city": "7.4",
+            "hwy": "5",
+            "co2": "155",
+            "top": "177",
+            "acc": "11.7",
+            "tank": "48.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 6AT (128 HP)"
+          },
+          {
+            "hp": "128",
+            "kw": "94",
+            "cc": "1582",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "4.9",
+            "city": "5.7",
+            "hwy": "4.4",
+            "co2": "129",
+            "top": "180",
+            "acc": "10.7",
+            "tank": "48.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 6MT (128 HP)"
+          }
+        ],
+        "1.6 GDI": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1591",
+            "tq": "165",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "7.2",
+            "city": "9.6",
+            "hwy": "5.9",
+            "co2": "168",
+            "top": "180",
+            "acc": "10.9",
+            "tank": "48.1",
+            "fsys": "Direct Injection",
+            "name": "1.6L GDI 6AT (140 HP)"
+          },
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1591",
+            "tq": "165",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "6.4",
+            "city": "7.7",
+            "hwy": "5.6",
+            "co2": "149",
+            "top": "183",
+            "acc": "10.4",
+            "tank": "48.1",
+            "fsys": "Direct Injection",
+            "name": "1.6L GDI 6MT (140 HP)"
+          }
+        ],
+        "1.6 MPI": [
+          {
+            "hp": "122",
+            "kw": "90",
+            "cc": "1591",
+            "tq": "156",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "6.5",
+            "co2": "159",
+            "top": "177",
+            "acc": "10.4",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L MPI 5MT (122 HP)"
+          }
+        ],
+        "2.0 MPI": [
+          {
+            "hp": "141",
+            "kw": "104",
+            "cc": "2000",
+            "tq": "186",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "8.7",
+            "city": "9.8",
+            "hwy": "7.8",
+            "top": "171",
+            "acc": "10.2",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 4AT (142 HP)"
+          },
+          {
+            "hp": "141",
+            "kw": "104",
+            "cc": "2000",
+            "tq": "186",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "9.8",
+            "hwy": "7.8",
+            "top": "177",
+            "acc": "10.4",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 5MT (142 HP)"
+          },
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1999",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "7.8",
+            "city": "9",
+            "hwy": "6.9",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 6AT (164 HP)"
+          },
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1999",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "8.1",
+            "city": "9",
+            "hwy": "6.9",
+            "tank": "48.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 6MT (164 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

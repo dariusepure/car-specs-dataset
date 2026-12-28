@@ -1,0 +1,688 @@
+{
+  "brand": "toyota",
+  "model": "Highlander",
+  "generations": {
+    "Mk4 (2020+)": {
+      "manufacturingCountries": [
+        "United States",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4950",
+        "width": "1930",
+        "height": "1730",
+        "wheelbase": "2850",
+        "weight": "1964",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "20",
+            "raw": "235/55 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "186",
+            "kw": "136.8",
+            "cc": "2487",
+            "tq": "237",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.5",
+            "city": "6.5",
+            "hwy": "6.7",
+            "tank": "64.7",
+            "fsys": "Direct Injection",
+            "name": "2.5L 8AT AWD (240 HP)"
+          },
+          {
+            "hp": "186",
+            "kw": "136.8",
+            "cc": "2487",
+            "tq": "237",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.5",
+            "city": "6.5",
+            "hwy": "6.7",
+            "tank": "64.7",
+            "fsys": "Direct Injection",
+            "name": "2.5L 8AT FWD (240 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.7",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 8AT AWD (295 HP)"
+          },
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 8AT FWD (295 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2014-2018)": {
+      "manufacturingCountries": [
+        "United States",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4890",
+        "width": "1925",
+        "height": "1730",
+        "wheelbase": "2789",
+        "weight": "1875",
+        "bootSpace": "391",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.7 DOHC": [
+          {
+            "hp": "188",
+            "kw": "138",
+            "cc": "2672",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "9.9",
+            "city": "11.8",
+            "hwy": "9.4",
+            "co2": "230",
+            "top": "180",
+            "acc": "10.3",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L DOHC 6AT FWD (185 HP)"
+          }
+        ],
+        "2.7L": [
+          {
+            "hp": "188",
+            "kw": "138",
+            "cc": "2672",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "9.9",
+            "city": "11.8",
+            "hwy": "9.8",
+            "top": "180",
+            "acc": "10.3",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L 8AT (185 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "248",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "city": "13.1",
+            "hwy": "9.8",
+            "top": "180",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 DOHC 6AT AWD (270 HP)"
+          },
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "248",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "10.6",
+            "city": "14.4",
+            "hwy": "8.4",
+            "co2": "246",
+            "top": "180",
+            "acc": "8.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 DOHC 6AT FWD (270 HP)"
+          },
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "248",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "8.4",
+            "city": "8.7",
+            "hwy": "8.4",
+            "co2": "180",
+            "top": "180",
+            "acc": "7.3",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 DOHC CVT AWD (280 HP)"
+          },
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "11.8",
+            "hwy": "9",
+            "top": "180",
+            "acc": "8.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 8AT (295 HP)"
+          },
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.7",
+            "top": "180",
+            "acc": "8.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 8AT AWD (295 HP)"
+          }
+        ],
+        "3.5L": [
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "city": "7.8",
+            "hwy": "8.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L CVT (306 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2014)": {
+      "manufacturingCountries": [
+        "United States",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4785",
+        "width": "1910",
+        "height": "1760",
+        "wheelbase": "2789",
+        "weight": "1790",
+        "bootSpace": "292",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "245/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.7 DOHC": [
+          {
+            "hp": "5",
+            "kw": "4",
+            "cc": "2673",
+            "tq": "252",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Electronically Controlled Automatic Transmission With Intelligence (Ect-I), Sequential Shift Mode And Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "city": "11.8",
+            "hwy": "9.4",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "2.7L DOHC FWD (187 HP)"
+          }
+        ],
+        "3.3 V6": [
+          {
+            "hp": "208",
+            "kw": "153",
+            "cc": "3311",
+            "tq": "287",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Continuously Variable Transmission",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "8.7",
+            "top": "180",
+            "acc": "8.4",
+            "fsys": "Direct Injection",
+            "name": "3.3L V6 Hybrid (212 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "271",
+            "kw": "199",
+            "cc": "3457",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Transmission With Intelligence (Ect-I), Sequential Shift Mode And Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "city": "13.8",
+            "hwy": "10.2",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 AWD (270 HP)"
+          },
+          {
+            "hp": "271",
+            "kw": "199",
+            "cc": "3457",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Transmission With Intelligence (Ect-I), Sequential Shift Mode And Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "city": "13.1",
+            "hwy": "9.8",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 FWD (270 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2001-2008)": {
+      "manufacturingCountries": [
+        "United States",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4689",
+        "width": "1826",
+        "height": "1725",
+        "wheelbase": "2715",
+        "weight": "1620",
+        "bootSpace": "297",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "225/70 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4 DOHC": [
+          {
+            "hp": "156",
+            "kw": "115",
+            "cc": "2362",
+            "tq": "221",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "9.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L DOHC AWD 4AT (155 HP)"
+          },
+          {
+            "hp": "156",
+            "kw": "115",
+            "cc": "2362",
+            "tq": "221",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "10.7",
+            "hwy": "8.7",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L DOHC FWD 4AT (155 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2362",
+            "tq": "224",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "11.2",
+            "hwy": "9.4",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L DOHC AWD 4AT (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2362",
+            "tq": "224",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "10.7",
+            "hwy": "8.7",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L DOHC FWD 4AT (160 HP)"
+          }
+        ],
+        "3.0 DOHC": [
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "2994",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "13.1",
+            "hwy": "10.7",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L DOHC AWD 4AT (220 HP)"
+          },
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "2994",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Electronically Controlled Automatic (Ect) With Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "10.2",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L DOHC FWD 4AT (220 HP)"
+          }
+        ],
+        "3.3 V6": [
+          {
+            "hp": "218",
+            "kw": "160",
+            "cc": "3311",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Overdrive Transmission With Intelligence (Ect-I) And Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "13.1",
+            "hwy": "9.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 AWD 5AT (215 HP)"
+          },
+          {
+            "hp": "218",
+            "kw": "160",
+            "cc": "3311",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Overdrive Transmission With Intelligence (Ect-I) And Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "9.4",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 FWD 5AT (215 HP)"
+          },
+          {
+            "hp": "230",
+            "kw": "169",
+            "cc": "2994",
+            "tq": "328",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Overdrive Transmission With Intelligence (Ect-I) And Snow Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "9.4",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 5AT FWD (230 HP)"
+          },
+          {
+            "hp": "230",
+            "kw": "169",
+            "cc": "2994",
+            "tq": "328",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Electronically Controlled Automatic Overdrive Transmission With Intelligence (Ect-I) And Snow Mode",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "city": "13.1",
+            "hwy": "9.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 AWD 5AT (230 HP)"
+          },
+          {
+            "hp": "283",
+            "kw": "208",
+            "cc": "3311",
+            "tq": "287",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Electronically Controlled Continuously Variable Transmission (Ecvt)",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "comb": "8.1",
+            "city": "8.7",
+            "hwy": "7.6",
+            "top": "180",
+            "acc": "7.6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 Hybrid AWD CVT (208 HP)"
+          },
+          {
+            "hp": "283",
+            "kw": "208",
+            "cc": "3311",
+            "tq": "287",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Electronically Controlled Continuously Variable Transmission (Ecvt)",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "euro": "Euro 3",
+            "comb": "8.1",
+            "city": "8.7",
+            "hwy": "7.4",
+            "co2": "185.6",
+            "top": "180",
+            "acc": "8.3",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.3L V6 Hybrid FWD CVT (208 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "brand": "ford",
+  "model": "Edge",
+  "generations": {
+    "Mk3 (2015+)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4778",
+        "width": "1928",
+        "height": "1742",
+        "wheelbase": "2850",
+        "weight": "1774",
+        "bootSpace": "1025",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "245/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 EcoBlue": [
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "1999",
+            "tq": "373",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBlue 8AT AWD (238 HP)"
+          },
+          {
+            "cc": "1999",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBlue 6MT AWD (190 HP)"
+          },
+          {
+            "cc": "1999",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBlue 8AT FWD (150 HP)"
+          }
+        ],
+        "2.0 EcoBoost": [
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "1999",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "7.8",
+            "tank": "68.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBoost 6AT (245 HP)"
+          },
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "1999",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "tank": "68.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBoost 6AT AWD (245 HP)"
+          }
+        ],
+        "2.0 TDCi": [
+          {
+            "hp": "180",
+            "kw": "132.4",
+            "cc": "1997",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "6.4",
+            "hwy": "5.4",
+            "co2": "149",
+            "top": "200",
+            "acc": "9.9",
+            "tank": "68.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L TDCi 6MT AWD (180 HP)"
+          },
+          {
+            "hp": "210",
+            "kw": "154.4",
+            "cc": "1997",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic (Dct)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "6.4",
+            "hwy": "5.4",
+            "co2": "149",
+            "top": "211",
+            "acc": "9.4",
+            "tank": "68.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L TDCi 6AT AWD (210 HP)"
+          }
+        ],
+        "2.7 V6": [
+          {
+            "hp": "339.6",
+            "kw": "249.8",
+            "cc": "2694",
+            "tq": "515",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7 V6 8AT (335 HP)"
+          }
+        ],
+        "2.7 V6 EcoBoost": [
+          {
+            "hp": "319",
+            "kw": "235",
+            "cc": "2694",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "8.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L V6 EcoBoost 6AT (315 HP)"
+          },
+          {
+            "hp": "320",
+            "kw": "235",
+            "cc": "2694",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "68.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7 V6 EcoBoost 6AT AWD (315 HP)"
+          },
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "cc": "2688",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "12.4",
+            "hwy": "9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L V6 EcoBoost 8AT AWD (335 HP)"
+          }
+        ],
+        "3.5 V6 Ti-VCT": [
+          {
+            "hp": "284",
+            "kw": "209",
+            "cc": "3496",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L V6 Ti-VCT 6AT (280 HP)"
+          },
+          {
+            "hp": "284",
+            "kw": "209",
+            "cc": "3496",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L V6 Ti-VCT 6AT AWD (280 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2010-2014)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4679",
+        "width": "1930",
+        "height": "1702",
+        "wheelbase": "2824",
+        "weight": "1935",
+        "bootSpace": "912",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0 EcoBoost": [
+          {
+            "hp": "241",
+            "kw": "177",
+            "cc": "1999",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "7.8",
+            "hwy": "11.2",
+            "top": "130",
+            "acc": "7.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBoost FWD 6AT (240 HP)"
+          }
+        ],
+        "3.5 V6 Ti-VCT": [
+          {
+            "hp": "287",
+            "kw": "211",
+            "cc": "3496",
+            "tq": "343",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "10.7",
+            "city": "8.7",
+            "hwy": "12.4",
+            "co2": "149",
+            "top": "179",
+            "acc": "7.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.5L V6 Ti-VCT AWD 6AT (285 HP)"
+          },
+          {
+            "hp": "287",
+            "kw": "211",
+            "cc": "3496",
+            "tq": "343",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "21",
+            "city": "17.2",
+            "hwy": "8",
+            "top": "179",
+            "acc": "8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.5L V6 Ti-VCT FWD 6AT (285 HP)"
+          }
+        ],
+        "3.7 V6 Ti-VCT": [
+          {
+            "hp": "306",
+            "kw": "225",
+            "cc": "3731",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.7",
+            "hwy": "9.4",
+            "co2": "139",
+            "top": "179",
+            "acc": "8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.7L V6 Ti-VCT AWD 6AT (305 HP)"
+          },
+          {
+            "hp": "306",
+            "kw": "225",
+            "cc": "3731",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "13.9",
+            "hwy": "10.2",
+            "top": "179",
+            "acc": "8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.7L V6 Ti-VCT FWD 6AT (305 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2006-2009)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4717",
+        "width": "1925",
+        "height": "1702",
+        "wheelbase": "2824",
+        "weight": "1848",
+        "bootSpace": "912",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "269",
+            "kw": "197.6",
+            "cc": "3496",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "13.8",
+            "hwy": "9.8",
+            "top": "193",
+            "acc": "7.7",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 Duratec 6AT (265 HP)"
+          },
+          {
+            "hp": "269",
+            "kw": "197.6",
+            "cc": "3496",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "13.8",
+            "hwy": "9.8",
+            "top": "193",
+            "acc": "7.7",
+            "tank": "76.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 Duratec 6AT AWD (265 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

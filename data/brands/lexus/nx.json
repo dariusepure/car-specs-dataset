@@ -1,0 +1,323 @@
+{
+  "brand": "lexus",
+  "model": "NX",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "250 2.5L": [
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "8.5",
+            "fsys": "Naturally Aspirated Direct Injection",
+            "name": "250 2.5L 8AT (203 HP)",
+            "cc": "2500"
+          },
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "8.9",
+            "fsys": "Naturally Aspirated Direct Injection",
+            "name": "250 2.5L 8AT AWD (203 HP)",
+            "cc": "2500"
+          }
+        ],
+        "350 2.4L": [
+          {
+            "hp": "275",
+            "kw": "202.3",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "350 2.4L 8AT AWD (275 HP)",
+            "cc": "2400"
+          }
+        ],
+        "350h 2.5L": [
+          {
+            "hp": "239",
+            "kw": "175.8",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "7.4",
+            "name": "350h 2.5L CVT (239 HP)",
+            "cc": "2500"
+          }
+        ],
+        "450h+ 2.5L": [
+          {
+            "hp": "302",
+            "kw": "222.1",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "6.2",
+            "name": "450h+ 2.5L CVT (302 HP)",
+            "cc": "2500"
+          }
+        ]
+      }
+    },
+    "Mk1 (2014-2021)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4638",
+        "width": "1869",
+        "height": "1646",
+        "wheelbase": "2659",
+        "weight": "1896",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "225/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "200t": [
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "1999",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.4",
+            "top": "200",
+            "acc": "7",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "200t 6AT AWD (238 HP)"
+          },
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "1999",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "8.4",
+            "top": "200",
+            "acc": "7.2",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "200t 6AT FWD (238 HP)"
+          }
+        ],
+        "300": [
+          {
+            "hp": "238",
+            "kw": "175.2",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "8.4",
+            "top": "200",
+            "acc": "7.2",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "300 6AT AWD (235 HP)"
+          },
+          {
+            "hp": "238",
+            "kw": "175.2",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "city": "10.7",
+            "hwy": "8.4",
+            "top": "200",
+            "acc": "7.4",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "300 6AT FWD (235 HP)"
+          }
+        ],
+        "300h": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "2494",
+            "tq": "210",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "7.4",
+            "city": "7.1",
+            "hwy": "7.8",
+            "co2": "120",
+            "top": "180",
+            "acc": "9.3",
+            "tank": "60.2",
+            "fsys": "Atkinson Cycle, Vvti",
+            "name": "300h CVT AWD (197 HP)"
+          },
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "2494",
+            "tq": "210",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "7.1",
+            "city": "6.7",
+            "hwy": "7.6",
+            "co2": "120",
+            "top": "180",
+            "acc": "9.3",
+            "tank": "56.0",
+            "fsys": "Atkinson Cycle, Vvti",
+            "name": "300h CVT FWD (197 HP)"
+          }
+        ],
+        "300h eCVT": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "2494",
+            "tq": "210",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7.6",
+            "city": "7.1",
+            "hwy": "7.8",
+            "top": "180",
+            "acc": "9.4",
+            "fsys": "Multipoint Injection, Atkinson Cycle",
+            "name": "300h eCVT AWD (197 HP)"
+          },
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "2494",
+            "tq": "210",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7.4",
+            "city": "7.1",
+            "hwy": "7.8",
+            "top": "180",
+            "acc": "9.3",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection, Atkinson Cycle",
+            "name": "300h eCVT FWD (197 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

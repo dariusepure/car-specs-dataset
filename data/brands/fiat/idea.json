@@ -1,0 +1,318 @@
+{
+  "brand": "fiat",
+  "model": "Idea",
+  "generations": {
+    "Mk2 (2010-2016)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "3955",
+        "width": "1699",
+        "height": "1702",
+        "wheelbase": "2512",
+        "weight": "1197",
+        "bootSpace": "379",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "195/60 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "hp": "80",
+            "kw": "59",
+            "cc": "1368",
+            "tq": "121",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "159",
+            "acc": "14.8",
+            "tank": "46.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (80 HP)"
+          }
+        ],
+        "1.6 Dualogic": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1598",
+            "tq": "160",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "177",
+            "acc": "10.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L Dualogic FWD (115 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1598",
+            "tq": "160",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "177",
+            "acc": "10.8",
+            "tank": "46.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT FWD (115 HP)"
+          }
+        ],
+        "1.8 Dualogic": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1747",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "179",
+            "acc": "11.6",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L Dualogic FWD (130 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1747",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "top": "179",
+            "acc": "11.6",
+            "tank": "46.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 5MT FWD (130 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2003-2010)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "3929",
+        "width": "1699",
+        "height": "1661",
+        "wheelbase": "2507",
+        "weight": "1152",
+        "bootSpace": "1407",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "185/65 R14"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "195/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.2L": [
+          {
+            "hp": "80",
+            "kw": "59",
+            "cc": "1242",
+            "tq": "114",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "6.5",
+            "city": "8.4",
+            "hwy": "5.4",
+            "co2": "155",
+            "top": "163",
+            "acc": "13.5",
+            "tank": "46.9",
+            "fsys": "Electronic Injection",
+            "name": "1.2L 5MT FWD (80 HP)"
+          }
+        ],
+        "1.3 Multijet": [
+          {
+            "hp": "69",
+            "kw": "51",
+            "cc": "1251",
+            "tq": "180",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "5.1",
+            "city": "6.2",
+            "hwy": "4.5",
+            "co2": "135",
+            "top": "159",
+            "acc": "15.4",
+            "tank": "46.9",
+            "fsys": "Common Rail",
+            "name": "1.3L Multijet 5MT FWD (70 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1251",
+            "tq": "200",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "top": "172",
+            "acc": "12.2",
+            "tank": "46.9",
+            "fsys": "Common Rail",
+            "name": "1.3L Multijet 5MT FWD (90 HP)"
+          }
+        ],
+        "1.4 16V": [
+          {
+            "hp": "95",
+            "kw": "70",
+            "cc": "1368",
+            "tq": "128",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "6.6",
+            "city": "8.5",
+            "hwy": "5.5",
+            "co2": "157",
+            "top": "175",
+            "acc": "11.5",
+            "tank": "46.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 16V 5MT FWD (95 HP)"
+          }
+        ],
+        "1.4 8V": [
+          {
+            "hp": "77",
+            "kw": "57",
+            "cc": "1368",
+            "tq": "115",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "6.2",
+            "city": "8",
+            "hwy": "5.1",
+            "co2": "148",
+            "top": "163",
+            "acc": "13.5",
+            "tank": "46.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 8V 5MT FWD (77 HP)"
+          }
+        ],
+        "1.9 Multijet": [
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "1910",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "5.5",
+            "city": "7",
+            "hwy": "4.7",
+            "co2": "146",
+            "top": "179",
+            "acc": "11.5",
+            "tank": "46.9",
+            "fsys": "Common Rail",
+            "name": "1.9L Multijet 5MT FWD (101 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

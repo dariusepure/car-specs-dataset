@@ -1,0 +1,775 @@
+{
+  "brand": "bmw",
+  "model": "X4",
+  "generations": {
+    "G02 (2018+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4752",
+        "width": "1918",
+        "height": "1621",
+        "wheelbase": "2865",
+        "weight": "1970",
+        "bootSpace": "524",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "225/60 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "245/45 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "265/45 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "275/40 R20"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "21",
+            "raw": "255/40 R21"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "40",
+            "diameter": "21",
+            "raw": "265/40 R21"
+          }
+        ]
+      },
+      "engines": {
+        "20d": [
+          {
+            "hp": "190",
+            "kw": "139.7",
+            "cc": "1995",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "city": "6.3",
+            "hwy": "5.3",
+            "co2": "149",
+            "top": "212",
+            "acc": "8",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "20d xDrive 8AT AWD (190 HP)"
+          },
+          {
+            "hp": "190",
+            "kw": "139.7",
+            "cc": "1995",
+            "tq": "400",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "4.8",
+            "city": "5.2",
+            "hwy": "4.5",
+            "co2": "125",
+            "top": "212",
+            "acc": "7.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "20d xDrive 8AT AWD (190 HP)"
+          }
+        ],
+        "20i": [
+          {
+            "hp": "184",
+            "kw": "135.3",
+            "cc": "1998",
+            "tq": "290",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "city": "8.8",
+            "hwy": "6.5",
+            "co2": "168",
+            "top": "216",
+            "acc": "8.3",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "20i xDrive 8AT AWD (184 HP)"
+          }
+        ],
+        "25d": [
+          {
+            "hp": "231",
+            "kw": "169.9",
+            "cc": "1995",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "5.7",
+            "city": "6.3",
+            "hwy": "5.3",
+            "co2": "149",
+            "top": "230",
+            "acc": "6.8",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "25d xDrive 8AT AWD (231 HP)"
+          }
+        ],
+        "3.0 M": [
+          {
+            "hp": "510",
+            "kw": "375.1",
+            "cc": "2993",
+            "tq": "600",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic M Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "10.5",
+            "city": "13.5",
+            "hwy": "9",
+            "co2": "239",
+            "top": "285",
+            "acc": "4.1",
+            "tank": "65.1",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "3.0L M Competition 8AT AWD (510 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "480",
+            "kw": "353",
+            "cc": "2993",
+            "tq": "600",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic M Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "10.5",
+            "city": "138.4",
+            "hwy": "9",
+            "co2": "239",
+            "top": "249",
+            "acc": "4.2",
+            "tank": "65.1",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "3.0L 8AT AWD (480 HP)"
+          }
+        ],
+        "30d": [
+          {
+            "hp": "265",
+            "kw": "194.9",
+            "cc": "2993",
+            "tq": "620",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "6.7",
+            "hwy": "5.4",
+            "co2": "153",
+            "top": "240",
+            "acc": "5.8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "30d xDrive 8AT AWD (265 HP)"
+          },
+          {
+            "hp": "286",
+            "kw": "210.4",
+            "cc": "2993",
+            "tq": "650",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "5.1",
+            "city": "6.3",
+            "hwy": "4.5",
+            "co2": "136",
+            "top": "245",
+            "acc": "5.7",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "30d xDrive 8AT AWD (190 HP)"
+          }
+        ],
+        "30i": [
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "city": "8.5",
+            "hwy": "6.7",
+            "co2": "168",
+            "top": "240",
+            "acc": "6.3",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "30i xDrive 8AT AWD (252 HP)"
+          }
+        ],
+        "M Competition": [
+          {
+            "hp": "510",
+            "kw": "375.1",
+            "cc": "2993",
+            "tq": "650",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed M Steptronic Transmission With Drivelogic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "10.8",
+            "co2": "247",
+            "top": "249",
+            "acc": "3.8",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M Competition 3.0L xDrive 8AT AWD (510 HP)"
+          }
+        ],
+        "M40d": [
+          {
+            "hp": "326",
+            "kw": "239.7",
+            "cc": "2993",
+            "tq": "680",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "6.6",
+            "city": "7.3",
+            "hwy": "6.3",
+            "co2": "173",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "M40d xDrive 8AT AWD (326 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2993",
+            "tq": "700",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "city": "6.9",
+            "hwy": "4.8",
+            "co2": "147",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "M40d xDrive 8AT AWD (326 HP)"
+          }
+        ],
+        "M40d 48V": [
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2993",
+            "tq": "700",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "co2": "190",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "M40d 48V 8AT AWD (340 HP)"
+          }
+        ],
+        "M40i": [
+          {
+            "hp": "354",
+            "kw": "260.4",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9",
+            "city": "11.3",
+            "hwy": "7.6",
+            "co2": "205",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M40i xDrive 8AT AWD (354 HP)"
+          },
+          {
+            "hp": "360",
+            "kw": "264.8",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "9.8",
+            "hwy": "6.6",
+            "co2": "177",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M40i xDrive 8AT AWD (360 HP)"
+          },
+          {
+            "hp": "382",
+            "kw": "281",
+            "cc": "2998",
+            "tq": "495",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.2",
+            "hwy": "8.7",
+            "co2": "209",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M40i xDrive 8AT AWD (382 HP) (US)"
+          }
+        ],
+        "M40i 48V": [
+          {
+            "hp": "360",
+            "kw": "264.8",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Mild Hybrid",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "8.9",
+            "co2": "198",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M40i 48V 8AT AWD (360 HP)"
+          }
+        ],
+        "xDrive20d": [
+          {
+            "hp": "190",
+            "kw": "139.7",
+            "cc": "1995",
+            "tq": "400",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "6.5",
+            "co2": "170",
+            "top": "212",
+            "acc": "7.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive20d 48V 8AT AWD (190 HP)"
+          }
+        ],
+        "xDrive20i": [
+          {
+            "hp": "184",
+            "kw": "135.3",
+            "cc": "1998",
+            "tq": "300",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "co2": "190",
+            "top": "216",
+            "acc": "8.4",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "xDrive20i 48V 8AT AWD (184 HP)"
+          }
+        ],
+        "xDrive30d": [
+          {
+            "hp": "286",
+            "kw": "210.4",
+            "cc": "2993",
+            "tq": "650",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "7",
+            "co2": "182",
+            "top": "245",
+            "acc": "5.7",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive30d 48V 8AT AWD (286 HP)"
+          }
+        ],
+        "xDrive30i": [
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "8.5",
+            "co2": "192",
+            "top": "235",
+            "acc": "6.6",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "xDrive30i 48V 8AT AWD (245 HP)"
+          }
+        ]
+      }
+    },
+    "F26 (2014-2018)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4671",
+        "width": "1882",
+        "height": "1623",
+        "wheelbase": "2809",
+        "weight": "1915",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "225/60 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "245/50 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "245/45 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "275/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "M40i": [
+          {
+            "hp": "360",
+            "kw": "264.8",
+            "cc": "2979",
+            "tq": "465",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "8.6",
+            "city": "11.3",
+            "hwy": "7",
+            "co2": "199",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "67.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M40i 8AT (360 HP)"
+          }
+        ],
+        "xDrive20d": [
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "1995",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "5.4",
+            "city": "5.2",
+            "hwy": "6",
+            "co2": "143",
+            "top": "212",
+            "acc": "8",
+            "tank": "67.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive20d 6MT (190 HP)"
+          },
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "1995",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "5.2",
+            "city": "5.7",
+            "hwy": "5",
+            "co2": "138",
+            "top": "212",
+            "acc": "8",
+            "tank": "67.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive20d 8AT (190 HP)"
+          }
+        ],
+        "xDrive20i": [
+          {
+            "hp": "184",
+            "kw": "135",
+            "cc": "1997",
+            "tq": "270",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "7.2",
+            "city": "9",
+            "hwy": "6.1",
+            "co2": "168",
+            "top": "212",
+            "acc": "8.1",
+            "tank": "67.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "xDrive20i 8AT (184 HP)"
+          }
+        ],
+        "xDrive28i": [
+          {
+            "hp": "245",
+            "kw": "180",
+            "cc": "1997",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "9.1",
+            "hwy": "6.2",
+            "co2": "169",
+            "top": "232",
+            "acc": "6.4",
+            "tank": "67.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "xDrive28i 8AT (245 HP)"
+          }
+        ],
+        "xDrive30d": [
+          {
+            "hp": "258",
+            "kw": "190",
+            "cc": "2993",
+            "tq": "649",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "5.9",
+            "city": "6.5",
+            "hwy": "5.6",
+            "co2": "156",
+            "top": "233",
+            "acc": "5.8",
+            "tank": "67.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive30d 8AT (258 HP)"
+          }
+        ],
+        "xDrive35d": [
+          {
+            "hp": "313",
+            "kw": "230",
+            "cc": "2993",
+            "tq": "630",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "6.7",
+            "hwy": "5.5",
+            "co2": "157",
+            "top": "246",
+            "acc": "5.2",
+            "tank": "67.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "xDrive35d 8AT (313 HP)"
+          }
+        ],
+        "xDrive35i": [
+          {
+            "hp": "306",
+            "kw": "225",
+            "cc": "2979",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic (Steptronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "8.3",
+            "city": "10.7",
+            "hwy": "6.9",
+            "co2": "193",
+            "top": "246",
+            "acc": "5.5",
+            "tank": "67.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "xDrive35i 8AT (306 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

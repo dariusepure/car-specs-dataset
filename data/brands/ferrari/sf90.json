@@ -1,0 +1,124 @@
+{
+  "brand": "ferrari",
+  "model": "SF90",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4849",
+        "width": "2014",
+        "height": "1224",
+        "wheelbase": "2649",
+        "weight": "1560",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "797",
+            "kw": "586.2",
+            "cc": "3990",
+            "tq": "804",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic F1 Dct",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "top": "320",
+            "acc": "2.3",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0L V8 8AT AWD (797 HP"
+          }
+        ]
+      }
+    },
+    "Mk1 (2019-2024)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4704",
+        "width": "1974",
+        "height": "1191",
+        "wheelbase": "2649",
+        "weight": "1670",
+        "bootSpace": "74",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "315/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "780",
+            "kw": "573.7",
+            "cc": "3990",
+            "tq": "800",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "top": "340",
+            "acc": "2.5",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0L V8 8AT AWD (780 HP)"
+          },
+          {
+            "hp": "1000",
+            "kw": "735.5",
+            "cc": "3990",
+            "tq": "800",
+            "fuel": "Hybrid",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic F1 Dual-Clutch Transmission",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "top": "340",
+            "acc": "2.5",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0L V8 8AT AWD (1000 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

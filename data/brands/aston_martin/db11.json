@@ -1,0 +1,124 @@
+{
+  "brand": "aston_martin",
+  "model": "DB11",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4750",
+        "width": "2060",
+        "height": "1280",
+        "wheelbase": "2804",
+        "weight": "1870",
+        "bootSpace": "224",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "255/40 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "295/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "503",
+            "kw": "370",
+            "cc": "3983",
+            "tq": "675",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "top": "322",
+            "acc": "4.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0 V8 8AT (510 HP)"
+          },
+          {
+            "hp": "510",
+            "kw": "375.1",
+            "cc": "3983",
+            "tq": "675",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "11.4",
+            "city": "16.6",
+            "hwy": "8.5",
+            "co2": "265",
+            "top": "299",
+            "acc": "4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0L V8 8AT RWD (510 HP)"
+          }
+        ],
+        "5.2 V12": [
+          {
+            "hp": "608",
+            "kw": "447.2",
+            "cc": "5204",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "11.4",
+            "city": "16.6",
+            "hwy": "8.5",
+            "co2": "265",
+            "top": "322",
+            "acc": "3.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.2L V12 8AT RWD (608 HP)"
+          },
+          {
+            "hp": "630",
+            "kw": "463.4",
+            "cc": "5204",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "9.5",
+            "city": "13.8",
+            "hwy": "7.1",
+            "co2": "265",
+            "top": "335",
+            "acc": "3.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.2L V12 8AT (630 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

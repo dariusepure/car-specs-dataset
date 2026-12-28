@@ -1,0 +1,390 @@
+{
+  "brand": "nissan",
+  "model": "Note",
+  "generations": {
+    "Mk2 (2013+)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4100",
+        "width": "1694",
+        "height": "1529",
+        "wheelbase": "2601",
+        "weight": "1118",
+        "bootSpace": "326",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.2 DIG-S": [
+          {
+            "hp": "98",
+            "kw": "72",
+            "cc": "1198",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "4.3",
+            "city": "5.2",
+            "hwy": "3.7",
+            "co2": "99",
+            "top": "180",
+            "acc": "11.7",
+            "fsys": "Multipoint Direct Injection",
+            "name": "1.2L DIG-S 5MT FWD (98 HP)"
+          },
+          {
+            "hp": "98",
+            "kw": "72",
+            "cc": "1198",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "5.2",
+            "city": "6.1",
+            "hwy": "4.7",
+            "co2": "119",
+            "top": "172",
+            "acc": "12.2",
+            "fsys": "Multipoint Direct Injection",
+            "name": "1.2L DIG-S CVT FWD (98 HP)"
+          }
+        ],
+        "1.2 MPI": [
+          {
+            "hp": "80",
+            "kw": "59",
+            "cc": "1198",
+            "tq": "110",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "4.7",
+            "city": "5.7",
+            "hwy": "4.1",
+            "co2": "109",
+            "top": "167",
+            "acc": "13.7",
+            "fsys": "Multipoint Injection",
+            "name": "1.2L MPI 5MT FWD (80 HP)"
+          }
+        ],
+        "1.5 dCI": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1461",
+            "tq": "201",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "3.6",
+            "city": "4.3",
+            "hwy": "3.2",
+            "co2": "150",
+            "top": "179",
+            "acc": "11.9",
+            "fsys": "Common Rail Direct Injection",
+            "name": "1.5L dCI 5MT FWD (90 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2005-2012)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4100",
+        "width": "1692",
+        "height": "1549",
+        "wheelbase": "2601",
+        "weight": "1165",
+        "bootSpace": "280",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.4 16V": [
+          {
+            "hp": "88",
+            "kw": "65",
+            "cc": "1386",
+            "tq": "128",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "6.3",
+            "city": "7.9",
+            "hwy": "5.3",
+            "co2": "150",
+            "top": "165",
+            "acc": "13.1",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 16V 5MT FWD (88 HP)"
+          }
+        ],
+        "1.4 MPI": [
+          {
+            "hp": "88",
+            "kw": "65",
+            "cc": "1386",
+            "tq": "127",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "5.9",
+            "city": "7.2",
+            "hwy": "5.2",
+            "co2": "139",
+            "top": "166",
+            "acc": "13.4",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L MPI 5MT (88 HP)"
+          }
+        ],
+        "1.5 16V": [
+          {
+            "hp": "110",
+            "kw": "80.9",
+            "cc": "1461",
+            "tq": "148",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "5.1",
+            "city": "5.8",
+            "hwy": "4.6",
+            "co2": "136",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.5L 16V CVT FWD (110 HP)"
+          }
+        ],
+        "1.5 dCI": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1461",
+            "tq": "201",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "4.2",
+            "city": "5",
+            "hwy": "3.7",
+            "co2": "110",
+            "top": "167",
+            "acc": "12.8",
+            "tank": "46.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.5L dCI 6MT (90 HP)"
+          },
+          {
+            "hp": "106",
+            "kw": "77.9",
+            "cc": "1461",
+            "tq": "240",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "5.1",
+            "city": "5.8",
+            "hwy": "4.7",
+            "co2": "136",
+            "top": "180",
+            "acc": "11.1",
+            "tank": "46.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.5L dCI 6MT (106 HP)"
+          }
+        ],
+        "1.5 dCi": [
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "1461",
+            "tq": "160",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "5.2",
+            "city": "5.9",
+            "hwy": "4.7",
+            "co2": "139",
+            "top": "155",
+            "acc": "16.5",
+            "tank": "46.2",
+            "fsys": "Common Rail",
+            "name": "1.5L dCi 5MT FWD (68 HP)"
+          },
+          {
+            "hp": "86",
+            "kw": "63",
+            "cc": "1461",
+            "tq": "200",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "5.1",
+            "city": "5.8",
+            "hwy": "4.6",
+            "co2": "136",
+            "top": "168",
+            "acc": "13",
+            "tank": "46.2",
+            "fsys": "Common Rail",
+            "name": "1.5L dCi 5MT FWD (86 HP)"
+          }
+        ],
+        "1.6 16V": [
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "1598",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "6.6",
+            "city": "8.5",
+            "hwy": "5.5",
+            "co2": "156",
+            "top": "183",
+            "acc": "10.7",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 16V 5MT FWD (110 HP)"
+          }
+        ],
+        "1.6 MPI": [
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "1598",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "6.8",
+            "city": "8.9",
+            "hwy": "5.6",
+            "co2": "159",
+            "top": "174",
+            "acc": "11.7",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L MPI 4AT (110 HP)"
+          },
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "1598",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "6.6",
+            "city": "8.5",
+            "hwy": "5.5",
+            "co2": "149",
+            "top": "183",
+            "acc": "10.7",
+            "tank": "46.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L MPI 5MT (110 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

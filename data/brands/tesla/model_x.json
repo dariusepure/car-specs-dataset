@@ -1,0 +1,191 @@
+{
+  "brand": "tesla",
+  "model": "Model X",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5057",
+        "width": "1999",
+        "height": "1679",
+        "wheelbase": "2964",
+        "weight": "2352",
+        "bootSpace": "425",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "265/45 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "275/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "Dual Motor": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "3.8",
+            "fsys": "Electric",
+            "name": "Dual Motor AWD 100 kWh (670 Hp)"
+          }
+        ],
+        "Long Range": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "3.9",
+            "fsys": "Electric",
+            "name": "Long Range AWD 100 kWh (670 Hp)"
+          }
+        ],
+        "Plaid Dual": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "2.6",
+            "fsys": "Electric",
+            "name": "Plaid Dual Motor AWD 100 kWh (1020 HP)"
+          }
+        ],
+        "Plaid Tri": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "2.5",
+            "fsys": "Electric",
+            "name": "Plaid Tri Motor AWD 100 kWh (1020 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2016-2022)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5037",
+        "width": "2271",
+        "height": "1684",
+        "wheelbase": "2964",
+        "weight": "2390",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "265/45 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "275/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "75D": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "225",
+            "acc": "5.2",
+            "fsys": "75 Kwh Lithium-Ion Battery",
+            "name": "75D AWD (333 HP)"
+          }
+        ],
+        "90D": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "5",
+            "fsys": "90 Kwh Lithium-Ion Battery",
+            "name": "90D AWD (525 HP)"
+          }
+        ],
+        "P100D": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "3",
+            "fsys": "100 Kwh Lithium-Ion Battery",
+            "name": "P100D AWD (613 HP)"
+          }
+        ],
+        "P90D": [
+          {
+            "hp": "773",
+            "kw": "568.5",
+            "tq": "930",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "3.2",
+            "fsys": "90 Kwh Lithium-Ion Battery",
+            "name": "P90D AWD (762 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

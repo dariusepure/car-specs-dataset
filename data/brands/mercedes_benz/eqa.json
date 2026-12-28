@@ -1,0 +1,86 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQA",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4463",
+        "width": "1834",
+        "height": "1621",
+        "wheelbase": "2728",
+        "weight": "2030",
+        "bootSpace": "34",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "250 69.7": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "8.9",
+            "fsys": "Electric",
+            "name": "250 69.7 KWh 1-Speed (190 HP)"
+          }
+        ],
+        "250+ 73.9": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "8.6",
+            "fsys": "Electric",
+            "name": "250+ 73.9 KWh 1-Speed (190 HP)"
+          }
+        ],
+        "300 69.7": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "7.7",
+            "fsys": "Electric",
+            "name": "300 69.7 KWh 4MATIC 1-Speed (228 HP)"
+          }
+        ],
+        "350 69.7": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6",
+            "fsys": "Electric",
+            "name": "350 69.7 KWh 4MATIC 1-Speed (292 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

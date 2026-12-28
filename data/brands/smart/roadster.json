@@ -1,0 +1,202 @@
+{
+  "brand": "smart",
+  "model": "Roadster",
+  "generations": {
+    "Mk1 (2003+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "3426",
+        "width": "1615",
+        "height": "1207",
+        "wheelbase": "2360",
+        "weight": "810",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "185/55 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "15",
+            "raw": "205/50 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "205/40 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "35",
+            "diameter": "17",
+            "raw": "225/35 R17"
+          }
+        ]
+      },
+      "engines": {
+        "0.7L": [
+          {
+            "hp": "61",
+            "kw": "44.9",
+            "cc": "698",
+            "tq": "95",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "4.9",
+            "city": "6.2",
+            "hwy": "4.1",
+            "top": "159",
+            "acc": "15.5",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "0.7L 6AT (61 HP)"
+          },
+          {
+            "hp": "61",
+            "kw": "45",
+            "cc": "698",
+            "tq": "95",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "comb": "4.9",
+            "city": "6.2",
+            "hwy": "4.1",
+            "co2": "117",
+            "top": "159",
+            "acc": "15.5",
+            "tank": "34.8",
+            "fsys": "Multipoint Injection",
+            "name": "0.7L 6MT RWD (60 HP)"
+          },
+          {
+            "hp": "82",
+            "kw": "60",
+            "cc": "698",
+            "tq": "110",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "5.1",
+            "city": "6.5",
+            "hwy": "4.4",
+            "co2": "122",
+            "top": "180",
+            "acc": "10.9",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "0.7L 6AT (80 HP)"
+          },
+          {
+            "hp": "82",
+            "kw": "60",
+            "cc": "698",
+            "tq": "110",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "comb": "5.1",
+            "city": "6.3",
+            "hwy": "4.3",
+            "co2": "122",
+            "top": "175",
+            "acc": "15.5",
+            "tank": "34.8",
+            "fsys": "Multipoint Injection",
+            "name": "0.7L 6MT RWD (80 HP)"
+          },
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "698",
+            "tq": "130",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "euro": "Euro 3",
+            "comb": "5.2",
+            "city": "6.4",
+            "hwy": "4.5",
+            "co2": "122",
+            "top": "195",
+            "acc": "9.8",
+            "fsys": "Multipoint Injection",
+            "name": "0.7L 6AT (101 HP)"
+          },
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "698",
+            "tq": "130",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "Sequential, 6 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "euro": "Euro 3",
+            "comb": "5.2",
+            "city": "6.4",
+            "hwy": "4.5",
+            "co2": "122",
+            "top": "190",
+            "acc": "9.8",
+            "fsys": "Multipoint Injection",
+            "name": "0.7"
+          }
+        ],
+        "1.4L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1390",
+            "tq": "220",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "4.9",
+            "city": "6.2",
+            "hwy": "4.1",
+            "top": "220",
+            "acc": "6",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 6AT (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

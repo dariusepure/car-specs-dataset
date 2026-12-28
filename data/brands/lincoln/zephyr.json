@@ -1,0 +1,133 @@
+{
+  "brand": "lincoln",
+  "model": "Zephyr",
+  "generations": {
+    "Mk3 (2022+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "2901",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "y0": "2022",
+            "euro": "Euro 6",
+            "name": "2.0L 8AT",
+            "fuel": "Gasoline",
+            "cc": "2000"
+          }
+        ]
+      }
+    },
+    "Mk2 (2006-2022)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4839",
+        "width": "1834",
+        "height": "1420",
+        "wheelbase": "2728",
+        "weight": "1545",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0i V6": [
+          {
+            "hp": "221",
+            "kw": "164.8",
+            "cc": "2967",
+            "tq": "278",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "city": "13.8",
+            "hwy": "9",
+            "top": "232",
+            "acc": "7.9",
+            "fsys": "Electronic Injection",
+            "name": "3.0i V6 24V 6AT (221 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1936-2006)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5334",
+        "width": "1854",
+        "height": "",
+        "wheelbase": "3099",
+        "weight": "1680",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "4.4L": [
+          {
+            "hp": "112",
+            "kw": "82",
+            "cc": "4380",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "Manual, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1936",
+            "euro": "Non-Euro",
+            "top": "145",
+            "fsys": "Carburetor",
+            "name": "4.4"
+          }
+        ]
+      }
+    }
+  }
+}

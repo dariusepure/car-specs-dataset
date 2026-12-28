@@ -1,0 +1,671 @@
+{
+  "brand": "ssangyong",
+  "model": "Korando",
+  "generations": {
+    "Mk3 (2017+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4409",
+        "width": "1829",
+        "height": "1709",
+        "wheelbase": "2649",
+        "weight": "1828",
+        "bootSpace": "487",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "225/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 DT": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "cc": "1497",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "tank": "46.9",
+            "fsys": "Direct Injection",
+            "name": "1.5L DT 6MT FWD (163 HP)"
+          }
+        ],
+        "1.6 DT": [
+          {
+            "hp": "136",
+            "kw": "100",
+            "cc": "1497",
+            "tq": "324",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "tank": "46.9",
+            "fsys": "Common Rail",
+            "name": "1.6L DT 6MT FWD (136 HP)"
+          }
+        ],
+        "2.0 ELX": [
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic Aisin",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "6.9",
+            "city": "8.7",
+            "hwy": "5.8",
+            "co2": "179",
+            "top": "185",
+            "acc": "9.9",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0L ELX 6AT AWD (178 HP)"
+          },
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.3",
+            "city": "6.5",
+            "hwy": "4.6",
+            "co2": "139",
+            "top": "185",
+            "acc": "9.9",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0L ELX 6MT FWD (178 HP)"
+          }
+        ],
+        "2.0 LE": [
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "7.2",
+            "hwy": "5",
+            "co2": "152",
+            "top": "185",
+            "acc": "9.9",
+            "fsys": "Common Rail",
+            "name": "2.0L LE 6AT FWD (178 HP)"
+          }
+        ],
+        "2.0 SE": [
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "7.5",
+            "city": "9.7",
+            "hwy": "6.2",
+            "co2": "175",
+            "top": "185",
+            "acc": "9.9",
+            "tank": "57.2",
+            "fsys": "Direct Injection",
+            "name": "2.0L SE 6MT FWD (146 HP)"
+          },
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "7.2",
+            "hwy": "5",
+            "co2": "152",
+            "top": "185",
+            "acc": "9.9",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0L SE 6MT AWD (178 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "178",
+            "kw": "130.9",
+            "cc": "2157",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "7.2",
+            "hwy": "5",
+            "co2": "152",
+            "top": "185",
+            "acc": "9.9",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0L 6MT AWD (178 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2010-2017)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4409",
+        "width": "1674",
+        "height": "1829",
+        "wheelbase": "2649",
+        "weight": "1591",
+        "bootSpace": "487",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 MPI": [
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "8",
+            "city": "10.3",
+            "hwy": "6.6",
+            "co2": "185",
+            "top": "166",
+            "tank": "57.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 2WD 6AT (149 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "8.5",
+            "city": "10.9",
+            "hwy": "7.2",
+            "co2": "198",
+            "top": "166",
+            "tank": "57.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 4WD 6AT (149 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "7.5",
+            "city": "9.7",
+            "hwy": "6.2",
+            "co2": "175",
+            "top": "163",
+            "tank": "57.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 2WD 6MT (149 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "149",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "8.2",
+            "city": "10.6",
+            "hwy": "6.9",
+            "co2": "192",
+            "top": "163",
+            "tank": "57.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L MPI 4WD 6MT (149 HP)"
+          }
+        ],
+        "2.0d": [
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "4",
+            "gb": "6 Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "top": "180",
+            "fsys": "Common Rail",
+            "name": "2.0d 4WD 6MT (149 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "6.2",
+            "city": "7.6",
+            "hwy": "5.4",
+            "co2": "157",
+            "top": "180",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d 4WD 6AT (149 HP)"
+          },
+          {
+            "hp": "175",
+            "kw": "129",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "7.5",
+            "city": "9.6",
+            "hwy": "6.3",
+            "co2": "199",
+            "top": "187",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d AWD 6AT (175 HP)"
+          },
+          {
+            "hp": "175",
+            "kw": "129",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "6.4",
+            "city": "7.9",
+            "hwy": "5.5",
+            "co2": "169",
+            "top": "179",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d AWD 6MT (175 HP)"
+          }
+        ],
+        "2.0d 2WD": [
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "4",
+            "gb": "6 Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "5.8",
+            "city": "7.6",
+            "hwy": "4.8",
+            "co2": "147",
+            "top": "180",
+            "fsys": "Common Rail",
+            "name": "2.0d 2WD 6MT (149 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "5.8",
+            "city": "7.6",
+            "hwy": "4.8",
+            "co2": "147",
+            "top": "180",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d 2WD 6MT (149 HP)"
+          },
+          {
+            "hp": "175",
+            "kw": "129",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "7.3",
+            "city": "9.4",
+            "hwy": "6.1",
+            "co2": "194",
+            "top": "187",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d 2WD 6AT (175 HP)"
+          },
+          {
+            "hp": "175",
+            "kw": "129",
+            "cc": "1998",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "7.5",
+            "hwy": "5.1",
+            "co2": "157",
+            "top": "179",
+            "tank": "57.2",
+            "fsys": "Common Rail",
+            "name": "2.0d 2WD 6MT (175 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1997-2010)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4331",
+        "width": "1842",
+        "height": "1839",
+        "wheelbase": "2479",
+        "weight": "1790",
+        "bootSpace": "351",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "255/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.3 D": [
+          {
+            "hp": "80",
+            "kw": "58.8",
+            "cc": "2299",
+            "tq": "150",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "city": "12.1",
+            "hwy": "7.9",
+            "top": "130",
+            "acc": "25",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "2.3L D 5MT 4WD (80 HP)"
+          }
+        ],
+        "2.3 TD": [
+          {
+            "hp": "101",
+            "kw": "74.3",
+            "cc": "2299",
+            "tq": "205",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "city": "10.1",
+            "hwy": "6.7",
+            "top": "140",
+            "acc": "20",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "2.3L TD 5MT 4WD (101 HP)"
+          }
+        ],
+        "2.3L": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2295",
+            "tq": "210",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "comb": "13.2",
+            "city": "18",
+            "hwy": "10.4",
+            "co2": "307",
+            "top": "166",
+            "acc": "11.4",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.3L 5MT 4WD (150 HP)"
+          }
+        ],
+        "2.9 D": [
+          {
+            "hp": "95",
+            "kw": "69.9",
+            "cc": "2874",
+            "tq": "190",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "city": "12.9",
+            "hwy": "8.1",
+            "top": "137",
+            "acc": "23.4",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "2.9L D 5MT 4WD (95 HP)"
+          }
+        ],
+        "2.9 TD": [
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "2874",
+            "tq": "256",
+            "fuel": "Diesel",
+            "cyl": "L5",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "comb": "8.3",
+            "city": "11.4",
+            "hwy": "6.5",
+            "co2": "220",
+            "top": "148",
+            "acc": "16.9",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "2.9L TD 5MT 4WD (120 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "3199",
+            "tq": "306",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "comb": "14.9",
+            "city": "19.9",
+            "hwy": "12",
+            "co2": "371",
+            "top": "171",
+            "acc": "9.8",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 4AT 4WD (220 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

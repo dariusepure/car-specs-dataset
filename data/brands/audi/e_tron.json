@@ -1,0 +1,102 @@
+{
+  "brand": "audi",
+  "model": "e-tron",
+  "generations": {
+    "Mk1 (2019+)": {
+      "manufacturingCountries": [
+        "Belgium"
+      ],
+      "dimensions": {
+        "length": "4902",
+        "width": "1935",
+        "height": "1615",
+        "wheelbase": "2929",
+        "weight": "2490",
+        "bootSpace": "614",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "255/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "50": [
+          {
+            "hp": "312.7",
+            "kw": "230",
+            "tq": "540",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "190",
+            "acc": "7",
+            "name": "50 quattro 230 Kw AWD (313 HP)"
+          },
+          {
+            "hp": "313",
+            "kw": "230",
+            "tq": "540",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "190",
+            "acc": "6.8",
+            "name": "50 quattro 230 KW (312 HP)"
+          }
+        ],
+        "55": [
+          {
+            "hp": "355",
+            "kw": "261.1",
+            "tq": "561",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "200",
+            "acc": "6.6",
+            "name": "55 quattro 261 Kw AWD (335 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "200",
+            "acc": "6.6",
+            "name": "55 quattro 265 KW (350 HP)"
+          }
+        ],
+        "S 370": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "209",
+            "acc": "4.6",
+            "name": "S 370 KW (503 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

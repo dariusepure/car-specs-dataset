@@ -1,0 +1,282 @@
+{
+  "brand": "peugeot",
+  "model": "505",
+  "generations": {
+    "Mk1 (1979-1992)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "4580",
+        "width": "1740",
+        "height": "1450",
+        "wheelbase": "2741",
+        "weight": "1282",
+        "bootSpace": "524",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "96",
+            "kw": "70.6",
+            "cc": "1971",
+            "tq": "161",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "9.4",
+            "city": "11.4",
+            "hwy": "9.7",
+            "co2": "211.8",
+            "top": "164",
+            "acc": "13",
+            "tank": "70.0",
+            "fsys": "Carburetor",
+            "name": "2.0L 4MT RWD (96 HP)"
+          },
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1971",
+            "tq": "181",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1982",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "10",
+            "city": "9.3",
+            "hwy": "6.4",
+            "co2": "238",
+            "top": "167",
+            "acc": "12.8",
+            "fsys": "Carburetor",
+            "name": "2.0L 5MT RWD (98 HP)"
+          }
+        ],
+        "2.2 i": [
+          {
+            "hp": "120",
+            "kw": "88.3",
+            "cc": "2165",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1982",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "11.3",
+            "co2": "268.9",
+            "top": "170",
+            "acc": "12.3",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L i 5MT RWD (120 HP)"
+          },
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "2165",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "10.1",
+            "co2": "221.3",
+            "top": "178",
+            "acc": "11.9",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L i 5MT RWD (120 HP)"
+          }
+        ],
+        "2.2 Turbo": [
+          {
+            "hp": "167",
+            "kw": "122.8",
+            "cc": "2155",
+            "tq": "265",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "10.2",
+            "city": "12.8",
+            "hwy": "10.2",
+            "co2": "242.8",
+            "top": "210",
+            "acc": "8.4",
+            "tank": "70.0",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.2L Turbo 5MT RWD (167 HP)"
+          }
+        ],
+        "2.4 D": [
+          {
+            "hp": "70",
+            "kw": "51.5",
+            "cc": "2304",
+            "tq": "132",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "8.4",
+            "city": "8.7",
+            "hwy": "9.6",
+            "top": "142",
+            "acc": "20.2",
+            "tank": "70.0",
+            "fsys": "Indirect Injection",
+            "name": "2.4L D 5MT RWD (70 HP)"
+          }
+        ],
+        "2.4 TD": [
+          {
+            "hp": "80",
+            "kw": "58.8",
+            "cc": "2304",
+            "tq": "184",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "8",
+            "city": "9.4",
+            "hwy": "8.6",
+            "top": "159",
+            "acc": "19",
+            "tank": "70.0",
+            "fsys": "Turbocharged Indirect Injection",
+            "name": "2.4L TD 5MT RWD (80 HP)"
+          }
+        ],
+        "2.5 D": [
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "2498",
+            "tq": "147",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1982",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "9",
+            "city": "9.3",
+            "hwy": "6.4",
+            "co2": "217.3",
+            "top": "146",
+            "acc": "19.5",
+            "fsys": "Indirect Injection",
+            "name": "2.5L D 5MT RWD (75 HP)"
+          }
+        ],
+        "2.5 TD": [
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "2498",
+            "tq": "204",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "7.6",
+            "co2": "201.4",
+            "top": "174",
+            "acc": "13.8",
+            "tank": "70.0",
+            "fsys": "Indirect Injection",
+            "name": "2.5L TD 5MT RWD (90 HP)"
+          },
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "2498",
+            "tq": "235",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1982",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "9.3",
+            "co2": "246.5",
+            "top": "162",
+            "acc": "16.1",
+            "fsys": "Turbocharged Indirect Injection",
+            "name": "2.5L TD 5MT RWD (110 HP)"
+          }
+        ],
+        "2.8 V6": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2849",
+            "tq": "235",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1979",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "10.1",
+            "city": "12.8",
+            "hwy": "10",
+            "co2": "240.4",
+            "top": "205",
+            "acc": "9.2",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.8L V6 5MT RWD (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

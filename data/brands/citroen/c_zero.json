@@ -1,0 +1,55 @@
+{
+  "brand": "citroen",
+  "model": "C-Zero",
+  "generations": {
+    "Mk1": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "3475",
+        "width": "1476",
+        "height": "1608",
+        "wheelbase": "2550",
+        "weight": "1120",
+        "bootSpace": "167",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "145/65 R15"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "175/55 R15"
+          }
+        ]
+      },
+      "engines": {
+        "Airdream High": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "euro": "Non-Euro",
+            "top": "130",
+            "acc": "15.9",
+            "name": "Airdream High Line 49 Kw (67 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "brand": "land_rover",
+  "model": "Freelander",
+  "generations": {
+    "Mk3 (2009-2014)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4498",
+        "width": "2659",
+        "height": "1740",
+        "wheelbase": "2659",
+        "weight": "1805",
+        "bootSpace": "756",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "235/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 Si4": [
+          {
+            "hp": "241",
+            "kw": "177",
+            "cc": "1999",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "9.6",
+            "city": "13.5",
+            "hwy": "7.5",
+            "co2": "224",
+            "top": "200",
+            "acc": "8.8",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "2.0L Si4 GTDi 4WD 6AT (240 HP)"
+          }
+        ],
+        "2.2 eD4": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "7.1",
+            "hwy": "5.4",
+            "co2": "158",
+            "top": "180",
+            "acc": "11.7",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L eD4 6MT FWD (150 HP)"
+          }
+        ],
+        "2.2 SD4": [
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "7",
+            "city": "8.7",
+            "hwy": "5.7",
+            "co2": "185",
+            "top": "190",
+            "acc": "9.5",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L SD4 6AT AWD (190 HP)"
+          }
+        ],
+        "2.2 TD4": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "7",
+            "city": "8.7",
+            "hwy": "5.7",
+            "co2": "185",
+            "top": "180",
+            "acc": "11.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 6AT AWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "7.2",
+            "city": "7",
+            "hwy": "5.6",
+            "co2": "165",
+            "top": "180",
+            "acc": "11.7",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 6MT AWD (150 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "8.5",
+            "city": "11",
+            "hwy": "6.8",
+            "co2": "224",
+            "top": "180",
+            "acc": "11.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 6AT AWD (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "7.5",
+            "city": "9.2",
+            "hwy": "6.2",
+            "co2": "194",
+            "top": "180",
+            "acc": "11.7",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 6MT AWD (160 HP)"
+          }
+        ],
+        "3.2L": [
+          {
+            "hp": "232",
+            "kw": "171",
+            "cc": "3192",
+            "tq": "317",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "13.8",
+            "city": "15.7",
+            "hwy": "10.7",
+            "top": "195",
+            "acc": "8.7",
+            "tank": "68.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L 6AT AWD (230 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2003-2009)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4501",
+        "width": "1910",
+        "height": "1740",
+        "wheelbase": "2659",
+        "weight": "1770",
+        "bootSpace": "405",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "80",
+            "diameter": "15",
+            "raw": "195/80 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "215/75 R16"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "235/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8i": [
+          {
+            "hp": "117",
+            "kw": "86",
+            "cc": "1796",
+            "tq": "160",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "10.4",
+            "city": "13.6",
+            "hwy": "8.5",
+            "co2": "248",
+            "top": "170",
+            "acc": "12.6",
+            "fsys": "Multipoint Injection",
+            "name": "1.8i 5MT AWD (117 HP)"
+          }
+        ],
+        "2.0 Td4": [
+          {
+            "hp": "112",
+            "kw": "82",
+            "cc": "1951",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "7.6",
+            "city": "9.1",
+            "hwy": "6.7",
+            "co2": "205",
+            "top": "164",
+            "acc": "14.4",
+            "fsys": "Turbocharge Common Rail",
+            "name": "2.0L Td4 5MT AWD (112 HP)"
+          }
+        ],
+        "2.2L": [
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "7.5",
+            "city": "9.2",
+            "hwy": "6.2",
+            "co2": "194",
+            "top": "181",
+            "acc": "11.7",
+            "fsys": "Common Rail",
+            "name": "2.2L 6AT AWD (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "7.5",
+            "city": "9.2",
+            "hwy": "6.2",
+            "co2": "194",
+            "top": "181",
+            "acc": "11.7",
+            "fsys": "Common Rail",
+            "name": "2.2L 6MT AWD (160 HP)"
+          }
+        ],
+        "2.5i V6": [
+          {
+            "hp": "177",
+            "kw": "130",
+            "cc": "2497",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "12.4",
+            "city": "17.2",
+            "hwy": "9.7",
+            "co2": "298",
+            "top": "182",
+            "acc": "11.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.5i V6 5AT AWD (177 HP)"
+          }
+        ],
+        "3.2L": [
+          {
+            "hp": "233",
+            "kw": "171",
+            "cc": "3192",
+            "tq": "317",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2006",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "15.8",
+            "hwy": "8.6",
+            "co2": "265",
+            "top": "200",
+            "acc": "8.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L 6AT AWD (233 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1998-2003)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4379",
+        "width": "1801",
+        "height": "1760",
+        "wheelbase": "2560",
+        "weight": "1427",
+        "bootSpace": "354",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "80",
+            "diameter": "15",
+            "raw": "195/80 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.8i": [
+          {
+            "hp": "117",
+            "kw": "86",
+            "cc": "1796",
+            "tq": "160",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "y1": "2003",
+            "euro": "Euro 3",
+            "comb": "10.4",
+            "city": "13.6",
+            "hwy": "8.5",
+            "co2": "248",
+            "top": "170",
+            "acc": "12.6",
+            "fsys": "Multipoint Injection",
+            "name": "1.8i 5MT AWD (117 HP)"
+          },
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "1796",
+            "tq": "165",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "10.2",
+            "city": "13",
+            "hwy": "8.6",
+            "co2": "244",
+            "top": "165",
+            "acc": "11.1",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.8i 5MT AWD (120 HP)"
+          }
+        ],
+        "2.0 Td4": [
+          {
+            "hp": "112",
+            "kw": "82",
+            "cc": "1951",
+            "tq": "260",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "y1": "2003",
+            "euro": "Euro 3",
+            "comb": "7.6",
+            "city": "9.1",
+            "hwy": "6.7",
+            "co2": "205",
+            "top": "164",
+            "acc": "14.4",
+            "fsys": "Common Rail",
+            "name": "2.0L Td4 5MT AWD (112 HP)"
+          }
+        ],
+        "2.0d": [
+          {
+            "hp": "98",
+            "kw": "72",
+            "cc": "1998",
+            "tq": "210",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "7.7",
+            "city": "9.6",
+            "hwy": "6.7",
+            "co2": "204",
+            "top": "155",
+            "acc": "14.6",
+            "tank": "60.2",
+            "fsys": "Direct Injction",
+            "name": "2.0d 5MT AWD (97 HP)"
+          }
+        ],
+        "2.5i V6": [
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "2497",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "comb": "7.7",
+            "city": "17.2",
+            "hwy": "9.7",
+            "co2": "204",
+            "top": "182",
+            "acc": "11.1",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.5i V6 4AT AWD (177 HP)"
+          },
+          {
+            "hp": "177",
+            "kw": "130",
+            "cc": "2497",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2000",
+            "y1": "2003",
+            "euro": "Euro 3",
+            "comb": "12.4",
+            "city": "17",
+            "hwy": "9.7",
+            "co2": "298",
+            "top": "182",
+            "acc": "11.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.5i V6 5AT AWD (177 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,865 @@
+{
+  "brand": "dodge",
+  "model": "Challenger",
+  "generations": {
+    "Mk4 (2023+)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "315",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "315/50 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "245/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "6.2 V8": [
+          {
+            "hp": "912",
+            "kw": "671.1",
+            "cc": "6166",
+            "tq": "1098",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "top": "346",
+            "acc": "1.7",
+            "name": "6.2L V8 8AT RWD (1039 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2015-2023)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5022",
+        "width": "1923",
+        "height": "1450",
+        "wheelbase": "2946",
+        "weight": "1887",
+        "bootSpace": "459",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Disc",
+        "tires": [
+          {
+            "width": "315",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "315/40 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "275/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.6 V6": [
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3604",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "city": "12.4",
+            "hwy": "7.8",
+            "fsys": "Fuel-Injected",
+            "name": "3.6L V6 8AT RWD (309 HP)"
+          }
+        ],
+        "5.7 V8": [
+          {
+            "hp": "379",
+            "kw": "279",
+            "cc": "5654",
+            "tq": "555",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "city": "15.7",
+            "hwy": "9.8",
+            "fsys": "Fuel-Injected",
+            "name": "5.7L V8 6AT RWD (380 HP)"
+          },
+          {
+            "hp": "379",
+            "kw": "279",
+            "cc": "5654",
+            "tq": "555",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "fsys": "Fuel-Injected",
+            "name": "5.7L V8 8AT RWD (380 HP)"
+          }
+        ],
+        "6.2 V8": [
+          {
+            "hp": "492",
+            "kw": "362",
+            "cc": "6410",
+            "tq": "644",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "10.2",
+            "top": "288",
+            "acc": "4.9",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "6.2L V8 6MT RWD (485 HP)"
+          },
+          {
+            "hp": "492",
+            "kw": "362",
+            "cc": "6410",
+            "tq": "644",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "15.7",
+            "hwy": "9.4",
+            "top": "285",
+            "acc": "5",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "6.2L V8 8AT RWD (485 HP)"
+          },
+          {
+            "hp": "717",
+            "kw": "527",
+            "cc": "6166",
+            "tq": "881",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "11.2",
+            "top": "320",
+            "acc": "3.2",
+            "tank": "70.0",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "6.2L V8 Hellcat 6MT RWD (707 HP)"
+          },
+          {
+            "hp": "717",
+            "kw": "527",
+            "cc": "6166",
+            "tq": "881",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "10.7",
+            "top": "317",
+            "acc": "3.3",
+            "tank": "70.0",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "6.2L V8 Hellcat 8AT RWD (707 HP)"
+          },
+          {
+            "hp": "840",
+            "kw": "617.8",
+            "cc": "6166",
+            "tq": "1044",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "10.7",
+            "acc": "2.4",
+            "tank": "70.0",
+            "fsys": "Supercharged Multipoint Injection",
+            "name": "6.2L V8 8AT RWD (840 HP)"
+          }
+        ],
+        "6.4 V8": [
+          {
+            "hp": "492",
+            "kw": "362",
+            "cc": "6410",
+            "tq": "644",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "city": "16.8",
+            "hwy": "10.2",
+            "fsys": "Fuel-Injected",
+            "name": "6.4L V8 6MT RWD (492 HP)"
+          },
+          {
+            "hp": "492",
+            "kw": "362",
+            "cc": "6410",
+            "tq": "644",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "fsys": "Fuel-Injected",
+            "name": "6.4L V8 8AT RWD (492 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2008-2015)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5022",
+        "width": "1923",
+        "height": "1450",
+        "wheelbase": "2946",
+        "weight": "1852",
+        "bootSpace": "459",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "215/65 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "245/45 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "253",
+            "kw": "186",
+            "cc": "3518",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "13.8",
+            "hwy": "9.4",
+            "top": "240",
+            "acc": "5.2",
+            "tank": "71.9",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.5L V6 4AT RWD (250 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3564",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "city": "13.1",
+            "hwy": "8.7",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 VVT 5AT RWD (309 HP)"
+          },
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3604",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "8.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 5AT RWD (309 HP)"
+          }
+        ],
+        "5.7 Hemi V8": [
+          {
+            "hp": "381",
+            "kw": "280",
+            "cc": "5654",
+            "tq": "555",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "city": "15.7",
+            "hwy": "10.2",
+            "fsys": "Direct Injection",
+            "name": "5.7L Hemi V8 6AT RWD (381 HP)"
+          }
+        ],
+        "5.7 HEMI V8": [
+          {
+            "hp": "377",
+            "kw": "277",
+            "cc": "5654",
+            "tq": "544",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "11.8",
+            "city": "14.7",
+            "hwy": "9.4",
+            "acc": "5.9",
+            "tank": "71.9",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "5.7L HEMI V8 5AT RWD (372 HP)"
+          },
+          {
+            "hp": "377",
+            "kw": "277",
+            "cc": "5654",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "9.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "5.7L HEMI V8 5AT RWD (377 HP)"
+          },
+          {
+            "hp": "381",
+            "kw": "280",
+            "cc": "5654",
+            "tq": "555",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "city": "15.7",
+            "hwy": "10.2",
+            "fsys": "Direct Injection",
+            "name": "5.7L HEMI V8 6MT RWD (381 HP)"
+          },
+          {
+            "hp": "381",
+            "kw": "280",
+            "cc": "5654",
+            "tq": "555",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Euro 4",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "9.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "5.7L HEMI V8 6MT RWD (381 HP)"
+          }
+        ],
+        "6.1 HEMI V8": [
+          {
+            "hp": "431",
+            "kw": "317",
+            "cc": "6059",
+            "tq": "569",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "14.7",
+            "city": "18.1",
+            "hwy": "12.4",
+            "top": "274",
+            "acc": "4.9",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "6.1L HEMI V8 5AT (425 HP)"
+          }
+        ],
+        "6.4 HEMI V8": [
+          {
+            "hp": "477",
+            "kw": "351",
+            "cc": "6417",
+            "tq": "637",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "14.7",
+            "city": "16.8",
+            "hwy": "10.7",
+            "top": "285",
+            "acc": "4.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "6.4L HEMI V8 5AT (471 HP)"
+          },
+          {
+            "hp": "477",
+            "kw": "351",
+            "cc": "6417",
+            "tq": "637",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "10.2",
+            "top": "288",
+            "acc": "4.4",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "6.4L HEMI V8 6MT (471 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1970-2008)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4859",
+        "width": "1933",
+        "height": "1293",
+        "wheelbase": "2794",
+        "weight": "1415",
+        "bootSpace": "227",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "3.2L": [
+          {
+            "hp": "106",
+            "kw": "78.3",
+            "cc": "3249",
+            "tq": "244",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "13.2",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "3.2L 3AT RWD (105 HP)"
+          }
+        ],
+        "3.7L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "3682",
+            "tq": "292",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "15.6",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "3.7L 3AT RWD (145 HP)"
+          },
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "3682",
+            "tq": "292",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "15",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "3.7L 3MT RWD (145 HP)"
+          }
+        ],
+        "5.2 V8": [
+          {
+            "hp": "233",
+            "kw": "171.5",
+            "cc": "5210",
+            "tq": "434",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "17.8",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "5.2L V8 3AT RWD (230 HP)"
+          },
+          {
+            "hp": "233",
+            "kw": "171.5",
+            "cc": "5210",
+            "tq": "434",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "18.1",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "5.2L V8 3MT RWD (230 HP)"
+          },
+          {
+            "hp": "233",
+            "kw": "171.5",
+            "cc": "5210",
+            "tq": "434",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "16.2",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "5.2L V8 4MT RWD (230 HP)"
+          }
+        ],
+        "5.6 V8": [
+          {
+            "hp": "278.8",
+            "kw": "205.1",
+            "cc": "5563",
+            "tq": "461",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "20.3",
+            "fsys": "Carburetor",
+            "name": "5.6L V8 3AT RWD (275 HP)"
+          },
+          {
+            "hp": "279",
+            "kw": "205.1",
+            "cc": "5563",
+            "tq": "461",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "18.7",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "5.6L V8 3MT RWD (275 HP)"
+          },
+          {
+            "hp": "279",
+            "kw": "205.1",
+            "cc": "5563",
+            "tq": "461",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "17.3",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "5.6L V8 4MT RWD (275 HP)"
+          },
+          {
+            "hp": "294",
+            "kw": "216.3",
+            "cc": "5563",
+            "tq": "468",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "20.1",
+            "tank": "54.1",
+            "fsys": "3 Carburetors",
+            "name": "5.6L V8 4MT RWD (290 HP)"
+          }
+        ],
+        "6.3 V8": [
+          {
+            "hp": "294",
+            "kw": "216.3",
+            "cc": "6277",
+            "tq": "529",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "19.9",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "6.3L V8 3AT RWD (290 HP)"
+          },
+          {
+            "hp": "335",
+            "kw": "246.1",
+            "cc": "6277",
+            "tq": "276",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "21",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "6.3L V8 3AT RWD (330 HP)"
+          },
+          {
+            "hp": "335",
+            "kw": "246.1",
+            "cc": "6277",
+            "tq": "276",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "20.6",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "6.3L V8 3MT RWD (330 HP)"
+          },
+          {
+            "hp": "335",
+            "kw": "246.1",
+            "cc": "6277",
+            "tq": "276",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "19.4",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "6.3L V8 4MT RWD (330 HP)"
+          }
+        ],
+        "7.0 V8": [
+          {
+            "hp": "431",
+            "kw": "316.9",
+            "cc": "6974",
+            "tq": "664",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "27.7",
+            "tank": "54.1",
+            "fsys": "2 Carburetors",
+            "name": "7.0L V8 3AT RWD (425 HP)"
+          },
+          {
+            "hp": "431",
+            "kw": "316.9",
+            "cc": "6974",
+            "tq": "664",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "26.1",
+            "tank": "54.1",
+            "fsys": "2 Carburetors",
+            "name": "7.0L V8 4MT RWD (425 HP)"
+          }
+        ],
+        "7.2 V8": [
+          {
+            "hp": "380",
+            "kw": "279.6",
+            "cc": "7206",
+            "tq": "654",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "25",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "7.2L V8 3AT RWD (375 HP)"
+          },
+          {
+            "hp": "380",
+            "kw": "279.6",
+            "cc": "7206",
+            "tq": "654",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1970",
+            "euro": "Non-Euro",
+            "comb": "22.6",
+            "tank": "54.1",
+            "fsys": "Carburetor",
+            "name": "7.2L V8 4MT RWD (375 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

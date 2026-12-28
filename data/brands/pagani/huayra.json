@@ -1,0 +1,140 @@
+{
+  "brand": "pagani",
+  "model": "Huayra",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4605",
+        "width": "2037",
+        "height": "1168",
+        "wheelbase": "2794",
+        "weight": "1280",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "265/30 R20"
+          },
+          {
+            "width": "355",
+            "aspectRatio": "25",
+            "diameter": "21",
+            "raw": "355/25 R21"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "764",
+            "kw": "561.9",
+            "cc": "5980",
+            "tq": "1000",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "20.5",
+            "city": "23.5",
+            "hwy": "16.8",
+            "co2": "470",
+            "top": "370",
+            "acc": "3",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "6.0L V12 7AT (764 HP)"
+          },
+          {
+            "hp": "802.2",
+            "kw": "590",
+            "cc": "5980",
+            "tq": "1050",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "6.0L V12 7AT (802 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2012-2017)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4651",
+        "width": "2037",
+        "height": "1168",
+        "wheelbase": "2794",
+        "weight": "1350",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Disc",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "730",
+            "kw": "537",
+            "cc": "5980",
+            "tq": "1001",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "comb": "20.1",
+            "city": "23.5",
+            "hwy": "16.8",
+            "top": "360",
+            "acc": "3.3",
+            "fsys": "Twin-Turbo Direct Injection",
+            "name": "6.0 V12 7AT (730 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

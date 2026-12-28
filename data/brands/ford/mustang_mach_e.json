@@ -1,0 +1,96 @@
+{
+  "brand": "ford",
+  "model": "Mustang Mach-E",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4712",
+        "width": "1882",
+        "height": "1598",
+        "wheelbase": "2985",
+        "weight": "2182",
+        "bootSpace": "402",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "225/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "358 Kw": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "3.9",
+            "fsys": "Electric",
+            "name": "358 Kw AWD (480 HP)"
+          }
+        ],
+        "98.8 Kw": [
+          {
+            "hp": "337",
+            "kw": "247.9",
+            "tq": "565",
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "5",
+            "name": "98.8 Kw (337 HP)"
+          },
+          {
+            "hp": "465",
+            "kw": "342",
+            "tq": "830",
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "5",
+            "name": "98.8 Kw (465 HP)"
+          }
+        ],
+        "Extended Range": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "5.1",
+            "fsys": "Electric",
+            "name": "Extended Range 98.8 KWh AWD (351 HP)"
+          }
+        ],
+        "Performance Edition": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "3.6",
+            "fsys": "Electric",
+            "name": "Performance Edition 358 Kw AWD (480 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "brand": "lada",
+  "model": "Kalina",
+  "generations": {
+    "Mk1 (2006+)": {
+      "manufacturingCountries": [
+        "Russia"
+      ],
+      "dimensions": {
+        "length": "3851",
+        "width": "1699",
+        "height": "1499",
+        "wheelbase": "2469",
+        "weight": "1050",
+        "bootSpace": "261",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "14",
+            "raw": "185/60 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.4 TDI": [
+          {
+            "hp": "70",
+            "kw": "51.5",
+            "cc": "1596",
+            "tq": "122",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "177",
+            "top": "165",
+            "acc": "13",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.4L TDI 5MT FWD (70 HP)"
+          }
+        ],
+        "1.6 TDCi": [
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "1596",
+            "tq": "122",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "177",
+            "top": "165",
+            "acc": "13",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L TDCi 5MT FWD (90 HP)"
+          }
+        ],
+        "1.6i": [
+          {
+            "hp": "81",
+            "kw": "60",
+            "cc": "1596",
+            "tq": "122",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2013",
+            "euro": "Euro 4",
+            "comb": "7.1",
+            "city": "9.6",
+            "hwy": "5.7",
+            "co2": "177",
+            "top": "165",
+            "acc": "13",
+            "fsys": "Multipoint Injection",
+            "name": "1.6i 5MT FWD (81 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

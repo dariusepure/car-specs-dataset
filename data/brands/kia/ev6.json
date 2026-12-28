@@ -1,0 +1,71 @@
+{
+  "brand": "kia",
+  "model": "EV6",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4681",
+        "width": "1880",
+        "height": "1549",
+        "wheelbase": "2901",
+        "weight": "",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "GT Long": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "3.5",
+            "fsys": "Electric",
+            "name": "GT Long Range 77.4 KWh AWD (585 HP)"
+          }
+        ],
+        "Long Range": [
+          {
+            "fuel": "Electric",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Long Range 77.4 KWh (228 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Long Range 77.4 KWh AWD (325 HP)"
+          }
+        ],
+        "Standard Range": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "Standard Range 58 KWh (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

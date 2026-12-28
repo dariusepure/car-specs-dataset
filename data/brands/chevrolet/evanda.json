@@ -1,0 +1,123 @@
+{
+  "brand": "chevrolet",
+  "model": "Evanda",
+  "generations": {
+    "Mk1 (2004-2006)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1816",
+        "height": "1440",
+        "wheelbase": "2700",
+        "weight": "1305",
+        "bootSpace": "430",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "195/70 R14"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "205/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1998",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "city": "13",
+            "hwy": "7",
+            "top": "190",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 5MT FWD (116 HP)"
+          },
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1998",
+            "tq": "181",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "comb": "8.8",
+            "city": "12.3",
+            "hwy": "6.8",
+            "top": "200",
+            "acc": "9.8",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 5MT FWD (131 HP)"
+          },
+          {
+            "hp": "148",
+            "kw": "109",
+            "cc": "1998",
+            "tq": "192",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "city": "13",
+            "hwy": "8",
+            "top": "206",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 5MT FWD (148 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "2492",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2006",
+            "euro": "Euro 3",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "2.5L 4AT FWD (155 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

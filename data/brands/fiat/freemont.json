@@ -1,0 +1,282 @@
+{
+  "brand": "fiat",
+  "model": "Freemont",
+  "generations": {
+    "Mk2 (2015-2018)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4910",
+        "width": "1877",
+        "height": "1704",
+        "wheelbase": "2891",
+        "weight": "1940",
+        "bootSpace": "541",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "225/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 16v MultiJet": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "6.4",
+            "city": "8.3",
+            "hwy": "5.3",
+            "co2": "169",
+            "top": "185",
+            "acc": "12.3",
+            "tank": "77.6",
+            "fsys": "Common Rail",
+            "name": "2.0L 16v MultiJet 6MT (140 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "city": "9.6",
+            "hwy": "6",
+            "co2": "194",
+            "top": "183",
+            "acc": "11.1",
+            "tank": "79.9",
+            "fsys": "Common Rail",
+            "name": "2.0L 16v MultiJet 6AT AWD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "6.4",
+            "city": "8.3",
+            "hwy": "5.3",
+            "co2": "169",
+            "top": "196",
+            "acc": "11",
+            "tank": "77.6",
+            "fsys": "Common Rail",
+            "name": "2.0L 16v MultiJet 6MT (170 HP)"
+          }
+        ],
+        "2.4 16v": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2360",
+            "tq": "220",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "9.6",
+            "city": "13.3",
+            "hwy": "7.5",
+            "co2": "225",
+            "top": "182",
+            "acc": "13.3",
+            "tank": "77.6",
+            "fsys": "Sequential, Multiport, Electronic And Returnless",
+            "name": "2.4L 16v 6AT (170 HP)"
+          }
+        ],
+        "3.6 24v": [
+          {
+            "hp": "280",
+            "kw": "205.9",
+            "cc": "3605",
+            "tq": "342",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "comb": "11.3",
+            "city": "15.9",
+            "hwy": "8.5",
+            "co2": "262",
+            "top": "208",
+            "acc": "8.4",
+            "tank": "79.9",
+            "fsys": "Multiport Fuel Injection",
+            "name": "3.6L 24v 6AT AWD (280 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2011-2015)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4887",
+        "width": "1877",
+        "height": "1692",
+        "wheelbase": "2891",
+        "weight": "1956",
+        "bootSpace": "750",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "302 Mm Ventilated Discs",
+        "rearBrakes": "305 Mm Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 16v": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "6.4",
+            "city": "8.4",
+            "hwy": "5.3",
+            "co2": "169",
+            "top": "180",
+            "acc": "12.3",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L 16v 6MT (140 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "6.4",
+            "city": "8.4",
+            "hwy": "5.3",
+            "co2": "169",
+            "top": "183",
+            "acc": "11.1",
+            "tank": "79.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L 16v 6AT AWD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1956",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "6.4",
+            "city": "8.3",
+            "hwy": "5.3",
+            "co2": "169",
+            "top": "196",
+            "acc": "11",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L 16v 6MT FWD (170 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "280",
+            "kw": "206",
+            "cc": "3605",
+            "tq": "342",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "11.3",
+            "city": "15.9",
+            "hwy": "8.5",
+            "co2": "262",
+            "top": "206",
+            "acc": "8.4",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 6AT AWD (280 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

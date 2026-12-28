@@ -1,0 +1,528 @@
+{
+  "brand": "mercedes_benz",
+  "model": "GLE",
+  "generations": {
+    "V167 (2018+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4925",
+        "width": "1948",
+        "height": "1796",
+        "wheelbase": "2995",
+        "weight": "2145",
+        "bootSpace": "629",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "275/55 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "275/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "300 d": [
+          {
+            "hp": "269",
+            "kw": "197.8",
+            "cc": "1993",
+            "tq": "550",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "7.7",
+            "co2": "203",
+            "top": "230",
+            "acc": "6.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "300 d 4MATIC (269 HP)"
+          }
+        ],
+        "300d": [
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "cc": "1950",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.1",
+            "city": "7.3",
+            "hwy": "5.4",
+            "co2": "161",
+            "top": "225",
+            "acc": "7.2",
+            "tank": "85.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "300d 4MATIC 9AT AWD (245 HP)"
+          }
+        ],
+        "350 e": [
+          {
+            "hp": "197",
+            "kw": "144.9",
+            "cc": "1993",
+            "tq": "440",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "0.9",
+            "co2": "23",
+            "top": "209",
+            "acc": "6.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "350 e PHEV 4MATIC (245 HP)"
+          }
+        ],
+        "350d": [
+          {
+            "hp": "272",
+            "kw": "200.1",
+            "cc": "2987",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "9-Speed Automatic (9G-Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "7.3",
+            "hwy": "4.9",
+            "co2": "184",
+            "top": "230",
+            "acc": "6.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "350d 4MATIC 9AT (272 HP)"
+          },
+          {
+            "hp": "272",
+            "kw": "200.1",
+            "cc": "2925",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.7",
+            "city": "69.2",
+            "hwy": "5.6",
+            "co2": "177",
+            "top": "230",
+            "acc": "6.6",
+            "tank": "85.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "350d 4MATIC 9AT AWD (272 HP)"
+          }
+        ],
+        "350de PHEV": [
+          {
+            "hp": "194",
+            "kw": "142.7",
+            "cc": "1950",
+            "tq": "400",
+            "fuel": "Hybrid Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "1.1",
+            "co2": "29",
+            "top": "209",
+            "acc": "6.8",
+            "tank": "65.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "350de PHEV 4MATIC 9AT AWD (306 HP)"
+          }
+        ],
+        "350e PHEV": [
+          {
+            "hp": "211",
+            "kw": "155.2",
+            "cc": "1991",
+            "tq": "350",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "1.6",
+            "co2": "36",
+            "top": "209",
+            "acc": "6.9",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "350e PHEV 4MATIC 9AT AWD (333 HP)"
+          }
+        ],
+        "400 e": [
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1999",
+            "tq": "400",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "1.1",
+            "co2": "25",
+            "top": "209",
+            "acc": "6.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "400 e PHEV 4MATIC (280 HP)"
+          }
+        ],
+        "400d": [
+          {
+            "hp": "330",
+            "kw": "242.7",
+            "cc": "2987",
+            "tq": "700",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "9-Speed Automatic (9G-Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "5.8",
+            "city": "7.3",
+            "hwy": "4.9",
+            "co2": "184",
+            "top": "240",
+            "acc": "5.8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "400d 4MATIC 9AT (330 HP)"
+          }
+        ],
+        "450": [
+          {
+            "hp": "381",
+            "kw": "280.2",
+            "cc": "2999",
+            "tq": "500",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "10.8",
+            "co2": "244",
+            "top": "249",
+            "acc": "5.6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "450 4MATIC (381 HP)"
+          }
+        ],
+        "450 d": [
+          {
+            "hp": "367",
+            "kw": "269.9",
+            "cc": "2989",
+            "tq": "750",
+            "fuel": "Mild Hybrid Diesel",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "8.6",
+            "co2": "226",
+            "top": "204",
+            "acc": "5.6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "450 d 4MATIC (367 HP)"
+          }
+        ],
+        "450 EQ": [
+          {
+            "hp": "367",
+            "kw": "269.9",
+            "cc": "2999",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.3",
+            "city": "10.5",
+            "hwy": "6.9",
+            "co2": "190",
+            "top": "249",
+            "acc": "5.7",
+            "tank": "85.2",
+            "fsys": "Direct Injection",
+            "name": "450 EQ Boost 4MATIC 9AT AWD (367 HP)"
+          }
+        ],
+        "580 EQ": [
+          {
+            "hp": "489",
+            "kw": "359.7",
+            "cc": "3982",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "9-Speed Automatic G-Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.1",
+            "city": "7.3",
+            "hwy": "5.4",
+            "co2": "161",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "85.2",
+            "fsys": "Direct Injection",
+            "name": "580 EQ Boost V8 4MATIC 9AT AWD (489 HP)"
+          }
+        ]
+      }
+    },
+    "W166 (2015-2019)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4818",
+        "width": "1935",
+        "height": "1796",
+        "wheelbase": "2916",
+        "weight": "2130",
+        "bootSpace": "691",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "235/65 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "255/55 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "255/50 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "275/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "250 d": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2143",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "6.6",
+            "hwy": "5.5",
+            "co2": "156",
+            "top": "209",
+            "acc": "8.6",
+            "tank": "93.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "250 d 4MATIC 9AT AWD (204 HP)"
+          },
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2143",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic (G Tronic)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "city": "6.1",
+            "hwy": "5.3",
+            "co2": "146",
+            "top": "209",
+            "acc": "8.6",
+            "tank": "93.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "250 d 9AT RWD (204 HP)"
+          }
+        ],
+        "350 d": [
+          {
+            "hp": "258",
+            "kw": "190",
+            "cc": "2987",
+            "tq": "620",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "6.6",
+            "city": "7.3",
+            "hwy": "6.2",
+            "co2": "179",
+            "top": "225",
+            "acc": "7.1",
+            "tank": "93.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "350 d 4MATIC 9AT AWD (258 HP)"
+          }
+        ],
+        "400": [
+          {
+            "hp": "333",
+            "kw": "245",
+            "cc": "2996",
+            "tq": "480",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "9.2",
+            "city": "11.5",
+            "hwy": "7.8",
+            "co2": "215",
+            "top": "246",
+            "acc": "6.1",
+            "tank": "93.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "400 4MATIC 7AT AWD (333 HP)"
+          }
+        ],
+        "450 AMG": [
+          {
+            "hp": "367",
+            "kw": "270",
+            "cc": "2996",
+            "tq": "521",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "11.7",
+            "hwy": "8.1",
+            "co2": "219",
+            "top": "248",
+            "acc": "5.7",
+            "tank": "93.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "450 AMG 4MATIC 9AT AWD (367 HP)"
+          }
+        ],
+        "500": [
+          {
+            "hp": "435",
+            "kw": "320",
+            "cc": "4663",
+            "tq": "700",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "11.5",
+            "city": "15",
+            "hwy": "9.5",
+            "co2": "269",
+            "top": "249",
+            "acc": "5.3",
+            "tank": "93.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "500 4MATIC 7AT AWD (435 HP)"
+          }
+        ],
+        "500 e": [
+          {
+            "hp": "333",
+            "kw": "245",
+            "cc": "2996",
+            "tq": "480",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (G Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "3.5",
+            "co2": "80",
+            "top": "245",
+            "acc": "5.3",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "500 e 4MATIC 7AT AWD (422 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

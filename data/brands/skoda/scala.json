@@ -1,0 +1,271 @@
+{
+  "brand": "skoda",
+  "model": "Scala",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Czechia"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.0 TSI": [
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "999",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L TSI 5MT FWD (75 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "999",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L TSI 6MT FWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "999",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L TSI 7AT FWD (150 HP)"
+          }
+        ],
+        "1.5 TSI": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1499",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L TSI 7AT FWD (150 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2019-2024)": {
+      "manufacturingCountries": [
+        "Czechia"
+      ],
+      "dimensions": {
+        "length": "4361",
+        "width": "1793",
+        "height": "1471",
+        "wheelbase": "2649",
+        "weight": "1240",
+        "bootSpace": "467",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 G-TEC": [
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "999",
+            "tq": "160",
+            "fuel": "Natural Gas",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.1",
+            "top": "182",
+            "acc": "12.4",
+            "tank": "9.1",
+            "fsys": "Direct Injection",
+            "name": "1.0L G-TEC 6MT FWD (90 HP)"
+          }
+        ],
+        "1.0 TSI": [
+          {
+            "hp": "95",
+            "kw": "69.9",
+            "cc": "999",
+            "tq": "175",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5",
+            "city": "6.4",
+            "hwy": "4.1",
+            "co2": "114",
+            "top": "188",
+            "acc": "10.9",
+            "tank": "50.0",
+            "fsys": "Direct Injection",
+            "name": "1.0L TSI 5MT FWD (95 HP)"
+          },
+          {
+            "hp": "115",
+            "kw": "84.6",
+            "cc": "999",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5",
+            "city": "6.4",
+            "hwy": "4.2",
+            "co2": "113",
+            "top": "201",
+            "acc": "9.8",
+            "tank": "50.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L TSI 6MT FWD (115 HP)"
+          },
+          {
+            "hp": "115",
+            "kw": "84.6",
+            "cc": "999",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5",
+            "city": "6.5",
+            "hwy": "4.3",
+            "co2": "115",
+            "top": "200",
+            "acc": "9.9",
+            "tank": "50.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L TSI 7AT FWD (115 HP)"
+          }
+        ],
+        "1.5 TSI": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.8",
+            "city": "6.2",
+            "hwy": "3.9",
+            "co2": "108",
+            "top": "220",
+            "acc": "8.2",
+            "tank": "40.1",
+            "fsys": "Direct Injection",
+            "name": "1.5L TSI 6MT FWD (150 HP)"
+          }
+        ],
+        "1.6 TDI": [
+          {
+            "hp": "115",
+            "kw": "84.6",
+            "cc": "1598",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4",
+            "city": "4.8",
+            "hwy": "3.6",
+            "co2": "106",
+            "top": "201",
+            "acc": "10.1",
+            "tank": "50.0",
+            "fsys": "Common Rail",
+            "name": "1.6L TDI 6MT FWD (115 HP)"
+          },
+          {
+            "hp": "115",
+            "kw": "84.6",
+            "cc": "1598",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4",
+            "city": "4.6",
+            "hwy": "3.7",
+            "co2": "106",
+            "top": "200",
+            "acc": "10.1",
+            "tank": "50.0",
+            "fsys": "Common Rail",
+            "name": "1.6L TDI 7AT FWD (115 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

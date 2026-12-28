@@ -1,0 +1,523 @@
+{
+  "brand": "audi",
+  "model": "S3",
+  "generations": {
+    "Mk5 (2025+)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Saloon"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "hp": "333",
+            "kw": "244.9",
+            "cc": "1984",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "top": "249",
+            "acc": "4.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI 7AT AWD (333 HP)"
+          },
+          {
+            "hp": "333",
+            "kw": "244.9",
+            "cc": "1984",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "top": "249",
+            "acc": "4.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI 7AT (333 HP)"
+          }
+        ]
+      }
+    },
+    "Mk4 (2021-2025)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4503",
+        "width": "1816",
+        "height": "1415",
+        "wheelbase": "2629",
+        "weight": "1580",
+        "bootSpace": "326",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Saloon"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "4.8",
+            "city": "5.9",
+            "hwy": "4.2",
+            "co2": "111",
+            "top": "249",
+            "acc": "4.8",
+            "tank": "54.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI quattro S tronic 7AT AWD (310 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2013-2020)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4323",
+        "width": "1796",
+        "height": "1402",
+        "wheelbase": "2631",
+        "weight": "1505",
+        "bootSpace": "340",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6 Speed Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.9",
+            "city": "8.8",
+            "hwy": "5.9",
+            "co2": "159",
+            "top": "249",
+            "acc": "4.9",
+            "fsys": "Direct Injection",
+            "name": "2.0L TFSI 6AT AWD (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6 Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7",
+            "city": "9.1",
+            "hwy": "5.8",
+            "co2": "162",
+            "top": "249",
+            "acc": "5.3",
+            "fsys": "Direct Injection",
+            "name": "2.0L TFSI 6MT AWD (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic (S Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7.1",
+            "city": "9",
+            "hwy": "6",
+            "co2": "165",
+            "top": "249",
+            "acc": "5.6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI quattro 6AT AWD (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic Dsg",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.9",
+            "city": "8.8",
+            "hwy": "5.9",
+            "co2": "159",
+            "top": "249",
+            "acc": "5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI Quattro 6AT (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7",
+            "city": "9.1",
+            "hwy": "5.8",
+            "co2": "162",
+            "top": "249",
+            "acc": "5.4",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI 6MT AWD (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.9",
+            "city": "8.8",
+            "hwy": "5.9",
+            "co2": "159",
+            "top": "249",
+            "acc": "5.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI 7AT AWD (300 HP)"
+          },
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "1984",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "7",
+            "city": "9.1",
+            "hwy": "5.8",
+            "co2": "162",
+            "top": "249",
+            "acc": "5.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI quattro 6MT AWD (310 HP)"
+          },
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic (S Tronic)",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "6.5",
+            "city": "8.2",
+            "hwy": "5.5",
+            "co2": "149",
+            "top": "249",
+            "acc": "4.6",
+            "tank": "54.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI quattro 7AT AWD (310 HP)"
+          },
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "6.4",
+            "city": "8.2",
+            "hwy": "5.4",
+            "co2": "148",
+            "top": "249",
+            "acc": "4.6",
+            "tank": "54.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TFSI quattro S tronic 7AT AWD (310 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic S Tronic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "6.8",
+            "city": "8.7",
+            "hwy": "5.8",
+            "co2": "155",
+            "top": "249",
+            "acc": "4.6",
+            "tank": "54.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT quattro S tronic AWD (300 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2006-2012)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4229",
+        "width": "1765",
+        "height": "1400",
+        "wheelbase": "2578",
+        "weight": "1455",
+        "bootSpace": "281",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "225/40 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 TFSI": [
+          {
+            "hp": "265",
+            "kw": "195",
+            "cc": "1984",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "8.5",
+            "city": "11.8",
+            "hwy": "6.6",
+            "top": "249",
+            "acc": "5.5",
+            "fsys": "Direct Injection",
+            "name": "2.0 TFSI 6AT AWD (265 HP)"
+          },
+          {
+            "hp": "265",
+            "kw": "195",
+            "cc": "1984",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "8.5",
+            "city": "11.8",
+            "hwy": "6.6",
+            "co2": "199",
+            "top": "250",
+            "acc": "5.7",
+            "fsys": "Direct Injection",
+            "name": "2.0 TFSI 6MT AWD (265 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1999-2003)": {
+      "manufacturingCountries": [
+        "Germany",
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4158",
+        "width": "1763",
+        "height": "1415",
+        "wheelbase": "2520",
+        "weight": "1420",
+        "bootSpace": "269",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.8T": [
+          {
+            "hp": "210",
+            "kw": "154.5",
+            "cc": "1781",
+            "tq": "270",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "euro": "Euro 2",
+            "comb": "9.2",
+            "city": "13.2",
+            "hwy": "7",
+            "co2": "218",
+            "top": "238",
+            "acc": "6.8",
+            "tank": "62.1",
+            "fsys": "Electronic Injection",
+            "name": "1.8T quattro 6MT (210 HP)"
+          },
+          {
+            "hp": "225",
+            "kw": "165",
+            "cc": "1781",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "y1": "2003",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "city": "13.3",
+            "hwy": "7.1",
+            "co2": "226",
+            "top": "243",
+            "acc": "6.6",
+            "fsys": "Electronic Injection",
+            "name": "1.8T 6MT AWD (225 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

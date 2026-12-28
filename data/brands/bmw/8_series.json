@@ -1,0 +1,422 @@
+{
+  "brand": "bmw",
+  "model": "8 Series",
+  "generations": {
+    "G14/G15/G16 (2018+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4844",
+        "width": "1902",
+        "height": "1407",
+        "wheelbase": "2822",
+        "weight": "2015",
+        "bootSpace": "439",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "275/40 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "275/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "840d": [
+          {
+            "hp": "320",
+            "kw": "235.4",
+            "cc": "2993",
+            "tq": "680",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "6.3",
+            "city": "7.4",
+            "hwy": "5.7",
+            "co2": "166",
+            "top": "249",
+            "acc": "5.1",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail Direct Injection",
+            "name": "840d xDrive 8AT AWD (320 HP)"
+          },
+          {
+            "hp": "320",
+            "kw": "235.4",
+            "cc": "2993",
+            "tq": "680",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "6.3",
+            "city": "7.4",
+            "hwy": "5.6",
+            "co2": "155",
+            "top": "249",
+            "acc": "5.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Common Rail",
+            "name": "840d xDrive 8AT AWD (320 HP)"
+          },
+          {
+            "fuel": "Diesel",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "name": "840d xDrive",
+            "cc": "2993"
+          }
+        ],
+        "840i": [
+          {
+            "hp": "333",
+            "kw": "244.9",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "name": "840i xDrive (333 HP)",
+            "cc": "2998"
+          },
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.5",
+            "city": "9.3",
+            "hwy": "6.5",
+            "co2": "170",
+            "top": "249",
+            "acc": "5.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "840i 8AT RWD (340 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "9.8",
+            "hwy": "6.7",
+            "co2": "179",
+            "top": "249",
+            "acc": "4.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "840i xDrive 8AT AWD (340 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2993",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "7.1",
+            "city": "8.7",
+            "hwy": "6.2",
+            "co2": "162",
+            "top": "249",
+            "acc": "5",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "840i 8AT AWD (340 HP)"
+          },
+          {
+            "fuel": "Gasoline",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "name": "840i xDrive",
+            "cc": "2998"
+          }
+        ],
+        "M850i": [
+          {
+            "hp": "530",
+            "kw": "389.8",
+            "cc": "4395",
+            "tq": "750",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "10",
+            "city": "13.9",
+            "hwy": "7.8",
+            "co2": "229",
+            "top": "249",
+            "acc": "3.9",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "M850i xDrive V8 8AT AWD (530 HP)"
+          },
+          {
+            "hp": "530",
+            "kw": "389.8",
+            "cc": "4395",
+            "tq": "750",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic Steptronic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "top": "249",
+            "acc": "3.9",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "M850i xDrive 8AT AWD (530 HP)"
+          }
+        ]
+      }
+    },
+    "E31 (1989-1999)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4780",
+        "width": "1854",
+        "height": "1341",
+        "wheelbase": "2685",
+        "weight": "1830",
+        "bootSpace": "320",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "235/55 R16"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "235/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "840Ci": [
+          {
+            "hp": "286",
+            "kw": "210",
+            "cc": "3982",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "11.4",
+            "city": "17.2",
+            "hwy": "9.3",
+            "top": "250",
+            "acc": "7.4",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "840Ci 5AT RWD (286 HP)"
+          },
+          {
+            "hp": "286",
+            "kw": "210",
+            "cc": "3982",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "11.4",
+            "city": "14.7",
+            "hwy": "9.8",
+            "co2": "492",
+            "top": "250",
+            "acc": "7.4",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "840Ci 6MT RWD (286 HP)"
+          }
+        ],
+        "850Ci": [
+          {
+            "hp": "326",
+            "kw": "240",
+            "cc": "5379",
+            "tq": "490",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "13",
+            "city": "14",
+            "hwy": "9.9",
+            "co2": "429",
+            "top": "250",
+            "acc": "6.5",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "850Ci 5AT RWD (326 HP)"
+          },
+          {
+            "hp": "326",
+            "kw": "240",
+            "cc": "5379",
+            "tq": "490",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "13",
+            "city": "14.7",
+            "hwy": "9.8",
+            "co2": "429",
+            "top": "250",
+            "acc": "6.5",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "850Ci 6MT RWD (326 HP)"
+          }
+        ],
+        "850CSi": [
+          {
+            "hp": "381",
+            "kw": "280",
+            "cc": "5576",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "18",
+            "city": "27",
+            "hwy": "12.6",
+            "co2": "429",
+            "top": "250",
+            "acc": "6",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "850CSi 6MT RWD (380 HP)"
+          }
+        ],
+        "850i": [
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "4988",
+            "tq": "450",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "12.9",
+            "city": "19.8",
+            "hwy": "10.3",
+            "top": "250",
+            "acc": "7.4",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "850i 4AT RWD (300 HP)"
+          },
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "4988",
+            "tq": "450",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "13",
+            "city": "14.7",
+            "hwy": "9.8",
+            "co2": "429",
+            "top": "250",
+            "acc": "6.8",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "850i 6MT RWD (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

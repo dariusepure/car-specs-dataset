@@ -1,0 +1,50 @@
+{
+  "brand": "jeep",
+  "model": "Avenger",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Poland"
+      ],
+      "dimensions": {
+        "length": "4079",
+        "width": "1788",
+        "height": "1529",
+        "wheelbase": "2563",
+        "weight": "1536",
+        "bootSpace": "354",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Disc",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "54 kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "9",
+            "fsys": "Electric",
+            "name": "54 kWh FWD (156 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

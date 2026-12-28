@@ -1,0 +1,148 @@
+{
+  "brand": "jeep",
+  "model": "Wagoneer",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5453",
+        "width": "2123",
+        "height": "1920",
+        "wheelbase": "3124",
+        "weight": "",
+        "bootSpace": "776",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "55",
+            "diameter": "20",
+            "raw": "275/55 R20"
+          }
+        ]
+      },
+      "engines": {
+        "100 KWh": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "3.5",
+            "fsys": "Electric",
+            "name": "100 KWh (600 HP)"
+          }
+        ],
+        "5.7 V8": [
+          {
+            "hp": "392",
+            "kw": "288.3",
+            "cc": "5654",
+            "tq": "548",
+            "fuel": "Mild Hybrid",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "99.9",
+            "fsys": "Sequential, Multiport, Electronic, Returnless",
+            "name": "5.7L V8 HEMI 8AT (392 HP)"
+          },
+          {
+            "hp": "392",
+            "kw": "288.3",
+            "cc": "5654",
+            "tq": "548",
+            "fuel": "Mild Hybrid",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "99.9",
+            "fsys": "Sequential, Multiport, Electronic, Returnless",
+            "name": "5.7L V8 HEMI 8AT 4WD (392 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1963-2022)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4661",
+        "width": "1918",
+        "height": "1651",
+        "wheelbase": "2794",
+        "weight": "1724",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "235/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.8L": [
+          {
+            "hp": "147",
+            "kw": "108",
+            "cc": "3801",
+            "tq": "292",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1963",
+            "euro": "Non-Euro",
+            "comb": "17.2",
+            "city": "19.8",
+            "hwy": "19.1",
+            "top": "143",
+            "acc": "15.1",
+            "fsys": "Carburetor",
+            "name": "3.8L 3MT AWD (147 HP)"
+          }
+        ],
+        "5.9 V8": [
+          {
+            "hp": "299.1",
+            "kw": "220",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1963",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.9L V8 4AT AWD (299 HP)",
+            "cc": "5900"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "brand": "mitsubishi",
+  "model": "Eclipse Cross",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.5 MIVEC": [
+          {
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L MIVEC CVT",
+            "cc": "1500"
+          }
+        ]
+      }
+    },
+    "Mk1 (2017-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.5 T-MIVEC": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "6.6",
+            "city": "8.2",
+            "hwy": "5.7",
+            "co2": "151",
+            "tank": "62.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L T-MIVEC 6MT FWD (163 HP)",
+            "cc": "1500"
+          },
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "7",
+            "city": "8.2",
+            "hwy": "6.2",
+            "co2": "159",
+            "tank": "62.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L T-MIVEC CVT AWD (163 HP)",
+            "cc": "1500"
+          },
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "6.7",
+            "city": "8",
+            "hwy": "6",
+            "co2": "154",
+            "tank": "62.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L T-MIVEC CVT FWD (163 HP)",
+            "cc": "1500"
+          }
+        ]
+      }
+    }
+  }
+}

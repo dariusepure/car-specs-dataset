@@ -1,0 +1,96 @@
+{
+  "brand": "mazda",
+  "model": "CX-90",
+  "generations": {
+    "Mk1 (2024+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5121",
+        "width": "1971",
+        "height": "1745",
+        "wheelbase": "3119",
+        "weight": "2378",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "275/45 R21"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 e-SKYACTIV-G PHEV": [
+          {
+            "hp": "189",
+            "kw": "139",
+            "cc": "2488",
+            "tq": "260",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "top": "306",
+            "tank": "70.0",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "2.5L e-SKYACTIV-G PHEV i-ACTIVE 8AT AWD (323 HP)"
+          }
+        ],
+        "3.3 e-SKYACTIV-G": [
+          {
+            "hp": "280",
+            "kw": "205.9",
+            "cc": "3283",
+            "tq": "450",
+            "fuel": "Mild Hybrid",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "9.8",
+            "hwy": "8.4",
+            "top": "338",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.3L e-SKYACTIV-G MHEV i-ACTIVE 8AT AWD (280 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "3283",
+            "tq": "500",
+            "fuel": "Mild Hybrid",
+            "cyl": "L6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "10.2",
+            "hwy": "8.4",
+            "top": "338",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.3L e-SKYACTIV-G MHEV i-ACTIVE 8AT AWD (340 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

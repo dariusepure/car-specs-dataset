@@ -1,0 +1,96 @@
+{
+  "brand": "chrysler",
+  "model": "New Yorker",
+  "generations": {
+    "Mk2 (1995-1997)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5271",
+        "width": "1890",
+        "height": "1420",
+        "wheelbase": "2870",
+        "weight": "1640",
+        "bootSpace": "507",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5L": [
+          {
+            "hp": "211",
+            "kw": "155",
+            "cc": "3523",
+            "tq": "303",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 4 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1995",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "12.6",
+            "city": "18",
+            "hwy": "9.6",
+            "top": "205",
+            "acc": "10.5",
+            "fsys": "Multipoint Injection",
+            "name": "3.5"
+          }
+        ]
+      }
+    },
+    "Mk1 (1955-1961)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5476",
+        "width": "1971",
+        "height": "1638",
+        "wheelbase": "3188",
+        "weight": "1801",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.4L": [
+          {
+            "hp": "198",
+            "kw": "146",
+            "cc": "5422",
+            "tq": "434",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1955",
+            "y1": "1961",
+            "euro": "Non-Euro",
+            "top": "195",
+            "fsys": "Carburetor",
+            "name": "5.4"
+          }
+        ]
+      }
+    }
+  }
+}

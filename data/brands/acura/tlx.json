@@ -1,0 +1,89 @@
+{
+  "brand": "acura",
+  "model": "TLX",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4943",
+        "width": "1910",
+        "height": "1433",
+        "wheelbase": "2870",
+        "weight": "",
+        "bootSpace": "382",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "272",
+            "kw": "200.1",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 10AT (272 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "206",
+            "kw": "151.5",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.4L 8AT (206 HP)",
+            "cc": "2400"
+          }
+        ],
+        "3.0L": [
+          {
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L 10AT",
+            "cc": "3000"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L V6 9AT AWD (290 HP)",
+            "cc": "3500"
+          }
+        ]
+      }
+    }
+  }
+}

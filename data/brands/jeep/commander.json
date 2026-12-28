@@ -1,0 +1,155 @@
+{
+  "brand": "jeep",
+  "model": "Commander",
+  "generations": {
+    "Mk1 (2005-2010)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4788",
+        "width": "2261",
+        "height": "1826",
+        "wheelbase": "2781",
+        "weight": "2305",
+        "bootSpace": "1028",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "245/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 CRD": [
+          {
+            "hp": "218",
+            "kw": "160",
+            "cc": "2987",
+            "tq": "510",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2005",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "comb": "10.8",
+            "city": "13.5",
+            "hwy": "9.2",
+            "co2": "284",
+            "top": "191",
+            "acc": "9",
+            "tank": "78.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L CRD 5AT AWD (218 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "218",
+            "kw": "160",
+            "cc": "2986",
+            "tq": "510",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "11.3",
+            "hwy": "7.7",
+            "co2": "284",
+            "top": "192",
+            "acc": "9",
+            "tank": "78.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L V6 5AT (218 HP)"
+          }
+        ],
+        "4.7 V8": [
+          {
+            "hp": "231",
+            "kw": "170",
+            "cc": "4701",
+            "tq": "409",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "14.8",
+            "city": "19.1",
+            "hwy": "12.2",
+            "co2": "352",
+            "top": "188",
+            "acc": "9.5",
+            "tank": "78.0",
+            "fsys": "Multipoint Injection",
+            "name": "4.7L V8 5AT (231 HP)"
+          }
+        ],
+        "5.7 V8": [
+          {
+            "hp": "326",
+            "kw": "240",
+            "cc": "5654",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "15.5",
+            "city": "21",
+            "hwy": "12.3",
+            "co2": "368",
+            "top": "208",
+            "acc": "7.4",
+            "tank": "78.0",
+            "fsys": "Multipoint Injection",
+            "name": "5.7L V8 5AT (326 HP)"
+          }
+        ],
+        "Limited 5.7L": [
+          {
+            "hp": "334",
+            "kw": "245.7",
+            "cc": "5654",
+            "tq": "509",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2005",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "city": "18.1",
+            "hwy": "13.1",
+            "top": "180",
+            "tank": "78.0",
+            "fsys": "Multipoint Injection",
+            "name": "Limited 5.7L V8 5AT AWD (334 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

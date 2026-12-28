@@ -1,0 +1,137 @@
+{
+  "brand": "infiniti",
+  "model": "QX70",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4859",
+        "width": "1928",
+        "height": "1651",
+        "wheelbase": "2885",
+        "weight": "1960",
+        "bootSpace": "702",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.7 V6": [
+          {
+            "hp": "325",
+            "kw": "239",
+            "cc": "3696",
+            "tq": "362",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "14.7",
+            "hwy": "10.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.7L V6 7AT AWD (325 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2013-2017)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4859",
+        "width": "1928",
+        "height": "1679",
+        "wheelbase": "2885",
+        "weight": "1960",
+        "bootSpace": "702",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Disc",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "265/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.7 V6": [
+          {
+            "hp": "328",
+            "kw": "242",
+            "cc": "3696",
+            "tq": "362",
+            "fuel": "Gasoline",
+            "cyl": "6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "10.7",
+            "fsys": "Direct Injection",
+            "name": "3.7L V6 7AT AWD (329 HP)"
+          },
+          {
+            "hp": "328",
+            "kw": "242",
+            "cc": "3696",
+            "tq": "362",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "city": "13.8",
+            "hwy": "9.8",
+            "fsys": "Direct Injection",
+            "name": "3.7L V6 7AT RWD (329 HP)"
+          }
+        ],
+        "5.0 V8": [
+          {
+            "hp": "395",
+            "kw": "291",
+            "cc": "5026",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "city": "16.8",
+            "hwy": "11.8",
+            "fsys": "Direct Injection",
+            "name": "5.0L V8 7AT AWD (395 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

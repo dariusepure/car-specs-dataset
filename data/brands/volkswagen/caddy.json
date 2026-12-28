@@ -1,0 +1,433 @@
+{
+  "brand": "volkswagen",
+  "model": "Caddy",
+  "generations": {
+    "Mk5 (2020+)": {
+      "manufacturingCountries": [
+        "Poland",
+        "Spain"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "TDI": [
+          {
+            "hp": "74",
+            "kw": "54.4",
+            "fuel": "Diesel",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "TDI (74 HP)",
+            "cc": "1968"
+          },
+          {
+            "hp": "120",
+            "kw": "88.3",
+            "fuel": "Diesel",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Common Rail",
+            "name": "TDI (120 HP)",
+            "cc": "1968"
+          }
+        ],
+        "TSI": [
+          {
+            "hp": "114",
+            "kw": "83.8",
+            "fuel": "Gasoline",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "TSI (114 HP)",
+            "cc": "1498"
+          }
+        ]
+      }
+    },
+    "Mk3 (2003-2015)": {
+      "manufacturingCountries": [
+        "Poland",
+        "Spain"
+      ],
+      "dimensions": {
+        "length": "4407",
+        "width": "1801",
+        "height": "1829",
+        "wheelbase": "2682",
+        "weight": "1544",
+        "bootSpace": "561",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.2 TSI": [
+          {
+            "hp": "86",
+            "kw": "63",
+            "cc": "1197",
+            "tq": "160",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.8",
+            "city": "8.1",
+            "hwy": "6",
+            "co2": "158",
+            "top": "154",
+            "fsys": "Stratified Fuel Injection",
+            "name": "1.2L TSI 5MT FWD (86 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1197",
+            "tq": "175",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.7",
+            "city": "8",
+            "hwy": "5.9",
+            "top": "169",
+            "fsys": "Stratified Fuel Injection",
+            "name": "1.2L TSI 5MT FWD (105 HP)"
+          }
+        ],
+        "1.4L": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1390",
+            "tq": "127",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "8.2",
+            "city": "10.4",
+            "hwy": "6.9",
+            "co2": "197",
+            "top": "148",
+            "acc": "17.9",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (75 HP)"
+          },
+          {
+            "hp": "80",
+            "kw": "58.8",
+            "cc": "1390",
+            "tq": "132",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "8",
+            "city": "10.3",
+            "hwy": "6.7",
+            "co2": "191",
+            "top": "151",
+            "acc": "16.6",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (80 HP)"
+          }
+        ],
+        "1.6 BiFuel": [
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1598",
+            "tq": "148",
+            "fuel": "Natural Gas",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "10.4",
+            "city": "13.6",
+            "hwy": "8.5",
+            "co2": "169",
+            "top": "164",
+            "fsys": "Direct Injection",
+            "name": "1.6L BiFuel 5MT FWD (102 HP)"
+          }
+        ],
+        "1.6 TDI": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1598",
+            "tq": "225",
+            "fuel": "Diesel",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "5.7",
+            "city": "6.6",
+            "hwy": "5.2",
+            "co2": "149",
+            "top": "150",
+            "name": "1.6L TDI 5MT FWD (75 HP)"
+          },
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1598",
+            "tq": "249",
+            "fuel": "Diesel",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "5.7",
+            "city": "6.6",
+            "hwy": "5.2",
+            "co2": "149",
+            "top": "167",
+            "fsys": "Direct Injection",
+            "name": "1.6L TDI 5MT FWD (102 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1598",
+            "tq": "148",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "8.1",
+            "city": "10.4",
+            "hwy": "6.8",
+            "co2": "194",
+            "top": "164",
+            "acc": "13.7",
+            "tank": "60.2",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT FWD (102 HP)"
+          }
+        ],
+        "1.9 TDI": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1896",
+            "tq": "210",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "6.2",
+            "city": "7.6",
+            "hwy": "5.3",
+            "co2": "167",
+            "top": "150",
+            "acc": "17.7",
+            "tank": "60.2",
+            "fsys": "Direct Injection",
+            "name": "1.9L TDI 5MT FWD (75 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1896",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "6.7",
+            "city": "8.2",
+            "hwy": "5.8",
+            "co2": "176",
+            "top": "166",
+            "acc": "13.9",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.9L TDI 5MT 4MOTION AWD (105 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1896",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "6",
+            "city": "7.4",
+            "hwy": "5.2",
+            "co2": "162",
+            "top": "166",
+            "acc": "13.3",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.9L TDI 5MT FWD (105 HP)"
+          }
+        ],
+        "2.0 EcoFuel": [
+          {
+            "hp": "109",
+            "kw": "80",
+            "cc": "1968",
+            "tq": "160",
+            "fuel": "Natural Gas",
+            "cyl": "4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "0",
+            "city": "0",
+            "hwy": "0",
+            "co2": "156",
+            "top": "169",
+            "fsys": "Direct Injection",
+            "name": "2.0L EcoFuel 5MT FWD (109 HP)"
+          }
+        ],
+        "2.0 SDI": [
+          {
+            "hp": "69",
+            "kw": "51",
+            "cc": "1968",
+            "tq": "140",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "6.5",
+            "city": "8",
+            "hwy": "5.6",
+            "co2": "176",
+            "top": "142",
+            "acc": "20.5",
+            "tank": "60.2",
+            "fsys": "Direct Injection",
+            "name": "2.0L SDI 5MT FWD (69 HP)"
+          }
+        ],
+        "2.0 TDI": [
+          {
+            "hp": "110",
+            "kw": "81",
+            "cc": "1968",
+            "tq": "281",
+            "fuel": "Diesel",
+            "cyl": "4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "6.5",
+            "city": "7.8",
+            "hwy": "5.7",
+            "co2": "171",
+            "top": "171",
+            "fsys": "Direct Injection",
+            "name": "2.0L TDI 6MT FWD (110 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1968",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2010",
+            "euro": "Euro 4",
+            "comb": "6.4",
+            "city": "7.8",
+            "hwy": "5.6",
+            "co2": "169",
+            "top": "187",
+            "acc": "11.1",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L 5MT FWD (140 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

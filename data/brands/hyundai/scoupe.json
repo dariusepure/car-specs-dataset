@@ -1,0 +1,126 @@
+{
+  "brand": "hyundai",
+  "model": "Scoupe",
+  "generations": {
+    "Mk1 (1990-1996)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4209",
+        "width": "1610",
+        "height": "1341",
+        "wheelbase": "2380",
+        "weight": "975",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "175/70 R13"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "14",
+            "raw": "185/60 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.5i": [
+          {
+            "hp": "84",
+            "kw": "62",
+            "cc": "1468",
+            "tq": "120",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1990",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "co2": "198",
+            "top": "170",
+            "acc": "10.5",
+            "tank": "45.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i 5MT (84 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "1495",
+            "tq": "127",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "top": "179",
+            "acc": "11.4",
+            "tank": "45.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i 4AT FWD (90 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "1495",
+            "tq": "127",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "6.5",
+            "co2": "155",
+            "top": "179",
+            "acc": "11.1",
+            "tank": "45.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i 5MT FWD (90 HP)"
+          }
+        ],
+        "1.5i GT": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1495",
+            "tq": "170",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "6.9",
+            "co2": "164",
+            "top": "194",
+            "acc": "9.2",
+            "tank": "45.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i GT 5MT FWD (116 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

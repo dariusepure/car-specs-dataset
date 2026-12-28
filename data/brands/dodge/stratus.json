@@ -1,0 +1,247 @@
+{
+  "brand": "dodge",
+  "model": "Stratus",
+  "generations": {
+    "Mk2 (2001-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4849",
+        "width": "1786",
+        "height": "1369",
+        "wheelbase": "2634",
+        "weight": "1422",
+        "bootSpace": "459",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.4L": [
+          {
+            "hp": "141",
+            "kw": "104",
+            "cc": "2429",
+            "tq": "210",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4 Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "city": "11.2",
+            "hwy": "8.4",
+            "fsys": "Electronic Injection",
+            "name": "2.4L 4AT FWD (141 HP)"
+          },
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "2429",
+            "tq": "214",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "8.1",
+            "top": "190",
+            "acc": "9.5",
+            "fsys": "Electronic Injection",
+            "name": "2.4L 5MT FWD (144 HP)"
+          },
+          {
+            "hp": "152",
+            "kw": "112",
+            "cc": "2429",
+            "tq": "218",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Automatic, 4 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "city": "10.7",
+            "hwy": "7.8",
+            "fsys": "Electronic Injection",
+            "name": "2.4l 4AT (152 HP)"
+          }
+        ],
+        "2.7L": [
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "2736",
+            "tq": "258",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 4 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "city": "11.2",
+            "hwy": "8.4",
+            "fsys": "Electronic Injection",
+            "name": "2.7l 4AT (203 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "2972",
+            "tq": "278",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4 Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "city": "11.8",
+            "hwy": "8.4",
+            "fsys": "Electronic Injection",
+            "name": "3.0L V6 4AT FWD (203 HP)"
+          },
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "2972",
+            "tq": "278",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "200",
+            "fsys": "Electronic Injection",
+            "name": "3.0L V6 5MT FWD (203 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1994-2000)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4729",
+        "width": "1811",
+        "height": "1379",
+        "wheelbase": "2751",
+        "weight": "1350",
+        "bootSpace": "445",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "195/70 R14"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1996",
+            "tq": "174",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2000",
+            "euro": "Euro 1",
+            "city": "9.4",
+            "hwy": "6.5",
+            "top": "180",
+            "tank": "60.2",
+            "fsys": "Electronic Injection",
+            "name": "2.0L 5MT FWD (130 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "2400",
+            "tq": "226",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2000",
+            "euro": "Euro 1",
+            "city": "10.7",
+            "hwy": "7.8",
+            "top": "180",
+            "tank": "60.2",
+            "fsys": "Electronic Injection",
+            "name": "2.4L 4AT FWD (147 HP)"
+          }
+        ],
+        "2.5 V6": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2500",
+            "tq": "230",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "2000",
+            "euro": "Euro 1",
+            "city": "11.8",
+            "hwy": "8.4",
+            "top": "209",
+            "acc": "9.4",
+            "tank": "60.2",
+            "fsys": "Electronic Injection",
+            "name": "2.5L V6 4AT (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

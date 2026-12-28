@@ -1,0 +1,238 @@
+{
+  "brand": "citroen",
+  "model": "Visa",
+  "generations": {
+    "Mk1 (1978+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "3721",
+        "width": "1539",
+        "height": "1430",
+        "wheelbase": "2431",
+        "weight": "850",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "155",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "155/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "0.7L": [
+          {
+            "hp": "35",
+            "kw": "25.7",
+            "cc": "652",
+            "tq": "48",
+            "fuel": "Gasoline",
+            "cyl": "H2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "top": "125",
+            "acc": "29.9",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "0.7L 4MT FWD (35 HP)"
+          },
+          {
+            "hp": "35",
+            "kw": "26",
+            "cc": "652",
+            "tq": "51",
+            "fuel": "Gasoline",
+            "cyl": "B2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1978",
+            "y1": "1981",
+            "euro": "Non-Euro",
+            "top": "124",
+            "acc": "26.2",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "0.7L 4MT (36 HP)"
+          }
+        ],
+        "1.1L": [
+          {
+            "hp": "49",
+            "kw": "36",
+            "cc": "1124",
+            "tq": "81",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "6.2",
+            "top": "140",
+            "acc": "16.8",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.1L 4MT FWD (50 HP)"
+          },
+          {
+            "hp": "50",
+            "kw": "37",
+            "cc": "1124",
+            "tq": "83",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1983",
+            "euro": "Non-Euro",
+            "comb": "5.8",
+            "top": "140",
+            "acc": "16.6",
+            "fsys": "Carburetor",
+            "name": "1.1L 4MT (50 HP)"
+          },
+          {
+            "hp": "56",
+            "kw": "41",
+            "cc": "1124",
+            "tq": "79",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1978",
+            "y1": "1981",
+            "euro": "Non-Euro",
+            "comb": "7.7",
+            "top": "144",
+            "acc": "16.6",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.1L 4MT (57 HP)"
+          }
+        ],
+        "1.2L": [
+          {
+            "hp": "63",
+            "kw": "46",
+            "cc": "1219",
+            "tq": "91",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "top": "155",
+            "acc": "14",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.2L 4MT FWD (64 HP)"
+          }
+        ],
+        "1.4L": [
+          {
+            "hp": "60",
+            "kw": "44",
+            "cc": "1360",
+            "tq": "105",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "6.3",
+            "top": "156",
+            "acc": "14",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.4L 4MT FWD (60 HP)"
+          },
+          {
+            "hp": "77",
+            "kw": "57",
+            "cc": "1360",
+            "tq": "109",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "7.4",
+            "top": "168",
+            "acc": "10.9",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.4L 5MT FWD (80 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1580",
+            "tq": "132",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "7.4",
+            "top": "188",
+            "acc": "9.1",
+            "tank": "40.1",
+            "fsys": "Carburetor",
+            "name": "1.6L 5MT FWD (105 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "60",
+            "kw": "44",
+            "cc": "1769",
+            "tq": "110",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1981",
+            "y1": "1988",
+            "euro": "Non-Euro",
+            "comb": "5.2",
+            "city": "5.5",
+            "hwy": "4.3",
+            "top": "152",
+            "acc": "15.9",
+            "tank": "40.1",
+            "fsys": "Indirect Injection",
+            "name": "1.8L 4MT FWD (60 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

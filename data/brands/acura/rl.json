@@ -1,0 +1,125 @@
+{
+  "brand": "acura",
+  "model": "RL",
+  "generations": {
+    "Mk2 (2008-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4973",
+        "width": "1847",
+        "height": "1453",
+        "wheelbase": "2799",
+        "weight": "1852",
+        "bootSpace": "371",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.7 V6 VTEC": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3664",
+            "tq": "367",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.7",
+            "tank": "73.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.7L V6 VTEC AWD 5AT (300 HP)"
+          },
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3664",
+            "tq": "367",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "73.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.7L V6 VTEC AWD 6AT (300 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2004-2008)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4917",
+        "width": "1847",
+        "height": "1450",
+        "wheelbase": "2799",
+        "weight": "1807",
+        "bootSpace": "368",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "3471",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "13.1",
+            "hwy": "9",
+            "co2": "282",
+            "top": "250",
+            "acc": "7.3",
+            "fsys": "Electronic Injection",
+            "name": "3.5 V6 5AT (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

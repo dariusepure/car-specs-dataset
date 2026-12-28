@@ -1,0 +1,134 @@
+{
+  "brand": "volkswagen",
+  "model": "ID.3",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4265",
+        "width": "1808",
+        "height": "1565",
+        "wheelbase": "2771",
+        "weight": "1815",
+        "bootSpace": "385",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drum",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "215/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "58 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "7.4",
+            "fsys": "Electric",
+            "name": "58 KWh RWD (204 HP)"
+          }
+        ],
+        "77 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "7.9",
+            "fsys": "Electric",
+            "name": "77 KWh RWD (204 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2020-2024)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4262",
+        "width": "1808",
+        "height": "1552",
+        "wheelbase": "2766",
+        "weight": "1737",
+        "bootSpace": "385",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drum",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "215/55 R18"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "215/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "45 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "top": "159",
+            "name": "45 KWh"
+          }
+        ],
+        "58 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "9.6",
+            "fsys": "Electric",
+            "name": "58 KWh RWD (145 HP)"
+          }
+        ],
+        "77 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "7.9",
+            "fsys": "Electric",
+            "name": "77 KWh RWD (204 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

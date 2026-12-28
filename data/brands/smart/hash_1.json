@@ -1,0 +1,49 @@
+{
+  "brand": "smart",
+  "model": "#1",
+  "generations": {
+    "Mk1 (2023+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "4270",
+        "width": "1821",
+        "height": "1636",
+        "wheelbase": "2751",
+        "weight": "1820",
+        "bootSpace": "272",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "235/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "66 kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "66 kWh RWD (272 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

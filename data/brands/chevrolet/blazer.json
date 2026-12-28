@@ -1,0 +1,318 @@
+{
+  "brand": "chevrolet",
+  "model": "Blazer",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4874",
+        "width": "1948",
+        "height": "1702",
+        "wheelbase": "2863",
+        "weight": "1728",
+        "bootSpace": "864",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1LT": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "1LT FWD"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "228",
+            "kw": "167.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "2.0L 9AT AWD (228 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "228",
+            "kw": "167.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "2.0L 9AT FWD (228 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "194",
+            "kw": "142.7",
+            "tq": "255",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "city": "10.7",
+            "hwy": "8.7",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "2.5L 9AT AWD (193 HP)",
+            "cc": "2500"
+          },
+          {
+            "hp": "194",
+            "kw": "142.7",
+            "tq": "255",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "city": "10.7",
+            "hwy": "8.7",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "2.5L 9AT FWD (193 HP)",
+            "cc": "2500"
+          }
+        ],
+        "2LT": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "2LT AWD"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "305",
+            "kw": "224.3",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "city": "13.1",
+            "hwy": "9.4",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 9AT AWD (305 HP)",
+            "cc": "3600"
+          },
+          {
+            "hp": "305",
+            "kw": "224.3",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "city": "11.8",
+            "hwy": "9",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 9AT FWD (305 HP)",
+            "cc": "3600"
+          }
+        ],
+        "3.6 VVT": [
+          {
+            "hp": "308",
+            "kw": "226.5",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "gb": "9-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L VVT 9AT AWD (308 HP)",
+            "cc": "3600"
+          },
+          {
+            "hp": "308",
+            "kw": "226.5",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "73.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L VVT 9AT FWD (308 HP)",
+            "cc": "3600"
+          }
+        ],
+        "RS": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "RS AWD"
+          }
+        ],
+        "SS": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "SS AWD"
+          }
+        ]
+      }
+    },
+    "Mk1 (1995-2005)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4600",
+        "width": "2090",
+        "height": "1651",
+        "wheelbase": "2718",
+        "weight": "1945",
+        "bootSpace": "1903",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "235/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "hp": "114",
+            "kw": "84",
+            "cc": "2198",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1995",
+            "y1": "2005",
+            "euro": "Euro 1",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L 5MT RWD (113 HP)"
+          },
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "2198",
+            "tq": "195",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1995",
+            "y1": "2005",
+            "euro": "Euro 1",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L 5MT RWD (137 HP)"
+          }
+        ],
+        "4.3 V6": [
+          {
+            "hp": "195.7",
+            "kw": "143.9",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1995",
+            "y1": "2005",
+            "euro": "Euro 1",
+            "comb": "14.5",
+            "city": "19.3",
+            "hwy": "11.7",
+            "co2": "335",
+            "top": "180",
+            "acc": "10.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.3L V6 4AT (193 HP)"
+          },
+          {
+            "hp": "195.7",
+            "kw": "143.9",
+            "cc": "4300",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1995",
+            "y1": "2005",
+            "euro": "Euro 1",
+            "comb": "14.2",
+            "city": "19.4",
+            "hwy": "11.2",
+            "co2": "335",
+            "top": "180",
+            "acc": "10.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.3L V6 5MT (193 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "brand": "toyota",
+  "model": "Prius",
+  "generations": {
+    "Mk5 (2023+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4600",
+        "width": "1781",
+        "height": "1430",
+        "wheelbase": "2751",
+        "weight": "1360",
+        "bootSpace": "283",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Disc",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "195/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 e-CVT": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1797",
+            "tq": "142",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "3.1",
+            "city": "3.3",
+            "hwy": "2.7",
+            "tank": "43.2",
+            "fsys": "Multipoint Injection Naturally Aspirated",
+            "name": "1.8L e-CVT FWD (140 HP)"
+          }
+        ],
+        "1.8 E-Four": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1797",
+            "tq": "142",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "3.2",
+            "city": "3.6",
+            "hwy": "2.8",
+            "tank": "43.2",
+            "fsys": "Multipoint Injection Naturally Aspirated",
+            "name": "1.8L E-Four e-CVT AWD (140 HP)"
+          }
+        ],
+        "2.0 e-CVT": [
+          {
+            "hp": "152",
+            "kw": "111.8",
+            "cc": "1986",
+            "tq": "188",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "3.5",
+            "city": "3.8",
+            "hwy": "3.2",
+            "tank": "43.2",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "2.0L e-CVT FWD (197 HP)"
+          }
+        ],
+        "2.0 E-Four": [
+          {
+            "hp": "152",
+            "kw": "111.8",
+            "cc": "1986",
+            "tq": "188",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "3.7",
+            "city": "4.3",
+            "hwy": "3.4",
+            "tank": "43.2",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "2.0L E-Four e-CVT AWD (199 HP)"
+          }
+        ],
+        "2.0 PHEV": [
+          {
+            "hp": "151",
+            "kw": "111.1",
+            "cc": "1986",
+            "tq": "188",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "3.8",
+            "city": "4.2",
+            "hwy": "3.5",
+            "acc": "6.7",
+            "tank": "40.1",
+            "fsys": "Direct Injection Naturally Aspirated",
+            "name": "2.0L PHEV e-CVT (223 HP)"
+          }
+        ]
+      }
+    },
+    "Mk4 (2016-2023)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4575",
+        "width": "1760",
+        "height": "1471",
+        "wheelbase": "2700",
+        "weight": "1450",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "74",
+            "kw": "54.4",
+            "cc": "1497",
+            "tq": "82",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "5.1",
+            "city": "4.9",
+            "hwy": "5.5",
+            "top": "171",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection, Atkinson Cycle",
+            "name": "1.5 CVT (99 HP)"
+          },
+          {
+            "hp": "74",
+            "kw": "54",
+            "cc": "1497",
+            "tq": "111",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "4.7",
+            "city": "4.4",
+            "hwy": "5.1",
+            "top": "169",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection, Atkinson Cycle",
+            "name": "1.5 Hybrid VVT-i CVT (99 HP)"
+          }
+        ],
+        "1.8 VVTi": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "4.4",
+            "city": "4.3",
+            "hwy": "4.4",
+            "top": "180",
+            "acc": "10.6",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L VVTi CVT FWD (122 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.1",
+            "co2": "9.4",
+            "top": "180",
+            "acc": "13.1",
+            "tank": "43.2",
+            "fsys": "Direct Injection",
+            "name": "1.8L CVT (98 HP)"
+          },
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.1",
+            "co2": "9.4",
+            "top": "159",
+            "acc": "13.1",
+            "tank": "43.2",
+            "fsys": "Direct Injection",
+            "name": "1.8L CVT AWD-i (98 HP)"
+          },
+          {
+            "hp": "99",
+            "kw": "72.8",
+            "cc": "1797",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "4.1",
+            "city": "3.8",
+            "hwy": "4.2",
+            "co2": "96",
+            "top": "166",
+            "acc": "11.3",
+            "fsys": "Multipoint Injection",
+            "name": "1.8 CVT (136 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2010-2016)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4460",
+        "width": "1745",
+        "height": "1450",
+        "wheelbase": "2700",
+        "weight": "1134",
+        "bootSpace": "484",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "215/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1497",
+            "tq": "111",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "comb": "4.7",
+            "city": "4.4",
+            "hwy": "5.1",
+            "top": "169",
+            "acc": "11.9",
+            "fsys": "Multipoint Injection, Atkinson Cycle",
+            "name": "1.5L Hybrid VVT-i eCVT (99 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1798",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Electronically Controlled Continuously Variable Transmission (Ecvt)",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "comb": "4.7",
+            "city": "4.6",
+            "hwy": "4.9",
+            "top": "180",
+            "acc": "9.8",
+            "fsys": "Multipoint Injection",
+            "name": "1.8 Hybrid CVT (136 HP)"
+          },
+          {
+            "hp": "99",
+            "kw": "72.8",
+            "cc": "1797",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "euro": "Euro 5",
+            "comb": "4.1",
+            "city": "3.8",
+            "hwy": "4.2",
+            "co2": "96",
+            "top": "166",
+            "acc": "11.3",
+            "fsys": "Multipoint Injection",
+            "name": "1.8 CVT (136 HP)"
+          },
+          {
+            "hp": "99.3",
+            "kw": "73",
+            "cc": "1797",
+            "tq": "142",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "4",
+            "city": "4",
+            "hwy": "3.8",
+            "co2": "92",
+            "top": "180",
+            "acc": "10.4",
+            "fsys": "Multipoint Injection",
+            "name": "1.8 Hybrid CVT (136 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2004-2010)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4450",
+        "width": "1720",
+        "height": "1491",
+        "wheelbase": "2700",
+        "weight": "1275",
+        "bootSpace": "408",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "195/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "78",
+            "kw": "57",
+            "cc": "1460",
+            "tq": "115",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "euro": "Euro 3",
+            "comb": "4.3",
+            "city": "5",
+            "hwy": "4.2",
+            "co2": "104",
+            "top": "170",
+            "acc": "10.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.5L 1AT (78 HP)"
+          },
+          {
+            "hp": "78",
+            "kw": "57.4",
+            "cc": "1460",
+            "tq": "115",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Continuously Variable Transmission (Cvt)",
+            "drv": "Front Wheel Drive",
+            "y0": "2006",
+            "euro": "Euro 4",
+            "comb": "4.3",
+            "city": "5",
+            "hwy": "4.2",
+            "co2": "104",
+            "top": "170",
+            "acc": "10.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.5L CVT (78 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1997-2004)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4140",
+        "width": "1699",
+        "height": "1481",
+        "wheelbase": "2550",
+        "weight": "1225",
+        "bootSpace": "391",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 16V": [
+          {
+            "hp": "72",
+            "kw": "53",
+            "cc": "1497",
+            "tq": "115",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1997",
+            "euro": "Euro 2",
+            "comb": "5.1",
+            "city": "5.9",
+            "hwy": "4.6",
+            "co2": "138",
+            "top": "160",
+            "acc": "13.4",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.5L 16V 1AT (72 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

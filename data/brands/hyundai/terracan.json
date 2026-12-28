@@ -1,0 +1,152 @@
+{
+  "brand": "hyundai",
+  "model": "Terracan",
+  "generations": {
+    "Mk1 (2001-2007)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4709",
+        "width": "1859",
+        "height": "1801",
+        "wheelbase": "2751",
+        "weight": "1955",
+        "bootSpace": "750",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "255/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.9 CRDi": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2902",
+            "tq": "333",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2001",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "8.6",
+            "city": "10.5",
+            "hwy": "7.5",
+            "co2": "227",
+            "top": "166",
+            "acc": "13.7",
+            "tank": "75.0",
+            "fsys": "Common Rail",
+            "name": "2.9L CRDi 5MT FWD (150 HP)"
+          },
+          {
+            "hp": "163",
+            "kw": "120",
+            "cc": "2902",
+            "tq": "345",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "8.7",
+            "co2": "222",
+            "top": "168",
+            "acc": "13",
+            "tank": "75.0",
+            "fsys": "Common Rail",
+            "name": "2.9L CRDi 5MT AWD (163 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "194",
+            "kw": "143",
+            "cc": "3497",
+            "tq": "294",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "15.2",
+            "city": "20.5",
+            "hwy": "12.1",
+            "co2": "365",
+            "top": "178",
+            "acc": "10.7",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 4AT AWD (194 HP)"
+          }
+        ],
+        "3.5i V6": [
+          {
+            "hp": "194",
+            "kw": "143",
+            "cc": "3497",
+            "tq": "294",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "15.2",
+            "city": "20.5",
+            "hwy": "12.1",
+            "co2": "365",
+            "top": "178",
+            "acc": "10.7",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.5i V6 4AT AWD (194 HP)"
+          },
+          {
+            "hp": "194",
+            "kw": "143",
+            "cc": "3497",
+            "tq": "294",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2001",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "13.9",
+            "city": "18.8",
+            "hwy": "11",
+            "co2": "365",
+            "top": "185",
+            "acc": "9.5",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.5i V6 5MT AWD (194 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

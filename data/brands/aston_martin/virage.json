@@ -1,0 +1,206 @@
+{
+  "brand": "aston_martin",
+  "model": "Virage",
+  "generations": {
+    "Mk3 (2011-2012)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4704",
+        "width": "1905",
+        "height": "1283",
+        "wheelbase": "2741",
+        "weight": "1785",
+        "bootSpace": "184",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "295/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "496",
+            "kw": "365",
+            "cc": "5935",
+            "tq": "569",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "y1": "2012",
+            "euro": "Euro 5",
+            "comb": "15",
+            "city": "22.4",
+            "hwy": "10.8",
+            "co2": "349",
+            "top": "299",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V12 6AT (496 HP)"
+          },
+          {
+            "hp": "497",
+            "kw": "365",
+            "cc": "5935",
+            "tq": "569",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2011",
+            "y1": "2012",
+            "euro": "Euro 5",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "13.1",
+            "top": "299",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V12 6AT (497 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1992-1996)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1869",
+        "height": "1331",
+        "wheelbase": "2611",
+        "weight": "1640",
+        "bootSpace": "255",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "255/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "5.3 V8": [
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "5341",
+            "tq": "465",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "top": "235",
+            "acc": "6.5",
+            "fsys": "Electronic Injection",
+            "name": "5.3 V8 5MT (330 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1988-1993)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1869",
+        "height": "1331",
+        "wheelbase": "2611",
+        "weight": "1925",
+        "bootSpace": "255",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "255/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "5.3 V8": [
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "5431",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1988",
+            "y1": "1995",
+            "euro": "Non-Euro",
+            "top": "250",
+            "acc": "6.5",
+            "fsys": "Electronic Injection",
+            "name": "5.3L V8 4AT (330 HP)"
+          },
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "5431",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1988",
+            "y1": "1995",
+            "euro": "Non-Euro",
+            "top": "250",
+            "acc": "6.5",
+            "fsys": "Electronic Injection",
+            "name": "5.3L V8 5MT (330 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

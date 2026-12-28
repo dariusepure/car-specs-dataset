@@ -1,0 +1,293 @@
+{
+  "brand": "ford",
+  "model": "Puma",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "dimensions": {
+        "length": "4186",
+        "width": "1806",
+        "height": "1537",
+        "wheelbase": "2588",
+        "weight": "1205",
+        "bootSpace": "524",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "225/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 EcoBoost": [
+          {
+            "hp": "125",
+            "kw": "91.9",
+            "cc": "999",
+            "tq": "170",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.5",
+            "city": "5.4",
+            "hwy": "4",
+            "co2": "124",
+            "top": "192",
+            "acc": "10",
+            "tank": "42.0",
+            "fsys": "Direct Injection",
+            "name": "1.0L EcoBoost 6MT FWD (125 HP)"
+          },
+          {
+            "hp": "125",
+            "kw": "91.9",
+            "cc": "999",
+            "tq": "210",
+            "fuel": "Mild Hybrid",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.3",
+            "city": "5",
+            "hwy": "4",
+            "co2": "99",
+            "top": "192",
+            "acc": "9.8",
+            "tank": "42.0",
+            "fsys": "Direct Injection",
+            "name": "1.0L EcoBoost 6MT FWD (125 HP)"
+          },
+          {
+            "hp": "125",
+            "kw": "91.9",
+            "cc": "999",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "7-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "4.9",
+            "city": "5.8",
+            "hwy": "4.3",
+            "co2": "110",
+            "top": "187",
+            "acc": "10.2",
+            "tank": "42.0",
+            "fsys": "Direct Injection",
+            "name": "1.0L EcoBoost 7AT FWD (125 HP)"
+          },
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "999",
+            "tq": "240",
+            "fuel": "Mild Hybrid",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "city": "5.1",
+            "hwy": "4.1",
+            "co2": "127",
+            "top": "200",
+            "acc": "9",
+            "tank": "42.0",
+            "fsys": "Direct Injection",
+            "name": "1.0L EcoBoost 6MT FWD (155 HP)"
+          }
+        ],
+        "1.5 EcoBlue": [
+          {
+            "hp": "120",
+            "kw": "88.3",
+            "cc": "1499",
+            "tq": "285",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "3.8",
+            "city": "4.3",
+            "hwy": "3.5",
+            "co2": "99",
+            "top": "185",
+            "acc": "10.3",
+            "tank": "42.0",
+            "fsys": "Common Rail",
+            "name": "1.5L EcoBlue 6MT FWD (120 HP)"
+          }
+        ],
+        "1.5 EcoBoost": [
+          {
+            "hp": "200",
+            "kw": "147.1",
+            "cc": "1497",
+            "tq": "320",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "6",
+            "city": "7.6",
+            "hwy": "5",
+            "co2": "134",
+            "top": "220",
+            "acc": "6.7",
+            "tank": "45.0",
+            "fsys": "High Pressure Direct Fuel Injection With 6-Hole Injectors (Di) Plus 3 Lowpressure Individual Port Injectors (Pfi)",
+            "name": "1.5L EcoBoost 6MT (200 HP)"
+          }
+        ],
+        "Powershift 1.0L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "999",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "7-Speed Automatic Dct Powershift",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "6",
+            "city": "7.6",
+            "hwy": "5",
+            "co2": "134",
+            "top": "220",
+            "acc": "6.7",
+            "tank": "42.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "Powershift 1.0L EcoBoost 7AT (170 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1997-2002)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "3980",
+        "width": "1669",
+        "height": "1341",
+        "wheelbase": "2451",
+        "weight": "1009",
+        "bootSpace": "238",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.4i": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1388",
+            "tq": "122",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "euro": "Euro 2",
+            "comb": "7.2",
+            "city": "9.5",
+            "hwy": "5.9",
+            "co2": "171",
+            "top": "180",
+            "acc": "11.9",
+            "tank": "42.0",
+            "fsys": "Monopoint Injection",
+            "name": "1.4i 5MT FWD (90 HP)"
+          }
+        ],
+        "1.6i": [
+          {
+            "hp": "103",
+            "kw": "76",
+            "cc": "1596",
+            "tq": "145",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "euro": "Euro 2",
+            "comb": "7.3",
+            "city": "9.5",
+            "hwy": "6",
+            "co2": "174",
+            "top": "190",
+            "acc": "10.4",
+            "tank": "42.0",
+            "fsys": "Monopoint Injection",
+            "name": "1.6i 5MT FWD (103 HP)"
+          }
+        ],
+        "1.7i": [
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "1679",
+            "tq": "157",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "euro": "Euro 2",
+            "comb": "7.4",
+            "city": "9.7",
+            "hwy": "6.1",
+            "co2": "178",
+            "top": "203",
+            "acc": "9.2",
+            "tank": "42.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.7i 5MT FWD (125 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

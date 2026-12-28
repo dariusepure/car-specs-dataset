@@ -1,0 +1,265 @@
+{
+  "brand": "aston_martin",
+  "model": "V12 Vantage",
+  "generations": {
+    "Mk4 (2022+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4514",
+        "width": "1981",
+        "height": "1275",
+        "wheelbase": "2705",
+        "weight": "1855",
+        "bootSpace": "201",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "275/35 R21"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "30",
+            "diameter": "21",
+            "raw": "315/30 R21"
+          }
+        ]
+      },
+      "engines": {
+        "5.2 V12": [
+          {
+            "hp": "690",
+            "kw": "507.5",
+            "tq": "753",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "322",
+            "acc": "3.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.2L V12 8AT (690 HP)",
+            "cc": "5204"
+          },
+          {
+            "hp": "700",
+            "kw": "514.8",
+            "cc": "5204",
+            "tq": "753",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "13.9",
+            "co2": "315",
+            "top": "322",
+            "acc": "3.6",
+            "tank": "73.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.2L V12 8AT RWD (700 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2018-2022)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4465",
+        "width": "1943",
+        "height": "1273",
+        "wheelbase": "2705",
+        "weight": "1530",
+        "bootSpace": "255",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Coupe"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "592",
+            "kw": "435.4",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "10.5",
+            "city": "14.9",
+            "hwy": "8.2",
+            "co2": "245",
+            "top": "314",
+            "acc": "4",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V12 7AT (592 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2013-2018)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4384",
+        "width": "1864",
+        "height": "1260",
+        "wheelbase": "2601",
+        "weight": "1745",
+        "bootSpace": "144",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Carbon Ceramic Discs",
+        "rearBrakes": "Ventilated Carbon Ceramic Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "295/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "573",
+            "kw": "421",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic Sportshift Iii",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "14.7",
+            "city": "25.6",
+            "hwy": "10.2",
+            "co2": "343",
+            "top": "232",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "6.0L V12 7AT (573 HP)"
+          },
+          {
+            "hp": "573",
+            "kw": "421",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Sportshift Iii Automatic Transmission",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "top": "327",
+            "acc": "3.7",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V12 7AT (573 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2009-2013)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4382",
+        "width": "1867",
+        "height": "1245",
+        "wheelbase": "2741",
+        "weight": "1680",
+        "bootSpace": "300",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "295/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "517.1",
+            "kw": "380.3",
+            "cc": "5935",
+            "tq": "570",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "13.6",
+            "city": "20.3",
+            "hwy": "9.8",
+            "co2": "388",
+            "top": "306",
+            "acc": "4.2",
+            "fsys": "Direct Injection",
+            "name": "6.0L V12 6MT (517 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

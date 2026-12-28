@@ -1,0 +1,114 @@
+{
+  "brand": "vauxhall",
+  "model": "Tigra",
+  "generations": {
+    "Mk1 (2004-2009)": {
+      "manufacturingCountries": [
+        "Spain",
+        "France"
+      ],
+      "dimensions": {
+        "length": "3922",
+        "width": "1684",
+        "height": "1364",
+        "wheelbase": "2492",
+        "weight": "1160",
+        "bootSpace": "249",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "185/60 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "205/50 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.3 CDTI": [
+          {
+            "hp": "70",
+            "kw": "51",
+            "cc": "1248",
+            "tq": "169",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "4.6",
+            "city": "5.8",
+            "hwy": "3.9",
+            "co2": "124",
+            "top": "167",
+            "acc": "15.5",
+            "fsys": "Common Rail",
+            "name": "1.3L CDTI 5MT (70 HP)"
+          }
+        ],
+        "1.4i": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1364",
+            "tq": "125",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "6.1",
+            "city": "8.1",
+            "hwy": "5",
+            "co2": "146",
+            "top": "180",
+            "acc": "12.4",
+            "fsys": "Multipoint Injection",
+            "name": "1.4i 5MT (90 HP)"
+          }
+        ],
+        "1.8i": [
+          {
+            "hp": "125",
+            "kw": "92",
+            "cc": "1796",
+            "tq": "165",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "7.7",
+            "city": "10.9",
+            "hwy": "5.8",
+            "co2": "185",
+            "top": "204",
+            "acc": "9.4",
+            "fsys": "Multipoint Injection",
+            "name": "1.8i 5MT (125 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

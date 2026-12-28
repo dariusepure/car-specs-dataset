@@ -1,0 +1,65 @@
+{
+  "brand": "koenigsegg",
+  "model": "One:1",
+  "generations": {
+    "Mk1 (2014-2015)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "dimensions": {
+        "length": "4501",
+        "width": "2060",
+        "height": "1151",
+        "wheelbase": "2662",
+        "weight": "1360",
+        "bootSpace": "71",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "265/35 R19"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "345/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "5.0 V8": [
+          {
+            "hp": "1360",
+            "kw": "1000",
+            "cc": "5065",
+            "tq": "1371",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "14.7",
+            "top": "452",
+            "acc": "2.8",
+            "tank": "73.8",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "5.0L V8 7AT (1,360 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

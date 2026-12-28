@@ -1,0 +1,93 @@
+{
+  "brand": "mclaren",
+  "model": "Artura",
+  "generations": {
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4539",
+        "width": "1976",
+        "height": "1194",
+        "wheelbase": "2639",
+        "weight": "1560",
+        "bootSpace": "161",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Carbon Ceramic Discs 390 Mm",
+        "rearBrakes": "Carbon Ceramic Discs 380 Mm",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6 PHEV": [
+          {
+            "hp": "605",
+            "kw": "445",
+            "cc": "2993",
+            "tq": "585",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "V6",
+            "gb": "8-Speed Ssg (Reverse Using E-Motor) With Electronic Differential (E-Diff). Electric, Comfort, Sport And Track Modes",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "top": "330",
+            "acc": "3",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 PHEV 8AT (700 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2021-2025)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4539",
+        "width": "1976",
+        "height": "1194",
+        "wheelbase": "2639",
+        "weight": "",
+        "bootSpace": "161",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "hp": "585",
+            "kw": "430.3",
+            "cc": "2993",
+            "tq": "585",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "top": "330",
+            "acc": "3.1",
+            "tank": "71.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 8AT (680 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

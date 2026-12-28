@@ -1,0 +1,69 @@
+{
+  "brand": "toyota",
+  "model": "GR86",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4265",
+        "width": "1775",
+        "height": "1311",
+        "wheelbase": "2576",
+        "weight": "1293",
+        "bootSpace": "177",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4 DOHC": [
+          {
+            "hp": "234",
+            "kw": "172.1",
+            "cc": "2387",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Automatic Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "7.8",
+            "tank": "50.0",
+            "fsys": "D-4S (Direct And Sequential Port Injection)",
+            "name": "2.4L DOHC 6AT (234 HP)"
+          },
+          {
+            "hp": "234",
+            "kw": "172.1",
+            "cc": "2387",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "12.4",
+            "hwy": "9",
+            "tank": "50.0",
+            "fsys": "D-4S (Direct And Sequential Port Injection)",
+            "name": "2.4L DOHC 6MT (234 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

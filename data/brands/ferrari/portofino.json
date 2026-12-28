@@ -1,0 +1,80 @@
+{
+  "brand": "ferrari",
+  "model": "Portofino",
+  "generations": {
+    "Mk1 (2017+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4587",
+        "width": "1938",
+        "height": "1318",
+        "wheelbase": "2670",
+        "weight": "1739",
+        "bootSpace": "292",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "285/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.9 V8": [
+          {
+            "hp": "600",
+            "kw": "441.3",
+            "cc": "3855",
+            "tq": "760",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "co2": "245",
+            "top": "320",
+            "acc": "3.5",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.9L V8 (600 HP)"
+          },
+          {
+            "hp": "620",
+            "kw": "456",
+            "cc": "3855",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "acc": "3.45",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.9L V8 8AT (620 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

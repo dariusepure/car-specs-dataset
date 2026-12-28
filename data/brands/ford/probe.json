@@ -1,0 +1,73 @@
+{
+  "brand": "ford",
+  "model": "Probe",
+  "generations": {
+    "Mk1 (1994-1998)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4580",
+        "width": "1781",
+        "height": "1311",
+        "wheelbase": "2611",
+        "weight": "1220",
+        "bootSpace": "360",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1991",
+            "tq": "170",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "7.8",
+            "co2": "186",
+            "top": "204",
+            "acc": "10.6",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT (116 HP)"
+          }
+        ],
+        "2.5 V6": [
+          {
+            "hp": "162",
+            "kw": "119",
+            "cc": "2497",
+            "tq": "212",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1994",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "10.1",
+            "co2": "240",
+            "top": "220",
+            "acc": "8.5",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L V6 5MT (162 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "brand": "porsche",
+  "model": "Macan",
+  "generations": {
+    "Mk2 (Electric) (2024+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4783",
+        "width": "1938",
+        "height": "1623",
+        "wheelbase": "2893",
+        "weight": "2405",
+        "bootSpace": "85",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "100 KWh": [
+          {
+            "fuel": "Electric",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "acc": "5.2",
+            "fsys": "Electric",
+            "name": "100 KWh (408 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (95B) (2014-2024)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4696",
+        "width": "1923",
+        "height": "1623",
+        "wheelbase": "2807",
+        "weight": "1795",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "235/60 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "255/55 R18"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "255/50 R19"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "265/45 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "295/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "cc": "1998",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "8.1",
+            "city": "9.5",
+            "hwy": "7.3",
+            "co2": "185",
+            "top": "225",
+            "acc": "6.5",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT AWD (245 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "1998",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "top": "227",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT AWD (252 HP)"
+          },
+          {
+            "hp": "252",
+            "kw": "185.4",
+            "cc": "1984",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "7.4",
+            "city": "8.6",
+            "hwy": "6.6",
+            "co2": "172",
+            "top": "229",
+            "acc": "6.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT AWD (252 HP)"
+          },
+          {
+            "hp": "265",
+            "kw": "194.9",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Pdk",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "city": "10.8",
+            "hwy": "7.5",
+            "co2": "200",
+            "top": "232",
+            "acc": "6.2",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 7AT AWD (265 HP)"
+          }
+        ],
+        "2.9 Biturbo V6": [
+          {
+            "hp": "440",
+            "kw": "323.6",
+            "cc": "2894",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Automatic Speed Pdk Dual Clutch",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "co2": "224",
+            "top": "270",
+            "acc": "4.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.9L Biturbo V6 7AT AWD (440 HP)"
+          }
+        ],
+        "2.9 V6": [
+          {
+            "hp": "380",
+            "kw": "279.5",
+            "cc": "2894",
+            "tq": "520",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "9.6",
+            "city": "12.1",
+            "hwy": "8",
+            "co2": "218",
+            "top": "261",
+            "acc": "4.9",
+            "tank": "65.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.9L V6 7AT AWD (380 HP)"
+          }
+        ],
+        "2.9 V6 BiTurbo": [
+          {
+            "hp": "380",
+            "kw": "279.5",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "top": "259",
+            "acc": "4.6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.9L V6 BiTurbo 7AT (380 HP)",
+            "cc": "2900"
+          },
+          {
+            "hp": "440",
+            "kw": "323.6",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "acc": "4.3",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.9L V6 BiTurbo 7AT (440 HP)",
+            "cc": "2900"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "258",
+            "kw": "189.8",
+            "cc": "2997",
+            "tq": "580",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "6.3",
+            "city": "6.9",
+            "hwy": "5.9",
+            "co2": "164",
+            "top": "230",
+            "acc": "6.3",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L V6 7AT PDK AWD (258 HP)"
+          },
+          {
+            "hp": "258",
+            "kw": "189.8",
+            "cc": "2967",
+            "tq": "580",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "6.3",
+            "city": "6.9",
+            "hwy": "5.9",
+            "co2": "164",
+            "top": "230",
+            "acc": "6.3",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L V6 7AT AWD (258 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "2997",
+            "tq": "460",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "9",
+            "city": "11.6",
+            "hwy": "7.6",
+            "co2": "212",
+            "top": "254",
+            "acc": "5.5",
+            "tank": "65.1",
+            "fsys": "Direct Injection",
+            "name": "3.0L V6 7AT PDK AWD (340 HP)"
+          },
+          {
+            "hp": "354",
+            "kw": "260.4",
+            "cc": "2995",
+            "tq": "480",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic Dct",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "comb": "8.9",
+            "city": "11.3",
+            "hwy": "7.5",
+            "co2": "204",
+            "top": "254",
+            "acc": "5.3",
+            "tank": "65.1",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "3.0L V6 7AT AWD (354 HP)"
+          },
+          {
+            "hp": "360",
+            "kw": "264.8",
+            "cc": "2997",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2015",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "9.2",
+            "city": "11.8",
+            "hwy": "7.8",
+            "co2": "215",
+            "top": "256",
+            "acc": "5.2",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 7AT AWD (360 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "cc": "3604",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Pdk)",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "9.2",
+            "city": "11.8",
+            "hwy": "7.8",
+            "co2": "216",
+            "top": "266",
+            "acc": "4.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.6L V6 7AT AWD (400 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

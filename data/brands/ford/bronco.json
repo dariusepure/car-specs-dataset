@@ -1,0 +1,818 @@
+{
+  "brand": "ford",
+  "model": "Bronco",
+  "generations": {
+    "Mk5 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4412",
+        "width": "1928",
+        "height": "1826",
+        "wheelbase": "2550",
+        "weight": "2600",
+        "bootSpace": "238",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "255/70 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 EcoBoost": [
+          {
+            "hp": "181",
+            "kw": "133.1",
+            "tq": "258",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L EcoBoost 8AT Start/Stop (181 HP)",
+            "cc": "1500"
+          }
+        ],
+        "2.0 EcoBoost": [
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L EcoBoost Start/Stop 8AT (245 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.3 EcoBoost": [
+          {
+            "hp": "270",
+            "kw": "198.6",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.3L EcoBoost 10AT (270 HP)",
+            "cc": "2300"
+          },
+          {
+            "hp": "270",
+            "kw": "198.6",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.3L EcoBoost 6MT (270 HP)",
+            "cc": "2300"
+          }
+        ],
+        "2.3 V6 EcoBoost": [
+          {
+            "hp": "270",
+            "kw": "198.6",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.3L V6 EcoBoost 6MT (270 HP)",
+            "cc": "2300"
+          }
+        ],
+        "2.7 EcoBoost": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L EcoBoost 10AT (310 HP)",
+            "cc": "2700"
+          }
+        ],
+        "2.7 V6 EcoBoost": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L V6 EcoBoost 10AT (310 HP)",
+            "cc": "2700"
+          }
+        ],
+        "3.0 EcoBoost V6": [
+          {
+            "cc": "2950",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic Selectshift",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "80.3",
+            "fsys": "Direct Injection",
+            "name": "3.0L EcoBoost V6 10AT AWD"
+          }
+        ]
+      }
+    },
+    "Mk4 (1992-1996)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4663",
+        "width": "2009",
+        "height": "1892",
+        "wheelbase": "2659",
+        "weight": "",
+        "bootSpace": "917",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "4.9L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "4916",
+            "tq": "360",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.1",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.9L 4AT AWD (147 HP)"
+          },
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "4916",
+            "tq": "360",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.8",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.9L 5MT AWD (147 HP)"
+          }
+        ],
+        "5.8 V8": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "4916",
+            "tq": "360",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.8",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.8L V8 4AT AWD (188 HP)"
+          },
+          {
+            "hp": "188",
+            "kw": "138.3",
+            "cc": "5752",
+            "tq": "266",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "16.8",
+            "city": "18.1",
+            "hwy": "14.7",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.8L V8 5MT AWD (188 HP)"
+          },
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "cc": "5766",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1996",
+            "euro": "Euro 1",
+            "comb": "18.1",
+            "city": "19.6",
+            "hwy": "14.7",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.8L V8 4AT AWD (203 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (1987-1991)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4585",
+        "width": "2009",
+        "height": "1892",
+        "wheelbase": "2659",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "4.9L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "4917",
+            "tq": "360",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1987",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "15.7",
+            "city": "16.8",
+            "hwy": "13.8",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.9L 4AT AWD (147 HP)"
+          },
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "cc": "4916",
+            "tq": "360",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1987",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "14.7",
+            "city": "16.8",
+            "hwy": "13.1",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "4.9L 5MT AWD (147 HP)"
+          }
+        ],
+        "5.0 V8": [
+          {
+            "hp": "188",
+            "kw": "138.3",
+            "cc": "4942",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1987",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "15.7",
+            "city": "18.1",
+            "hwy": "13.8",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.0L V8 4AT AWD (188 HP)"
+          },
+          {
+            "hp": "188",
+            "kw": "138.3",
+            "cc": "4942",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1987",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "16.8",
+            "city": "18.1",
+            "hwy": "14.7",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.0L V8 5MT AWD (188 HP)"
+          }
+        ],
+        "5.8 V8": [
+          {
+            "hp": "213",
+            "kw": "156.7",
+            "cc": "5766",
+            "tq": "427",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1987",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "18.1",
+            "city": "21.4",
+            "hwy": "14.7",
+            "tank": "121.1",
+            "fsys": "Multipoint Injection",
+            "name": "5.8L V8 4AT AWD (213 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1978-1986)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4511",
+        "width": "2014",
+        "height": "1918",
+        "wheelbase": "2659",
+        "weight": "2115",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "215/75 R15"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          }
+        ]
+      },
+      "engines": {
+        "4.2 V8": [
+          {
+            "hp": "119",
+            "kw": "87.5",
+            "cc": "4183",
+            "tq": "262",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "4.2L V8 4MT AWD (119 HP)"
+          }
+        ],
+        "4.9L": [
+          {
+            "hp": "122",
+            "kw": "89.7",
+            "cc": "4916",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "4.9L 3AT AWD (122 HP)"
+          },
+          {
+            "hp": "122",
+            "kw": "89.7",
+            "cc": "4916",
+            "tq": "339",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "4.9L 4MT AWD (122 HP)"
+          }
+        ],
+        "5.8 V8": [
+          {
+            "hp": "156",
+            "kw": "114.7",
+            "cc": "5766",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "comb": "18.1",
+            "city": "19.6",
+            "hwy": "15.7",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "5.8L V8 3AT AWD (156 HP)"
+          },
+          {
+            "hp": "156",
+            "kw": "114.7",
+            "cc": "5766",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "comb": "15",
+            "city": "18.1",
+            "hwy": "12.4",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "5.8L V8 4MT AWD (156 HP)"
+          },
+          {
+            "hp": "158",
+            "kw": "116.2",
+            "cc": "6590",
+            "tq": "375",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1978",
+            "y1": "1979",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.8L V8 4MT (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "117.7",
+            "cc": "5766",
+            "tq": "355",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1978",
+            "y1": "1979",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.8L V8 3AT AWD (160 HP)"
+          },
+          {
+            "hp": "213",
+            "kw": "156.7",
+            "cc": "5766",
+            "tq": "414",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1980",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "comb": "16.8",
+            "city": "19.6",
+            "hwy": "14.7",
+            "tank": "95.0",
+            "fsys": "Carburetor",
+            "name": "5.8L V8 3AT AWD (213 HP)"
+          }
+        ],
+        "6.6 V8": [
+          {
+            "hp": "158",
+            "kw": "116.2",
+            "cc": "6590",
+            "tq": "375",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1978",
+            "y1": "1979",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "6.6L V8 3AT AWD (158 HP)"
+          },
+          {
+            "hp": "158",
+            "kw": "116.2",
+            "cc": "6590",
+            "tq": "375",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "4-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1978",
+            "y1": "1979",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "6.6L V8 4MT AWD (158 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1966-1977)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "3863",
+        "width": "1748",
+        "height": "1859",
+        "wheelbase": "2337",
+        "weight": "1450",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.8L": [
+          {
+            "hp": "90",
+            "kw": "66.4",
+            "cc": "2781",
+            "tq": "198",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "16.8",
+            "top": "129",
+            "acc": "20",
+            "fsys": "Carburetor",
+            "name": "2.8L 3MT AWD (89HP)"
+          }
+        ],
+        "3.3L": [
+          {
+            "hp": "85.2",
+            "kw": "62.6",
+            "cc": "3277",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "18.1",
+            "top": "126",
+            "acc": "20",
+            "fsys": "Carburetor",
+            "name": "3.3L 3MT AWD (84 HP)"
+          }
+        ],
+        "4.7 V8": [
+          {
+            "hp": "152.1",
+            "kw": "111.9",
+            "cc": "4727",
+            "tq": "328",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "19",
+            "top": "154",
+            "acc": "11",
+            "fsys": "Carburetor",
+            "name": "4.7L V8 3MT AWD (150 HP)"
+          }
+        ],
+        "4.9 V8": [
+          {
+            "hp": "126.7",
+            "kw": "93.2",
+            "cc": "4942",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "19.8",
+            "top": "142",
+            "acc": "15",
+            "fsys": "Carburetor",
+            "name": "4.9L V8 3AT AWD (125 HP)"
+          },
+          {
+            "hp": "126.7",
+            "kw": "93.2",
+            "cc": "4942",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "18.8",
+            "top": "145",
+            "acc": "14",
+            "fsys": "Carburetor",
+            "name": "4.9L V8 3MT AWD (125 HP)"
+          },
+          {
+            "hp": "138.9",
+            "kw": "102.2",
+            "cc": "4942",
+            "tq": "312",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "19.6",
+            "top": "150",
+            "acc": "12.5",
+            "fsys": "Carburetor",
+            "name": "4.9L V8 3AT AWD (137 HP)"
+          },
+          {
+            "hp": "138.9",
+            "kw": "102.2",
+            "cc": "4942",
+            "tq": "312",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "19",
+            "top": "150",
+            "acc": "12.5",
+            "fsys": "Carburetor",
+            "name": "4.9L V8 3MT AWD (137 HP)"
+          },
+          {
+            "hp": "207.8",
+            "kw": "152.9",
+            "cc": "4949",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1966",
+            "y1": "1977",
+            "euro": "Non-Euro",
+            "comb": "19.6",
+            "top": "156",
+            "acc": "10",
+            "fsys": "Carburetor",
+            "name": "4.9L V8 3MT AWD (205 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

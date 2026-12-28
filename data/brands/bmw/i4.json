@@ -1,0 +1,118 @@
+{
+  "brand": "bmw",
+  "model": "i4",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4783",
+        "width": "1852",
+        "height": "1448",
+        "wheelbase": "2855",
+        "weight": "2050",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "255/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "eDrive 40": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "5.7",
+            "fsys": "Electric",
+            "name": "eDrive 40 84 KWh (340 HP)"
+          }
+        ],
+        "eDrive35": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "acc": "6",
+            "fsys": "Electric",
+            "name": "eDrive35 RWD (286 HP)"
+          }
+        ],
+        "eDrive40": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "acc": "5.6",
+            "fsys": "Electric",
+            "name": "eDrive40 RWD (340 HP)"
+          }
+        ],
+        "M50": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "acc": "3.9",
+            "fsys": "Electric",
+            "name": "M50 xDrive AWD (544 HP)"
+          }
+        ],
+        "M50 84": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "3.9",
+            "fsys": "Electric",
+            "name": "M50 84 KWh (544 HP)"
+          }
+        ],
+        "xDrive40": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "acc": "5.1",
+            "fsys": "Electric",
+            "name": "xDrive40 AWD (401 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

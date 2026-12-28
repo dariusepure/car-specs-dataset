@@ -1,0 +1,380 @@
+{
+  "brand": "lincoln",
+  "model": "MKZ",
+  "generations": {
+    "Mk3 (2017+)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4925",
+        "width": "1864",
+        "height": "1478",
+        "wheelbase": "2850",
+        "weight": "1769",
+        "bootSpace": "436",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 eCVT": [
+          {
+            "hp": "143",
+            "kw": "105.1",
+            "cc": "1999",
+            "tq": "175",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "5.7",
+            "hwy": "6.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L eCVT FWD (188 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "248",
+            "kw": "182.7",
+            "cc": "1999",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "tank": "62.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 6AT AWD (245 HP)"
+          },
+          {
+            "hp": "248",
+            "kw": "182.7",
+            "cc": "1999",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "7.6",
+            "tank": "62.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 6AT FWD (245 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "355",
+            "kw": "261",
+            "cc": "3000",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "8.7",
+            "tank": "62.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 6AT FWD (350 HP)"
+          },
+          {
+            "hp": "405.5",
+            "kw": "298.3",
+            "cc": "2956",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9",
+            "tank": "62.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 6AT AWD (405 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2011-2017)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4930",
+        "width": "1864",
+        "height": "1478",
+        "wheelbase": "2850",
+        "weight": "1757",
+        "bootSpace": "436",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "143",
+            "kw": "105.1",
+            "cc": "1999",
+            "tq": "175",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "5.2",
+            "city": "5.2",
+            "hwy": "5.2",
+            "tank": "51.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L FWD CVT (141 HP)"
+          },
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "1999",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.6",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L AWD 6AT (240 HP)"
+          },
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "1999",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "9",
+            "city": "10.7",
+            "hwy": "7.1",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L FWD 6AT (240 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "156",
+            "kw": "115",
+            "cc": "2488",
+            "tq": "183",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "5.7",
+            "hwy": "6.5",
+            "fsys": "Multipoint Injection",
+            "name": "2.5 FWD CVT (191 HP)"
+          }
+        ],
+        "3.5L": [
+          {
+            "hp": "263",
+            "kw": "196",
+            "cc": "3497",
+            "tq": "338",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "13.8",
+            "hwy": "9.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5 AWD 6AT (263 HP)"
+          },
+          {
+            "hp": "263",
+            "kw": "196",
+            "cc": "3497",
+            "tq": "338",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "8.7",
+            "fsys": "Multipoint Injection",
+            "name": "3.5 FWD 6AT (263 HP)"
+          }
+        ],
+        "3.7 V6": [
+          {
+            "hp": "304",
+            "kw": "223.7",
+            "cc": "3726",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "tank": "68.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.7L V6 AWD 6AT (300 HP)"
+          },
+          {
+            "hp": "304",
+            "kw": "223.7",
+            "cc": "3726",
+            "tq": "376",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "10.2",
+            "city": "12.4",
+            "hwy": "8.4",
+            "tank": "68.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.7L V6 FWD 6AT (300 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2007-2011)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4839",
+        "width": "1834",
+        "height": "1450",
+        "wheelbase": "2728",
+        "weight": "1653",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.5L": [
+          {
+            "hp": "262",
+            "kw": "193",
+            "cc": "3496",
+            "tq": "338",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 6 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "city": "13.8",
+            "hwy": "9.8",
+            "fsys": "Electronic Injection",
+            "name": "3.5L AWD 6AT (262 HP)"
+          },
+          {
+            "hp": "262",
+            "kw": "193",
+            "cc": "3496",
+            "tq": "338",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 6 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "city": "13.1",
+            "hwy": "8.4",
+            "fsys": "Electronic Injection",
+            "name": "3.5L FWD 6AT (262 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

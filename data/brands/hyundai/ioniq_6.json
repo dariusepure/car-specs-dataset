@@ -1,0 +1,72 @@
+{
+  "brand": "hyundai",
+  "model": "IONIQ 6",
+  "generations": {
+    "Mk1 (2023+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4854",
+        "width": "1880",
+        "height": "1496",
+        "wheelbase": "2949",
+        "weight": "1800",
+        "bootSpace": "402",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "LongRange 77.4": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "acc": "5.1",
+            "fsys": "Electric",
+            "name": "LongRange 77.4 kWh AWD (325 Hp)"
+          },
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "acc": "7.4",
+            "fsys": "Electric",
+            "name": "LongRange 77.4 kWh RWD (229 Hp)"
+          }
+        ],
+        "Standard 53": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "acc": "8.8",
+            "fsys": "Electric",
+            "name": "Standard 53 kWh RWD (151 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

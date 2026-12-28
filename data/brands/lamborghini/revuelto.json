@@ -1,0 +1,60 @@
+{
+  "brand": "lamborghini",
+  "model": "Revuelto",
+  "generations": {
+    "Mk1 (2024+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4948",
+        "width": "2032",
+        "height": "1161",
+        "wheelbase": "2779",
+        "weight": "1772",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "265/35 R20"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "30",
+            "diameter": "21",
+            "raw": "345/30 R21"
+          }
+        ]
+      },
+      "engines": {
+        "6.5 V12": [
+          {
+            "hp": "825",
+            "kw": "606.8",
+            "cc": "6498",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic Dct",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "top": "349",
+            "acc": "2.5",
+            "name": "6.5L V12 8AT AWD (1015 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

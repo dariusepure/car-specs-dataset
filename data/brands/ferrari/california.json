@@ -1,0 +1,64 @@
+{
+  "brand": "ferrari",
+  "model": "California",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4569",
+        "width": "1910",
+        "height": "1321",
+        "wheelbase": "2670",
+        "weight": "1625",
+        "bootSpace": "340",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Carbon-Ceramic 390 X 34 Mm",
+        "rearBrakes": "Carbon-Ceramic 360 X 32 Mm",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "245/40 R19"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "285/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "3.8 V8": [
+          {
+            "hp": "560",
+            "kw": "412",
+            "cc": "3855",
+            "tq": "755",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "10.5",
+            "co2": "250",
+            "top": "315",
+            "acc": "3.6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V8 7AT (560 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "brand": "hummer",
+  "model": "H1",
+  "generations": {
+    "Mk1 (1992-2006)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4686",
+        "width": "2197",
+        "height": "1905",
+        "wheelbase": "3302",
+        "weight": "2977",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "2",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "6.5 V8": [
+          {
+            "hp": "197",
+            "kw": "145",
+            "cc": "6489",
+            "tq": "583",
+            "fuel": "Diesel",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "2006",
+            "euro": "Euro 1",
+            "top": "134",
+            "acc": "20.2",
+            "fsys": "Electronic Injection",
+            "name": "6.5L V8 4AT AWD (197 HP)"
+          },
+          {
+            "hp": "207",
+            "kw": "152",
+            "cc": "6489",
+            "tq": "597",
+            "fuel": "Diesel",
+            "cyl": "V8",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "2006",
+            "euro": "Euro 1",
+            "top": "105",
+            "acc": "20.2",
+            "fsys": "Indirect Injection",
+            "name": "6.5L V8 4AT AWD (207 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

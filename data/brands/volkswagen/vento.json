@@ -1,0 +1,97 @@
+{
+  "brand": "volkswagen",
+  "model": "Vento",
+  "generations": {
+    "Mk1 (2010+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4384",
+        "width": "1699",
+        "height": "1466",
+        "wheelbase": "2553",
+        "weight": "1130",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "175/70 R14"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "185/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 MPI": [
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1598",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Manual Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "top": "185",
+            "fsys": "Multi-Point Fuel Injection",
+            "name": "1.6L MPI 5MT FWD (105 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1598",
+            "tq": "153",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic With Tiptronic",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "comb": "6.5",
+            "city": "8.6",
+            "hwy": "5.3",
+            "co2": "154",
+            "top": "183",
+            "fsys": "Multi-Point Fuel Injection",
+            "name": "1.6L MPI 6AT FWD (105 HP)"
+          }
+        ],
+        "1.6 TDI": [
+          {
+            "hp": "105",
+            "kw": "77",
+            "cc": "1598",
+            "tq": "249",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Manual Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "euro": "Euro 5",
+            "top": "187",
+            "fsys": "Common Rail",
+            "name": "1.6L TDI 5MT FWD (105 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

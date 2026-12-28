@@ -1,0 +1,84 @@
+{
+  "brand": "genesis",
+  "model": "GV60",
+  "generations": {
+    "Mk1 (2023+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4516",
+        "width": "1890",
+        "height": "1580",
+        "wheelbase": "2901",
+        "weight": "2160",
+        "bootSpace": "433",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "21",
+            "raw": "255/40 R21"
+          }
+        ]
+      },
+      "engines": {
+        "Performance 77.4": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Performance 77.4 kWh AWD (435 Hp)"
+          }
+        ],
+        "Sport Plus": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "acc": "4",
+            "fsys": "Electric",
+            "name": "Sport Plus 77.4 kWh AWD (490 Hp)"
+          }
+        ],
+        "Standard 77.4": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Standard 77.4 kWh AWD (318 Hp)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2023",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Standard 77.4 kWh RWD (228 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

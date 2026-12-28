@@ -1,0 +1,151 @@
+{
+  "brand": "genesis",
+  "model": "GV70",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4714",
+        "width": "1910",
+        "height": "1631",
+        "wheelbase": "2875",
+        "weight": "",
+        "bootSpace": "504",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.2 e-VGT": [
+          {
+            "hp": "210",
+            "kw": "154.5",
+            "cc": "2151",
+            "tq": "441",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.7",
+            "city": "8.7",
+            "hwy": "6.7",
+            "co2": "149",
+            "tank": "65.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L e-VGT 8AT AWD (210 HP)"
+          },
+          {
+            "hp": "210",
+            "kw": "154.5",
+            "cc": "2151",
+            "tq": "441",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "city": "8.3",
+            "hwy": "6.3",
+            "co2": "140",
+            "tank": "65.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L e-VGT 8AT RWD (210 HP)"
+          }
+        ],
+        "2.5 T-GDI V6": [
+          {
+            "hp": "304",
+            "kw": "223.6",
+            "cc": "2497",
+            "tq": "422",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.5",
+            "hwy": "8.7",
+            "co2": "174",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.5L T-GDI V6 8AT AWD (304 HP)"
+          },
+          {
+            "hp": "304",
+            "kw": "223.6",
+            "cc": "2497",
+            "tq": "422",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "9.3",
+            "city": "10.4",
+            "hwy": "8.1",
+            "co2": "173",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.5L T-GDI V6 8AT RWD (304 HP)"
+          }
+        ],
+        "3.5 T-GDI V6": [
+          {
+            "hp": "380",
+            "kw": "279.5",
+            "cc": "3470",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "11.6",
+            "city": "13.3",
+            "hwy": "9.7",
+            "co2": "200",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L T-GDI V6 8AT AWD (380 HP)"
+          }
+        ],
+        "77.4 kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "acc": "4.2",
+            "fsys": "Electric",
+            "name": "77.4 kWh AWD (435 Hp)"
+          }
+        ]
+      }
+    }
+  }
+}

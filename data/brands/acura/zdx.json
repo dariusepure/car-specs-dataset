@@ -1,0 +1,121 @@
+{
+  "brand": "acura",
+  "model": "ZDX",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5022",
+        "width": "1956",
+        "height": "1636",
+        "wheelbase": "3094",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "265/50 R20"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "22",
+            "raw": "275/40 R22"
+          }
+        ]
+      },
+      "engines": {
+        "A-Spec 102": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "A-Spec 102 KWh (340 HP)"
+          }
+        ],
+        "Type S": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Type S Dual motor 102 KWh (500 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2009-2013)": {
+      "manufacturingCountries": [
+        "Canada",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4887",
+        "width": "2174",
+        "height": "1595",
+        "wheelbase": "2751",
+        "weight": "2019",
+        "bootSpace": "779",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "19",
+            "raw": "255/50 R19"
+          }
+        ]
+      },
+      "engines": {
+        "3.7 V6 VTEC": [
+          {
+            "hp": "300",
+            "kw": "221",
+            "cc": "3664",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.2",
+            "top": "209",
+            "acc": "6.7",
+            "tank": "79.5",
+            "fsys": "Multipoint Injection",
+            "name": "3.7L V6 VTEC 6AT AWD (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

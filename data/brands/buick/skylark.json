@@ -1,0 +1,89 @@
+{
+  "brand": "buick",
+  "model": "Skylark",
+  "generations": {
+    "Mk2 (1991-1997)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4785",
+        "width": "1732",
+        "height": "1359",
+        "wheelbase": "2626",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "3.3L": [
+          {
+            "hp": "160",
+            "kw": "119",
+            "cc": "3344",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1997",
+            "euro": "Non-Euro",
+            "fsys": "Electronic Injection",
+            "name": "3.3"
+          }
+        ]
+      }
+    },
+    "Mk1 (1953-1954)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.3 V8": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "5277",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1953",
+            "y1": "1954",
+            "euro": "Non-Euro",
+            "top": "170",
+            "fsys": "Carburetor",
+            "name": "5.3L V8 3AT (200 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

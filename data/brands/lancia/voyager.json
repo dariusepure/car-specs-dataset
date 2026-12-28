@@ -1,0 +1,103 @@
+{
+  "brand": "lancia",
+  "model": "Voyager",
+  "generations": {
+    "Mk1 (2011-2015)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5217",
+        "width": "1999",
+        "height": "1750",
+        "wheelbase": "3078",
+        "weight": "2242",
+        "bootSpace": "934",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.8L": [
+          {
+            "hp": "163",
+            "kw": "120",
+            "cc": "2768",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "7.9",
+            "city": "10.5",
+            "hwy": "6.3",
+            "co2": "207",
+            "top": "193",
+            "acc": "11.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 6AT FWD (163 HP)"
+          },
+          {
+            "hp": "178",
+            "kw": "131",
+            "cc": "2768",
+            "tq": "361",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "7.9",
+            "co2": "207",
+            "top": "193",
+            "acc": "11.5",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.8L 6AT FWD (178 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "283",
+            "kw": "208",
+            "cc": "3605",
+            "tq": "344",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2011",
+            "y1": "2015",
+            "euro": "Euro 5",
+            "comb": "10.8",
+            "city": "15.8",
+            "hwy": "7.9",
+            "co2": "251",
+            "top": "209",
+            "acc": "8.5",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 6AT FWD (283 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

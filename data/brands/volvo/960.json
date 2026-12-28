@@ -1,0 +1,152 @@
+{
+  "brand": "volvo",
+  "model": "960",
+  "generations": {
+    "Mk2 (1994-1997)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "dimensions": {
+        "length": "4870",
+        "width": "1750",
+        "height": "1440",
+        "wheelbase": "2770",
+        "weight": "1477",
+        "bootSpace": "490",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Estate"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2473",
+            "tq": "233",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1994",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "10.8",
+            "top": "204",
+            "acc": "10",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L 4AT RWD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2473",
+            "tq": "233",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1994",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "10.5",
+            "top": "210",
+            "acc": "9.7",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L 5MT RWD (170 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2922",
+            "tq": "267",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1994",
+            "y1": "1997",
+            "euro": "Euro 1",
+            "comb": "11.1",
+            "top": "210",
+            "acc": "9.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 4AT RWD (204 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "Sweden"
+      ],
+      "dimensions": {
+        "length": "4870",
+        "width": "1750",
+        "height": "1410",
+        "wheelbase": "2770",
+        "weight": "1500",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4 TD": [
+          {
+            "hp": "122",
+            "kw": "90",
+            "cc": "2383",
+            "tq": "235",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "8.1",
+            "top": "180",
+            "acc": "13",
+            "fsys": "Turbocharged Indirect Injection",
+            "name": "2.4L TD 4AT (122 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2922",
+            "tq": "267",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1990",
+            "euro": "Non-Euro",
+            "comb": "11",
+            "top": "210",
+            "acc": "9",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 4AT (204 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

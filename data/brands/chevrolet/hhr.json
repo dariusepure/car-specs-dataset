@@ -1,0 +1,253 @@
+{
+  "brand": "chevrolet",
+  "model": "HHR",
+  "generations": {
+    "Mk1 (2005+)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4432",
+        "width": "1730",
+        "height": "1562",
+        "wheelbase": "2619",
+        "weight": "1455",
+        "bootSpace": "1773",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "215/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 Turbo": [
+          {
+            "hp": "354",
+            "kw": "260",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "11.2",
+            "hwy": "8.1",
+            "tank": "48.8",
+            "fsys": "Direct Injection",
+            "name": "2.0L Turbo 5MT FWD (194 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "264",
+            "kw": "194",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "10.2",
+            "city": "12.4",
+            "hwy": "8.1",
+            "top": "220",
+            "acc": "7.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0 4AT (260 HP)"
+          },
+          {
+            "hp": "264",
+            "kw": "194",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "8.1",
+            "top": "232",
+            "acc": "6.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0 5MT (260 HP)"
+          }
+        ],
+        "2.2L": [
+          {
+            "hp": "146",
+            "kw": "107.4",
+            "cc": "2189",
+            "tq": "203",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.8",
+            "city": "10.7",
+            "hwy": "8.1",
+            "tank": "48.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L 4AT FWD (143 HP)"
+          },
+          {
+            "hp": "146",
+            "kw": "107.4",
+            "cc": "2189",
+            "tq": "203",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.2",
+            "hwy": "7.8",
+            "tank": "48.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.2L 5MT FWD (143 HP)"
+          },
+          {
+            "hp": "151",
+            "kw": "111",
+            "cc": "2189",
+            "tq": "207",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "tank": "48.8",
+            "fsys": "Electronic Injection",
+            "name": "2.2L 5MT FWD (151 HP)"
+          }
+        ],
+        "2.4 FLexfuel": [
+          {
+            "hp": "174",
+            "kw": "128.3",
+            "cc": "2384",
+            "tq": "226",
+            "fuel": "Natural Gas",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L FLexfuel 4AT FWD (172 HP)"
+          },
+          {
+            "hp": "174.4",
+            "kw": "128.3",
+            "cc": "2384",
+            "tq": "226",
+            "fuel": "Natural Gas",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L FLexfuel 5MT FWD (172 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "173",
+            "kw": "127",
+            "cc": "2384",
+            "tq": "235",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "tank": "48.8",
+            "fsys": "Electronic Injection",
+            "name": "2.4L 5MT FWD (173 HP)"
+          },
+          {
+            "hp": "174",
+            "kw": "128.3",
+            "cc": "2384",
+            "tq": "220",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.2",
+            "hwy": "7.8",
+            "tank": "48.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 4AT FWD (172 HP)"
+          },
+          {
+            "hp": "174",
+            "kw": "128.3",
+            "cc": "2384",
+            "tq": "220",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "tank": "48.8",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT FWD (172 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

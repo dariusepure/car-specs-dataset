@@ -1,0 +1,113 @@
+{
+  "brand": "volkswagen",
+  "model": "Fox",
+  "generations": {
+    "Mk1 (2005-2009)": {
+      "manufacturingCountries": [
+        "Brazil"
+      ],
+      "dimensions": {
+        "length": "3830",
+        "width": "1661",
+        "height": "1539",
+        "wheelbase": "2461",
+        "weight": "973",
+        "bootSpace": "261",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "14",
+            "raw": "185/60 R14"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "185/60 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.2L": [
+          {
+            "hp": "55",
+            "kw": "40.5",
+            "cc": "1198",
+            "tq": "106",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "6",
+            "city": "7.7",
+            "hwy": "5",
+            "co2": "144",
+            "top": "148",
+            "acc": "17.5",
+            "fsys": "Multipoint Injection",
+            "name": "1.2L 5MT FWD (55 HP)"
+          }
+        ],
+        "1.4 TDI": [
+          {
+            "hp": "70",
+            "kw": "51.5",
+            "cc": "1422",
+            "tq": "155",
+            "fuel": "Diesel",
+            "cyl": "L3",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "4.9",
+            "city": "6.1",
+            "hwy": "4.2",
+            "co2": "132",
+            "top": "161",
+            "acc": "14.7",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.4L TDI 5MT FWD (70 HP)"
+          }
+        ],
+        "1.4L": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "1390",
+            "tq": "124",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2009",
+            "euro": "Euro 4",
+            "comb": "6.7",
+            "city": "8.7",
+            "hwy": "5.6",
+            "co2": "161",
+            "top": "167",
+            "acc": "13",
+            "fsys": "Multipoint Injection",
+            "name": "1.4L 5MT FWD (75 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

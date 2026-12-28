@@ -1,0 +1,62 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQB",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4684",
+        "width": "1834",
+        "height": "1666",
+        "wheelbase": "2830",
+        "weight": "2100",
+        "bootSpace": "496",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "300": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "8",
+            "fsys": "Electric",
+            "name": "300 4MATIC 79.8 KWh AWD (228 HP)"
+          }
+        ],
+        "350": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "350 4MATIC 79.8 KWh AWD (292 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

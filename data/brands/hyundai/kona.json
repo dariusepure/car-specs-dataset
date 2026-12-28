@@ -1,0 +1,368 @@
+{
+  "brand": "hyundai",
+  "model": "Kona",
+  "generations": {
+    "Mk1 (2017+)": {
+      "manufacturingCountries": [
+        "South Korea",
+        "Czechia"
+      ],
+      "dimensions": {
+        "length": "4166",
+        "width": "1801",
+        "height": "1565",
+        "wheelbase": "2601",
+        "weight": "1510",
+        "bootSpace": "360",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "235/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 T-GDI": [
+          {
+            "hp": "120",
+            "kw": "88.3",
+            "cc": "998",
+            "tq": "172",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "5.3",
+            "co2": "119",
+            "top": "180",
+            "acc": "12",
+            "tank": "50.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.0L T-GDI 6MT FWD (120 HP)"
+          }
+        ],
+        "1.6 CRDi": [
+          {
+            "hp": "116",
+            "kw": "85.3",
+            "cc": "1598",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "4.1",
+            "city": "4.8",
+            "hwy": "3.9",
+            "co2": "109",
+            "top": "193",
+            "acc": "10.7",
+            "tank": "50.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 6MT FWD (116 HP)"
+          },
+          {
+            "hp": "136",
+            "kw": "100",
+            "cc": "1598",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dct",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "4.6",
+            "city": "5",
+            "hwy": "4.5",
+            "co2": "119",
+            "top": "187",
+            "acc": "11.2",
+            "tank": "50.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 7AT AWD (136 HP)"
+          },
+          {
+            "hp": "136",
+            "kw": "100",
+            "cc": "1598",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dct",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "4.2",
+            "city": "4.5",
+            "hwy": "4.1",
+            "co2": "112",
+            "top": "192",
+            "acc": "10.2",
+            "tank": "50.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L CRDi 7AT FWD (136 HP)"
+          }
+        ],
+        "1.6 GDI": [
+          {
+            "hp": "105",
+            "kw": "77.2",
+            "cc": "1580",
+            "tq": "147",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "3.9",
+            "co2": "90",
+            "top": "159",
+            "acc": "11.2",
+            "tank": "37.9",
+            "fsys": "Direct Injection",
+            "name": "1.6L GDI 6AT FWD (141 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "1591",
+            "tq": "265",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic (Dct)",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "7.3",
+            "co2": "169",
+            "top": "204",
+            "acc": "7.9",
+            "tank": "50.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.6L 7AT AWD (177 HP)"
+          },
+          {
+            "hp": "192.6",
+            "kw": "141.7",
+            "tq": "264",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.6L 8AT FWD (192 HP)",
+            "cc": "1591"
+          }
+        ],
+        "2.0 Atkinson": [
+          {
+            "hp": "149",
+            "kw": "109.6",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Intelligent Variable Transmission (Ivt)",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "2.0L Atkinson IVT AWD (149 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.0 T-GDi": [
+          {
+            "hp": "286",
+            "kw": "210.4",
+            "cc": "1998",
+            "tq": "392",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic Dct",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.7",
+            "top": "240",
+            "acc": "5.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L T-GDi 8AT (276 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "147",
+            "kw": "108.1",
+            "tq": "179",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Direct Injection",
+            "name": "2.0L CVT (147 HP)",
+            "cc": "2000"
+          }
+        ],
+        "39.2 kWh": [
+          {
+            "hp": "135",
+            "kw": "99.3",
+            "tq": "395",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "167",
+            "acc": "9.3",
+            "fsys": "39.2 Kwh Lithium Polymer Battery",
+            "name": "39.2 kWh FWD (135 HP)"
+          }
+        ],
+        "64 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "64 KWh (201 HP)"
+          }
+        ],
+        "64 kWh": [
+          {
+            "hp": "201",
+            "kw": "147.8",
+            "tq": "393",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "167",
+            "acc": "7.6",
+            "fsys": "64 Kwh Lithium Polymer Battery",
+            "name": "64 kWh FWD (201 Hp)"
+          }
+        ],
+        "Long Range": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Long Range 65.4 KWh (218 HP)"
+          }
+        ],
+        "Long-Range 64": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "7.9",
+            "fsys": "Electric",
+            "name": "Long-Range 64 kWh (204 HP)"
+          }
+        ],
+        "N Line": [
+          {
+            "hp": "195",
+            "kw": "143.4",
+            "tq": "264",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dct",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "N Line 1.6L 7AT (195 HP)",
+            "cc": "1600"
+          }
+        ],
+        "Performance 48.6-kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Performance 48.6-kWh (133 HP)"
+          }
+        ],
+        "Performance 64.8": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Performance 64.8 KWh (201 HP)"
+          }
+        ],
+        "Standard Range": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "Standard Range 48.5 KWh"
+          }
+        ],
+        "Standard- Range": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "9.9",
+            "fsys": "Electric",
+            "name": "Standard- Range 39.2 kWh (136 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "brand": "renault",
+  "model": "16",
+  "generations": {
+    "Mk1 (1965+)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "4229",
+        "width": "1651",
+        "height": "1359",
+        "wheelbase": "2718",
+        "weight": "1010",
+        "bootSpace": "411",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "66",
+            "kw": "48.5",
+            "cc": "1470",
+            "tq": "111",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "comb": "9.3",
+            "city": "10.5",
+            "hwy": "7.2",
+            "top": "148",
+            "acc": "15.6",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.5L 4MT FWD (66 HP)"
+          },
+          {
+            "hp": "83",
+            "kw": "61",
+            "cc": "1565",
+            "tq": "120",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "top": "166",
+            "acc": "12.5",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.5L 4MT FWD (83 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "1647",
+            "tq": "118",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "3-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "comb": "9.6",
+            "city": "10.8",
+            "hwy": "7",
+            "top": "145",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 3AT FWD (68 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "1647",
+            "tq": "129",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "3-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1965",
+            "euro": "Non-Euro",
+            "comb": "9.4",
+            "city": "11",
+            "hwy": "7.6",
+            "top": "166",
+            "acc": "12.7",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 3AT FWD (90 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

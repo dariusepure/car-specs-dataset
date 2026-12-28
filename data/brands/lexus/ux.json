@@ -1,0 +1,98 @@
+{
+  "brand": "lexus",
+  "model": "UX",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4496",
+        "width": "1839",
+        "height": "1519",
+        "wheelbase": "2639",
+        "weight": "1500",
+        "bootSpace": "371",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "200 2.0L": [
+          {
+            "hp": "169",
+            "kw": "124.3",
+            "cc": "1987",
+            "tq": "205",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "7.1",
+            "city": "8.1",
+            "hwy": "6.4",
+            "top": "190",
+            "acc": "9.2",
+            "fsys": "Direct Injection",
+            "name": "200 2.0L CVT FWD (169 HP)"
+          }
+        ],
+        "250h 2.0L": [
+          {
+            "hp": "181",
+            "kw": "133.1",
+            "cc": "1987",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "7.1",
+            "city": "8.1",
+            "hwy": "6.4",
+            "top": "177",
+            "acc": "8.7",
+            "fsys": "Direct Injection",
+            "name": "250h 2.0L CVT AWD (181 HP)"
+          }
+        ],
+        "300e 150": [
+          {
+            "hp": "203.9",
+            "kw": "150",
+            "tq": "300",
+            "fuel": "Electric",
+            "cyl": "L4",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "name": "300e 150 Kw (204 HP)"
+          }
+        ],
+        "54.3 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Speed Automayic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Non-Euro",
+            "top": "159",
+            "acc": "7.5",
+            "fsys": "Electric",
+            "name": "54.3 KWh (204 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

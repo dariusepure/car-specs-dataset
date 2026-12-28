@@ -1,0 +1,123 @@
+{
+  "brand": "cadillac",
+  "model": "CT6",
+  "generations": {
+    "Mk1 (2016+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5182",
+        "width": "1880",
+        "height": "1473",
+        "wheelbase": "3106",
+        "weight": "1659",
+        "bootSpace": "433",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "269",
+            "kw": "197.8",
+            "cc": "1998",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT RWD (269 HP)"
+          }
+        ],
+        "2.0T LTG": [
+          {
+            "hp": "276",
+            "kw": "203",
+            "cc": "1998",
+            "tq": "400",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Automatic Transmission Evt",
+            "drv": "Rear Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.8",
+            "tank": "59.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0T LTG EVT RWD (340 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "409",
+            "kw": "300.8",
+            "cc": "2990",
+            "tq": "542",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 8AT AWD (409 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "3654",
+            "tq": "385",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "8.7",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 8AT AWD (340 HP)"
+          }
+        ],
+        "4.2 V8": [
+          {
+            "fuel": "Gasoline",
+            "cyl": "V*",
+            "gb": "10-Sped Automatic",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.2L V8 10AT (550 HP)",
+            "cc": "4200"
+          }
+        ]
+      }
+    }
+  }
+}

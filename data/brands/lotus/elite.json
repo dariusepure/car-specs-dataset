@@ -1,0 +1,124 @@
+{
+  "brand": "lotus",
+  "model": "Elite",
+  "generations": {
+    "Mk2 (1973-1983)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4460",
+        "width": "1821",
+        "height": "1209",
+        "wheelbase": "2479",
+        "weight": "1060",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "144",
+            "kw": "106",
+            "cc": "1973",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1973",
+            "y1": "1983",
+            "euro": "Non-Euro",
+            "top": "190",
+            "fsys": "Carburetor",
+            "name": "2.0L 5MT (144 HP)"
+          },
+          {
+            "hp": "162",
+            "kw": "119",
+            "cc": "1973",
+            "tq": "190",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1973",
+            "y1": "1983",
+            "euro": "Non-Euro",
+            "top": "200",
+            "fsys": "Carburetor",
+            "name": "2.0L 5MT (162 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1957-1963)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3708",
+        "width": "1506",
+        "height": "1181",
+        "wheelbase": "2235",
+        "weight": "506",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.2L": [
+          {
+            "hp": "72",
+            "kw": "53",
+            "cc": "1216",
+            "tq": "104",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1957",
+            "y1": "1963",
+            "euro": "Non-Euro",
+            "top": "180",
+            "fsys": "Carburetor",
+            "name": "1.2L 4MT (72 HP)"
+          },
+          {
+            "hp": "84",
+            "kw": "62",
+            "cc": "1216",
+            "tq": "102",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1957",
+            "y1": "1963",
+            "euro": "Non-Euro",
+            "top": "190",
+            "fsys": "Carburetor",
+            "name": "1.2L 4MT (84 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

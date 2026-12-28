@@ -1,0 +1,116 @@
+{
+  "brand": "buick",
+  "model": "Rendezvous",
+  "generations": {
+    "Mk1 (2002-2007)": {
+      "manufacturingCountries": [
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4737",
+        "width": "1872",
+        "height": "1750",
+        "wheelbase": "2850",
+        "weight": "1930",
+        "bootSpace": "513",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "215/70 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "225/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.4 V6": [
+          {
+            "hp": "188",
+            "kw": "138",
+            "cc": "3350",
+            "tq": "285",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2002",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "10.6",
+            "city": "12.6",
+            "hwy": "8.3",
+            "co2": "252",
+            "top": "180",
+            "acc": "9.9",
+            "tank": "68.1",
+            "fsys": "Electronic Injection",
+            "name": "3.4L V6 4AT (208 HP)"
+          }
+        ],
+        "3.5L": [
+          {
+            "hp": "198",
+            "kw": "145.6",
+            "cc": "3564",
+            "tq": "289",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "10.7",
+            "city": "12.8",
+            "hwy": "8.1",
+            "co2": "254",
+            "top": "172",
+            "acc": "11.4",
+            "tank": "68.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L 4AT AWD (198 HP)"
+          }
+        ],
+        "3.6L": [
+          {
+            "hp": "246",
+            "kw": "181",
+            "cc": "3564",
+            "tq": "315",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "10.7",
+            "city": "12.8",
+            "hwy": "8.1",
+            "co2": "254",
+            "top": "172",
+            "acc": "11.4",
+            "tank": "68.1",
+            "fsys": "Electronic Injection",
+            "name": "3.6L 4AT AWD (247 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

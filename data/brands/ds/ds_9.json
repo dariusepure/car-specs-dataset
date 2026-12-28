@@ -1,0 +1,93 @@
+{
+  "brand": "ds",
+  "model": "DS 9",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "4930",
+        "width": "1849",
+        "height": "1461",
+        "wheelbase": "2901",
+        "weight": "1909",
+        "bootSpace": "510",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "19",
+            "raw": "235/45 R19"
+          }
+        ]
+      },
+      "engines": {
+        "E-TENSE PureTech": [
+          {
+            "hp": "200",
+            "kw": "147.1",
+            "cc": "1598",
+            "tq": "300",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "top": "249",
+            "acc": "5.6",
+            "tank": "42.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "E-TENSE PureTech 8AT AWD (360 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "fuel": "Hybrid",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "E-TENSE PureTech 8AT (250 HP)",
+            "cc": "1598"
+          },
+          {
+            "fuel": "Hybrid",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "E-TENSE PureTech 8AT (225 HP)",
+            "cc": "1598"
+          }
+        ],
+        "PureTech": [
+          {
+            "hp": "225",
+            "kw": "165.5",
+            "fuel": "Gasoline",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "PureTech 8AT (225 HP)",
+            "cc": "1199"
+          }
+        ]
+      }
+    }
+  }
+}

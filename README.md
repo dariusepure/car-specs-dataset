@@ -1,6 +1,6 @@
 # European Car Specs Database (`car-specs-dataset`)
 
-A structured, cleaned, and normalized automotive specifications dataset with a focus on European models. Data is organized hierarchically (`brand → model → generation → engineBadge → variants`) and partitioned by domain and brand for fast lazy loading in mobile, web, and backend applications.
+A structured, cleaned, and normalized automotive specifications dataset with a focus on European models. Each model lives in its own JSON file (`data/brands/<brand>/<model_slug>.json`) containing all its generations, manufacturing countries, dimensions, chassis, and engine specifications for fast lazy loading in mobile, web, and backend applications.
 
 ## Repository Structure
 
@@ -8,10 +8,10 @@ A structured, cleaned, and normalized automotive specifications dataset with a f
 car-specs-dataset/
 ├── data/
 │   ├── manifest.json              # Dataset summary stats & brand list
-│   └── json/
-│       ├── engines/               # 81 brand JSONs: model → generation → engineBadge → variants
-│       ├── dimensions/            # 81 brand JSONs: model → generation → dimensions & body
-│       └── chassis/               # 81 brand JSONs: model → generation → brakes, suspension, tires
+│   ├── index.json                 # Fast lookup index: brand → [{ model, slug, path, generations }]
+│   └── brands/
+│       └── <brand>/               # 81 brand folders (e.g. audi/, bmw/, dacia/)
+│           └── <model_slug>.json  # 1,341 model files (one JSON per model)
 ├── .gitignore
 └── README.md
 ```
@@ -24,19 +24,44 @@ car-specs-dataset/
 - **Structured tire sizes** — parsed into `{ width, aspectRatio, diameter, raw }` arrays sorted by diameter and width.
 - **Per-brand partitioning** — each brand lives in its own pretty-printed JSON file (e.g. `audi.json`, `bmw.json`, `dacia.json`) for easy reading, diffing, and lazy loading.
 
-## Schemas
+## Schema
 
-### `data/json/engines/<brand>.json`
-`model → generation → engineBadge → [EngineSpec]`
-- Core fields: `name`, `hp`, `kw`, `cc`, `tq`, `fuel`, `cyl`, `gb`, `drv`, `y0`, `y1`, `euro`, `comb`, `city`, `hwy`, `co2`, `top`, `acc`, `tank`, `fsys`.
+### `data/brands/<brand>/<model_slug>.json`
+```json
+{
+  "brand": "kia",
+  "model": "Ceed",
+  "generations": {
+    "CD (Mk3) (2018+)": {
+      "manufacturingCountries": ["Slovakia"],
+      "dimensions": {
+        "length": "...",
+        "width": "...",
+        "height": "...",
+        "wheelbase": "...",
+        "weight": "...",
+        "bootSpace": "...",
+        "numberOfSeats": "...",
+        "numberOfDoors": "...",
+        "vehicleType": "..."
+      },
+      "chassis": {
+        "frontSuspension": "...",
+        "rearSuspension": "...",
+        "frontBrakes": "...",
+        "rearBrakes": "...",
+        "tires": [{ "width": "...", "aspectRatio": "...", "diameter": "...", "raw": "..." }]
+      },
+      "engines": {
+        "<engineBadge>": [{ "name": "...", "hp": "...", "kw": "...", "cc": "...", "tq": "...", "fuel": "...", "cyl": "...", "gb": "...", "drv": "...", "y0": "...", "y1": "...", "euro": "...", "comb": "...", "city": "...", "hwy": "...", "co2": "...", "top": "...", "acc": "...", "tank": "...", "fsys": "..." }]
+      }
+    }
+  }
+}
+```
 
-### `data/json/dimensions/<brand>.json`
-`model → generation → Dimensions`
-- Fields: `length`, `width`, `height`, `wheelbase`, `weight`, `bootSpace`, `numberOfSeats`, `numberOfDoors`, `vehicleType`, `manufacturingCountry`.
-
-### `data/json/chassis/<brand>.json`
-`model → generation → Chassis`
-- Fields: `frontSuspension`, `rearSuspension`, `frontBrakes`, `rearBrakes`, `tires` (`[{ width, aspectRatio, diameter, raw }]`).
+### `data/index.json`
+Maps each `brand` slug to an array of `{ model, slug, path, generations }` entries for instant lookup without scanning the filesystem.
 
 ## Data Sources & Attribution
 

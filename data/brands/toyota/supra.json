@@ -1,0 +1,294 @@
+{
+  "brand": "toyota",
+  "model": "Supra",
+  "generations": {
+    "Mk2 (2019+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4379",
+        "width": "1864",
+        "height": "1290",
+        "wheelbase": "2469",
+        "weight": "1410",
+        "bootSpace": "289",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "255/45 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "255/35 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "275/35 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "275/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "197",
+            "kw": "144.9",
+            "cc": "1998",
+            "tq": "320",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "acc": "6.5",
+            "tank": "51.9",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "2.0L 8AT RWD (197 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "340",
+            "kw": "250.1",
+            "cc": "2998",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "acc": "4.3",
+            "tank": "51.9",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "3.0L 8AT RWD (340 HP)"
+          }
+        ],
+        "GR 2.0L": [
+          {
+            "hp": "258",
+            "kw": "189.8",
+            "cc": "1998",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "co2": "135",
+            "top": "249",
+            "acc": "5.2",
+            "tank": "51.9",
+            "fsys": "Turbocharge Direct Injection",
+            "name": "GR 2.0L 8AT RWD (258 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1993-2002)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4521",
+        "width": "1811",
+        "height": "1275",
+        "wheelbase": "2550",
+        "weight": "1510",
+        "bootSpace": "184",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "235/45 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "40",
+            "diameter": "17",
+            "raw": "255/40 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "255/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 Twin": [
+          {
+            "hp": "280",
+            "kw": "206",
+            "cc": "2997",
+            "tq": "451",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "11",
+            "city": "13",
+            "hwy": "9",
+            "co2": "259.4",
+            "top": "256",
+            "acc": "5.1",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L Twin Turbo 4AT RWD (280 HP)"
+          },
+          {
+            "hp": "280",
+            "kw": "206",
+            "cc": "2997",
+            "tq": "451",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "10.9",
+            "co2": "259.4",
+            "top": "256",
+            "acc": "5.1",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L Twin Turbo 6MT RWD (280 HP)"
+          },
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "2997",
+            "tq": "441",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "11.1",
+            "city": "14.6",
+            "hwy": "10.3",
+            "top": "249",
+            "acc": "5.1",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L Twin Turbo 4AT RWD (330 HP)"
+          },
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "2997",
+            "tq": "441",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "Manual, 6 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "11",
+            "co2": "261.8",
+            "top": "250",
+            "acc": "6.4",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L Twin Turbo 6MT RWD (330 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "2997",
+            "tq": "285",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "city": "18",
+            "hwy": "9",
+            "top": "241",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 4AT RWD (220 HP)"
+          },
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "2997",
+            "tq": "285",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "comb": "11",
+            "co2": "261.8",
+            "top": "241",
+            "tank": "70.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 5MT RWD (220 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

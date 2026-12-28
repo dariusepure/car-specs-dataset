@@ -1,0 +1,56 @@
+{
+  "brand": "cadillac",
+  "model": "Lyriq",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4996",
+        "width": "2207",
+        "height": "1623",
+        "wheelbase": "3904",
+        "weight": "2545",
+        "bootSpace": "793",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "265/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "102 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "102 KWh (347 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "102 KWh (507 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "brand": "ferrari",
+  "model": "575",
+  "generations": {
+    "Mk1 (2005-2006)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4549",
+        "width": "1935",
+        "height": "1278",
+        "wheelbase": "2499",
+        "weight": "1790",
+        "bootSpace": "229",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "255/35 R19"
+          },
+          {
+            "width": "305",
+            "aspectRatio": "30",
+            "diameter": "19",
+            "raw": "305/30 R19"
+          }
+        ]
+      },
+      "engines": {
+        "5.7 V12": [
+          {
+            "hp": "540",
+            "kw": "397",
+            "cc": "5748",
+            "tq": "589",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2005",
+            "y1": "2006",
+            "euro": "Euro 4",
+            "comb": "20.5",
+            "city": "33.1",
+            "hwy": "14",
+            "co2": "532",
+            "top": "320",
+            "acc": "4.2",
+            "fsys": "Multipoint Injection",
+            "name": "5.7L V12 6AT RWD (540 HP)"
+          },
+          {
+            "hp": "540",
+            "kw": "397",
+            "cc": "5748",
+            "tq": "589",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2005",
+            "y1": "2006",
+            "euro": "Euro 4",
+            "comb": "21.8",
+            "city": "34.6",
+            "hwy": "14.3",
+            "co2": "547",
+            "top": "320",
+            "acc": "4.2",
+            "fsys": "Multipoint Injection",
+            "name": "5.7L V12 6MT RWD (540 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "brand": "peugeot",
+  "model": "iOn",
+  "generations": {
+    "Mk1 (2010-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "3474",
+        "width": "1792",
+        "height": "1608",
+        "wheelbase": "2550",
+        "weight": "1120",
+        "bootSpace": "168",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "145",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "145/65 R15"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "15",
+            "raw": "175/55 R15"
+          }
+        ]
+      },
+      "engines": {
+        "16 KWh": [
+          {
+            "hp": "67",
+            "kw": "49",
+            "tq": "180",
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Rear Wheel Drive",
+            "y0": "2010",
+            "y1": "2012",
+            "euro": "Non-Euro",
+            "top": "130",
+            "acc": "15.9",
+            "fsys": "16 Kwh Lithium Manganese-Oxide Battery",
+            "name": "16 KWh (67 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

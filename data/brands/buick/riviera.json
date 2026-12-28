@@ -1,0 +1,91 @@
+{
+  "brand": "buick",
+  "model": "Riviera",
+  "generations": {
+    "Mk2 (1986-1993)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5037",
+        "width": "1857",
+        "height": "1344",
+        "wheelbase": "2743",
+        "weight": "1585",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.8L": [
+          {
+            "hp": "172",
+            "kw": "127",
+            "cc": "3791",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1993",
+            "euro": "Non-Euro",
+            "top": "193",
+            "fsys": "Electronic Injection",
+            "name": "3.8"
+          }
+        ]
+      }
+    },
+    "Mk1 (1963-1965)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5283",
+        "width": "1938",
+        "height": "1346",
+        "wheelbase": "2972",
+        "weight": "1901",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "6.6L": [
+          {
+            "hp": "330",
+            "kw": "242",
+            "cc": "6555",
+            "tq": "603",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1963",
+            "y1": "1965",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "6.6"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQE",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4864",
+        "width": "1941",
+        "height": "1687",
+        "wheelbase": "3030",
+        "weight": "",
+        "bootSpace": "521",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "350": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "fsys": "Electric",
+            "name": "350 4MATIC AWD 90.6 KWh (292 HP)"
+          }
+        ],
+        "350 215": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "350 215 KW"
+          }
+        ],
+        "350+": [
+          {
+            "fuel": "Electric",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "fsys": "Electric",
+            "name": "350+ RWD 90.6 KWh (292 HP)"
+          }
+        ],
+        "500": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "fsys": "Electric",
+            "name": "500 4MATIC AWD 90.6 KWh (408 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

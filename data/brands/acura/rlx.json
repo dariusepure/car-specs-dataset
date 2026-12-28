@@ -1,0 +1,120 @@
+{
+  "brand": "acura",
+  "model": "RLX",
+  "generations": {
+    "Mk1 (2014+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "5032",
+        "width": "1890",
+        "height": "1466",
+        "wheelbase": "2850",
+        "weight": "1804",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "245/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "cc": "3471",
+            "tq": "369",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic (Dct)",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "8.1",
+            "city": "8.1",
+            "hwy": "7.8",
+            "tank": "57.2",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 Sport Hybrid 7AT (377 HP)"
+          },
+          {
+            "hp": "314",
+            "kw": "231.2",
+            "cc": "3471",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "7.8",
+            "tank": "70.0",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 10AT (310 HP)"
+          },
+          {
+            "hp": "314",
+            "kw": "231",
+            "cc": "3500",
+            "tq": "370",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "7.8",
+            "city": "8.4",
+            "hwy": "7.4",
+            "top": "203",
+            "acc": "7.1",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 AWD (377 HP)"
+          },
+          {
+            "hp": "350",
+            "kw": "257",
+            "cc": "3500",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "7.6",
+            "top": "209",
+            "acc": "5.4",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 FWD (310 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

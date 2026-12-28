@@ -1,0 +1,163 @@
+{
+  "brand": "cadillac",
+  "model": "CT4",
+  "generations": {
+    "Mk1 (2020+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4755",
+        "width": "1816",
+        "height": "1422",
+        "wheelbase": "2776",
+        "weight": "1640",
+        "bootSpace": "303",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "235/40 R18"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "255/35 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "18",
+            "raw": "275/35 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 Turbo": [
+          {
+            "hp": "240",
+            "kw": "176.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "city": "10.2",
+            "hwy": "6.9",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L Turbo 8AT AWD (240 HP)",
+            "cc": "2000"
+          },
+          {
+            "hp": "240.3",
+            "kw": "176.7",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "city": "10.2",
+            "hwy": "6.9",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L Turbo 8AT RWD (240 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.7 Turbo": [
+          {
+            "hp": "313",
+            "kw": "230.4",
+            "tq": "472",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "city": "11.8",
+            "hwy": "7.8",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L Turbo 8AT AWD (313 HP)",
+            "cc": "2700"
+          },
+          {
+            "hp": "313.3",
+            "kw": "230.4",
+            "tq": "472",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "city": "11.8",
+            "hwy": "7.8",
+            "tank": "65.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L Turbo 8AT RWD (313 HP)",
+            "cc": "2700"
+          }
+        ],
+        "2.7L": [
+          {
+            "hp": "320",
+            "kw": "235.4",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "10-Automatic Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L 10AT (320 HP)",
+            "cc": "2700"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "472",
+            "kw": "347.2",
+            "tq": "603",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "304",
+            "acc": "3.9",
+            "name": "3.6L V6 10AT (472 HP)",
+            "cc": "3600"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "brand": "hyundai",
+  "model": "IONIQ 5",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4636",
+        "width": "1890",
+        "height": "1605",
+        "wheelbase": "3000",
+        "weight": "",
+        "bootSpace": "23",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "275",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "275/35 R21"
+          }
+        ]
+      },
+      "engines": {
+        "58 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "8.5",
+            "fsys": "Electric",
+            "name": "58 KWh (170 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "6.1",
+            "fsys": "Electric",
+            "name": "58 KWh AWD (235 HP)"
+          }
+        ],
+        "72.6 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "7.4",
+            "fsys": "Electric",
+            "name": "72.6 KWh (218 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "5.2",
+            "fsys": "Electric",
+            "name": "72.6 KWh AWD (306 HP)"
+          }
+        ],
+        "84 KWh": [
+          {
+            "fuel": "Electric",
+            "y0": "2024",
+            "euro": "Non-Euro",
+            "acc": "3.4",
+            "fsys": "Electric",
+            "name": "84 KWh (609 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

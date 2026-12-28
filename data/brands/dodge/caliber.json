@@ -1,0 +1,217 @@
+{
+  "brand": "dodge",
+  "model": "Caliber",
+  "generations": {
+    "Mk1 (2007+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4415",
+        "width": "1748",
+        "height": "1534",
+        "wheelbase": "2634",
+        "weight": "1447",
+        "bootSpace": "351",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "205/70 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "215/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1798",
+            "tq": "169",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "7.3",
+            "city": "9.6",
+            "hwy": "6",
+            "top": "183",
+            "acc": "11.9",
+            "tank": "51.9",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L 5MT FWD (150 HP)"
+          }
+        ],
+        "2.0 CRD": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1968",
+            "tq": "310",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "6.1",
+            "city": "7.9",
+            "hwy": "5.1",
+            "top": "196",
+            "acc": "9.3",
+            "tank": "51.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L CRD 6MT FWD (140 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "160",
+            "kw": "117.7",
+            "cc": "1998",
+            "tq": "191",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "10.2",
+            "hwy": "7.6",
+            "tank": "51.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT FWD (160 HP)"
+          },
+          {
+            "hp": "160",
+            "kw": "117.7",
+            "cc": "1998",
+            "tq": "191",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.2",
+            "hwy": "8.7",
+            "tank": "51.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L CVT FWD (160 HP)"
+          }
+        ],
+        "2.2 CRD": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "cc": "2143",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "5.8",
+            "tank": "51.9",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L CRD 6MT FWD (163 HP)"
+          }
+        ],
+        "2.4 Turbo": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "2360",
+            "tq": "359",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "11.2",
+            "hwy": "9",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.4L Turbo 6MT FWD (290 HP)"
+          },
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "2360",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "8.9",
+            "city": "12.5",
+            "hwy": "6.8",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.4L Turbo 6MT FWD (295 HP)"
+          },
+          {
+            "hp": "303",
+            "kw": "223",
+            "cc": "2360",
+            "tq": "352",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "8.4",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.4L Turbo 6MT FWD (303 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2360",
+            "tq": "223",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2007",
+            "euro": "Euro 4",
+            "comb": "7.7",
+            "city": "10.2",
+            "hwy": "6.1",
+            "tank": "51.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 5MT FWD (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "brand": "nissan",
+  "model": "Z",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4379",
+        "width": "1844",
+        "height": "1316",
+        "wheelbase": "2550",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 6MT (400 HP)",
+            "cc": "3000"
+          },
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "tq": "475",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "9-Speed Automatic With Paddle Shifters",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 9AT (400 HP)",
+            "cc": "3000"
+          }
+        ]
+      }
+    }
+  }
+}

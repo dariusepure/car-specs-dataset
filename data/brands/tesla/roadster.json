@@ -1,0 +1,133 @@
+{
+  "brand": "tesla",
+  "model": "Roadster",
+  "generations": {
+    "Mk2 (2018+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4501",
+        "width": "1951",
+        "height": "1199",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "568 KW": [
+          {
+            "hp": "772",
+            "kw": "567.8",
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Non-Euro",
+            "top": "401",
+            "acc": "2.1",
+            "fsys": "Electric",
+            "name": "568 KW AWD (772 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2008-2012)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "3947",
+        "width": "1852",
+        "height": "1125",
+        "wheelbase": "2352",
+        "weight": "1240",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "175/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "AC induction": [
+          {
+            "hp": "248",
+            "kw": "182.4",
+            "tq": "370",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "y1": "2012",
+            "euro": "Non-Euro",
+            "top": "200",
+            "acc": "3.9",
+            "fsys": "53 Kwh 375 V Lithium-Ion Battery",
+            "name": "AC induction (248 HP)"
+          },
+          {
+            "hp": "248",
+            "kw": "185",
+            "tq": "374",
+            "fuel": "Electric",
+            "cyl": "375 Volt Ac Induction Air-Cooled Electric Motor With Variable Frequency Drive",
+            "gb": "Single Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2008",
+            "euro": "Non-Euro",
+            "top": "209",
+            "acc": "4",
+            "fsys": "Ac Induction",
+            "name": "AC induction 1AT (248 HP)"
+          }
+        ],
+        "SPORT AC": [
+          {
+            "hp": "288",
+            "kw": "211.8",
+            "tq": "400",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "y1": "2012",
+            "euro": "Non-Euro",
+            "top": "200",
+            "acc": "3.7",
+            "fsys": "53 Kwh 375 V Lithium-Ion Battery",
+            "name": "SPORT AC induction (288 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

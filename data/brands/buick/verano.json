@@ -1,0 +1,90 @@
+{
+  "brand": "buick",
+  "model": "Verano",
+  "generations": {
+    "Mk1 (2012-2017)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4671",
+        "width": "1814",
+        "height": "1483",
+        "wheelbase": "2685",
+        "weight": "1500",
+        "bootSpace": "405",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "300Mm Vented; Single-Piston W/Steel Caliper",
+        "rearBrakes": "292Mm Vented; Single-Piston W/Steel Caliper",
+        "tires": []
+      },
+      "engines": {
+        "2.0 Turbo": [
+          {
+            "hp": "254",
+            "kw": "187",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6 Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "city": "11.2",
+            "hwy": "7.8",
+            "top": "190",
+            "acc": "6.4",
+            "fsys": "Direct Injection And Electronic Throttle Control",
+            "name": "2.0L Turbo 6AT FWD (250 HP)"
+          },
+          {
+            "hp": "254",
+            "kw": "187",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Six Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "top": "190",
+            "acc": "6.4",
+            "fsys": "Direct Injection And Electronic Throttle Control",
+            "name": "2.0L Turbo 6MT FWD (250 HP)"
+          }
+        ],
+        "2.4 EcoTec": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "2384",
+            "tq": "232",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "city": "11.2",
+            "hwy": "7.4",
+            "top": "190",
+            "acc": "8.9",
+            "fsys": "Direct Injection",
+            "name": "2.4L EcoTec FWD (182 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

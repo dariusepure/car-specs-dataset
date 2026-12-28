@@ -1,0 +1,174 @@
+{
+  "brand": "aston_martin",
+  "model": "Rapide",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "Austria",
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "5019",
+        "width": "2141",
+        "height": "1349",
+        "wheelbase": "2990",
+        "weight": "2140",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "21",
+            "raw": "245/35 R21"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "21",
+            "raw": "295/30 R21"
+          }
+        ]
+      },
+      "engines": {
+        "450 Kw": [
+          {
+            "hp": "610",
+            "kw": "448.7",
+            "tq": "970",
+            "fuel": "Electric",
+            "gb": "Single Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Non-Euro",
+            "top": "249",
+            "acc": "4.2",
+            "name": "450 Kw (610 HP)"
+          }
+        ],
+        "6.0 V12": [
+          {
+            "hp": "603",
+            "kw": "443.5",
+            "cc": "5935",
+            "tq": "630",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "top": "330",
+            "acc": "4.3",
+            "fsys": "Electronic Fuel Injection",
+            "name": "6.0L V12 8AT RWD (603 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2010-2018)": {
+      "manufacturingCountries": [
+        "Austria",
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "5019",
+        "width": "2141",
+        "height": "1349",
+        "wheelbase": "2990",
+        "weight": "1990",
+        "bootSpace": "314",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Dual Cast Discs, 398 Mm Diameter With Six-Piston Monobloc Calipers",
+        "rearBrakes": "Dual Cast Discs, 360 Mm Diameter With Four-Piston Monobloc Calipers",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "245/40 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "295/30 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "295/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "476",
+            "kw": "350",
+            "cc": "5935",
+            "tq": "601",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Automatic (Touchtronic 2)",
+            "drv": "Rear Wheel Drive",
+            "y0": "2010",
+            "y1": "2013",
+            "euro": "Euro 5",
+            "comb": "14.9",
+            "city": "22.6",
+            "hwy": "10.4",
+            "co2": "355",
+            "top": "303",
+            "acc": "5.3",
+            "tank": "90.1",
+            "fsys": "Multipoint Injection",
+            "name": "6.0L V12 7AT (476 HP)"
+          },
+          {
+            "hp": "558",
+            "kw": "410",
+            "cc": "5935",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "Six-Speed Gearbox With Electronic Shift-By-Wire Control System",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "14.3",
+            "city": "21.4",
+            "hwy": "10.1",
+            "co2": "332",
+            "top": "306",
+            "acc": "4.9",
+            "fsys": "Direct Injection",
+            "name": "6.0L V12 6AT (558 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

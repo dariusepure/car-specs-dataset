@@ -1,0 +1,109 @@
+{
+  "brand": "maserati",
+  "model": "Grecale",
+  "generations": {
+    "Mk1 (2023+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4859",
+        "width": "2164",
+        "height": "1659",
+        "wheelbase": "2901",
+        "weight": "2027",
+        "bootSpace": "535",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "235/55 R19"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "45",
+            "diameter": "20",
+            "raw": "255/45 R20"
+          },
+          {
+            "width": "295",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "295/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 MHEV": [
+          {
+            "hp": "296",
+            "kw": "217.7",
+            "cc": "1995",
+            "tq": "450",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "8.7",
+            "co2": "297",
+            "top": "240",
+            "acc": "5.6",
+            "tank": "64.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L MHEV AWD 8AT (296 HP)"
+          },
+          {
+            "hp": "325",
+            "kw": "239",
+            "cc": "1995",
+            "tq": "450",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "top": "240",
+            "acc": "5.3",
+            "tank": "64.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L MHEV AWD 8AT (325 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "530",
+            "kw": "389.8",
+            "cc": "3000",
+            "tq": "620",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "co2": "254",
+            "top": "285",
+            "acc": "3.8",
+            "tank": "64.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 AWD 8AT (530 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

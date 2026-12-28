@@ -1,0 +1,203 @@
+{
+  "brand": "lincoln",
+  "model": "Nautilus",
+  "generations": {
+    "Mk2 (2024+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4907",
+        "width": "2027",
+        "height": "1732",
+        "wheelbase": "2901",
+        "weight": "2049",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0 HEV": [
+          {
+            "hp": "310",
+            "kw": "228",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "tank": "75.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L HEV CVT AWD (310 HP)",
+            "cc": "2000"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "275",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2024",
+            "euro": "Euro 6",
+            "tank": "75.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT AWD (250 HP)",
+            "cc": "1999"
+          }
+        ]
+      }
+    },
+    "Mk1 (2019-2024)": {
+      "manufacturingCountries": [
+        "Canada",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4826",
+        "width": "1935",
+        "height": "1681",
+        "wheelbase": "2850",
+        "weight": "2017",
+        "bootSpace": "1053",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "20",
+            "raw": "245/50 R20"
+          }
+        ]
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "cc": "1999",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "12.4",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT AWD (245 HP)"
+          },
+          {
+            "hp": "245",
+            "kw": "180.2",
+            "cc": "1999",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "12.4",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT AWD (245 HP)"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT (250 HP)",
+            "cc": "1999"
+          },
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "tq": "280",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT AWD (250 HP)",
+            "cc": "1999"
+          }
+        ],
+        "2.7 EcoBoost": [
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "cc": "2699",
+            "tq": "515",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "12.4",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L EcoBoost 8AT AWD (335 HP)"
+          }
+        ],
+        "2.7 V6": [
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "tq": "380",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "tank": "68.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.7L V6 8AT AWD (335 HP)",
+            "cc": "2700"
+          }
+        ]
+      }
+    }
+  }
+}

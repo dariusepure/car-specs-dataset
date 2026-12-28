@@ -1,0 +1,154 @@
+{
+  "brand": "nissan",
+  "model": "100NX",
+  "generations": {
+    "Mk1 (1991-1996)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4140",
+        "width": "1679",
+        "height": "1321",
+        "wheelbase": "2431",
+        "weight": "1050",
+        "bootSpace": "328",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "14",
+            "raw": "195/55 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1597",
+            "tq": "133",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "7.2",
+            "city": "9.1",
+            "hwy": "5.8",
+            "co2": "172",
+            "top": "182",
+            "acc": "11",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 4AT FWD (90 HP)"
+          },
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1597",
+            "tq": "133",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "6.9",
+            "city": "8.6",
+            "hwy": "5.3",
+            "co2": "164",
+            "top": "185",
+            "acc": "10.8",
+            "tank": "50.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 5MT FWD (90 HP)"
+          },
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1597",
+            "tq": "136",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "7.4",
+            "co2": "169",
+            "top": "171",
+            "acc": "11",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 4AT FWD (102 HP)"
+          },
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1597",
+            "tq": "136",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "6.9",
+            "co2": "164",
+            "top": "180",
+            "acc": "10.8",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT FWD (102 HP)"
+          }
+        ],
+        "2.0 GTI": [
+          {
+            "hp": "143",
+            "kw": "105",
+            "cc": "1998",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "8.5",
+            "city": "11.3",
+            "hwy": "6.4",
+            "co2": "202",
+            "top": "209",
+            "acc": "8.2",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L GTI 5MT FWD (143 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "brand": "acura",
+  "model": "TL",
+  "generations": {
+    "Mk4 (2008-2014)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4961",
+        "width": "1880",
+        "height": "1453",
+        "wheelbase": "2776",
+        "weight": "1804",
+        "bootSpace": "371",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "245/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6 VTEC": [
+          {
+            "hp": "284",
+            "kw": "209",
+            "cc": "3471",
+            "tq": "344",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "10.7",
+            "city": "13.1",
+            "hwy": "9",
+            "tank": "64.7",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.5L V6 VTEC FWD 5AT (280 HP)"
+          },
+          {
+            "hp": "284",
+            "kw": "209",
+            "cc": "3471",
+            "tq": "344",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.1",
+            "tank": "64.7",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.5L V6 VTEC FWD 6AT (280 HP)"
+          }
+        ],
+        "3.7 V6 VTEC": [
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3664",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "13.8",
+            "hwy": "9.4",
+            "tank": "65.1",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.7L V6 VTEC AWD 5AT (305 HP)"
+          },
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3664",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "tank": "64.7",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.7L V6 VTEC AWD 6AT (305 HP)"
+          },
+          {
+            "hp": "309",
+            "kw": "227",
+            "cc": "3664",
+            "tq": "370",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2014",
+            "euro": "Euro 4",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9",
+            "tank": "64.7",
+            "fsys": "Multipoint Fuel Injection",
+            "name": "3.7L V6 VTEC AWD 6MT (305 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2003-2008)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4808",
+        "width": "1834",
+        "height": "1440",
+        "wheelbase": "2741",
+        "weight": "1655",
+        "bootSpace": "354",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.2 24V V6": [
+          {
+            "hp": "261",
+            "kw": "192",
+            "cc": "3210",
+            "tq": "316",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "225",
+            "acc": "6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L 24V V6 5AT FWD (261 HP)"
+          },
+          {
+            "hp": "261",
+            "kw": "192",
+            "cc": "3210",
+            "tq": "316",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "225",
+            "acc": "6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L 24V V6 6MT FWD (261 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "273",
+            "kw": "200.8",
+            "cc": "3210",
+            "tq": "316",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "225",
+            "acc": "6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 5AT FWD (270 HP)"
+          },
+          {
+            "hp": "273",
+            "kw": "200.8",
+            "cc": "3210",
+            "tq": "323",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "city": "11.8",
+            "hwy": "7.8",
+            "co2": "223",
+            "top": "245",
+            "acc": "6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 6MT FWD (273 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1999-2003)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4869",
+        "width": "1786",
+        "height": "1415",
+        "wheelbase": "2840",
+        "weight": "1380",
+        "bootSpace": "399",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.3L": [
+          {
+            "hp": "176",
+            "kw": "129.4",
+            "cc": "2451",
+            "tq": "230",
+            "fuel": "Gasoline",
+            "cyl": "L5",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "top": "235",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.3L 4AT FWD (176 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "cc": "3206",
+            "tq": "293",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "12.4",
+            "hwy": "8.7",
+            "top": "225",
+            "acc": "7.4",
+            "tank": "65.1",
+            "fsys": "Electronic Fuel Injection",
+            "name": "3.2L V6 4AT FWD (203 HP)"
+          },
+          {
+            "hp": "228",
+            "kw": "167.7",
+            "cc": "3206",
+            "tq": "293",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "city": "12.4",
+            "hwy": "8.7",
+            "top": "225",
+            "acc": "7.4",
+            "tank": "65.1",
+            "fsys": "Electronic Fuel Injection",
+            "name": "3.2L V6 4AT FWD (228 HP)"
+          }
+        ],
+        "Type S": [
+          {
+            "hp": "263",
+            "kw": "193.4",
+            "cc": "3210",
+            "tq": "314",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1999",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "city": "12.4",
+            "hwy": "8.1",
+            "top": "235",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "Type S 3.2L V6 5AT FWD (263 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1995-1998)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4864",
+        "width": "1786",
+        "height": "1405",
+        "wheelbase": "2840",
+        "weight": "1492",
+        "bootSpace": "399",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "205/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.5L": [
+          {
+            "hp": "177",
+            "kw": "130",
+            "cc": "2500",
+            "tq": "230",
+            "fuel": "Gasoline",
+            "cyl": "L5",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1995",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "11.2",
+            "city": "11.8",
+            "hwy": "9.4",
+            "co2": "267",
+            "acc": "9.3",
+            "tank": "65.1",
+            "fsys": "Electronic Fuel Injection",
+            "name": "2.5L 4AT FWD (176 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "3206",
+            "tq": "285",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1995",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "12.9",
+            "hwy": "9.8",
+            "co2": "306",
+            "top": "223",
+            "acc": "8.8",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 4AT FWD (200 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "brand": "ssangyong",
+  "model": "Musso",
+  "generations": {
+    "Mk2 (2018+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "5095",
+        "width": "1951",
+        "height": "1839",
+        "wheelbase": "3099",
+        "weight": "2155",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.2 e-XGDi": [
+          {
+            "hp": "131",
+            "kw": "96.4",
+            "cc": "2157",
+            "tq": "542",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "7.9",
+            "city": "9.7",
+            "hwy": "6.9",
+            "co2": "211",
+            "top": "195",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.2L e-XGDi 6MT AWD (131 HP)"
+          },
+          {
+            "hp": "181",
+            "kw": "133.1",
+            "cc": "2157",
+            "tq": "542",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "87.1",
+            "city": "10.9",
+            "hwy": "7.2",
+            "co2": "226",
+            "top": "185",
+            "tank": "70.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.2L e-XGDi 6AT AWD (181 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1998-2005)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "4656",
+        "width": "1864",
+        "height": "1735",
+        "wheelbase": "2629",
+        "weight": "1825",
+        "bootSpace": "1133",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "235/75 R15"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "255/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.3 TD": [
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "2299",
+            "tq": "209",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "9",
+            "city": "11.3",
+            "hwy": "7.7",
+            "co2": "291",
+            "top": "146",
+            "acc": "18.9",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.3L TD 5MT AWD (101 HP)"
+          }
+        ],
+        "2.3L": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "2295",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "13.5",
+            "city": "16.2",
+            "hwy": "11.3",
+            "co2": "291",
+            "top": "175",
+            "acc": "11.8",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.3L 5MT AWD (140 HP)"
+          }
+        ],
+        "2.9 TD": [
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "2874",
+            "tq": "256",
+            "fuel": "Diesel",
+            "cyl": "L5",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "8.8",
+            "city": "11.6",
+            "hwy": "7.2",
+            "co2": "230",
+            "top": "166",
+            "acc": "16.9",
+            "tank": "79.9",
+            "fsys": "Indirect Injection",
+            "name": "2.9L TD 5MT AWD (120 HP)"
+          },
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "2874",
+            "tq": "256",
+            "fuel": "Diesel",
+            "cyl": "L5",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "8.8",
+            "city": "11.6",
+            "hwy": "7.2",
+            "co2": "230",
+            "fsys": "Direct Injection",
+            "name": "2.9 TD"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "219",
+            "kw": "161",
+            "cc": "3199",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2005",
+            "euro": "Euro 2",
+            "comb": "14",
+            "city": "16.9",
+            "hwy": "12.4",
+            "co2": "363",
+            "top": "171",
+            "acc": "9.8",
+            "tank": "79.9",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 4AT AWD (219 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

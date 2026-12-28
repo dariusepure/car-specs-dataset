@@ -1,0 +1,247 @@
+{
+  "brand": "dodge",
+  "model": "Ram",
+  "generations": {
+    "Mk2 (2009+)": {
+      "manufacturingCountries": [
+        "United States",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "5817",
+        "width": "2017",
+        "height": "1908",
+        "wheelbase": "3569",
+        "weight": "2812",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "265",
+            "aspectRatio": "70",
+            "diameter": "17",
+            "raw": "265/70 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.7 V6": [
+          {
+            "hp": "212",
+            "kw": "156",
+            "cc": "3701",
+            "tq": "319",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "11.8",
+            "tank": "132.1",
+            "fsys": "Sequential Multi-Port Injection",
+            "name": "3.7L V6 4AT RWD (215 HP)"
+          }
+        ],
+        "4.7 V8": [
+          {
+            "hp": "314",
+            "kw": "231",
+            "cc": "4701",
+            "tq": "447",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "14.3",
+            "city": "16.8",
+            "hwy": "12.4",
+            "tank": "132.1",
+            "fsys": "Sequential Multi-Port Injection",
+            "name": "4.7L V8 Flex-Fuel 5AT RWD (310 HP)"
+          }
+        ],
+        "5.7 HEMI V8": [
+          {
+            "hp": "396",
+            "kw": "291",
+            "cc": "5654",
+            "tq": "552",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "comb": "13.8",
+            "city": "16.8",
+            "hwy": "11.8",
+            "tank": "132.1",
+            "fsys": "Sequential Multi-Port Injection",
+            "name": "5.7L HEMI V8 5AT RWD (390 HP)"
+          }
+        ],
+        "6.7d": [
+          {
+            "hp": "350",
+            "kw": "257.4",
+            "cc": "6690",
+            "tq": "881",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "tank": "132.1",
+            "fsys": "Common Rail",
+            "name": "6.7d 6AT AWD (350 HP)"
+          },
+          {
+            "hp": "350",
+            "kw": "257.4",
+            "cc": "6690",
+            "tq": "881",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "euro": "Euro 5",
+            "tank": "132.1",
+            "fsys": "Common Rail",
+            "name": "6.7d 6MT AWD (350 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1993-2002)": {
+      "manufacturingCountries": [
+        "United States",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "6198",
+        "width": "2017",
+        "height": "1816",
+        "wheelbase": "3929",
+        "weight": "2336",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.9 V6": [
+          {
+            "hp": "175",
+            "kw": "128.7",
+            "cc": "3900",
+            "tq": "312",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "city": "14.7",
+            "hwy": "11.8",
+            "tank": "113.9",
+            "fsys": "Electronic Injection",
+            "name": "3.9L V6 5MT AWD (175 HP)"
+          }
+        ],
+        "5.2 V8": [
+          {
+            "hp": "220",
+            "kw": "161.8",
+            "cc": "5200",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "city": "16.8",
+            "hwy": "12.4",
+            "tank": "113.9",
+            "fsys": "Electronic Injection",
+            "name": "5.2L V8 5MT AWD (220 HP)"
+          }
+        ],
+        "5.9 V8": [
+          {
+            "cc": "5900",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "city": "19.6",
+            "hwy": "14.7",
+            "tank": "113.9",
+            "fsys": "Electronic Injection",
+            "name": "5.9L V8 5MT AWD (215 HP)"
+          }
+        ],
+        "5.9L": [
+          {
+            "hp": "160",
+            "kw": "117.7",
+            "cc": "5900",
+            "tq": "540",
+            "fuel": "Diesel",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "tank": "113.6",
+            "fsys": "Electronic Injection",
+            "name": "5.9L 5AT AWD (160 HP)"
+          }
+        ],
+        "8.0 V10": [
+          {
+            "cc": "8000",
+            "fuel": "Gasoline",
+            "cyl": "V10",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1993",
+            "y1": "2002",
+            "euro": "Euro 1",
+            "tank": "113.9",
+            "fsys": "Electronic Injection",
+            "name": "8.0L V10 5MT AWD (300 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

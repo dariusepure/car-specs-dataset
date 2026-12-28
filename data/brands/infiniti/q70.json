@@ -1,0 +1,261 @@
+{
+  "brand": "infiniti",
+  "model": "Q70",
+  "generations": {
+    "Mk2 (2018+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4981",
+        "width": "1844",
+        "height": "1514",
+        "wheelbase": "2901",
+        "weight": "1840",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.7 V6": [
+          {
+            "hp": "330",
+            "kw": "242.7",
+            "cc": "3696",
+            "tq": "366",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9.8",
+            "fsys": "Sequential Multi-Port Fuel Injection",
+            "name": "3.7L V6 7AT AWD (330 HP)"
+          },
+          {
+            "hp": "330",
+            "kw": "242.7",
+            "cc": "3696",
+            "tq": "366",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.4",
+            "fsys": "Sequential Multi-Port Fuel Injection",
+            "name": "3.7L V6 7AT FWD (330 HP)"
+          }
+        ],
+        "5.6 V8": [
+          {
+            "hp": "420",
+            "kw": "308.9",
+            "cc": "5552",
+            "tq": "565",
+            "fuel": "Hybrid",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "9.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.6L V8 7AT AWD (420 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2013-2018)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4945",
+        "width": "1844",
+        "height": "1501",
+        "wheelbase": "2901",
+        "weight": "1828",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Disc",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "245/50 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.2d": [
+          {
+            "hp": "168",
+            "kw": "123.6",
+            "cc": "2143",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "4.8",
+            "city": "5.7",
+            "hwy": "4.2",
+            "co2": "128",
+            "top": "220",
+            "acc": "8.9",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.2d 7AT RWD (168 HP)"
+          }
+        ],
+        "3.0d V6": [
+          {
+            "hp": "335",
+            "kw": "246.4",
+            "cc": "2993",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "comb": "7.5",
+            "city": "10.3",
+            "hwy": "5.9",
+            "co2": "199",
+            "top": "248",
+            "acc": "6.7",
+            "tank": "73.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0d V6 7AT RWD (235 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "364",
+            "kw": "268",
+            "cc": "3498",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "city": "8.1",
+            "hwy": "6.9",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 DRH 7AT RWD (365 HP)"
+          }
+        ],
+        "3.7 V6": [
+          {
+            "hp": "333",
+            "kw": "245",
+            "cc": "3696",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "3.7L V6 7AT AWD (334 HP)"
+          },
+          {
+            "hp": "333",
+            "kw": "245",
+            "cc": "3696",
+            "tq": "366",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "city": "13.1",
+            "hwy": "9",
+            "acc": "6.2",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "3.7L V6 7AT RWD (334 HP)"
+          }
+        ],
+        "5.6 V8": [
+          {
+            "hp": "426",
+            "kw": "313",
+            "cc": "5552",
+            "tq": "565",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "10.2",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "5.6L V8 7AT AWD (426 HP)"
+          },
+          {
+            "hp": "426",
+            "kw": "313",
+            "cc": "5552",
+            "tq": "565",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2018",
+            "euro": "Euro 5",
+            "city": "14.7",
+            "hwy": "9.8",
+            "tank": "73.8",
+            "fsys": "Direct Injection",
+            "name": "5.6L V8 7AT RWD (426 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

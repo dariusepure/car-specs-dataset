@@ -1,0 +1,82 @@
+{
+  "brand": "chrysler",
+  "model": "300M",
+  "generations": {
+    "Mk1 (1998-2004)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5001",
+        "width": "1892",
+        "height": "1415",
+        "wheelbase": "2870",
+        "weight": "1640",
+        "bootSpace": "530",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.7 V6": [
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "cc": "2736",
+            "tq": "255",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "10.5",
+            "city": "14.7",
+            "hwy": "8",
+            "top": "211",
+            "acc": "10.2",
+            "fsys": "Multipoint Injection",
+            "name": "2.7L V6 4AT FWD (200 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "252",
+            "kw": "185",
+            "cc": "3518",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "11.5",
+            "city": "16.1",
+            "hwy": "8.7",
+            "top": "230",
+            "acc": "8.8",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 4AT FWD (248 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

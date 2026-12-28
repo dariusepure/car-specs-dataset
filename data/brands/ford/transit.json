@@ -1,0 +1,82 @@
+{
+  "brand": "ford",
+  "model": "Transit",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "Turkey",
+        "United Kingdom",
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4971",
+        "width": "2029",
+        "height": "1963",
+        "wheelbase": "2934",
+        "weight": "1800",
+        "bootSpace": "1702",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "215/65 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "215/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 EcoBlue": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1955",
+            "tq": "390",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "7.2",
+            "co2": "186",
+            "fsys": "Common Rail",
+            "name": "2.0L EcoBlue 6AT (170 HP)"
+          }
+        ],
+        "2.0 GDI": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1999",
+            "tq": "195",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "9",
+            "city": "9.8",
+            "hwy": "8.1",
+            "tank": "59.8",
+            "fsys": "Sequential Electronic Direct Fuel Injection",
+            "name": "2.0L GDI 8AT (150 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "brand": "ferrari",
+  "model": "F12",
+  "generations": {
+    "Mk1 (2012+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4818",
+        "width": "1943",
+        "height": "1273",
+        "wheelbase": "2720",
+        "weight": "1630",
+        "bootSpace": "320",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Ceramic Discs",
+        "rearBrakes": "Ventilated Ceramic Discs",
+        "tires": [
+          {
+            "width": "255",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "255/35 R20"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "315/35 R20"
+          }
+        ]
+      },
+      "engines": {
+        "6.3 V12": [
+          {
+            "hp": "740",
+            "kw": "544",
+            "cc": "6262",
+            "tq": "690",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2014",
+            "euro": "Euro 5",
+            "comb": "15",
+            "co2": "350",
+            "top": "340",
+            "acc": "3.1",
+            "fsys": "Direct Injection",
+            "name": "6.3 V12 7AT (740 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

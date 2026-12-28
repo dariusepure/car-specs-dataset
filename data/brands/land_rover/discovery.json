@@ -1,0 +1,791 @@
+{
+  "brand": "land_rover",
+  "model": "Discovery",
+  "generations": {
+    "Mk4 (2013+)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Slovakia"
+      ],
+      "dimensions": {
+        "length": "4597",
+        "width": "2174",
+        "height": "1727",
+        "wheelbase": "2741",
+        "weight": "1948",
+        "bootSpace": "453",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "225/65 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "255/55 R19"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 D150": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1998",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.3",
+            "co2": "159",
+            "top": "195",
+            "acc": "11.1",
+            "tank": "65.1",
+            "fsys": "Common Rail",
+            "name": "2.0L D150 6MT FWD (150 HP) 5-Seat"
+          },
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1998",
+            "tq": "380",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.5",
+            "co2": "181",
+            "top": "190",
+            "acc": "11.4",
+            "tank": "65.1",
+            "fsys": "Common Rail",
+            "name": "2.0L D150 9AT AWD (150 HP) 5-Seat"
+          }
+        ],
+        "2.0 D180": [
+          {
+            "hp": "180",
+            "kw": "132.4",
+            "cc": "1998",
+            "tq": "430",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "co2": "183",
+            "top": "203",
+            "acc": "9.7",
+            "tank": "65.1",
+            "fsys": "Common Rail",
+            "name": "2.0L D180 9AT AWD (180 HP) 5-Seat"
+          }
+        ],
+        "2.0 SD4": [
+          {
+            "hp": "240",
+            "kw": "176.5",
+            "cc": "1999",
+            "tq": "500",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "6.5",
+            "co2": "171",
+            "top": "195",
+            "acc": "8.3",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.0L SD4 8AT AWD (240 HP)"
+          }
+        ],
+        "2.0 Si4": [
+          {
+            "hp": "241",
+            "kw": "177",
+            "cc": "1999",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "8",
+            "city": "10.6",
+            "hwy": "6.5",
+            "co2": "251",
+            "top": "200",
+            "acc": "8.2",
+            "tank": "68.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L Si4 9AT AWD (240 HP)"
+          },
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "1997",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "8.9",
+            "co2": "203",
+            "top": "217",
+            "acc": "7.6",
+            "tank": "68.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L Si4 9AT AWD (290 HP)"
+          }
+        ],
+        "2.2 SD4": [
+          {
+            "hp": "189",
+            "kw": "139",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "5.1",
+            "city": "5.8",
+            "hwy": "4.7",
+            "co2": "162",
+            "top": "188",
+            "acc": "10.1",
+            "tank": "68.5",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L SD4 6MT AWD (190 HP)"
+          },
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "2179",
+            "tq": "420",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "6.3",
+            "city": "7.4",
+            "hwy": "5.7",
+            "co2": "166",
+            "top": "188",
+            "acc": "8.7",
+            "tank": "68.5",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L SD4 9AT AWD (190 HP)"
+          }
+        ],
+        "2.2 TD4": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "5.7",
+            "city": "6.6",
+            "hwy": "5.2",
+            "co2": "149",
+            "top": "180",
+            "acc": "11.7",
+            "tank": "68.5",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 6MT AWD (150 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "2179",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2014",
+            "y1": "2019",
+            "euro": "Euro 5",
+            "comb": "5.7",
+            "city": "7",
+            "hwy": "5.4",
+            "co2": "159",
+            "top": "180",
+            "acc": "10.3",
+            "tank": "68.5",
+            "fsys": "Turbocharged Common Rail",
+            "name": "2.2L TD4 9AT AWD (150 HP)"
+          }
+        ],
+        "3.0 SCV6": [
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "2998",
+            "tq": "450",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "8",
+            "city": "8.7",
+            "hwy": "7.6",
+            "co2": "213",
+            "top": "195",
+            "acc": "8.1",
+            "tank": "86.3",
+            "fsys": "Direct Injection",
+            "name": "3.0L SCV6 8AT (340 HP)"
+          }
+        ],
+        "3.0 SDV6": [
+          {
+            "hp": "256",
+            "kw": "188",
+            "cc": "2998",
+            "tq": "601",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "comb": "8",
+            "city": "8.7",
+            "hwy": "7.6",
+            "co2": "213",
+            "top": "180",
+            "acc": "9.3",
+            "tank": "86.3",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L SDV6 8AT (256 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "258",
+            "kw": "189.8",
+            "cc": "2993",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "7.2",
+            "co2": "189",
+            "top": "209",
+            "acc": "8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0L V6 TD6 8AT AWD (258 HP)"
+          },
+          {
+            "hp": "340",
+            "kw": "250",
+            "cc": "2995",
+            "tq": "450",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "10.9",
+            "co2": "254",
+            "top": "209",
+            "acc": "7.1",
+            "fsys": "Supercharged Direct Injection",
+            "name": "3.0L V6 Si6 8AT AWD (340 HP)"
+          }
+        ],
+        "5.0 V8": [
+          {
+            "hp": "525",
+            "kw": "386.1",
+            "cc": "5000",
+            "tq": "625",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "top": "161",
+            "acc": "5.5",
+            "tank": "89.0",
+            "fsys": "Supercharged Direct Injection",
+            "name": "5.0L V8 8AT (525 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (1999-2009)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4699",
+        "width": "1880",
+        "height": "1890",
+        "wheelbase": "2540",
+        "weight": "2175",
+        "bootSpace": "422",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "235/75 R16"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "70",
+            "diameter": "17",
+            "raw": "235/70 R17"
+          },
+          {
+            "width": "255",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "255/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.5 Td5": [
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "2495",
+            "tq": "340",
+            "fuel": "Diesel",
+            "cyl": "L5",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "city": "11.5",
+            "hwy": "8.2",
+            "co2": "262",
+            "top": "157",
+            "acc": "15.3",
+            "fsys": "Direct Injection",
+            "name": "2.5 Td5"
+          },
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "2495",
+            "tq": "300",
+            "fuel": "Diesel",
+            "cyl": "L5",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "euro": "Euro 2",
+            "comb": "9.4",
+            "city": "11.5",
+            "hwy": "8.2",
+            "co2": "249",
+            "top": "157",
+            "acc": "15.3",
+            "fsys": "Direct Injection",
+            "name": "2.5 Td5"
+          }
+        ],
+        "2.7 Td": [
+          {
+            "hp": "190",
+            "kw": "140",
+            "cc": "2720",
+            "tq": "445",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "city": "11.5",
+            "hwy": "8.2",
+            "co2": "249",
+            "top": "180",
+            "acc": "11.5",
+            "fsys": "Common Rail",
+            "name": "2.7L Td 6MT AWD (190 HP)"
+          }
+        ],
+        "3.9 V8": [
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "3947",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "euro": "Euro 2",
+            "comb": "16.6",
+            "city": "23.3",
+            "hwy": "12.7",
+            "co2": "396",
+            "top": "170",
+            "acc": "11.7",
+            "fsys": "Multipoint Injection",
+            "name": "3.9 V8"
+          }
+        ],
+        "4.0 V8": [
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "3950",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 4 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2002",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "16.7",
+            "city": "22.8",
+            "hwy": "13.1",
+            "co2": "397",
+            "top": "170",
+            "acc": "12.8",
+            "fsys": "Multipoint Injection",
+            "name": "4.0 V8"
+          },
+          {
+            "hp": "219",
+            "kw": "161",
+            "cc": "4009",
+            "tq": "365",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Automatic Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "15",
+            "city": "20.8",
+            "hwy": "11.6",
+            "top": "180",
+            "acc": "11.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 6AT AWD (219 HP)"
+          }
+        ],
+        "4.4 V8": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "4394",
+            "tq": "427",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 6 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2009",
+            "euro": "Euro 3",
+            "comb": "15",
+            "city": "20.8",
+            "hwy": "11.6",
+            "co2": "354",
+            "top": "195",
+            "acc": "8.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.4L V8 6AT AWD (305 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1994-1999)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Slovakia"
+      ],
+      "dimensions": {
+        "length": "4481",
+        "width": "1791",
+        "height": "1910",
+        "wheelbase": "2540",
+        "weight": "1985",
+        "bootSpace": "1288",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.5 TDI": [
+          {
+            "hp": "113",
+            "kw": "83",
+            "cc": "2495",
+            "tq": "265",
+            "fuel": "Diesel",
+            "cyl": "V4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1994",
+            "y1": "1999",
+            "euro": "Euro 1",
+            "comb": "8.9",
+            "city": "11.3",
+            "hwy": "7.5",
+            "co2": "236",
+            "top": "146",
+            "acc": "18.5",
+            "fsys": "Direct Injection",
+            "name": "2.5L TDI 5MT AWD (113 HP)"
+          },
+          {
+            "hp": "122",
+            "kw": "90",
+            "cc": "2495",
+            "tq": "300",
+            "fuel": "Diesel",
+            "cyl": "V4",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1994",
+            "y1": "1999",
+            "euro": "Euro 1",
+            "comb": "9.9",
+            "city": "13",
+            "hwy": "8.1",
+            "co2": "262",
+            "top": "148",
+            "acc": "18.5",
+            "fsys": "Direct Injection",
+            "name": "2.5L TDI 4AT AWD (122 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "113",
+            "kw": "83",
+            "cc": "2495",
+            "tq": "265",
+            "fuel": "Diesel",
+            "cyl": "V4",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "1994",
+            "y1": "1999",
+            "euro": "Euro 1",
+            "comb": "8.9",
+            "city": "11.3",
+            "hwy": "7.5",
+            "co2": "236",
+            "top": "146",
+            "acc": "18.5",
+            "fsys": "Direct Injection",
+            "name": "2.5"
+          }
+        ],
+        "3.9 V8": [
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "3947",
+            "tq": "314",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Manual, 5 Speed",
+            "drv": "All Wheel Drive",
+            "y0": "1994",
+            "y1": "1999",
+            "euro": "Euro 1",
+            "comb": "16.4",
+            "city": "23.8",
+            "hwy": "12",
+            "co2": "390",
+            "top": "170",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection",
+            "name": "3.9 V8"
+          }
+        ],
+        "4.0 V8": [
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "3947",
+            "tq": "314",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1994",
+            "y1": "1999",
+            "euro": "Euro 1",
+            "comb": "16.4",
+            "city": "23.8",
+            "hwy": "12",
+            "co2": "391",
+            "top": "170",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 5MT AWD (185 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Slovakia"
+      ],
+      "dimensions": {
+        "length": "4521",
+        "width": "1791",
+        "height": "1930",
+        "wheelbase": "2540",
+        "weight": "1856",
+        "bootSpace": "1288",
+        "numberOfSeats": "",
+        "numberOfDoors": "3",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.5 TDI": [
+          {
+            "hp": "113",
+            "kw": "83",
+            "cc": "2495",
+            "tq": "265",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "8.6",
+            "co2": "228",
+            "top": "148",
+            "acc": "17.8",
+            "fsys": "Direct Injection",
+            "name": "2.5L TDI 5MT AWD (113 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "113",
+            "kw": "83",
+            "cc": "2495",
+            "tq": "264",
+            "fuel": "Diesel",
+            "cyl": "V4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "8.6",
+            "co2": "228",
+            "top": "148",
+            "acc": "17.8",
+            "fsys": "Direct Injection",
+            "name": "2.5L 5MT AWD (113 HP)"
+          }
+        ],
+        "3.5 V8": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "3528",
+            "tq": "260",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1990",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "15.6",
+            "co2": "371",
+            "top": "163",
+            "acc": "13.7",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V8 5MT AWD (155 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

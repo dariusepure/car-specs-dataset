@@ -1,0 +1,141 @@
+{
+  "brand": "ford",
+  "model": "GT",
+  "generations": {
+    "Mk2 (2017+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4798",
+        "width": "2113",
+        "height": "1110",
+        "wheelbase": "2710",
+        "weight": "1385",
+        "bootSpace": "11",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "20",
+            "raw": "245/35 R20"
+          },
+          {
+            "width": "325",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "325/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "656",
+            "kw": "482.5",
+            "cc": "3497",
+            "tq": "746",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "16.8",
+            "city": "21.4",
+            "hwy": "13.1",
+            "co2": "347",
+            "top": "348",
+            "fsys": "Turbocharged Direct And Indirect Injection",
+            "name": "3.5L V6 7AT (656 HP)"
+          },
+          {
+            "hp": "660",
+            "kw": "485.4",
+            "cc": "3497",
+            "tq": "746",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "7-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "top": "348",
+            "acc": "3.1",
+            "tank": "57.5",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.5L V6 7AT (660 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2004-2017)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4643",
+        "width": "1953",
+        "height": "1125",
+        "wheelbase": "2710",
+        "weight": "1580",
+        "bootSpace": "57",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "245/45 R18"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "40",
+            "diameter": "19",
+            "raw": "315/40 R19"
+          }
+        ]
+      },
+      "engines": {
+        "5.4L": [
+          {
+            "hp": "549",
+            "kw": "404",
+            "cc": "5409",
+            "tq": "678",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Manual, 6 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "2004",
+            "euro": "Euro 3",
+            "city": "19.6",
+            "hwy": "12.4",
+            "top": "330",
+            "acc": "3.9",
+            "fsys": "Electronic Injection",
+            "name": "5.4L 6MT (549 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

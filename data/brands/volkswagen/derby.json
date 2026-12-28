@@ -1,0 +1,71 @@
+{
+  "brand": "volkswagen",
+  "model": "Derby",
+  "generations": {
+    "Mk1 (1977-1981)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "3919",
+        "width": "1560",
+        "height": "1349",
+        "wheelbase": "2329",
+        "weight": "700",
+        "bootSpace": "425",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "hp": "50",
+            "kw": "37",
+            "cc": "1093",
+            "tq": "76",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1977",
+            "y1": "1981",
+            "euro": "Non-Euro",
+            "comb": "8.2",
+            "top": "145",
+            "acc": "15.4",
+            "fsys": "Carburetor",
+            "name": "1.1L 4MT (50 HP)"
+          }
+        ],
+        "1.3L": [
+          {
+            "hp": "60",
+            "kw": "44",
+            "cc": "1272",
+            "tq": "93",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1977",
+            "y1": "1981",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "top": "154",
+            "acc": "12.9",
+            "fsys": "Carburetor",
+            "name": "1.3L 4MT (60 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "brand": "citroen",
+  "model": "GSA",
+  "generations": {
+    "Mk1 (1979-1986)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.1L": [
+          {
+            "name": "1.1L 4MT FWD (56 HP)",
+            "hp": "56",
+            "cc": "1129",
+            "tq": "79",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1979",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "comb": "7.8",
+            "top": "148",
+            "acc": "17.9"
+          }
+        ],
+        "1.3L": [
+          {
+            "name": "1.3L 4MT FWD (65 HP)",
+            "hp": "65",
+            "cc": "1299",
+            "tq": "94",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1979",
+            "y1": "1986",
+            "euro": "Non-Euro",
+            "comb": "7.7",
+            "top": "160",
+            "acc": "14.2"
+          }
+        ]
+      }
+    }
+  }
+}

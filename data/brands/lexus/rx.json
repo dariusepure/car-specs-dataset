@@ -1,0 +1,906 @@
+{
+  "brand": "lexus",
+  "model": "RX",
+  "generations": {
+    "Mk6 (2022+)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4890",
+        "width": "1920",
+        "height": "1709",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "350 2.4L": [
+          {
+            "hp": "279",
+            "kw": "205.2",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "8.8",
+            "co2": "197",
+            "acc": "7.1",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "350 2.4L 8AT AWD (279 HP)",
+            "cc": "2400"
+          }
+        ],
+        "350h 2.5L": [
+          {
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Hybrid Transaxle Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "6.4",
+            "co2": "143",
+            "acc": "8",
+            "fsys": "Direct Injection",
+            "name": "350h 2.5L CVT AWD (245 HP)",
+            "cc": "2500"
+          }
+        ],
+        "450h+ 2.5L": [
+          {
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Hybrid Transaxle Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "1.2",
+            "co2": "26",
+            "acc": "7",
+            "fsys": "Direct Injection",
+            "name": "450h+ 2.5L PHEV CVT AWD (306 HP)",
+            "cc": "2500"
+          }
+        ],
+        "500h 2.4L": [
+          {
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "6-Automatic Speed",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "8.2",
+            "co2": "182",
+            "acc": "6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "500h 2.4L 6AT AWD (371 HP)",
+            "cc": "2400"
+          }
+        ]
+      }
+    },
+    "Mk5 (2016-2022)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4890",
+        "width": "1895",
+        "height": "1689",
+        "wheelbase": "2789",
+        "weight": "2090",
+        "bootSpace": "552",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "18",
+            "raw": "235/65 R18"
+          }
+        ]
+      },
+      "engines": {
+        "200t": [
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "7.9",
+            "city": "9.9",
+            "hwy": "6.6",
+            "co2": "184",
+            "top": "200",
+            "acc": "9.5",
+            "tank": "71.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "200t 6AT AWD (238 HP)"
+          },
+          {
+            "hp": "238",
+            "kw": "175",
+            "cc": "1998",
+            "tq": "350",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "9.8",
+            "hwy": "6.6",
+            "co2": "181",
+            "top": "200",
+            "acc": "9.2",
+            "tank": "71.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "200t 6AT FWD (238 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "3456",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Automatic Speed, E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.4",
+            "co2": "120",
+            "top": "200",
+            "acc": "8.1",
+            "tank": "65.1",
+            "fsys": "Monopoint Injection",
+            "name": "3.5L V6 8AT AWD (290 HP)"
+          }
+        ],
+        "350 3.5L": [
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3456",
+            "tq": "362",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "9",
+            "top": "200",
+            "acc": "8.2",
+            "fsys": "Sequential Multiport Fuel Injection",
+            "name": "350 3.5L V6 8AT AWD (295 HP)"
+          },
+          {
+            "hp": "295",
+            "kw": "217",
+            "cc": "3456",
+            "tq": "362",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "top": "198",
+            "acc": "8",
+            "tank": "73.1",
+            "fsys": "Sequential Multiport Fuel Injection",
+            "name": "350 3.5L V6 8AT FWD (295 HP)"
+          }
+        ],
+        "350 V6": [
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "3456",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic (Ect)",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "9",
+            "top": "200",
+            "acc": "8.2",
+            "tank": "67.0",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 8AT AWD (295 HP)"
+          },
+          {
+            "hp": "299",
+            "kw": "220",
+            "cc": "3456",
+            "tq": "363",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic (Ect)",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "top": "200",
+            "acc": "8",
+            "tank": "67.0",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 8AT FWD (295 HP)"
+          }
+        ],
+        "350L 3.5L": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "3456",
+            "tq": "357",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.4",
+            "top": "200",
+            "fsys": "Sequential Multiport Fuel Injection",
+            "name": "350L 3.5L V6 8AT AWD (290 HP)"
+          }
+        ],
+        "450h eCVT": [
+          {
+            "hp": "308",
+            "kw": "226.5",
+            "cc": "3456",
+            "tq": "363",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2019",
+            "y1": "2022",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "7.6",
+            "hwy": "8.4",
+            "co2": "120",
+            "top": "180",
+            "acc": "7.9",
+            "fsys": "Monopoint Injection",
+            "name": "450h eCVT AWD (308 HP)"
+          }
+        ],
+        "450h V6": [
+          {
+            "hp": "263",
+            "kw": "193.4",
+            "cc": "3456",
+            "tq": "335",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "5.2",
+            "city": "5.2",
+            "hwy": "5.2",
+            "co2": "120",
+            "top": "200",
+            "acc": "7.7",
+            "tank": "65.1",
+            "fsys": "Monopoint Injection",
+            "name": "450h V6 eCVT AWD (313 HP)"
+          },
+          {
+            "hp": "263",
+            "kw": "193.4",
+            "cc": "3456",
+            "tq": "335",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "E-Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "7.6",
+            "hwy": "7.8",
+            "co2": "120",
+            "top": "180",
+            "acc": "8",
+            "tank": "65.1",
+            "fsys": "Monopoint Injection",
+            "name": "450h V6 eCVT FWD (313 HP)"
+          },
+          {
+            "hp": "308",
+            "kw": "226.5",
+            "cc": "3456",
+            "tq": "363",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "8-Automatic Speed, E-Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2019",
+            "euro": "Euro 6",
+            "comb": "7.8",
+            "city": "7.6",
+            "hwy": "8.4",
+            "co2": "120",
+            "top": "180",
+            "acc": "7.9",
+            "tank": "65.1",
+            "fsys": "Monopoint Injection",
+            "name": "450h V6 eCVT AWD (308 HP)"
+          }
+        ]
+      }
+    },
+    "Mk4 (2012-2016)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4770",
+        "width": "1885",
+        "height": "1684",
+        "wheelbase": "2741",
+        "weight": "1970",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "235/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "270": [
+          {
+            "hp": "188",
+            "kw": "138.3",
+            "cc": "2671",
+            "tq": "252",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "10",
+            "top": "180",
+            "acc": "8.2",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "270 FWD 6AT (188 HP)"
+          }
+        ],
+        "350": [
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "city": "13.1",
+            "hwy": "9.8",
+            "co2": "250",
+            "top": "180",
+            "acc": "8.1",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "350 AWD 6AT (273 HP)"
+          },
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9.4",
+            "top": "180",
+            "acc": "7.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "350 FWD 6AT (273 HP)"
+          }
+        ],
+        "350 F": [
+          {
+            "hp": "273",
+            "kw": "201",
+            "cc": "3456",
+            "tq": "336",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "top": "180",
+            "acc": "7.7",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "350 F SPORT AWD 8AT (273 HP)"
+          }
+        ],
+        "450h V6": [
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "3456",
+            "tq": "317",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "8.1",
+            "city": "7.8",
+            "hwy": "8.4",
+            "co2": "145",
+            "top": "180",
+            "acc": "7.4",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "450h V6 AWD CVT (299 HP)"
+          },
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "3456",
+            "tq": "317",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "7.8",
+            "city": "7.4",
+            "hwy": "8.4",
+            "co2": "145",
+            "top": "180",
+            "acc": "7.8",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "450h V6 FWD CVT (299 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2008-2012)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4768",
+        "width": "1885",
+        "height": "1684",
+        "wheelbase": "2738",
+        "weight": "1970",
+        "bootSpace": "496",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "235/60 R18"
+          }
+        ]
+      },
+      "engines": {
+        "350": [
+          {
+            "hp": "277",
+            "kw": "204",
+            "cc": "3456",
+            "tq": "348",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "10.6",
+            "city": "14.3",
+            "hwy": "8.4",
+            "co2": "250",
+            "top": "200",
+            "acc": "8",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "350 AWD 6AT (277 HP)"
+          },
+          {
+            "hp": "277",
+            "kw": "204",
+            "cc": "3456",
+            "tq": "346",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "10.6",
+            "city": "14.3",
+            "hwy": "8.4",
+            "co2": "250",
+            "top": "200",
+            "acc": "8",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "350 FWD 6AT (277 HP)"
+          }
+        ],
+        "450h": [
+          {
+            "hp": "249",
+            "kw": "183",
+            "cc": "3456",
+            "tq": "317",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Ecvt",
+            "drv": "All Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "8.7",
+            "city": "8.4",
+            "hwy": "9",
+            "co2": "148",
+            "top": "200",
+            "acc": "7.8",
+            "tank": "71.9",
+            "fsys": "Multipoint Injection",
+            "name": "450h AWD CVT (299 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2004-2008)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4740",
+        "width": "1839",
+        "height": "1679",
+        "wheelbase": "2720",
+        "weight": "1835",
+        "bootSpace": "439",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "225/60 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "300 V6": [
+          {
+            "hp": "204",
+            "kw": "150",
+            "cc": "2995",
+            "tq": "283",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "12.2",
+            "city": "16.9",
+            "hwy": "9.4",
+            "co2": "288",
+            "top": "200",
+            "acc": "9",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "300 V6 5AT FWD (204 HP)"
+          }
+        ],
+        "330 V6": [
+          {
+            "hp": "226",
+            "kw": "166",
+            "cc": "3309",
+            "tq": "323",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "10.9",
+            "city": "12.4",
+            "hwy": "9.4",
+            "co2": "259",
+            "top": "190",
+            "acc": "7.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "330 V6 5AT FWD (223 HP)"
+          }
+        ],
+        "350 V6": [
+          {
+            "hp": "275",
+            "kw": "202",
+            "cc": "3456",
+            "tq": "342",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "5-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "11.2",
+            "co2": "267",
+            "top": "200",
+            "acc": "7.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "350 V6 5AT AWD (272 HP)"
+          }
+        ],
+        "400h V6": [
+          {
+            "hp": "210",
+            "kw": "154.5",
+            "cc": "3311",
+            "tq": "287",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "All Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "8.1",
+            "city": "9.1",
+            "hwy": "7.6",
+            "co2": "192",
+            "top": "200",
+            "acc": "7.6",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "400h V6 CVT AWD (210 HP)"
+          },
+          {
+            "hp": "270",
+            "kw": "198.6",
+            "cc": "3456",
+            "tq": "342",
+            "fuel": "Hybrid",
+            "cyl": "V6",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "comb": "8.1",
+            "city": "9.1",
+            "hwy": "7.6",
+            "top": "200",
+            "acc": "7.5",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "400h V6 CVT FWD (210 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1998-2003)": {
+      "manufacturingCountries": [
+        "Japan",
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "4575",
+        "width": "1816",
+        "height": "1666",
+        "wheelbase": "2649",
+        "weight": "1720",
+        "bootSpace": "490",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "70",
+            "diameter": "16",
+            "raw": "225/70 R16"
+          }
+        ]
+      },
+      "engines": {
+        "300": [
+          {
+            "hp": "160",
+            "kw": "118",
+            "cc": "2362",
+            "tq": "221",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "9.4",
+            "city": "13.1",
+            "hwy": "10.7",
+            "co2": "224",
+            "top": "180",
+            "acc": "8.5",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "300 4AT FWD (240 HP)"
+          }
+        ],
+        "300 V6": [
+          {
+            "hp": "220",
+            "kw": "162",
+            "cc": "2995",
+            "tq": "304",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1998",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "10.5",
+            "city": "17.7",
+            "hwy": "10.3",
+            "co2": "251",
+            "top": "180",
+            "acc": "8.8",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "300 V6 4AT AWD (220 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

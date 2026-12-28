@@ -1,0 +1,207 @@
+{
+  "brand": "toyota",
+  "model": "Previa",
+  "generations": {
+    "Mk2 (2000-2005)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4780",
+        "width": "1790",
+        "height": "1770",
+        "wheelbase": "2900",
+        "weight": "1630",
+        "bootSpace": "515",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "205/65 R15"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 D4-D": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1995",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "7.2",
+            "co2": "191",
+            "tank": "75.0",
+            "fsys": "Direct Injection",
+            "name": "2.0L D4-D 4AT FWD (116 HP)"
+          },
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1995",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "7.2",
+            "co2": "191",
+            "top": "175",
+            "acc": "13.8",
+            "tank": "75.0",
+            "fsys": "Direct Injection",
+            "name": "2.0L D4-D 5MT FWD (116 HP)"
+          }
+        ],
+        "2.4 VVT-i": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1995",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "9.5",
+            "city": "12.2",
+            "hwy": "8",
+            "top": "185",
+            "acc": "10.9",
+            "tank": "75.0",
+            "fsys": "Direct Injection",
+            "name": "2.4L VVT-i 5MT AWD (156 HP)"
+          },
+          {
+            "hp": "156",
+            "kw": "115",
+            "cc": "2362",
+            "tq": "225",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "9.4",
+            "co2": "226",
+            "top": "185",
+            "acc": "11",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L VVT-i 5MT FWD (156 HP)"
+          }
+        ],
+        "3.0L": [
+          {
+            "hp": "220",
+            "kw": "161.8",
+            "cc": "2980",
+            "tq": "304",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "city": "15",
+            "hwy": "10",
+            "top": "180",
+            "tank": "75.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.0L 4AT FWD (220 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1992-1998)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4750",
+        "width": "1801",
+        "height": "1781",
+        "wheelbase": "2860",
+        "weight": "1691",
+        "bootSpace": "671",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.4i": [
+          {
+            "hp": "132",
+            "kw": "97",
+            "cc": "2438",
+            "tq": "204",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1992",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "11.6",
+            "co2": "261.8",
+            "top": "171",
+            "acc": "13.4",
+            "fsys": "Multipoint Injection",
+            "name": "2.4i 4AT AWD (132 HP)"
+          },
+          {
+            "hp": "132",
+            "kw": "97",
+            "cc": "2438",
+            "tq": "204",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1992",
+            "y1": "1998",
+            "euro": "Euro 1",
+            "comb": "11",
+            "co2": "261.8",
+            "top": "175",
+            "acc": "11.5",
+            "fsys": "Multipoint Injection",
+            "name": "2.4i 5MT RWD (132 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

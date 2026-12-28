@@ -1,0 +1,101 @@
+{
+  "brand": "buick",
+  "model": "Terraza",
+  "generations": {
+    "Mk1 (2005-2007)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5207",
+        "width": "1829",
+        "height": "1829",
+        "wheelbase": "3076",
+        "weight": "2028",
+        "bootSpace": "3831",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "225/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "3498",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2005",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "city": "13.8",
+            "hwy": "10.8",
+            "top": "180",
+            "acc": "11",
+            "tank": "95.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 4AT AWD (203 HP)"
+          },
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "3498",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "city": "13.1",
+            "hwy": "9.8",
+            "top": "180",
+            "acc": "11",
+            "tank": "95.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.5L V6 4AT FWD (203 HP)"
+          }
+        ],
+        "3.9 V6": [
+          {
+            "hp": "237",
+            "kw": "174.3",
+            "cc": "3880",
+            "tq": "324",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2007",
+            "euro": "Euro 4",
+            "city": "13.1",
+            "hwy": "9.4",
+            "top": "175",
+            "tank": "95.0",
+            "fsys": "Multipoint Injection",
+            "name": "3.9L V6 4AT FWD (237 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

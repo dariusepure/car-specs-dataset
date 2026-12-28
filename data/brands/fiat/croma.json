@@ -1,0 +1,508 @@
+{
+  "brand": "fiat",
+  "model": "Croma",
+  "generations": {
+    "Mk3 (2005-2011)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4755",
+        "width": "1775",
+        "height": "1598",
+        "wheelbase": "2700",
+        "weight": "1430",
+        "bootSpace": "498",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1796",
+            "tq": "175",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "7.5",
+            "city": "6.1",
+            "hwy": "9.9",
+            "co2": "178",
+            "top": "206",
+            "acc": "10.2",
+            "tank": "62.1",
+            "fsys": "Electronic Injection",
+            "name": "1.8L 5MT FWD (140 HP)"
+          }
+        ],
+        "1.9 Multijet": [
+          {
+            "hp": "120",
+            "kw": "88",
+            "cc": "1910",
+            "tq": "280",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "6.1",
+            "city": "7.9",
+            "hwy": "5",
+            "co2": "160",
+            "top": "195",
+            "acc": "11.3",
+            "tank": "62.1",
+            "fsys": "Common Rail",
+            "name": "1.9L Multijet 6MT FWD (120 HP)"
+          },
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1910",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "6.1",
+            "city": "8.2",
+            "hwy": "4.9",
+            "co2": "161",
+            "top": "210",
+            "acc": "9.6",
+            "tank": "62.1",
+            "fsys": "Common Rail",
+            "name": "1.9L Multijet 6MT FWD (150 HP)"
+          }
+        ],
+        "2.2L": [
+          {
+            "hp": "147",
+            "kw": "108",
+            "cc": "2198",
+            "tq": "203",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8.6",
+            "city": "11.5",
+            "hwy": "7",
+            "co2": "204",
+            "top": "210",
+            "acc": "10.1",
+            "tank": "62.1",
+            "fsys": "Electronic Injection",
+            "name": "2.2L 5MT FWD (147 HP)"
+          }
+        ],
+        "2.4 Multijet": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "2387",
+            "tq": "400",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2011",
+            "euro": "Euro 4",
+            "comb": "8",
+            "city": "11.5",
+            "hwy": "6",
+            "co2": "212",
+            "top": "216",
+            "acc": "8.5",
+            "tank": "62.1",
+            "fsys": "Common Rail",
+            "name": "2.4L Multijet 6AT FWD (200 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (1991-1996)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "2997",
+        "width": "1760",
+        "height": "1440",
+        "wheelbase": "2659",
+        "weight": "1200",
+        "bootSpace": "498",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.9 Turbo": [
+          {
+            "hp": "92",
+            "kw": "68",
+            "cc": "1929",
+            "tq": "196",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "5.6",
+            "co2": "148",
+            "top": "180",
+            "acc": "12.7",
+            "tank": "65.1",
+            "fsys": "Direct Injection",
+            "name": "1.9L Turbo D 5MT FWD (92 HP)"
+          }
+        ],
+        "2.0 Turbo": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1995",
+            "tq": "247",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "9",
+            "co2": "214",
+            "top": "210",
+            "acc": "8.2",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L Turbo 5MT FWD (150 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1995",
+            "tq": "162",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "8.9",
+            "co2": "212",
+            "top": "190",
+            "acc": "10.5",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT FWD (116 HP)"
+          },
+          {
+            "hp": "137",
+            "kw": "101",
+            "cc": "1995",
+            "tq": "180",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "10.1",
+            "co2": "219",
+            "top": "200",
+            "acc": "10.1",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT FWD (137 HP)"
+          }
+        ],
+        "2.5 Turbo": [
+          {
+            "hp": "118",
+            "kw": "87",
+            "cc": "2500",
+            "tq": "247",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "7.2",
+            "co2": "190",
+            "top": "192",
+            "acc": "11.5",
+            "tank": "65.1",
+            "fsys": "Indirect Injection",
+            "name": "2.5L Turbo D 5MT FWD (118 HP)"
+          }
+        ],
+        "2.5L": [
+          {
+            "hp": "162",
+            "kw": "119",
+            "cc": "2492",
+            "tq": "213",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1991",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "10",
+            "co2": "238",
+            "top": "212",
+            "acc": "8.6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L 5MT FWD (162 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1986-1991)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4498",
+        "width": "1758",
+        "height": "1427",
+        "wheelbase": "2659",
+        "weight": "1142",
+        "bootSpace": "498",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.9 TD": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1929",
+            "tq": "186",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "5.1",
+            "co2": "135",
+            "top": "180",
+            "acc": "12.5",
+            "tank": "65.1",
+            "fsys": "Direct Injection",
+            "name": "1.9L TD 5MT FWD (90 HP)"
+          }
+        ],
+        "2.0 Turbo": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1995",
+            "tq": "247",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "co2": "198",
+            "top": "210",
+            "acc": "7.9",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L Turbo 5MT FWD (150 HP)"
+          },
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "1995",
+            "tq": "235",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "8.2",
+            "co2": "195",
+            "top": "210",
+            "acc": "7.8",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L Turbo 5MT FWD (155 HP)"
+          }
+        ],
+        "2.0i": [
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "1995",
+            "tq": "162",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "8.3",
+            "co2": "198",
+            "top": "191",
+            "acc": "10.4",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.0i 5MT FWD (120 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1995",
+            "tq": "169",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "7.1",
+            "co2": "169",
+            "top": "180",
+            "acc": "11.8",
+            "tank": "65.1",
+            "fsys": "Carburetor",
+            "name": "2.0L 5MT FWD (90 HP)"
+          }
+        ],
+        "2.5 D": [
+          {
+            "hp": "75",
+            "kw": "55",
+            "cc": "2499",
+            "tq": "162",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "6.2",
+            "co2": "164",
+            "top": "165",
+            "acc": "16.5",
+            "tank": "65.1",
+            "fsys": "Indirect Injection",
+            "name": "2.5L D 5MT FWD (75 HP)"
+          }
+        ],
+        "2.5 TD": [
+          {
+            "hp": "101",
+            "kw": "74",
+            "cc": "2445",
+            "tq": "217",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "6.9",
+            "co2": "183",
+            "top": "185",
+            "acc": "11.9",
+            "tank": "65.1",
+            "fsys": "Indirect Injection",
+            "name": "2.5L TD 5MT FWD (101 HP)"
+          },
+          {
+            "hp": "116",
+            "kw": "85",
+            "cc": "2499",
+            "tq": "245",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "1986",
+            "y1": "1991",
+            "euro": "Non-Euro",
+            "comb": "7",
+            "co2": "185",
+            "top": "195",
+            "acc": "11.5",
+            "tank": "65.1",
+            "fsys": "Indirect Injection",
+            "name": "2.5L TD 5MT FWD (116 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

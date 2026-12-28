@@ -1,0 +1,426 @@
+{
+  "brand": "gmc",
+  "model": "Terrain",
+  "generations": {
+    "Mk3 (2022+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4597",
+        "width": "1892",
+        "height": "1671",
+        "wheelbase": "2731",
+        "weight": "1563",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "235/65 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "tq": "275",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 9AT (170 HP)",
+            "cc": "1490"
+          },
+          {
+            "hp": "175",
+            "kw": "128.7",
+            "cc": "1490",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 8AT AWD (175 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2016-2021)": {
+      "manufacturingCountries": [
+        "Canada",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4651",
+        "width": "1844",
+        "height": "1661",
+        "wheelbase": "2725",
+        "weight": "1509",
+        "bootSpace": "847",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "235/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1490",
+            "tq": "275",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 6AT AWD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "1490",
+            "tq": "275",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 6AT (170 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "137",
+            "kw": "100.8",
+            "cc": "1598",
+            "tq": "325",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L 6AT (137 HP)"
+          },
+          {
+            "hp": "137",
+            "kw": "100.8",
+            "cc": "1598",
+            "tq": "325",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L 6AT AWD (137 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 9AT (252 HP)"
+          },
+          {
+            "hp": "252",
+            "kw": "185.3",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2021",
+            "euro": "Euro 6",
+            "tank": "56.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 9AT AWD (252 HP)"
+          }
+        ],
+        "2.4 VVT": [
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "2384",
+            "tq": "233",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2017",
+            "euro": "Euro 6",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "2.4L VVT 6AT AWD (182 HP)"
+          },
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "2384",
+            "tq": "233",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2017",
+            "euro": "Euro 6",
+            "comb": "9.4",
+            "city": "11.2",
+            "hwy": "7.6",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "2.4L VVT 6AT FWD (182 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3564",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2016",
+            "y1": "2017",
+            "euro": "Euro 6",
+            "city": "14.7",
+            "hwy": "7.4",
+            "acc": "6.9",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 VVT 6AT AWD (301 HP)"
+          },
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3564",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2017",
+            "euro": "Euro 6",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "68.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 VVT 6AT FWD (301 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2009-2016)": {
+      "manufacturingCountries": [
+        "Canada",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4707",
+        "width": "1849",
+        "height": "1684",
+        "wheelbase": "2858",
+        "weight": "1723",
+        "bootSpace": "895",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Vented Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.4 DOHC": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "2384",
+            "tq": "233",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "13.1",
+            "city": "11.8",
+            "hwy": "8.1",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "2.4L DOHC 6AT AWD (180 HP)"
+          },
+          {
+            "hp": "185",
+            "kw": "136",
+            "cc": "2384",
+            "tq": "236",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "9",
+            "city": "11.2",
+            "hwy": "7.8",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "2.4L DOHC 6AT FWD (182 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "268",
+            "kw": "197",
+            "cc": "2997",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "12.4",
+            "city": "14.7",
+            "hwy": "10.2",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "3.0L V6 DOHC AWD (264 HP)"
+          },
+          {
+            "hp": "268",
+            "kw": "197",
+            "cc": "2997",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9.8",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "3.0L V6 DOHC FWD (264 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3564",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "city": "14.7",
+            "hwy": "10.2",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 DOHC 6AT AWD (301 HP)"
+          },
+          {
+            "hp": "305",
+            "kw": "224",
+            "cc": "3564",
+            "tq": "369",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2009",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "11.8",
+            "city": "12.4",
+            "hwy": "9.8",
+            "tank": "79.1",
+            "fsys": "Direct Injection",
+            "name": "3.6L V6 DOHC 6AT FWD (301 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

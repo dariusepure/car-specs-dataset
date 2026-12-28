@@ -1,0 +1,78 @@
+{
+  "brand": "dacia",
+  "model": "1325 Liberta",
+  "generations": {
+    "Mk1 (1990-1996)": {
+      "manufacturingCountries": [
+        "Romania"
+      ],
+      "dimensions": {
+        "length": "4150",
+        "width": "1636",
+        "height": "1430",
+        "wheelbase": "2441",
+        "weight": "935",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "165/70 R13"
+          }
+        ]
+      },
+      "engines": {
+        "1.4L": [
+          {
+            "hp": "62",
+            "kw": "45.6",
+            "cc": "1397",
+            "tq": "100",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1990",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "8.2",
+            "top": "145",
+            "acc": "17.5",
+            "fsys": "Carburetor",
+            "name": "1.4L 5MT (62 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "75",
+            "kw": "55.2",
+            "cc": "1579",
+            "tq": "120",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1990",
+            "y1": "1996",
+            "euro": "Non-Euro",
+            "comb": "9.3",
+            "top": "159",
+            "acc": "13",
+            "fsys": "Carburetor",
+            "name": "1.6L 5MT (75 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

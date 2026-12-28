@@ -1,0 +1,86 @@
+{
+  "brand": "mercedes_benz",
+  "model": "EQS",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "5126",
+        "width": "1958",
+        "height": "1717",
+        "wheelbase": "3211",
+        "weight": "2480",
+        "bootSpace": "566",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "450": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "450 4MATIC AWD (260 HP)"
+          }
+        ],
+        "450+": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "450+ RWD (360 HP)"
+          }
+        ],
+        "450+ 245": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "6.2",
+            "fsys": "Electric",
+            "name": "450+ 245 KW RWD (333 HP)"
+          }
+        ],
+        "580": [
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "580 4MATIC AWD (544 HP)"
+          },
+          {
+            "fuel": "Electric",
+            "gb": "1-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "acc": "4.3",
+            "fsys": "Electric",
+            "name": "580 4MATIC 385 KW AWD (523 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

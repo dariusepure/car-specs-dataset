@@ -1,0 +1,65 @@
+{
+  "brand": "kia",
+  "model": "Carnival",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "South Korea"
+      ],
+      "dimensions": {
+        "length": "5156",
+        "width": "2266",
+        "height": "1740",
+        "wheelbase": "3091",
+        "weight": "1985",
+        "bootSpace": "1138",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Disc",
+        "rearBrakes": "Solid Disc",
+        "tires": []
+      },
+      "engines": {
+        "3.5 V6": [
+          {
+            "hp": "290",
+            "kw": "213.3",
+            "cc": "3470",
+            "tq": "355",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "9",
+            "tank": "71.9",
+            "fsys": "Direct Injection",
+            "name": "3.5L V6 8AT (290 HP)"
+          },
+          {
+            "hp": "291",
+            "kw": "214",
+            "cc": "3470",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "tank": "71.9",
+            "fsys": "Gasoline Direct Injection And Multi Port Injection",
+            "name": "3.5L V6 8AT (290 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

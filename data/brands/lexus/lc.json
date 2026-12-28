@@ -1,0 +1,121 @@
+{
+  "brand": "lexus",
+  "model": "LC",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4760",
+        "width": "1920",
+        "height": "1349",
+        "wheelbase": "2870",
+        "weight": "",
+        "bootSpace": "96",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "5.0 V8": [
+          {
+            "hp": "471",
+            "kw": "346.4",
+            "cc": "4998",
+            "tq": "540",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "13.1",
+            "city": "15.7",
+            "hwy": "9.4",
+            "top": "270",
+            "acc": "4.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "5.0L V8 10AT (471 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2017-2021)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4760",
+        "width": "1920",
+        "height": "1346",
+        "wheelbase": "2870",
+        "weight": "1935",
+        "bootSpace": "198",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "500 V8": [
+          {
+            "hp": "475",
+            "kw": "349.4",
+            "cc": "4968",
+            "tq": "530",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "10-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "11.5",
+            "city": "17.4",
+            "hwy": "8",
+            "co2": "263",
+            "top": "270",
+            "acc": "4.7",
+            "fsys": "Direct Injection",
+            "name": "500 V8 10AT RWD (475 HP)"
+          }
+        ],
+        "500h eCVT+4AT": [
+          {
+            "hp": "300",
+            "kw": "220.7",
+            "cc": "3456",
+            "tq": "348",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "V6",
+            "gb": "Ecvt+4At",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "euro": "Euro 6",
+            "comb": "6.4",
+            "city": "7.2",
+            "hwy": "5.9",
+            "co2": "145",
+            "top": "249",
+            "acc": "5",
+            "fsys": "Direct Injection",
+            "name": "500h eCVT+4AT RWD (360 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "brand": "citroen",
+  "model": "2CV",
+  "generations": {
+    "Mk1 (1949-1990)": {
+      "manufacturingCountries": [
+        "France"
+      ],
+      "dimensions": {
+        "length": "3780",
+        "width": "1481",
+        "height": "1600",
+        "wheelbase": "2400",
+        "weight": "505",
+        "bootSpace": "320",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "0.4L": [
+          {
+            "hp": "10",
+            "kw": "7",
+            "cc": "375",
+            "tq": "23",
+            "fuel": "Gasoline",
+            "cyl": "H2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1949",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "5",
+            "top": "63",
+            "fsys": "Carburetor",
+            "name": "0.4L 4MT FWD (10 HP)"
+          },
+          {
+            "hp": "12",
+            "kw": "8.8",
+            "cc": "425",
+            "tq": "23",
+            "fuel": "Gasoline",
+            "cyl": "H2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1949",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "5",
+            "top": "77",
+            "fsys": "Carburetor",
+            "name": "0.4L 4MT FWD (12 HP)"
+          },
+          {
+            "hp": "24",
+            "kw": "17.7",
+            "cc": "435",
+            "tq": "28",
+            "fuel": "Gasoline",
+            "cyl": "H2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1949",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "5.4",
+            "top": "101",
+            "acc": "45",
+            "fsys": "Carburetor",
+            "name": "0.4L 4MT FWD (24 HP)"
+          }
+        ],
+        "0.6L": [
+          {
+            "hp": "29",
+            "kw": "21.3",
+            "cc": "602",
+            "tq": "39",
+            "fuel": "Gasoline",
+            "cyl": "H2",
+            "gb": "4-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1949",
+            "y1": "1990",
+            "euro": "Non-Euro",
+            "comb": "5.4",
+            "top": "115",
+            "acc": "33.5",
+            "fsys": "Carburetor",
+            "name": "0.6L 4MT FWD (29 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

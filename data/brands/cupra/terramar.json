@@ -1,0 +1,101 @@
+{
+  "brand": "cupra",
+  "model": "Terramar",
+  "generations": {
+    "Mk1 (2025+)": {
+      "manufacturingCountries": [
+        "Hungary"
+      ],
+      "dimensions": {
+        "length": "4519",
+        "width": "1585",
+        "height": "1869",
+        "wheelbase": "2682",
+        "weight": "1563",
+        "bootSpace": "541",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "55",
+            "diameter": "18",
+            "raw": "235/55 R18"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 eTSI": [
+          {
+            "hp": "150",
+            "kw": "110.3",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "comb": "6.1",
+            "co2": "139",
+            "top": "204",
+            "acc": "9.3",
+            "tank": "54.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L eTSI MHEV 7AT FWD (150 HP)"
+          }
+        ],
+        "1.5 TSI PHEV": [
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "1498",
+            "tq": "250",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic Dsg",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "comb": "0.4",
+            "co2": "10",
+            "top": "216",
+            "acc": "7.3",
+            "tank": "45.0",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L TSI PHEV 6AT FWD (272 HP)"
+          }
+        ],
+        "2.0 TSI": [
+          {
+            "hp": "265",
+            "kw": "194.9",
+            "cc": "1984",
+            "tq": "400",
+            "fuel": "Plug-In Hybrid",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic Dsg",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "comb": "8.4",
+            "co2": "191",
+            "top": "243",
+            "acc": "5.9",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L TSI 7AT AWD (265 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

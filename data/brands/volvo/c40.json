@@ -1,0 +1,51 @@
+{
+  "brand": "volvo",
+  "model": "C40",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Belgium"
+      ],
+      "dimensions": {
+        "length": "4430",
+        "width": "2035",
+        "height": "1582",
+        "wheelbase": "2703",
+        "weight": "",
+        "bootSpace": "413",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "69 KWh": [
+          {
+            "fuel": "Electric",
+            "y0": "2022",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "69 KWh"
+          }
+        ],
+        "78 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "4.9",
+            "fsys": "Electric",
+            "name": "78 KWh (408 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "brand": "dacia",
+  "model": "Jogger",
+  "generations": {
+    "Mk1 (2021+)": {
+      "manufacturingCountries": [
+        "Romania",
+        "Morocco"
+      ],
+      "dimensions": {
+        "length": "4547",
+        "width": "1783",
+        "height": "1631",
+        "wheelbase": "2898",
+        "weight": "1223",
+        "bootSpace": "708",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drum",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.0 TCe": [
+          {
+            "hp": "91",
+            "kw": "66.9",
+            "cc": "999",
+            "tq": "160",
+            "fuel": "Liquefied Petroleum Gas (Lpg)",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "7.6",
+            "co2": "119",
+            "top": "175",
+            "acc": "12.5",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.0L TCe EGO-G 6MT FWD (101 HP)"
+          },
+          {
+            "hp": "110",
+            "kw": "80.9",
+            "cc": "999",
+            "tq": "200",
+            "fuel": "Gasoline",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "5.6",
+            "co2": "127",
+            "top": "183",
+            "acc": "10.5",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.0L TCe 6MT FWD (110 HP)"
+          }
+        ],
+        "1.0 TCe ECO-G": [
+          {
+            "hp": "91",
+            "kw": "66.9",
+            "cc": "999",
+            "tq": "160",
+            "fuel": "Liquefied Petroleum Gas (Lpg)",
+            "cyl": "L3",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2021",
+            "euro": "Euro 6",
+            "comb": "6",
+            "co2": "135",
+            "top": "172",
+            "acc": "11.2",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.0L TCe ECO-G 6MT FWD (101 HP)"
+          }
+        ],
+        "1.6 FHEV": [
+          {
+            "hp": "94",
+            "kw": "69.1",
+            "cc": "1598",
+            "tq": "148",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "Automatic Transmission Multi-Mode",
+            "drv": "Front Wheel Drive",
+            "y0": "2023",
+            "euro": "Euro 6",
+            "comb": "4.8",
+            "co2": "108",
+            "top": "167",
+            "acc": "9.8",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.6L FHEV FWD (141 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

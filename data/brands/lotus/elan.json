@@ -1,0 +1,143 @@
+{
+  "brand": "lotus",
+  "model": "Elan",
+  "generations": {
+    "Mk2 (1989-1994)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3802",
+        "width": "1735",
+        "height": "1229",
+        "wheelbase": "2250",
+        "weight": "997",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "15",
+            "raw": "205/50 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.6i 16V": [
+          {
+            "hp": "167",
+            "kw": "122.8",
+            "cc": "1588",
+            "tq": "201",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "8.9",
+            "city": "10.8",
+            "hwy": "6.7",
+            "top": "220",
+            "acc": "7.2",
+            "tank": "46.2",
+            "fsys": "Electronic Injection",
+            "name": "1.6i 16V 5MT (167 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "132",
+            "kw": "97",
+            "cc": "1588",
+            "tq": "142",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "top": "196",
+            "tank": "46.2",
+            "fsys": "Electronic Injection",
+            "name": "1.6L 5MT (132 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1962-1973)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "3688",
+        "width": "1422",
+        "height": "1105",
+        "wheelbase": "2134",
+        "weight": "585",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.5L": [
+          {
+            "hp": "102",
+            "kw": "75",
+            "cc": "1499",
+            "tq": "138",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1962",
+            "y1": "1973",
+            "euro": "Non-Euro",
+            "tank": "45.0",
+            "fsys": "Carburetor",
+            "name": "1.5L 4MT (101 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "106",
+            "kw": "78",
+            "cc": "1559",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1962",
+            "y1": "1973",
+            "euro": "Non-Euro",
+            "top": "185",
+            "acc": "9",
+            "tank": "45.0",
+            "fsys": "Carburetor",
+            "name": "1.6L 4MT (106 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

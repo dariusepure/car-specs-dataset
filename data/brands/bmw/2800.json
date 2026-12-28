@@ -1,0 +1,67 @@
+{
+  "brand": "bmw",
+  "model": "2800",
+  "generations": {
+    "Mk1 (1968+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4658",
+        "width": "1681",
+        "height": "1377",
+        "wheelbase": "2616",
+        "weight": "1350",
+        "bootSpace": "450",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.8L": [
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2788",
+            "tq": "235",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "3-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "euro": "Non-Euro",
+            "comb": "13.6",
+            "top": "198",
+            "acc": "10",
+            "fsys": "2 Carburetors",
+            "name": "2.8L 3AT RWD (170 HP)"
+          },
+          {
+            "hp": "170",
+            "kw": "125",
+            "cc": "2788",
+            "tq": "235",
+            "fuel": "Gasoline",
+            "cyl": "L6",
+            "gb": "4-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1968",
+            "euro": "Non-Euro",
+            "comb": "11",
+            "top": "204",
+            "acc": "8.4",
+            "fsys": "2 Carburetors",
+            "name": "2.8L 4MT RWD (170 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

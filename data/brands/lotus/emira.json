@@ -1,0 +1,84 @@
+{
+  "brand": "lotus",
+  "model": "Emira",
+  "generations": {
+    "Mk1 (2022+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "4412",
+        "width": "1895",
+        "height": "1224",
+        "wheelbase": "2576",
+        "weight": "1446",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "2.0L": [
+          {
+            "hp": "365",
+            "kw": "268.5",
+            "cc": "1991",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "290",
+            "acc": "4.4",
+            "tank": "52.6",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT RWD (365 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "cc": "3456",
+            "tq": "430",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "290",
+            "acc": "4.2",
+            "fsys": "Supercharge Direct Injection",
+            "name": "3.5L V6 6AT RWD (400 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "294.2",
+            "cc": "3456",
+            "tq": "420",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "290",
+            "acc": "4.3",
+            "fsys": "Supercharge Direct Injection",
+            "name": "3.5L V6 6MT RWD (400 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

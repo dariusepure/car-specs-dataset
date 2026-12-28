@@ -1,0 +1,127 @@
+{
+  "brand": "byd",
+  "model": "Dolphin",
+  "generations": {
+    "Mk1 (2026+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "1.5 7.42 kWh": [
+          {
+            "name": "1.5L 7.42 kWh PHEV FWD E-CVT (176 HP)",
+            "hp": "95",
+            "tq": "120",
+            "fuel": "Plug-in Hybrid",
+            "cyl": "L4",
+            "gb": "E-CVT",
+            "drv": "Front Wheel Drive",
+            "y0": "2026",
+            "euro": "Euro 6",
+            "comb": "2.6",
+            "top": "180",
+            "acc": "8.3",
+            "cc": "1500"
+          }
+        ],
+        "1.5 PHEV 18.3": [
+          {
+            "name": "1.5L PHEV 18.3 kWh FWD E-CVT (212 HP)",
+            "hp": "95",
+            "tq": "120",
+            "fuel": "Plug-in Hybrid",
+            "cyl": "L4",
+            "gb": "E-CVT",
+            "drv": "Front Wheel Drive",
+            "y0": "2026",
+            "euro": "Euro 6",
+            "comb": "1.4",
+            "top": "180",
+            "acc": "8.3",
+            "cc": "1500"
+          }
+        ]
+      }
+    },
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
+      "engines": {
+        "30 KWh": [
+          {
+            "name": "30 KWh FWD (88 HP)",
+            "hp": "88",
+            "fuel": "Electric",
+            "gb": "1-speed automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "top": "150",
+            "acc": "11.1"
+          }
+        ],
+        "43.2 KWh": [
+          {
+            "name": "43.2 KWh FWD (156 HP)",
+            "hp": "156",
+            "fuel": "Electric",
+            "gb": "1-speed automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "top": "150",
+            "acc": "9.1"
+          },
+          {
+            "name": "43.2 KWh FWD (88 HP)",
+            "hp": "88",
+            "fuel": "Electric",
+            "gb": "1-speed automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2025",
+            "euro": "Non-Euro",
+            "top": "150",
+            "acc": "12.1"
+          }
+        ]
+      }
+    }
+  }
+}

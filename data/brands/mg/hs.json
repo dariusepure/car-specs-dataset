@@ -1,0 +1,72 @@
+{
+  "brand": "mg",
+  "model": "HS",
+  "generations": {
+    "Mk1 (2019+)": {
+      "manufacturingCountries": [
+        "China"
+      ],
+      "dimensions": {
+        "length": "4575",
+        "width": "1877",
+        "height": "1664",
+        "wheelbase": "2720",
+        "weight": "1489",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "215/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5T GDI": [
+          {
+            "hp": "162",
+            "kw": "119.2",
+            "cc": "1490",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "top": "190",
+            "acc": "9.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5T GDI 6MT (162 HP)"
+          },
+          {
+            "hp": "162",
+            "kw": "119.2",
+            "cc": "1490",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "7-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2019",
+            "euro": "Euro 6",
+            "top": "190",
+            "acc": "9.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5T GDI 7AT (162 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

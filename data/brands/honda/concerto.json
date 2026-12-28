@@ -1,0 +1,81 @@
+{
+  "brand": "honda",
+  "model": "Concerto",
+  "generations": {
+    "Mk1 (1990-1994)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4260",
+        "width": "1689",
+        "height": "1400",
+        "wheelbase": "2550",
+        "weight": "1021",
+        "bootSpace": "368",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Hatchback"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.5i": [
+          {
+            "hp": "90",
+            "kw": "66",
+            "cc": "1493",
+            "tq": "119",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1990",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "7.9",
+            "co2": "188",
+            "top": "172",
+            "acc": "12",
+            "fsys": "Multipoint Injection",
+            "name": "1.5i 5MT FWD (90 HP)"
+          }
+        ],
+        "1.6i": [
+          {
+            "hp": "112",
+            "kw": "82",
+            "cc": "1590",
+            "tq": "137",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1990",
+            "y1": "1994",
+            "euro": "Non-Euro",
+            "comb": "8.7",
+            "co2": "214",
+            "top": "185",
+            "acc": "9.5",
+            "fsys": "Multipoint Injection",
+            "name": "1.6i 5MT FWD (112 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

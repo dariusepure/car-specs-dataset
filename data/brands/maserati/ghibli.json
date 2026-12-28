@@ -1,0 +1,439 @@
+{
+  "brand": "maserati",
+  "model": "Ghibli",
+  "generations": {
+    "Mk3 (2017+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4971",
+        "width": "1946",
+        "height": "1461",
+        "wheelbase": "2997",
+        "weight": "1810",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "275/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 eBooster": [
+          {
+            "hp": "330",
+            "kw": "242.7",
+            "cc": "1998",
+            "tq": "450",
+            "fuel": "Mild Hybrid",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "comb": "8.5",
+            "co2": "192",
+            "top": "254",
+            "acc": "5.7",
+            "tank": "79.9",
+            "fsys": "Direct Injection",
+            "name": "2.0L eBooster 48V 8AT (330 HP)"
+          }
+        ],
+        "3.0 V6": [
+          {
+            "hp": "350",
+            "kw": "257.4",
+            "cc": "2979",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "8.9",
+            "city": "12.6",
+            "hwy": "6.8",
+            "co2": "207",
+            "top": "267",
+            "acc": "5.5",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 8AT RWD (350 HP)"
+          },
+          {
+            "hp": "430",
+            "kw": "316.3",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "9.6",
+            "city": "13.8",
+            "hwy": "7.1",
+            "co2": "223",
+            "top": "286",
+            "acc": "4.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 8AT RWD (430 HP)"
+          }
+        ],
+        "3.0d V6": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "2987",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "7.7",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "240",
+            "acc": "6.7",
+            "tank": "70.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0d V6 8AT RWD (250 HP)"
+          },
+          {
+            "hp": "275",
+            "kw": "202.2",
+            "cc": "2987",
+            "tq": "600",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "5.9",
+            "city": "7.7",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "70.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0d V6 8AT RWD (275 HP)"
+          }
+        ],
+        "3.8 V8": [
+          {
+            "hp": "580",
+            "kw": "426.6",
+            "cc": "3799",
+            "tq": "730",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2020",
+            "euro": "Euro 6",
+            "top": "303",
+            "acc": "4.3",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.8L V8 8AT (580 HP)"
+          }
+        ],
+        "S 3.0L": [
+          {
+            "hp": "430",
+            "kw": "316.3",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "11",
+            "city": "15.4",
+            "hwy": "8.4",
+            "co2": "223",
+            "top": "286",
+            "acc": "4.9",
+            "fsys": "Direct Injection",
+            "name": "S 3.0L V6 8AT RWD (430 HP)"
+          }
+        ],
+        "S Q4": [
+          {
+            "hp": "430",
+            "kw": "316.3",
+            "cc": "2979",
+            "tq": "580",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2017",
+            "y1": "2020",
+            "euro": "Euro 6",
+            "comb": "11.9",
+            "city": "15",
+            "hwy": "9.7",
+            "co2": "226",
+            "top": "286",
+            "acc": "4.7",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "S Q4 3.0L V6 8AT AWD (430 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2013-2017)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4971",
+        "width": "1946",
+        "height": "1461",
+        "wheelbase": "2997",
+        "weight": "1810",
+        "bootSpace": "501",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "275/45 R18"
+          }
+        ]
+      },
+      "engines": {
+        "3.0 V6": [
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "2979",
+            "tq": "500",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "9.6",
+            "city": "14",
+            "hwy": "7.1",
+            "co2": "223",
+            "top": "262",
+            "acc": "5.6",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "3.0L V6 8AT RWD (330 HP)"
+          }
+        ],
+        "3.0d V6": [
+          {
+            "hp": "250",
+            "kw": "184",
+            "cc": "2987",
+            "tq": "569",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "7.8",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "240",
+            "acc": "6.7",
+            "tank": "70.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0d V6 8AT RWD (250 HP)"
+          },
+          {
+            "hp": "275",
+            "kw": "202",
+            "cc": "2987",
+            "tq": "569",
+            "fuel": "Diesel",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "6",
+            "city": "7.8",
+            "hwy": "4.9",
+            "co2": "158",
+            "top": "249",
+            "acc": "6.3",
+            "tank": "70.0",
+            "fsys": "Turbocharged Common Rail",
+            "name": "3.0d V6 8AT RWD (275 HP)"
+          }
+        ],
+        "S 3.0L": [
+          {
+            "hp": "410",
+            "kw": "301.6",
+            "cc": "2979",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "10.4",
+            "city": "15",
+            "hwy": "7.7",
+            "co2": "242",
+            "top": "285",
+            "acc": "5",
+            "tank": "79.9",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "S 3.0L V6 8AT RWD (410 HP)"
+          }
+        ],
+        "S Q4": [
+          {
+            "hp": "410",
+            "kw": "301.6",
+            "cc": "2979",
+            "tq": "550",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "y1": "2017",
+            "euro": "Euro 5",
+            "comb": "10.5",
+            "city": "15.2",
+            "hwy": "7.8",
+            "co2": "246",
+            "top": "283",
+            "acc": "4.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "S Q4 3.0L V6 8AT AWD (410 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1967-1974)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4582",
+        "width": "1788",
+        "height": "1158",
+        "wheelbase": "2550",
+        "weight": "1520",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "4.7 V8": [
+          {
+            "hp": "330",
+            "kw": "243",
+            "cc": "4719",
+            "tq": "393",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Manual, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1967",
+            "y1": "1974",
+            "euro": "Non-Euro",
+            "top": "248",
+            "acc": "7.4",
+            "fsys": "Carburetors",
+            "name": "4.7 V8"
+          }
+        ],
+        "4.9 V8": [
+          {
+            "hp": "335",
+            "kw": "246",
+            "cc": "4930",
+            "tq": "480",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Manual, 5 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1967",
+            "y1": "1974",
+            "euro": "Non-Euro",
+            "top": "257",
+            "acc": "6.8",
+            "fsys": "Carburetors",
+            "name": "4.9 V8 SS"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "brand": "chevrolet",
+  "model": "Tracker",
+  "generations": {
+    "Mk2 (2013+)": {
+      "manufacturingCountries": [
+        "Canada",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "4247",
+        "width": "1793",
+        "height": "1674",
+        "wheelbase": "2555",
+        "weight": "1425",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.8L": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1796",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "5 Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L FWD 5MT (140 HP)"
+          },
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1796",
+            "tq": "178",
+            "fuel": "Gasoline",
+            "cyl": "4",
+            "gb": "6 Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2013",
+            "euro": "Euro 5",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L AWD 6AT (140 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1999-2004)": {
+      "manufacturingCountries": [
+        "Canada",
+        "Mexico"
+      ],
+      "dimensions": {
+        "length": "3856",
+        "width": "1709",
+        "height": "1689",
+        "wheelbase": "2200",
+        "weight": "1180",
+        "bootSpace": "954",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": "Convertible"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "195/75 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "75",
+            "diameter": "15",
+            "raw": "205/75 R15"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "70",
+            "diameter": "15",
+            "raw": "215/70 R15"
+          }
+        ]
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1590",
+            "tq": "140",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "8.4",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT (97 HP)"
+          },
+          {
+            "hp": "98",
+            "kw": "72.1",
+            "cc": "1590",
+            "tq": "140",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "8.7",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT AWD (97 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "127",
+            "kw": "93.4",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.4",
+            "city": "9.8",
+            "hwy": "9",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 4AT (127 HP)"
+          },
+          {
+            "hp": "127",
+            "kw": "93.4",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.2",
+            "hwy": "9.4",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 4AT AWD (127 HP)"
+          },
+          {
+            "hp": "127",
+            "kw": "93.4",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.2",
+            "hwy": "9.4",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT (127 HP)"
+          },
+          {
+            "hp": "127",
+            "kw": "93.4",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "10.2",
+            "city": "10.7",
+            "hwy": "9.4",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT AWD (127 HP)"
+          },
+          {
+            "hp": "129",
+            "kw": "94.7",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.2",
+            "hwy": "9.4",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 4AT (127 HP)"
+          },
+          {
+            "hp": "129",
+            "kw": "94.7",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.2",
+            "hwy": "9.4",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 4AT AWD (127 HP)"
+          },
+          {
+            "hp": "129",
+            "kw": "94.7",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "10.2",
+            "hwy": "9.4",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT (127 HP)"
+          },
+          {
+            "hp": "129",
+            "kw": "94.7",
+            "cc": "1995",
+            "tq": "182",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "10.2",
+            "city": "10.7",
+            "hwy": "9.4",
+            "tank": "56.0",
+            "fsys": "Multipoint Injection",
+            "name": "2.0L 5MT AWD (127 HP)"
+          }
+        ],
+        "2.5 V6": [
+          {
+            "hp": "156",
+            "kw": "114.8",
+            "cc": "2490",
+            "tq": "217",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "11.8",
+            "city": "12.4",
+            "hwy": "11.2",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L V6 4AT (154 HP)"
+          },
+          {
+            "hp": "156",
+            "kw": "114.8",
+            "cc": "2490",
+            "tq": "217",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "12.4",
+            "city": "13.1",
+            "hwy": "11.8",
+            "tank": "65.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.5L V6 4AT AWD (154 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

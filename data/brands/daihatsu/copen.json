@@ -1,0 +1,121 @@
+{
+  "brand": "daihatsu",
+  "model": "Copen",
+  "generations": {
+    "Mk1 (2004-2012)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "3396",
+        "width": "1476",
+        "height": "1245",
+        "wheelbase": "2225",
+        "weight": "830",
+        "bootSpace": "411",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": [
+          {
+            "width": "165",
+            "aspectRatio": "50",
+            "diameter": "15",
+            "raw": "165/50 R15"
+          }
+        ]
+      },
+      "engines": {
+        "0.7 Turbo": [
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "659",
+            "tq": "100",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4 Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2012",
+            "euro": "Euro 3",
+            "top": "163",
+            "acc": "11.7",
+            "tank": "40.1",
+            "fsys": "Electronic Injection",
+            "name": "0.7L Turbo 4AT FWD (67 HP)"
+          },
+          {
+            "hp": "68",
+            "kw": "50",
+            "cc": "659",
+            "tq": "100",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2012",
+            "euro": "Euro 3",
+            "comb": "6.4",
+            "city": "7.8",
+            "hwy": "5.6",
+            "co2": "152",
+            "top": "171",
+            "acc": "11.7",
+            "tank": "40.1",
+            "fsys": "Electronic Injection",
+            "name": "0.7L Turbo 5MT FWD (67 HP)"
+          }
+        ],
+        "1.3L": [
+          {
+            "hp": "87",
+            "kw": "64",
+            "cc": "1298",
+            "tq": "121",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4 Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2012",
+            "euro": "Euro 3",
+            "top": "172",
+            "tank": "40.1",
+            "fsys": "Electronic Injection",
+            "name": "1.3L 4AT FWD FWD (87 HP)"
+          },
+          {
+            "hp": "87",
+            "kw": "64",
+            "cc": "1298",
+            "tq": "121",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Manual, 5 Speed",
+            "drv": "Front Wheel Drive",
+            "y0": "2004",
+            "y1": "2012",
+            "euro": "Euro 3",
+            "comb": "6",
+            "city": "7.7",
+            "hwy": "5",
+            "co2": "143",
+            "top": "113",
+            "acc": "9.5",
+            "tank": "40.1",
+            "fsys": "Electronic Injection",
+            "name": "1.3L 5MT FWD (87 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

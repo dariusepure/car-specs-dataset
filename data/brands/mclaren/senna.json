@@ -1,0 +1,61 @@
+{
+  "brand": "mclaren",
+  "model": "Senna",
+  "generations": {
+    "Mk1 (2018+)": {
+      "manufacturingCountries": [
+        "United Kingdom"
+      ],
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": "",
+        "wheelbase": "",
+        "weight": "1198",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "245/35 R19"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "30",
+            "diameter": "20",
+            "raw": "315/30 R20"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "800",
+            "kw": "588.4",
+            "cc": "3999",
+            "tq": "800",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "drv": "Rear Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "top": "340",
+            "acc": "2.8",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0 V8 (800 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

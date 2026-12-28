@@ -1,0 +1,79 @@
+{
+  "brand": "audi",
+  "model": "e-tron GT",
+  "generations": {
+    "Mk2 (2025+)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4996",
+        "width": "1963",
+        "height": "1369",
+        "wheelbase": "2901",
+        "weight": "",
+        "bootSpace": "405",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "S e-tron": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2025",
+            "euro": "Euro 6",
+            "acc": "3.4",
+            "fsys": "Electric",
+            "name": "S e-tron GT 105 KWh (679 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2021-2025)": {
+      "manufacturingCountries": [
+        "Germany"
+      ],
+      "dimensions": {
+        "length": "4989",
+        "width": "1963",
+        "height": "1412",
+        "wheelbase": "2898",
+        "weight": "",
+        "bootSpace": "405",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": []
+      },
+      "engines": {
+        "93 KWh": [
+          {
+            "fuel": "Electric",
+            "gb": "2-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "acc": "4.1",
+            "fsys": "Electric",
+            "name": "93 KWh (476 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

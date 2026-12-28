@@ -1,0 +1,164 @@
+{
+  "brand": "ferrari",
+  "model": "360",
+  "generations": {
+    "Mk1 (1999-2005)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4478",
+        "width": "1923",
+        "height": "1214",
+        "wheelbase": "2601",
+        "weight": "1390",
+        "bootSpace": "218",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Composite Ventilated Discs",
+        "rearBrakes": "Composite Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "215/45 R18"
+          },
+          {
+            "width": "275",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "275/40 R18"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "225/35 R19"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "285/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "3.6 V8": [
+          {
+            "hp": "425",
+            "kw": "313",
+            "cc": "3586",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2003",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "19.3",
+            "city": "23.5",
+            "hwy": "14.7",
+            "top": "299",
+            "acc": "4.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V8 6AT (425 HP)"
+          }
+        ],
+        "4.0 V8": [
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "3586",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "19.6",
+            "city": "30.5",
+            "hwy": "13.2",
+            "co2": "321",
+            "top": "291",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 6AT RWD (400 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "3586",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "18",
+            "city": "28",
+            "hwy": "12",
+            "co2": "312",
+            "top": "295",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 6AT RWD (400 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "3586",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "2000",
+            "y1": "2005",
+            "euro": "Euro 3",
+            "comb": "19.3",
+            "city": "30.2",
+            "hwy": "12.9",
+            "co2": "318",
+            "top": "291",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 6MT RWD (400 HP)"
+          },
+          {
+            "hp": "400",
+            "kw": "294",
+            "cc": "3586",
+            "tq": "373",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "6-Speed Manual",
+            "drv": "Rear Wheel Drive",
+            "y0": "1999",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "18",
+            "city": "28",
+            "hwy": "12",
+            "co2": "312",
+            "top": "295",
+            "acc": "4.6",
+            "fsys": "Multipoint Injection",
+            "name": "4.0L V8 6MT RWD (400 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

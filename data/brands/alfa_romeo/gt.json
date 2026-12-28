@@ -1,0 +1,186 @@
+{
+  "brand": "alfa_romeo",
+  "model": "GT",
+  "generations": {
+    "Mk1 (2003-2010)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4486",
+        "width": "1763",
+        "height": "1354",
+        "wheelbase": "2596",
+        "weight": "1320",
+        "bootSpace": "317",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "17",
+            "raw": "225/45 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.8 TS": [
+          {
+            "hp": "140",
+            "kw": "103",
+            "cc": "1747",
+            "tq": "163",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "8.4",
+            "city": "12",
+            "hwy": "6.4",
+            "co2": "202",
+            "top": "200",
+            "acc": "10.6",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "1.8L TS 5MT FWD (140 HP)"
+          }
+        ],
+        "1.9 JTD": [
+          {
+            "hp": "150",
+            "kw": "110",
+            "cc": "1910",
+            "tq": "305",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "6.7",
+            "city": "8.7",
+            "hwy": "5.4",
+            "co2": "176",
+            "top": "209",
+            "acc": "9.6",
+            "tank": "62.8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.9L JTD 6MT FWD (150 HP)"
+          }
+        ],
+        "1.9 JTDm": [
+          {
+            "hp": "170",
+            "kw": "125.1",
+            "cc": "1910",
+            "tq": "330",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "6.2",
+            "city": "8.7",
+            "hwy": "4.8",
+            "co2": "164",
+            "top": "216",
+            "acc": "8.2",
+            "tank": "62.8",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.9L JTDm 6MT FWD (170 HP)"
+          }
+        ],
+        "2.0 JTS": [
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1969",
+            "tq": "206",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "8.7",
+            "city": "12.3",
+            "hwy": "6.8",
+            "co2": "207",
+            "top": "216",
+            "acc": "8.7",
+            "tank": "65.1",
+            "fsys": "Direct Injection",
+            "name": "2.0L JTS 5AT FWD (165 HP)"
+          },
+          {
+            "hp": "165",
+            "kw": "121",
+            "cc": "1969",
+            "tq": "206",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "8.7",
+            "city": "12.3",
+            "hwy": "6.8",
+            "co2": "207",
+            "top": "216",
+            "acc": "8.7",
+            "tank": "65.1",
+            "fsys": "Direct Injection",
+            "name": "2.0L JTS 5MT FWD (165 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "239",
+            "kw": "176",
+            "cc": "3179",
+            "tq": "300",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2010",
+            "euro": "Euro 3",
+            "comb": "12.4",
+            "city": "18.7",
+            "hwy": "8.7",
+            "co2": "295",
+            "top": "243",
+            "acc": "6.7",
+            "tank": "65.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.2L V6 6MT FWD (240 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

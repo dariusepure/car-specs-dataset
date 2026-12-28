@@ -1,0 +1,134 @@
+{
+  "brand": "lamborghini",
+  "model": "Urus",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "5136",
+        "width": "2027",
+        "height": "1618",
+        "wheelbase": "3005",
+        "weight": "2150",
+        "bootSpace": "617",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "285/45 R21"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "40",
+            "diameter": "21",
+            "raw": "315/40 R21"
+          },
+          {
+            "width": "285",
+            "aspectRatio": "40",
+            "diameter": "22",
+            "raw": "285/40 R22"
+          },
+          {
+            "width": "325",
+            "aspectRatio": "35",
+            "diameter": "22",
+            "raw": "325/35 R22"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "666",
+            "kw": "489.8",
+            "cc": "3996",
+            "tq": "850",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "top": "306",
+            "acc": "3.3",
+            "tank": "85.2",
+            "fsys": "Bi-Turbo Direct Injection",
+            "name": "4.0L V8 8AT 4WD (666 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2018-2022)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "5113",
+        "width": "2017",
+        "height": "1638",
+        "wheelbase": "3002",
+        "weight": "2200",
+        "bootSpace": "617",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "285",
+            "aspectRatio": "45",
+            "diameter": "21",
+            "raw": "285/45 R21"
+          },
+          {
+            "width": "315",
+            "aspectRatio": "40",
+            "diameter": "21",
+            "raw": "315/40 R21"
+          }
+        ]
+      },
+      "engines": {
+        "4.0 V8": [
+          {
+            "hp": "650",
+            "kw": "478.1",
+            "cc": "3996",
+            "tq": "850",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "8-Speed Automatic",
+            "drv": "All Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "12.7",
+            "co2": "290",
+            "top": "306",
+            "acc": "3.6",
+            "tank": "85.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "4.0L V8 8AT AWD (650 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

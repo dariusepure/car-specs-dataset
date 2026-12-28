@@ -1,0 +1,226 @@
+{
+  "brand": "peugeot",
+  "model": "408",
+  "generations": {
+    "Mk2 (2022+)": {
+      "manufacturingCountries": [
+        "France",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4686",
+        "width": "1849",
+        "height": "1478",
+        "wheelbase": "2786",
+        "weight": "",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "17",
+            "raw": "215/65 R17"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "19",
+            "raw": "205/55 R19"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "20",
+            "raw": "245/40 R20"
+          }
+        ]
+      },
+      "engines": {
+        "180 e-EAT8": [
+          {
+            "hp": "177",
+            "kw": "130.2",
+            "cc": "1598",
+            "tq": "250",
+            "fuel": "Hybrid Gasoline",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "40.1",
+            "name": "180 e-EAT8 (177 HP)"
+          }
+        ],
+        "225 e-EAT8": [
+          {
+            "hp": "179",
+            "kw": "132",
+            "cc": "1598",
+            "tq": "250",
+            "fuel": "Hybrid Gasoline",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "40.1",
+            "name": "225 e-EAT8 (222 HP)"
+          }
+        ],
+        "PureTech 130": [
+          {
+            "hp": "131",
+            "kw": "96",
+            "cc": "1199",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2022",
+            "euro": "Euro 6",
+            "tank": "51.9",
+            "fsys": "Direct Injection",
+            "name": "PureTech 130 EAT8 (131 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2010-2014)": {
+      "manufacturingCountries": [
+        "France",
+        "China"
+      ],
+      "dimensions": {
+        "length": "4679",
+        "width": "1814",
+        "height": "1524",
+        "wheelbase": "2710",
+        "weight": "1420",
+        "bootSpace": "481",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "215/55 R16"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 HDi": [
+          {
+            "hp": "145",
+            "kw": "107",
+            "cc": "1560",
+            "tq": "240",
+            "fuel": "Diesel",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "12",
+            "city": "6.3",
+            "hwy": "11.3",
+            "co2": "190",
+            "top": "188",
+            "acc": "12.4",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L HDi 5MT (145 hp)"
+          }
+        ],
+        "1.6 THP": [
+          {
+            "hp": "167",
+            "kw": "123",
+            "cc": "1598",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "12.5",
+            "city": "6.6",
+            "hwy": "11.7",
+            "co2": "190",
+            "top": "212",
+            "acc": "8.3",
+            "tank": "60.2",
+            "fsys": "Turbocharged Common Rail",
+            "name": "1.6L THP 6MT (163 HP)"
+          }
+        ],
+        "1.6L": [
+          {
+            "hp": "109",
+            "kw": "80",
+            "cc": "1587",
+            "tq": "146",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "12",
+            "city": "6.3",
+            "hwy": "11.3",
+            "co2": "190",
+            "top": "188",
+            "acc": "12",
+            "tank": "60.2",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "1.6L 5MT (110 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "147",
+            "kw": "108",
+            "cc": "1997",
+            "tq": "199",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "2010",
+            "y1": "2014",
+            "euro": "Euro 5",
+            "comb": "12",
+            "city": "6.3",
+            "hwy": "11.3",
+            "co2": "190",
+            "top": "212",
+            "acc": "12.5",
+            "tank": "60.2",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "2.0L 5MT(147 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

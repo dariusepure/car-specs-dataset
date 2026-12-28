@@ -1,0 +1,587 @@
+{
+  "brand": "chevrolet",
+  "model": "Malibu",
+  "generations": {
+    "Mk4 (2012+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4923",
+        "width": "1854",
+        "height": "1463",
+        "wheelbase": "2830",
+        "weight": "1426",
+        "bootSpace": "447",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "1.5 VVT": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "cc": "1499",
+            "tq": "250",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "Cvt",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "city": "8.1",
+            "hwy": "6.5",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L VVT CVT FWD (163 HP)"
+          }
+        ],
+        "1.5L": [
+          {
+            "hp": "163",
+            "kw": "119.9",
+            "cc": "1499",
+            "tq": "249",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "city": "8.7",
+            "hwy": "6.4",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "1.5L 6AT FWD (160 HP)"
+          }
+        ],
+        "1.8 FHEV": [
+          {
+            "hp": "124",
+            "kw": "91.2",
+            "cc": "1796",
+            "tq": "175",
+            "fuel": "Hybrid Gasoline",
+            "cyl": "L4",
+            "gb": "1-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "city": "4.8",
+            "hwy": "5.4",
+            "tank": "48.8",
+            "fsys": "Direct Injection",
+            "name": "1.8L FHEV 1AT FWD (185 HP)"
+          }
+        ],
+        "1.8L": [
+          {
+            "cc": "1798",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "city": "5",
+            "fsys": "Direct Injection",
+            "name": "1.8L 6AT FWD"
+          }
+        ],
+        "2.0 SIDI": [
+          {
+            "hp": "263",
+            "kw": "193",
+            "cc": "2000",
+            "tq": "400",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "7.8",
+            "top": "249",
+            "acc": "6.7",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L SIDI 6AT FWD (262 HP)"
+          }
+        ],
+        "2.0 VVT": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "9-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2018",
+            "euro": "Euro 6",
+            "comb": "9",
+            "city": "10.7",
+            "hwy": "7.3",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L VVT 9AT FWD (250 HP)"
+          }
+        ],
+        "2.0L": [
+          {
+            "hp": "250",
+            "kw": "183.9",
+            "cc": "1998",
+            "tq": "353",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "8-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2018",
+            "euro": "Euro 6",
+            "city": "10.7",
+            "hwy": "7.1",
+            "tank": "60.2",
+            "fsys": "Turbocharged Direct Injection",
+            "name": "2.0L 8AT FWD (250 HP)"
+          }
+        ],
+        "2.4 Ecotec": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "2384",
+            "tq": "233",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2013",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "8.1",
+            "city": "9.4",
+            "hwy": "6.4",
+            "top": "206",
+            "acc": "9",
+            "fsys": "Direct Injection",
+            "name": "2.4L Ecotec DOHC Hybrid"
+          }
+        ],
+        "2.5 ECOTEC": [
+          {
+            "hp": "200",
+            "kw": "147",
+            "cc": "2457",
+            "tq": "259",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2012",
+            "y1": "2016",
+            "euro": "Euro 5",
+            "comb": "9",
+            "city": "9.4",
+            "hwy": "6.5",
+            "top": "206",
+            "acc": "9",
+            "fsys": "Direct Injection",
+            "name": "2.5L ECOTEC 6AT FWD (198 HP)"
+          }
+        ]
+      }
+    },
+    "Mk3 (2008-2012)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4872",
+        "width": "1786",
+        "height": "1450",
+        "wheelbase": "2852",
+        "weight": "1549",
+        "bootSpace": "428",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.4 Flexfuel": [
+          {
+            "hp": "177",
+            "kw": "130.5",
+            "cc": "2384",
+            "tq": "230",
+            "fuel": "Ethanol",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "11.2",
+            "hwy": "8.1",
+            "top": "190",
+            "acc": "9.8",
+            "tank": "62.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L Flexfuel 4AT (174 HP)"
+          }
+        ],
+        "2.4i": [
+          {
+            "hp": "164",
+            "kw": "120.6",
+            "cc": "2384",
+            "tq": "216",
+            "fuel": "Hybrid",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "8.1",
+            "city": "9",
+            "hwy": "6.9",
+            "top": "180",
+            "acc": "11.9",
+            "tank": "60.9",
+            "fsys": "Multipoint Injection",
+            "name": "2.4i 4AT (164 HP)"
+          }
+        ],
+        "2.4L": [
+          {
+            "hp": "171",
+            "kw": "126",
+            "cc": "2384",
+            "tq": "217",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "9",
+            "city": "10.7",
+            "hwy": "7.8",
+            "top": "190",
+            "acc": "10.6",
+            "tank": "62.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 4AT (169 HP)"
+          },
+          {
+            "hp": "171",
+            "kw": "126",
+            "cc": "2384",
+            "tq": "217",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "9.4",
+            "city": "10.7",
+            "hwy": "7.4",
+            "top": "193",
+            "acc": "9.9",
+            "tank": "62.1",
+            "fsys": "Multipoint Injection",
+            "name": "2.4L 6AT (169 HP)"
+          }
+        ],
+        "3.6 V6": [
+          {
+            "hp": "255",
+            "kw": "187.9",
+            "cc": "3564",
+            "tq": "340",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "6-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2008",
+            "y1": "2012",
+            "euro": "Euro 4",
+            "comb": "11.8",
+            "city": "13.8",
+            "hwy": "9",
+            "top": "220",
+            "acc": "6.9",
+            "tank": "62.1",
+            "fsys": "Multipoint Injection",
+            "name": "3.6L V6 DOHC 6AT (252 HP)"
+          }
+        ]
+      }
+    },
+    "Mk2 (2003-2008)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4783",
+        "width": "1775",
+        "height": "1461",
+        "wheelbase": "2700",
+        "weight": "1440",
+        "bootSpace": "433",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "225/50 R18"
+          }
+        ]
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "hp": "145",
+            "kw": "107",
+            "cc": "2189",
+            "tq": "210",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "8.4",
+            "city": "9.8",
+            "hwy": "6.6",
+            "top": "175",
+            "acc": "11",
+            "tank": "62.8",
+            "fsys": "Electronic Injection",
+            "name": "2.2L 4AT FWD (145 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "203",
+            "kw": "149.3",
+            "cc": "3880",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "8.7",
+            "city": "10.2",
+            "hwy": "7.4",
+            "top": "200",
+            "acc": "8",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT (203 HP)"
+          },
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "3500",
+            "tq": "298",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "comb": "8.8",
+            "city": "10.5",
+            "hwy": "6.7",
+            "top": "200",
+            "acc": "8",
+            "tank": "62.8",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT FWD (203 HP)"
+          }
+        ],
+        "3.9 V6": [
+          {
+            "hp": "243",
+            "kw": "179",
+            "cc": "3880",
+            "tq": "325",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2005",
+            "y1": "2008",
+            "euro": "Euro 4",
+            "comb": "11.2",
+            "city": "12.4",
+            "hwy": "9.1",
+            "fsys": "Electronic Injection",
+            "name": "3.9L V6 4AT (243 HP)"
+          },
+          {
+            "hp": "243",
+            "kw": "178.7",
+            "cc": "3890",
+            "tq": "326",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2007",
+            "euro": "Euro 3",
+            "city": "12.4",
+            "hwy": "9.1",
+            "tank": "62.8",
+            "fsys": "Electronic Injection",
+            "name": "3.9L V6 4AT FWD (243 HP)"
+          },
+          {
+            "hp": "243",
+            "kw": "178.7",
+            "cc": "3790",
+            "tq": "326",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "2003",
+            "y1": "2008",
+            "euro": "Euro 3",
+            "city": "13.1",
+            "hwy": "9.1",
+            "top": "200",
+            "acc": "8",
+            "tank": "62.1",
+            "fsys": "Turbocharged Multipoint Injection",
+            "name": "3.9L V6 4AT (243 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1996-2003)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4836",
+        "width": "1763",
+        "height": "1427",
+        "wheelbase": "2718",
+        "weight": "1376",
+        "bootSpace": "433",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "2.2L": [
+          {
+            "hp": "141",
+            "kw": "104",
+            "cc": "2198",
+            "tq": "203",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1996",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "8.4",
+            "city": "9.8",
+            "hwy": "7.1",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "2.2L 4AT (141 HP)"
+          }
+        ],
+        "3.1 V6": [
+          {
+            "hp": "152",
+            "kw": "112",
+            "cc": "3135",
+            "tq": "244",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1996",
+            "y1": "2003",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "11.8",
+            "hwy": "8.1",
+            "top": "180",
+            "acc": "8.5",
+            "tank": "57.2",
+            "fsys": "Electronic Injection",
+            "name": "3.1L V6 4AT (152 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

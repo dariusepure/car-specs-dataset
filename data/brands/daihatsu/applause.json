@@ -1,0 +1,161 @@
+{
+  "brand": "daihatsu",
+  "model": "Applause",
+  "generations": {
+    "Mk2 (1997-2000)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4351",
+        "width": "1661",
+        "height": "1384",
+        "wheelbase": "2469",
+        "weight": "1050",
+        "bootSpace": "411",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Drum",
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "60",
+            "diameter": "14",
+            "raw": "185/60 R14"
+          }
+        ]
+      },
+      "engines": {
+        "1.6 16V": [
+          {
+            "hp": "99",
+            "kw": "72.8",
+            "cc": "1590",
+            "tq": "138",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1997",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "city": "10.8",
+            "hwy": "6.2",
+            "top": "175",
+            "acc": "10.2",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.6L 16V 4AT (99 HP)"
+          },
+          {
+            "hp": "99",
+            "kw": "72.8",
+            "cc": "1590",
+            "tq": "138",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1997",
+            "y1": "2000",
+            "euro": "Euro 2",
+            "city": "7.7",
+            "hwy": "5.9",
+            "top": "180",
+            "acc": "9.8",
+            "tank": "50.0",
+            "fsys": "Multi-Point Indirect Injection",
+            "name": "1.6L 16V 5MT (99 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1989-1992)": {
+      "manufacturingCountries": [
+        "Japan"
+      ],
+      "dimensions": {
+        "length": "4260",
+        "width": "1661",
+        "height": "1374",
+        "wheelbase": "2469",
+        "weight": "930",
+        "bootSpace": "411",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "1.6L": [
+          {
+            "hp": "90",
+            "kw": "66.2",
+            "cc": "1589",
+            "tq": "123",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "6-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "6.9",
+            "top": "175",
+            "acc": "10.5",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 6MT (90 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77.2",
+            "cc": "1589",
+            "tq": "134",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "3-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 3AT (105 HP)"
+          },
+          {
+            "hp": "105",
+            "kw": "77.2",
+            "cc": "1589",
+            "tq": "134",
+            "fuel": "Gasoline",
+            "cyl": "L4",
+            "gb": "5-Speed Manual",
+            "drv": "Front Wheel Drive",
+            "y0": "1989",
+            "y1": "1992",
+            "euro": "Non-Euro",
+            "comb": "9.8",
+            "top": "185",
+            "acc": "9.8",
+            "tank": "50.0",
+            "fsys": "Multipoint Injection",
+            "name": "1.6L 5MT (105 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

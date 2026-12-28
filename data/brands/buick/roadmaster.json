@@ -1,0 +1,88 @@
+{
+  "brand": "buick",
+  "model": "Roadmaster",
+  "generations": {
+    "Mk2 (1949-1958)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5271",
+        "width": "2032",
+        "height": "1646",
+        "wheelbase": "3086",
+        "weight": "1834",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.2L": [
+          {
+            "hp": "182",
+            "kw": "134",
+            "cc": "5230",
+            "tq": "407",
+            "fuel": "Gasoline",
+            "cyl": "V8",
+            "gb": "Automatic, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1949",
+            "y1": "1958",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.2"
+          }
+        ]
+      }
+    },
+    "Mk1 (1940-1949)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "5423",
+        "width": "1918",
+        "height": "",
+        "wheelbase": "3391",
+        "weight": "2032",
+        "bootSpace": "",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Drums",
+        "rearBrakes": "Drums",
+        "tires": []
+      },
+      "engines": {
+        "5.2L": [
+          {
+            "hp": "143",
+            "kw": "105",
+            "cc": "5231",
+            "fuel": "Gasoline",
+            "cyl": "L8",
+            "gb": "Manual, 3 Speed",
+            "drv": "Rear Wheel Drive",
+            "y0": "1940",
+            "euro": "Non-Euro",
+            "fsys": "Carburetor",
+            "name": "5.2"
+          }
+        ]
+      }
+    }
+  }
+}

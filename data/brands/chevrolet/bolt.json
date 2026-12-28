@@ -1,0 +1,103 @@
+{
+  "brand": "chevrolet",
+  "model": "Bolt",
+  "generations": {
+    "Mk2 (2021+)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4145",
+        "width": "1765",
+        "height": "1610",
+        "wheelbase": "2601",
+        "weight": "",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "215/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "150 Kw": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "150 Kw (200 HP)"
+          }
+        ],
+        "150 KWh": [
+          {
+            "fuel": "Electric",
+            "drv": "All Wheel Drive",
+            "y0": "2021",
+            "euro": "Non-Euro",
+            "fsys": "Electric",
+            "name": "150 KWh (200 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (2016-2021)": {
+      "manufacturingCountries": [
+        "United States"
+      ],
+      "dimensions": {
+        "length": "4166",
+        "width": "1765",
+        "height": "1595",
+        "wheelbase": "2601",
+        "weight": "1624",
+        "bootSpace": "479",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "215/50 R17"
+          }
+        ]
+      },
+      "engines": {
+        "60 kWh": [
+          {
+            "fuel": "Electric",
+            "gb": "Single Gear",
+            "drv": "Front Wheel Drive",
+            "y0": "2016",
+            "y1": "2021",
+            "euro": "Non-Euro",
+            "acc": "6.7",
+            "fsys": "60 Kwh Lithium-Ion Battery",
+            "name": "60 kWh FWD (200 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

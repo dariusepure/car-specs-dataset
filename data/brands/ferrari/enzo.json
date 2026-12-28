@@ -1,0 +1,66 @@
+{
+  "brand": "ferrari",
+  "model": "Enzo",
+  "generations": {
+    "Mk1 (2002-2004)": {
+      "manufacturingCountries": [
+        "Italy"
+      ],
+      "dimensions": {
+        "length": "4699",
+        "width": "2032",
+        "height": "1143",
+        "wheelbase": "2642",
+        "weight": "1356",
+        "bootSpace": "57",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Carbon-Ceramic Ventilated Discs",
+        "rearBrakes": "Carbon-Ceramic Ventilated Discs",
+        "tires": [
+          {
+            "width": "245",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "245/35 R19"
+          },
+          {
+            "width": "345",
+            "aspectRatio": "35",
+            "diameter": "19",
+            "raw": "345/35 R19"
+          }
+        ]
+      },
+      "engines": {
+        "6.0 V12": [
+          {
+            "hp": "660",
+            "kw": "485.4",
+            "cc": "5998",
+            "tq": "657",
+            "fuel": "Gasoline",
+            "cyl": "V12",
+            "gb": "6-Speed Automatic",
+            "drv": "Rear Wheel Drive",
+            "y0": "2002",
+            "y1": "2004",
+            "euro": "Euro 3",
+            "comb": "23.1",
+            "city": "36.2",
+            "hwy": "15.2",
+            "top": "349",
+            "acc": "3.6",
+            "fsys": "Multipoint Injection",
+            "name": "6.0 V12 6AT (660 HP)"
+          }
+        ]
+      }
+    }
+  }
+}

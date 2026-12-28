@@ -1,0 +1,201 @@
+{
+  "brand": "chrysler",
+  "model": "Concorde",
+  "generations": {
+    "Mk2 (1998-2004)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5311",
+        "width": "1890",
+        "height": "1417",
+        "wheelbase": "2870",
+        "weight": "1620",
+        "bootSpace": "527",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "225/55 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "225/60 R17"
+          }
+        ]
+      },
+      "engines": {
+        "2.7 V6": [
+          {
+            "hp": "203",
+            "kw": "149",
+            "cc": "2736",
+            "tq": "258",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "9.8",
+            "city": "11.2",
+            "hwy": "7.8",
+            "top": "200",
+            "acc": "10.5",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "2.7L V6 4AT FWD (200 HP)"
+          }
+        ],
+        "3.2 V6": [
+          {
+            "hp": "225",
+            "kw": "165.5",
+            "cc": "3221",
+            "tq": "301",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "10.7",
+            "city": "12.4",
+            "hwy": "8.7",
+            "top": "210",
+            "acc": "9.5",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "3.2L V6 4AT FWD (222 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "237",
+            "kw": "174.5",
+            "cc": "3518",
+            "tq": "327",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "top": "210",
+            "acc": "9",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT FWD (234 HP)"
+          },
+          {
+            "hp": "253",
+            "kw": "186.4",
+            "cc": "3518",
+            "tq": "327",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1998",
+            "y1": "2004",
+            "euro": "Euro 2",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "top": "215",
+            "acc": "8.5",
+            "tank": "65.1",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT FWD (250 HP)"
+          }
+        ]
+      }
+    },
+    "Mk1 (1993-1998)": {
+      "manufacturingCountries": [
+        "Canada"
+      ],
+      "dimensions": {
+        "length": "5151",
+        "width": "1890",
+        "height": "1430",
+        "wheelbase": "2870",
+        "weight": "1508",
+        "bootSpace": "470",
+        "numberOfSeats": "",
+        "numberOfDoors": "",
+        "vehicleType": ""
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Discs",
+        "tires": []
+      },
+      "engines": {
+        "3.3 V6": [
+          {
+            "hp": "155",
+            "kw": "114",
+            "cc": "3301",
+            "tq": "240",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1993",
+            "euro": "Euro 1",
+            "comb": "10.2",
+            "city": "11.8",
+            "hwy": "8.4",
+            "top": "180",
+            "acc": "11",
+            "fsys": "Electronic Injection",
+            "name": "3.3L V6 4AT FWD (153 HP)"
+          }
+        ],
+        "3.5 V6": [
+          {
+            "hp": "217",
+            "kw": "160",
+            "cc": "3518",
+            "tq": "300",
+            "fuel": "Gasoline",
+            "cyl": "V6",
+            "gb": "4-Speed Automatic",
+            "drv": "Front Wheel Drive",
+            "y0": "1993",
+            "euro": "Euro 1",
+            "comb": "11.2",
+            "city": "13.1",
+            "hwy": "9",
+            "top": "216",
+            "acc": "8.8",
+            "fsys": "Electronic Injection",
+            "name": "3.5L V6 4AT FWD (214 HP)"
+          }
+        ]
+      }
+    }
+  }
+}
