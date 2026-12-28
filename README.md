@@ -34,6 +34,8 @@ car-specs-dataset/
   "generations": {
     "CD (Mk3) (2018+)": {
       "manufacturingCountries": ["Slovakia"],
+      "enginePosition": "Front",
+      "engineOrientation": "Transverse",
       "dimensions": {
         "length": "...",
         "width": "...",
