@@ -9,10 +9,10 @@
     "engineVariants": 20401,
     "approvedTireSizes": 3540
   },
-  "layout": "data/brands/<brand>/<model_slug>.json",
+  "layout": "data/<brand>/<model_slug>.json",
   "domains": {
     "models": {
-      "pattern": "data/brands/<brand>/<model_slug>.json",
+      "pattern": "data/<brand>/<model_slug>.json",
       "files": 1341
     }
   },
@@ -99,5 +99,6 @@
     "volvo",
     "wartburg"
   ],
-  "index": "data/index.json"
+  "index": "index.json",
+  "logos": "logos/<brand>.png"
 }

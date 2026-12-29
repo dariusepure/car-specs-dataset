@@ -1,6 +1,6 @@
 # European Car Specs Database (`car-specs-dataset`)
 
-A structured, normalized automotive specifications dataset with a focus on European models. Each model lives in its own JSON file (`data/brands/<brand>/<model_slug>.json`) containing all its generations, manufacturing countries, dimensions, chassis, tire sizes, and engine specifications.
+A structured, normalized automotive specifications dataset with a focus on European models. Each model lives in its own JSON file (`data/<brand>/<model_slug>.json`) containing all its generations, manufacturing countries, dimensions, chassis, tire sizes, and engine specifications.
 
 ## Dataset Overview
 
@@ -16,12 +16,11 @@ A structured, normalized automotive specifications dataset with a focus on Europ
 ```text
 car-specs-dataset/
 ├── data/
-│   ├── manifest.json              # Dataset summary stats & brand list
-│   ├── index.json                 # Fast lookup index: brand → [{ model, slug, path, generations }]
-│   ├── logos/                     # 81 transparent brand logos (<brand>.png)
-│   └── brands/
-│       └── <brand>/               # 81 brand folders
-│           └── <model_slug>.json  # 1,341 model files (one JSON per model)
+│   └── <brand>/                   # 81 brand folders
+│       └── <model_slug>.json      # 1,341 model files (one JSON per model)
+├── logos/                         # 81 transparent brand logos (<brand>.png)
+├── manifest.json                  # Dataset summary stats & brand list
+├── index.json                     # Fast lookup index: brand → [{ model, slug, path, generations }]
 ├── .gitignore
 └── README.md
 ```
