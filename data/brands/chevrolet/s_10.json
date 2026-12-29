@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5202",
         "width": "1725",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -42,62 +42,86 @@
       "engines": {
         "2.2L": [
           {
+            "name": "2.2",
+            "engineCode": "",
             "hp": "121",
             "kw": "89",
             "cc": "2189",
             "tq": "190",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2003",
-            "euro": "Euro 2",
             "comb": "9.8",
             "city": "10.7",
             "hwy": "8.4",
-            "fsys": "Electronic Injection",
-            "name": "2.2",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "4.3 V6": [
           {
+            "name": "4.3L V6 5MT (193 HP)",
+            "engineCode": "",
             "hp": "193",
             "kw": "142",
             "cc": "4293",
             "tq": "339",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2000",
             "y1": "2004",
-            "euro": "Euro 3",
-            "fsys": "Electronic Injection",
-            "name": "4.3L V6 5MT (193 HP)",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "4.3L": [
           {
+            "name": "4.3",
+            "engineCode": "",
             "hp": "182",
             "kw": "134",
             "cc": "4293",
             "tq": "332",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2003",
-            "euro": "Euro 2",
             "comb": "12.4",
             "city": "13.8",
             "hwy": "10.7",
-            "fsys": "Electronic Injection",
-            "name": "4.3",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

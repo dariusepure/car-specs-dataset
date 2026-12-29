@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4760",
         "width": "1885",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "235",
@@ -42,18 +42,30 @@
       "engines": {
         "400": [
           {
+            "name": "400 4MATIC 80 Kwh (408 HP)",
+            "engineCode": "",
             "hp": "407",
             "kw": "299",
+            "cc": "",
             "tq": "765",
             "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "180",
             "acc": "5.1",
-            "fsys": "Electric",
-            "name": "400 4MATIC 80 Kwh (408 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5095",
         "width": "1918",
@@ -36,43 +36,56 @@
       "engines": {
         "4.6L": [
           {
+            "name": "4.6L 4AT FWD (279 HP)",
+            "engineCode": "",
             "hp": "279",
             "kw": "205",
             "cc": "4565",
             "tq": "407",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "1992",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
             "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "",
             "comb": "9.8",
             "city": "13.1",
             "hwy": "8.7",
+            "co2": "",
+            "top": "",
             "acc": "7.4",
-            "fsys": "Electronic Injection",
-            "name": "4.6L 4AT FWD (279 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "4.6L 4AT FWD (305 HP)",
+            "engineCode": "",
             "hp": "305",
             "kw": "224",
             "cc": "4565",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "1992",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
             "euro": "Euro 1",
+            "y0": "1992",
+            "y1": "",
             "comb": "9.8",
             "city": "13.1",
             "hwy": "8.7",
+            "co2": "",
             "top": "241",
             "acc": "7.5",
-            "fsys": "Electronic Injection",
-            "name": "4.6L 4AT FWD (305 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -82,7 +95,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5372",
         "width": "2032",
@@ -97,28 +110,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "8.2L": [
           {
+            "name": "8.2",
+            "engineCode": "",
             "hp": "370",
             "kw": "272",
             "cc": "8189",
             "tq": "725",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1971",
             "y1": "1978",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "193",
-            "fsys": "Carburetor",
-            "name": "8.2",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -128,7 +150,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5613",
         "width": "2007",
@@ -150,21 +172,30 @@
       "engines": {
         "7.7L": [
           {
+            "name": "7.7",
+            "engineCode": "",
             "hp": "380",
             "kw": "280",
             "cc": "7725",
             "tq": "712",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1967",
             "y1": "1970",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "206",
-            "fsys": "Carburetor",
-            "name": "7.7",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -174,7 +205,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5715",
         "width": "2040",
@@ -196,38 +227,58 @@
       "engines": {
         "6.0 V8": [
           {
+            "name": "6.0L V8 3AT (330 HP)",
+            "engineCode": "",
             "hp": "330",
             "kw": "242",
             "cc": "5873",
             "tq": "542",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "3-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1957",
             "y1": "1959",
-            "euro": "Non-Euro",
-            "fsys": "Carburetor",
-            "name": "6.0L V8 3AT (330 HP)",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "6.4 V8": [
           {
+            "name": "6.4L V8 3AT (350 HP)",
+            "engineCode": "",
             "hp": "350",
             "kw": "257",
             "cc": "6382",
             "tq": "590",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "3-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "1959",
-            "euro": "Non-Euro",
-            "top": "185",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
             "fsys": "Carburetor",
-            "name": "6.4L V8 3AT (350 HP)",
-            "engineCode": ""
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1959",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "185",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

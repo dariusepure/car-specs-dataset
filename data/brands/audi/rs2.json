@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.2 Turbo": [
           {
             "name": "2.2 Turbo (315 HP)",
-            "fuel": "Gasoline",
-            "cc": "2226",
+            "engineCode": "",
             "hp": "315",
             "kw": "232",
+            "cc": "2226",
             "tq": "410",
-            "cyl": "L5",
-            "gb": "6-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "1995",
-            "euro": "Euro 1",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

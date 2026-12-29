@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "6.75 V8 Turbo": [
           {
             "name": "6.75 V8 Turbo (325 HP)",
-            "fuel": "Gasoline",
-            "cc": "6750",
+            "engineCode": "",
             "hp": "325",
             "kw": "239",
+            "cc": "6750",
             "tq": "660",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1985",
             "y1": "1997",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4569",
         "width": "",
@@ -29,24 +29,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 7AT RWD (750 HP)",
+            "engineCode": "",
             "hp": "750",
             "kw": "552",
+            "cc": "4000",
             "tq": "800",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2024",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
             "comb": "12.2",
+            "city": "",
+            "hwy": "",
             "co2": "276",
             "top": "332",
             "acc": "2.8",
-            "tank": "71.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 7AT RWD (750 HP)",
-            "cc": "4000",
-            "engineCode": ""
+            "tank": "71.9"
           }
         ]
       }

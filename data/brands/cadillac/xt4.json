@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4600",
         "width": "2121",
@@ -29,16 +29,30 @@
       "engines": {
         "2.0 Turbocharged": [
           {
+            "name": "2.0L Turbocharged 9AT FWD (238 HP)",
+            "engineCode": "",
             "hp": "238",
             "kw": "175",
-            "tq": "350",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "y0": "2024",
-            "euro": "Euro 6",
-            "name": "2.0L Turbocharged 9AT FWD (238 HP)",
             "cc": "2000",
-            "engineCode": ""
+            "tq": "350",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -48,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4597",
         "width": "1882",
@@ -64,45 +78,62 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "2.0L": [
           {
+            "name": "2.0L 9AT AWD (241 HP)",
+            "engineCode": "",
             "hp": "241",
             "kw": "177",
             "cc": "1998",
             "tq": "350",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "9-Speed Automatic Hydra-Matic 9T50",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
             "euro": "Euro 6",
-            "tank": "60.2",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.0L 9AT AWD (241 HP)",
-            "engineCode": ""
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
           },
           {
+            "name": "2.0L 9AT FWD (241 HP)",
+            "engineCode": "",
             "hp": "241",
             "kw": "177",
             "cc": "1998",
             "tq": "350",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "9-Speed Automatic Hydra-Matic 9T50",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
             "comb": "8.7",
             "city": "9.4",
             "hwy": "7.8",
-            "tank": "60.2",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.0L 9AT FWD (241 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
           }
         ]
       }

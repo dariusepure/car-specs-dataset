@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.0L": [
           {
             "name": "2.0L (117 HP)",
-            "fuel": "Gasoline",
-            "cc": "1994",
+            "engineCode": "",
             "hp": "117",
             "kw": "86",
+            "cc": "1994",
             "tq": "175",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1984",
             "y1": "1995",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

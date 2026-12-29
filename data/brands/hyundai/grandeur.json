@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4895",
         "width": "1849",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "225",
@@ -36,70 +36,86 @@
       "engines": {
         "2.2 CRDi": [
           {
+            "name": "2.2L CRDi 5AT FWD (155 HP)",
+            "engineCode": "D4EB",
             "hp": "155",
             "kw": "114",
             "cc": "2188",
             "tq": "343",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2011",
-            "euro": "Euro 4",
             "comb": "7.9",
             "city": "10.4",
             "hwy": "6.4",
             "co2": "208",
             "top": "202",
             "acc": "11.4",
-            "tank": "75.0",
-            "fsys": "Common Rail",
-            "name": "2.2L CRDi 5AT FWD (155 HP)",
-            "engineCode": "D4EB"
+            "tank": "75.0"
           }
         ],
         "2.7 V6": [
           {
+            "name": "2.7L V6 5AT FWD (192 HP)",
+            "engineCode": "",
             "hp": "192",
             "kw": "141",
             "cc": "2656",
             "tq": "250",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2011",
-            "euro": "Euro 4",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "216",
-            "fsys": "Electronic Injection",
-            "name": "2.7L V6 5AT FWD (192 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ],
         "3.3 V6": [
           {
+            "name": "3.3L V6 5AT FWD (235 HP)",
+            "engineCode": "",
             "hp": "235",
             "kw": "173",
             "cc": "3342",
             "tq": "304",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2011",
-            "euro": "Euro 4",
             "comb": "10.2",
             "city": "15.1",
             "hwy": "7.4",
             "co2": "240",
             "top": "230",
             "acc": "7.8",
-            "fsys": "Electronic Injection",
-            "name": "3.3L V6 5AT FWD (235 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

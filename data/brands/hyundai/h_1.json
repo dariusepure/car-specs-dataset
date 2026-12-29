@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.5 CRDi": [
           {
             "name": "2.5 CRDi (170 HP)",
-            "fuel": "Diesel",
-            "cc": "2497",
+            "engineCode": "D4CB",
             "hp": "170",
             "kw": "125",
+            "cc": "2497",
             "tq": "441",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2021",
-            "euro": "Euro 4",
-            "engineCode": "D4CB"
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

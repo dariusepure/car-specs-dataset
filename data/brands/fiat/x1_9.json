@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3830",
         "width": "1570",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "145",
@@ -36,44 +36,58 @@
       "engines": {
         "1.3L": [
           {
+            "name": "1.3L 5MT (75 HP)",
+            "engineCode": "",
             "hp": "75",
             "kw": "55",
             "cc": "1290",
             "tq": "98",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1972",
             "y1": "1989",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "169",
             "acc": "12.5",
-            "fsys": "Carburetor",
-            "name": "1.3L 5MT (75 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.5L": [
           {
+            "name": "1.5L 5MT (86 HP)",
+            "engineCode": "",
             "hp": "86",
             "kw": "63",
             "cc": "1498",
             "tq": "118",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1972",
             "y1": "1989",
-            "euro": "Non-Euro",
             "comb": "8.1",
+            "city": "",
+            "hwy": "",
             "co2": "193",
             "top": "180",
             "acc": "12.5",
-            "fsys": "Carburetor",
-            "name": "1.5L 5MT (86 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

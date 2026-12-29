@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.6L": [
           {
             "name": "1.6L (72 HP)",
-            "fuel": "Gasoline",
-            "cc": "1618",
+            "engineCode": "",
             "hp": "72",
             "kw": "53",
+            "cc": "1618",
             "tq": "128",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1960",
             "y1": "1975",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

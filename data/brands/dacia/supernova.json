@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4031",
         "width": "1641",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,25 +36,30 @@
       "engines": {
         "1.4L": [
           {
+            "name": "1.4",
+            "engineCode": "E7J",
             "hp": "75",
             "kw": "55",
             "cc": "1390",
             "tq": "114",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1999",
             "y1": "2003",
-            "euro": "Euro 2",
             "comb": "6.7",
             "city": "8.3",
             "hwy": "5.6",
+            "co2": "",
             "top": "162",
             "acc": "14.3",
-            "fsys": "Electronic Injection",
-            "name": "1.4",
-            "engineCode": "E7J"
+            "tank": ""
           }
         ]
       }

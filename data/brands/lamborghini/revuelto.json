@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4948",
         "width": "2032",
@@ -42,19 +42,30 @@
       "engines": {
         "6.5 V12": [
           {
+            "name": "6.5L V12 8AT AWD (1015 HP)",
+            "engineCode": "",
             "hp": "825",
             "kw": "607",
             "cc": "6498",
-            "fuel": "Plug-In Hybrid",
-            "cyl": "V12",
-            "gb": "8-Speed Automatic Dct",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "349",
             "acc": "2.5",
-            "name": "6.5L V12 8AT AWD (1015 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

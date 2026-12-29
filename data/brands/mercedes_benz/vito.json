@@ -7,7 +7,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5141",
         "width": "1928",
@@ -23,22 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "eVito 90": [
           {
+            "name": "eVito 90 KWh (204 HP)",
+            "engineCode": "",
             "hp": "204",
             "kw": "150",
+            "cc": "",
             "tq": "362",
             "fuel": "Electric",
-            "drv": "Front Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "140",
-            "name": "eVito 90 KWh (204 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

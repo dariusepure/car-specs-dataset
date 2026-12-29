@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3474",
         "width": "1792",
@@ -42,20 +42,30 @@
       "engines": {
         "16 KWh": [
           {
+            "name": "16 KWh (67 HP)",
+            "engineCode": "",
             "hp": "67",
             "kw": "49",
+            "cc": "",
             "tq": "180",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "2010",
             "y1": "2012",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "130",
             "acc": "15.9",
-            "fsys": "16 Kwh Lithium Manganese-Oxide Battery",
-            "name": "16 KWh (67 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

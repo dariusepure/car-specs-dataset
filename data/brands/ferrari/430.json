@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4511",
         "width": "1923",
@@ -29,26 +29,30 @@
       "engines": {
         "4.3 V8": [
           {
+            "name": "4.3L V8 6AT (510 HP)",
+            "engineCode": "",
             "hp": "510",
             "kw": "375",
             "cc": "4308",
             "tq": "470",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2007",
             "y1": "2009",
-            "euro": "Euro 4",
             "comb": "15.7",
             "city": "23.5",
             "hwy": "11",
             "co2": "360",
             "top": "320",
             "acc": "3.6",
-            "fsys": "Multipoint Injection",
-            "name": "4.3L V8 6AT (510 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

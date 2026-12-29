@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4056",
         "width": "1849",
@@ -36,22 +36,30 @@
       "engines": {
         "4": [
           {
+            "name": "4",
+            "engineCode": "",
             "hp": "380",
             "kw": "279",
             "cc": "3996",
             "tq": "473",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2006",
-            "euro": "Euro 3",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "295",
             "acc": "3.9",
-            "fsys": "Multipoint Injection",
-            "name": "4",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

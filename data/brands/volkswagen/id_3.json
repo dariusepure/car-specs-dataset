@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4265",
         "width": "1808",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Drum",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
         "tires": [
           {
             "width": "215",
@@ -36,28 +36,58 @@
       "engines": {
         "58 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2024",
-            "euro": "Non-Euro",
-            "acc": "7.4",
-            "fsys": "Electric",
             "name": "58 KWh RWD (204 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.4",
+            "tank": ""
           }
         ],
         "77 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2024",
-            "euro": "Non-Euro",
-            "acc": "7.9",
-            "fsys": "Electric",
             "name": "77 KWh RWD (204 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.9",
+            "tank": ""
           }
         ]
       }
@@ -67,7 +97,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4262",
         "width": "1808",
@@ -82,8 +112,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Drum",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
         "tires": [
           {
             "width": "215",
@@ -102,39 +132,86 @@
       "engines": {
         "45 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "Single Speed",
-            "y0": "2020",
-            "euro": "Non-Euro",
-            "top": "159",
             "name": "45 KWh",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "159",
+            "acc": "",
+            "tank": ""
           }
         ],
         "58 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2020",
-            "euro": "Non-Euro",
-            "acc": "9.6",
-            "fsys": "Electric",
             "name": "58 KWh RWD (145 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "9.6",
+            "tank": ""
           }
         ],
         "77 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2020",
-            "euro": "Non-Euro",
-            "acc": "7.9",
-            "fsys": "Electric",
             "name": "77 KWh RWD (204 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "7.9",
+            "tank": ""
           }
         ]
       }

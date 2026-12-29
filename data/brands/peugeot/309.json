@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.4L": [
           {
             "name": "1.4L (75 HP)",
-            "fuel": "Gasoline",
-            "cc": "1360",
+            "engineCode": "TU3JP",
             "hp": "75",
             "kw": "55",
+            "cc": "1360",
             "tq": "111",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1985",
             "y1": "1993",
-            "euro": "Non-Euro",
-            "engineCode": "TU3JP"
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

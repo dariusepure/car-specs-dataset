@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4079",
         "width": "1740",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "195",
@@ -36,48 +36,56 @@
       "engines": {
         "1.5 i-VTEC": [
           {
+            "name": "1.5L i-VTEC IMA 6MT (122 HP)",
+            "engineCode": "",
             "hp": "124",
             "kw": "91",
             "cc": "1497",
             "tq": "174",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "7.1",
             "city": "7.6",
             "hwy": "6.4",
             "co2": "117",
             "top": "200",
             "acc": "9.9",
-            "tank": "40.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.5L i-VTEC IMA 6MT (122 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           },
           {
+            "name": "1.5L i-VTEC IMA CVT (122 HP)",
+            "engineCode": "",
             "hp": "124",
             "kw": "91",
             "cc": "1497",
             "tq": "174",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Cvt",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "6.3",
             "city": "6.5",
             "hwy": "6",
+            "co2": "",
             "top": "200",
-            "tank": "40.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.5L i-VTEC IMA CVT (122 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": "40.1"
           }
         ]
       }

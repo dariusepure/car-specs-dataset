@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,19 +30,29 @@
         "2.0L": [
           {
             "name": "2.0L I4 5MT RWD (105 HP)",
+            "engineCode": "",
             "hp": "105",
             "kw": "78",
             "cc": "1998",
             "tq": "149",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1974",
             "y1": "1981",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "175",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

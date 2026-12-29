@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4996",
         "width": "1890",
@@ -29,40 +29,58 @@
       "engines": {
         "2.5 E-SKYACTIV PHEV": [
           {
+            "name": "2.5L E-SKYACTIV PHEV 8AT AWD (327 HP",
+            "engineCode": "",
             "hp": "191",
             "kw": "141",
             "cc": "2488",
             "tq": "261",
-            "fuel": "Plug-In Hybrid",
-            "cyl": "L4",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "195",
             "acc": "6.8",
-            "fsys": "Direct Injection",
-            "name": "2.5L E-SKYACTIV PHEV 8AT AWD (327 HP",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "3.3 E-SKYACTIV": [
           {
+            "name": "3.3L E-SKYACTIV D MHEV 8AT AWD (254 HP",
+            "engineCode": "",
             "hp": "254",
             "kw": "187",
             "cc": "3283",
             "tq": "550",
-            "fuel": "Mild Hybrid Diesel",
-            "cyl": "L4",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "219",
             "acc": "8.4",
-            "fsys": "Common Rail Electric Direct Injection",
-            "name": "3.3L E-SKYACTIV D MHEV 8AT AWD (254 HP",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.5 V6 Turbo": [
           {
             "name": "2.5 V6 Turbo (200 HP)",
-            "fuel": "Gasoline",
-            "cc": "2458",
+            "engineCode": "",
             "hp": "200",
             "kw": "147",
+            "cc": "2458",
             "tq": "290",
-            "cyl": "V6",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1985",
             "y1": "1991",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4989",
         "width": "1961",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "12.6 X 1.10 In Ventilated Discs",
-        "rearBrakes": "12.13 X 0.63 In Ventilated Discs",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "235",
@@ -36,24 +36,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 CVT (265 HP)",
+            "engineCode": "",
             "hp": "269",
             "kw": "198",
             "cc": "3498",
             "tq": "336",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Continuously Variable Transmission (Cvt)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2014",
-            "euro": "Euro 5",
             "comb": "11.8",
             "city": "13.1",
             "hwy": "10.2",
+            "co2": "",
+            "top": "",
             "acc": "9",
-            "fsys": "Multipoint Injection",
-            "name": "3.5L V6 CVT (265 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

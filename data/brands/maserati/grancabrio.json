@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4966",
         "width": "1956",
@@ -42,30 +42,58 @@
       "engines": {
         "3.0 V6": [
           {
+            "name": "3.0L V6 RWD (542 HP)",
+            "engineCode": "",
             "hp": "542",
             "kw": "399",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "drv": "Rear Wheel Drive",
-            "y0": "2025",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.0L V6 RWD (542 HP)",
             "cc": "3000",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "92.5 KWh": [
           {
+            "name": "92.5 KWh AWD (829 HP)",
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
             "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2025",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "290",
             "acc": "2.8",
-            "fsys": "Electric",
-            "name": "92.5 KWh AWD (829 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -75,7 +103,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4910",
         "width": "1915",
@@ -97,46 +125,58 @@
       "engines": {
         "MC 4.7L": [
           {
+            "name": "MC 4.7L V8 6AT RWD (460 HP)",
+            "engineCode": "",
             "hp": "460",
             "kw": "338",
             "cc": "4691",
             "tq": "520",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "14.5",
+            "city": "",
+            "hwy": "",
             "co2": "337",
             "top": "291",
             "acc": "4.9",
-            "tank": "75.0",
-            "fsys": "Multipoint Injection",
-            "name": "MC 4.7L V8 6AT RWD (460 HP)",
-            "engineCode": ""
+            "tank": "75.0"
           }
         ],
         "Sport 4.7L": [
           {
+            "name": "Sport 4.7L V8 6AT RWD (460 HP)",
+            "engineCode": "",
             "hp": "460",
             "kw": "338",
             "cc": "4691",
             "tq": "520",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "14.5",
+            "city": "",
+            "hwy": "",
             "co2": "337",
             "top": "288",
             "acc": "5",
-            "tank": "75.0",
-            "fsys": "Multipoint Injection",
-            "name": "Sport 4.7L V8 6AT RWD (460 HP)",
-            "engineCode": ""
+            "tank": "75.0"
           }
         ]
       }
@@ -146,7 +186,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4879",
         "width": "1847",
@@ -181,25 +221,30 @@
       "engines": {
         "4.7 V8": [
           {
+            "name": "4.7 V8 6AT (440 HP)",
+            "engineCode": "",
             "hp": "440",
             "kw": "323",
             "cc": "4691",
             "tq": "489",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2010",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
             "comb": "15.7",
             "city": "19.6",
             "hwy": "12.4",
             "co2": "354",
             "top": "283",
             "acc": "5.3",
-            "fsys": "Multipoint Injection",
-            "name": "4.7 V8 6AT (440 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

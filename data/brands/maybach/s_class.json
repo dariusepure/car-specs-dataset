@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "S 680 V12": [
           {
             "name": "S 680 V12 (612 HP)",
-            "fuel": "Gasoline",
-            "cc": "5980",
+            "engineCode": "",
             "hp": "612",
             "kw": "450",
+            "cc": "5980",
             "tq": "900",
-            "cyl": "V12",
-            "gb": "9-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

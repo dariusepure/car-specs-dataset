@@ -7,7 +7,7 @@
         "Russia"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.5L": [
           {
             "name": "1.5L (75 HP)",
-            "fuel": "Gasoline",
-            "cc": "1452",
+            "engineCode": "",
             "hp": "75",
             "kw": "55",
+            "cc": "1452",
             "tq": "106",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1972",
             "y1": "1984",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4359",
         "width": "1824",
@@ -29,24 +29,30 @@
       "engines": {
         "3.5L": [
           {
+            "name": "3.5",
+            "engineCode": "",
             "hp": "277",
             "kw": "204",
             "cc": "3453",
             "tq": "330",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1978",
             "y1": "1981",
-            "euro": "Non-Euro",
             "comb": "16.3",
+            "city": "",
+            "hwy": "",
             "co2": "389",
             "top": "262",
             "acc": "5.9",
-            "fsys": "Mechanical Injection",
-            "name": "3.5",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

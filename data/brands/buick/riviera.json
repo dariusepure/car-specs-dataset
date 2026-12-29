@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5037",
         "width": "1857",
@@ -22,28 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "3.8L": [
           {
+            "name": "3.8",
+            "engineCode": "",
             "hp": "172",
             "kw": "127",
             "cc": "3791",
             "tq": "298",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1986",
             "y1": "1993",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "193",
-            "fsys": "Electronic Injection",
-            "name": "3.8",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -53,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5283",
         "width": "1938",
@@ -75,20 +84,30 @@
       "engines": {
         "6.6L": [
           {
+            "name": "6.6",
+            "engineCode": "",
             "hp": "330",
             "kw": "242",
             "cc": "6555",
             "tq": "603",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1963",
             "y1": "1965",
-            "euro": "Non-Euro",
-            "fsys": "Carburetor",
-            "name": "6.6",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

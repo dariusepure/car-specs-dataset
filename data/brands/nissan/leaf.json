@@ -9,7 +9,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4481",
         "width": "1791",
@@ -25,40 +25,64 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "40 Kw": [
           {
+            "name": "40 Kw (150 HP)",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
+            "cc": "",
             "tq": "320",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "Front Wheel Drive",
-            "y0": "2018",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "143",
             "acc": "7.9",
-            "name": "40 Kw (150 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "e+ 62": [
           {
+            "name": "e+ 62 Kw (218 HP)",
+            "engineCode": "",
             "hp": "218",
             "kw": "160",
+            "cc": "",
             "tq": "340",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "Front Wheel Drive",
-            "y0": "2018",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "158",
             "acc": "6.9",
-            "name": "e+ 62 Kw (218 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -70,7 +94,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4445",
         "width": "1770",
@@ -99,38 +123,58 @@
       "engines": {
         "24 kW": [
           {
+            "name": "24 kW FWD (109 HP)",
+            "engineCode": "",
             "hp": "109",
             "kw": "80",
+            "cc": "",
             "tq": "254",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2010",
             "y1": "2017",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "145",
             "acc": "11.9",
-            "fsys": "Laminated Lithium Ion Battery Pack",
-            "name": "24 kW FWD (109 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "30 kWh": [
           {
+            "name": "30 kWh FWD (109 HP)",
+            "engineCode": "",
             "hp": "109",
             "kw": "80",
+            "cc": "",
             "tq": "254",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2010",
             "y1": "2017",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "145",
             "acc": "11.5",
-            "fsys": "30 Kwh Laminated Lithium Ion Battery Pack",
-            "name": "30 kWh FWD (109 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

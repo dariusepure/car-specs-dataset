@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5080",
         "width": "1867",
@@ -36,25 +36,30 @@
       "engines": {
         "3.8 V6": [
           {
+            "name": "3.8L V6 4AT (208 HP)",
+            "engineCode": "",
             "hp": "208",
             "kw": "153",
             "cc": "3791",
             "tq": "312",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1999",
             "y1": "2005",
-            "euro": "Euro 2",
             "comb": "9.8",
             "city": "11.9",
             "hwy": "7.3",
             "co2": "233",
             "top": "200",
-            "fsys": "Electronic Injection",
-            "name": "3.8L V6 4AT (208 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -64,7 +69,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5080",
         "width": "1867",
@@ -79,7 +84,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -93,20 +98,30 @@
       "engines": {
         "3.8 V6": [
           {
+            "name": "3.8L V6 4AT (173 HP)",
+            "engineCode": "",
             "hp": "173",
             "kw": "127",
             "cc": "3791",
             "tq": "305",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "1999",
-            "euro": "Non-Euro",
-            "fsys": "Electronic Injection",
-            "name": "3.8L V6 4AT (173 HP)",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

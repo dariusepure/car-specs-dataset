@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,15 +30,29 @@
         "EV": [
           {
             "name": "Electric 82.5 kWh RWD (313 HP)",
-            "fuel": "Electric",
+            "engineCode": "",
             "hp": "313",
             "kw": "230",
+            "cc": "",
             "tq": "360",
-            "gb": "Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2022",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
-            "engineCode": ""
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

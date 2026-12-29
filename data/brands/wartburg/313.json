@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,19 +30,29 @@
         "0.9L": [
           {
             "name": "0.9L 2-Stroke Sport 4MT FWD (50 HP)",
+            "engineCode": "",
             "hp": "50",
             "kw": "37",
             "cc": "900",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1957",
             "y1": "1960",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "140",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,34 +29,58 @@
       "engines": {
         "3.3 V6": [
           {
+            "name": "3.3L V6 10AT (295 HP)",
+            "engineCode": "",
             "hp": "295",
             "kw": "217",
+            "cc": "3300",
             "tq": "700",
             "fuel": "Diesel",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "y0": "2021",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "",
             "euro": "Euro 6",
-            "fsys": "Turbocharged Common Rail",
-            "name": "3.3L V6 10AT (295 HP)",
-            "cc": "3300",
-            "engineCode": ""
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "3.5 V6": [
           {
+            "name": "3.5L V6 10AT (409 HP)",
+            "engineCode": "",
             "hp": "409",
             "kw": "301",
-            "tq": "649",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "y0": "2021",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L V6 10AT (409 HP)",
             "cc": "3500",
-            "engineCode": ""
+            "tq": "649",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -66,7 +90,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5065",
         "width": "1981",
@@ -82,7 +106,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "285",
@@ -101,97 +125,112 @@
       "engines": {
         "450d": [
           {
+            "name": "450d 6AT AWD (272 HP)",
+            "engineCode": "",
             "hp": "272",
             "kw": "200",
             "cc": "4461",
             "tq": "650",
             "fuel": "Diesel",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 6",
             "y0": "2015",
             "y1": "2021",
-            "euro": "Euro 6",
             "comb": "9.5",
             "city": "11.2",
             "hwy": "8.5",
             "co2": "250",
             "top": "209",
             "acc": "8.6",
-            "tank": "93.1",
-            "fsys": "Turbocharged Common Rail",
-            "name": "450d 6AT AWD (272 HP)",
-            "engineCode": ""
+            "tank": "93.1"
           }
         ],
         "570": [
           {
+            "name": "570 8AT AWD (367 HP)",
+            "engineCode": "",
             "hp": "367",
             "kw": "270",
             "cc": "5663",
             "tq": "530",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic (Ect)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
             "y0": "2015",
             "y1": "2021",
-            "euro": "Euro 6",
             "comb": "14.4",
             "city": "20.3",
             "hwy": "10.9",
             "co2": "334",
             "top": "220",
             "acc": "7.7",
-            "tank": "93.1",
-            "fsys": "Multipoint Injection",
-            "name": "570 8AT AWD (367 HP)",
-            "engineCode": ""
+            "tank": "93.1"
           },
           {
+            "name": "570 8AT AWD (383 HP)",
+            "engineCode": "",
             "hp": "388",
             "kw": "286",
             "cc": "5663",
             "tq": "546",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic (Ect)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
             "y0": "2015",
             "y1": "2021",
-            "euro": "Euro 6",
             "comb": "15.7",
             "city": "18.1",
             "hwy": "13.1",
+            "co2": "",
             "top": "220",
             "acc": "7.5",
-            "tank": "93.1",
-            "fsys": "Multipoint Injection",
-            "name": "570 8AT AWD (383 HP)",
-            "engineCode": ""
+            "tank": "93.1"
           }
         ],
         "570 V8": [
           {
+            "name": "570 V8 6AT AWD (383 HP)",
+            "engineCode": "",
             "hp": "388",
             "kw": "286",
             "cc": "5663",
             "tq": "546",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2015",
-            "euro": "Euro 5",
             "comb": "16.8",
             "city": "19.6",
             "hwy": "13.8",
+            "co2": "",
             "top": "220",
             "acc": "7.5",
-            "fsys": "Multipoint Injection",
-            "name": "570 V8 6AT AWD (383 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -201,7 +240,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4991",
         "width": "1971",
@@ -216,8 +255,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "285",
@@ -230,25 +269,30 @@
       "engines": {
         "570": [
           {
+            "name": "570 6AT (380 HP)",
+            "engineCode": "",
             "hp": "383",
             "kw": "283",
             "cc": "5663",
             "tq": "546",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "15.7",
             "city": "19.6",
             "hwy": "13.1",
+            "co2": "",
             "top": "220",
             "acc": "7.4",
-            "fsys": "Multipoint Injection",
-            "name": "570 6AT (380 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -258,7 +302,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4890",
         "width": "1941",
@@ -293,46 +337,58 @@
       "engines": {
         "450 V8": [
           {
+            "name": "450 V8 5MT (215 HP)",
+            "engineCode": "",
             "hp": "215",
             "kw": "158",
             "cc": "4477",
             "tq": "373",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
             "y0": "1996",
             "y1": "1997",
-            "euro": "Euro 2",
+            "comb": "",
             "city": "17.2",
             "hwy": "15",
-            "fsys": "Multipoint Injection",
-            "name": "450 V8 5MT (215 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "470 V8": [
           {
+            "name": "470 V8 4AT (235 HP)",
+            "engineCode": "",
             "hp": "235",
             "kw": "173",
             "cc": "4664",
             "tq": "422",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2007",
-            "euro": "Euro 2",
             "comb": "16.6",
             "city": "22.4",
             "hwy": "13.3",
             "co2": "394",
             "top": "175",
             "acc": "11.7",
-            "fsys": "Multipoint Injection",
-            "name": "470 V8 4AT (235 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

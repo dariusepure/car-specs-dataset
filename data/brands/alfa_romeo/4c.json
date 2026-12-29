@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3988",
         "width": "1864",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Disc",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "205",
@@ -42,47 +42,58 @@
       "engines": {
         "1.7 VVT": [
           {
+            "name": "1.7L VVT 6AT RWD (240 HP)",
+            "engineCode": "",
             "hp": "240",
             "kw": "177",
             "cc": "1749",
             "tq": "350",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2015",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
             "comb": "8.4",
             "city": "9.8",
             "hwy": "6.9",
+            "co2": "",
             "top": "257",
             "acc": "4.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "1.7L VVT 6AT RWD (240 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.8 Turbo": [
           {
+            "name": "1.8L Turbo 6AT (240 HP)",
+            "engineCode": "",
             "hp": "240",
             "kw": "177",
             "cc": "1742",
             "tq": "320",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Alfa Tct (Dual Dry Clutch) 6 Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "2013",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
             "comb": "6.8",
             "city": "9.8",
             "hwy": "5",
             "co2": "157",
             "top": "257",
             "acc": "4.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "1.8L Turbo 6AT (240 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

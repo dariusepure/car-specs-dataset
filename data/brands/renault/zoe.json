@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4084",
         "width": "1730",
@@ -54,34 +54,58 @@
       "engines": {
         "R110 52": [
           {
+            "name": "R110 52 KWh FWD (108 HP)",
+            "engineCode": "",
             "hp": "109",
             "kw": "80",
+            "cc": "",
             "tq": "225",
             "fuel": "Electric",
-            "gb": "E-Shifter",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "135",
             "acc": "11.4",
-            "name": "R110 52 KWh FWD (108 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "R135 100": [
           {
+            "name": "R135 100 KW Li-Ion FWD (136 HP)",
+            "engineCode": "",
             "hp": "136",
             "kw": "100",
+            "cc": "",
             "tq": "245",
             "fuel": "Electric",
-            "gb": "E-Shifter",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "140",
             "acc": "7.1",
-            "name": "R135 100 KW Li-Ion FWD (136 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -91,7 +115,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4084",
         "width": "1730",
@@ -106,7 +130,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Ventilated Disk 258Mm",
+        "frontBrakes": "Ventilated Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -126,37 +150,58 @@
       "engines": {
         "65 kW": [
           {
+            "name": "65 kW FWD (88 HP)",
+            "engineCode": "",
             "hp": "88",
             "kw": "65",
+            "cc": "",
             "tq": "220",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2013",
             "y1": "2019",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "135",
             "acc": "13.5",
-            "fsys": "Lithium-Ion Battery 400",
-            "name": "65 kW FWD (88 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "68 kW": [
           {
+            "name": "68 kW FWD (92 HP)",
+            "engineCode": "",
             "hp": "92",
             "kw": "68",
+            "cc": "",
             "tq": "220",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2013",
             "y1": "2019",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "84",
-            "fsys": "Lithium-Ion Battery 400",
-            "name": "68 kW FWD (92 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

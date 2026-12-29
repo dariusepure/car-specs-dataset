@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,19 +30,29 @@
         "0.6L": [
           {
             "name": "0.6L 2-Stroke 4MT FWD (26 HP)",
+            "engineCode": "",
             "hp": "26",
             "kw": "19",
             "cc": "594",
             "tq": "54",
-            "fuel": "Gasoline",
-            "cyl": "L2",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "2",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1964",
             "y1": "1990",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "100",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

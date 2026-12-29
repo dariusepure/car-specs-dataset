@@ -7,7 +7,7 @@
         "Turkey"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.4 16V": [
           {
             "name": "1.4 16V (98 HP)",
-            "fuel": "Gasoline",
-            "cc": "1390",
+            "engineCode": "K4J",
             "hp": "98",
             "kw": "72",
+            "cc": "1390",
             "tq": "127",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1999",
             "y1": "2008",
-            "euro": "Euro 2",
-            "engineCode": "K4J"
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

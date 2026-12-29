@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4991",
         "width": "1981",
@@ -42,44 +42,58 @@
       "engines": {
         "3.9 V8": [
           {
+            "name": "3.9 V8 7AT (610 HP)",
+            "engineCode": "",
             "hp": "610",
             "kw": "449",
             "cc": "3855",
             "tq": "760",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2016",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
             "comb": "11.6",
+            "city": "",
+            "hwy": "",
             "co2": "265",
             "top": "320",
             "acc": "3.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.9 V8 7AT (610 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "6.3 V12": [
           {
+            "name": "6.3L V12 7AT AWD (690 HP)",
+            "engineCode": "",
             "hp": "690",
             "kw": "508",
             "cc": "6262",
             "tq": "697",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2016",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
             "comb": "15.3",
+            "city": "",
+            "hwy": "",
             "co2": "350",
             "top": "335",
             "acc": "3.4",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "6.3L V12 7AT AWD (690 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

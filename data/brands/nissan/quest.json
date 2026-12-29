@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5100",
         "width": "1971",
@@ -29,44 +29,58 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5 V6 5AT (235 HP)",
+            "engineCode": "",
             "hp": "235",
             "kw": "173",
             "cc": "3494",
             "tq": "329",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2011",
-            "euro": "Euro 5",
             "comb": "12.4",
             "city": "14.7",
             "hwy": "10.2",
+            "co2": "",
             "top": "185",
             "acc": "9",
-            "fsys": "Multipoint Injection",
-            "name": "3.5 V6 5AT (235 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "3.5L": [
           {
+            "name": "3.5L CVT (260 HP)",
+            "engineCode": "",
             "hp": "260",
             "kw": "191",
             "cc": "3498",
             "tq": "325",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Xtronic Cvt",
-            "drv": "Front Wheel Drive",
-            "y0": "2011",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Euro 5",
+            "y0": "2011",
+            "y1": "",
+            "comb": "",
             "city": "12.4",
             "hwy": "9.8",
-            "fsys": "Direct Injection",
-            "name": "3.5L CVT (260 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -76,7 +90,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5184",
         "width": "1971",
@@ -98,23 +112,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 4AT (243 HP)",
+            "engineCode": "",
             "hp": "243",
             "kw": "179",
             "cc": "3500",
             "tq": "241",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2008",
-            "euro": "Euro 3",
+            "comb": "",
             "city": "12.4",
             "hwy": "9",
-            "tank": "76.1",
-            "fsys": "Multipoint Injection",
-            "name": "3.5L V6 4AT (243 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "76.1"
           }
         ]
       }

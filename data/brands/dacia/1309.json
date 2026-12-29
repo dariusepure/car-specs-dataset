@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.4L": [
           {
             "name": "1.4L (62 HP)",
-            "fuel": "Gasoline",
-            "cc": "1397",
+            "engineCode": "",
             "hp": "62",
             "kw": "46",
+            "cc": "1397",
             "tq": "102",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1998",
-            "euro": "Euro 1",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

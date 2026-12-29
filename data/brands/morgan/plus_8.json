@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4011",
         "width": "1750",
@@ -29,25 +29,30 @@
       "engines": {
         "4.8 v8": [
           {
+            "name": "4.8 v8",
+            "engineCode": "",
             "hp": "362",
             "kw": "266",
             "cc": "4799",
             "tq": "489",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6 Speed Manual Or Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2012",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
             "comb": "12.4",
             "city": "16.8",
             "hwy": "8.7",
             "co2": "282",
             "top": "249",
             "acc": "4.5",
-            "fsys": "Direct Petrol Injection",
-            "name": "4.8 v8",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.7 V6": [
           {
             "name": "2.7 V6 (150 HP)",
-            "fuel": "Gasoline",
-            "cc": "2664",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
+            "cc": "2664",
             "tq": "203",
-            "cyl": "V6",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1976",
             "y1": "1984",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Slovakia"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5011",
         "width": "1999",
@@ -36,22 +36,30 @@
       "engines": {
         "4.0 TFSIV8": [
           {
+            "name": "4.0L TFSIV8 8AT AWD (600 HP)",
+            "engineCode": "",
             "hp": "600",
             "kw": "441",
             "cc": "3993",
             "tq": "800",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
             "co2": "270",
             "top": "249",
             "acc": "3.8",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L TFSIV8 8AT AWD (600 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

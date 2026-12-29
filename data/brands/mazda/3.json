@@ -9,7 +9,7 @@
         "Thailand"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -32,17 +32,29 @@
         "2.0 Skyactiv-G": [
           {
             "name": "2.0 Skyactiv-G (122 HP)",
-            "fuel": "Gasoline",
-            "cc": "1998",
+            "engineCode": "PE-VPS",
             "hp": "122",
             "kw": "90",
+            "cc": "1998",
             "tq": "213",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

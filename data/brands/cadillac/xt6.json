@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "3.6 V6": [
           {
             "name": "3.6 V6 (310 HP)",
-            "fuel": "Gasoline",
-            "cc": "3649",
+            "engineCode": "",
             "hp": "310",
             "kw": "228",
+            "cc": "3649",
             "tq": "367",
-            "cyl": "V6",
-            "gb": "9-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

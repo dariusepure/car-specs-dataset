@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3338",
         "width": "1509",
@@ -22,33 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "1.1L": [
           {
+            "name": "1.1 5MT (54 HP)",
+            "engineCode": "187A1000",
             "hp": "54",
             "kw": "40",
             "cc": "1108",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2007",
-            "euro": "Euro 4",
             "comb": "6",
             "city": "8.3",
             "hwy": "4.7",
             "co2": "143",
             "top": "150",
             "acc": "14.5",
-            "fsys": "Multipoint Injection",
-            "name": "1.1 5MT (54 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -58,7 +62,7 @@
         "Italy"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3294",
         "width": "1379",
@@ -80,23 +84,30 @@
       "engines": {
         "0.8L": [
           {
+            "name": "0.8L 4MT (25 HP)",
+            "engineCode": "",
             "hp": "25",
             "kw": "18",
             "cc": "767",
             "tq": "46",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1964",
             "y1": "1969",
-            "euro": "Non-Euro",
             "comb": "5.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "109",
             "acc": "40",
-            "fsys": "Carburetor",
-            "name": "0.8L 4MT (25 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -106,7 +117,7 @@
         "Italy"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3536",
         "width": "1450",
@@ -128,56 +139,82 @@
       "engines": {
         "0.6L": [
           {
+            "name": "0.6L 4MT (19 HP)",
+            "engineCode": "",
             "hp": "19",
             "kw": "14",
             "cc": "633",
             "tq": "39",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1955",
             "y1": "1960",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "90",
-            "fsys": "Carburetor",
-            "name": "0.6L 4MT (19 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "0.6L 4MT (20 HP)",
+            "engineCode": "",
             "hp": "20",
             "kw": "15",
             "cc": "633",
             "tq": "40",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1955",
             "y1": "1960",
-            "euro": "Non-Euro",
             "comb": "7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "95",
-            "fsys": "Carburetor",
-            "name": "0.6L 4MT (20 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "0.6L 4MT (21 HP)",
+            "engineCode": "",
             "hp": "21",
             "kw": "15",
             "cc": "633",
             "tq": "39",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1955",
             "y1": "1969",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "97",
-            "fsys": "Carburetor",
-            "name": "0.6L 4MT (21 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

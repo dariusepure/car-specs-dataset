@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4859",
         "width": "1928",
@@ -29,22 +29,30 @@
       "engines": {
         "3.7 V6": [
           {
+            "name": "3.7L V6 7AT AWD (325 HP)",
+            "engineCode": "",
             "hp": "325",
             "kw": "239",
             "cc": "3696",
             "tq": "362",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2017",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
             "comb": "13.1",
             "city": "14.7",
             "hwy": "10.7",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.7L V6 7AT AWD (325 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -54,7 +62,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4859",
         "width": "1928",
@@ -70,7 +78,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Disc",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "265",
@@ -83,60 +91,84 @@
       "engines": {
         "3.7 V6": [
           {
+            "name": "3.7L V6 7AT AWD (329 HP)",
+            "engineCode": "",
             "hp": "328",
             "kw": "242",
             "cc": "3696",
             "tq": "362",
-            "fuel": "Gasoline",
-            "cyl": "6",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2017",
-            "euro": "Euro 5",
+            "comb": "",
             "city": "14.7",
             "hwy": "10.7",
-            "fsys": "Direct Injection",
-            "name": "3.7L V6 7AT AWD (329 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "3.7L V6 7AT RWD (329 HP)",
+            "engineCode": "",
             "hp": "328",
             "kw": "242",
             "cc": "3696",
             "tq": "362",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2017",
-            "euro": "Euro 5",
+            "comb": "",
             "city": "13.8",
             "hwy": "9.8",
-            "fsys": "Direct Injection",
-            "name": "3.7L V6 7AT RWD (329 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "5.0 V8": [
           {
+            "name": "5.0L V8 7AT AWD (395 HP)",
+            "engineCode": "",
             "hp": "395",
             "kw": "291",
             "cc": "5026",
             "tq": "500",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2017",
-            "euro": "Euro 5",
+            "comb": "",
             "city": "16.8",
             "hwy": "11.8",
-            "fsys": "Direct Injection",
-            "name": "5.0L V8 7AT AWD (395 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

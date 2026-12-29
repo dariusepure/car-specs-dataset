@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4656",
         "width": "1974",
@@ -42,22 +42,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT RWD (620 HP)",
+            "engineCode": "",
             "hp": "620",
             "kw": "456",
             "cc": "3855",
             "tq": "760",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic F1 Dct",
-            "drv": "Rear Wheel Drive",
-            "y0": "2024",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "320",
             "acc": "3.4",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT RWD (620 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ]
       }
@@ -67,7 +75,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4656",
         "width": "1974",
@@ -102,22 +110,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT (620 HP)",
+            "engineCode": "",
             "hp": "620",
             "kw": "456",
             "cc": "3855",
             "tq": "760",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "320",
             "acc": "3.4",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT (620 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ]
       }

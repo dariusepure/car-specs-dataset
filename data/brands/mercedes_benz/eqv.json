@@ -7,7 +7,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5141",
         "width": "",
@@ -29,16 +29,30 @@
       "engines": {
         "150 Kw": [
           {
+            "name": "150 Kw (204 HP)",
+            "engineCode": "",
             "hp": "204",
             "kw": "150",
+            "cc": "",
             "tq": "362",
             "fuel": "Electric",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "159",
-            "name": "150 Kw (204 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

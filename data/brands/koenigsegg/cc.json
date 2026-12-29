@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "4.7 V8": [
           {
             "name": "4.7 V8 (655 HP)",
-            "fuel": "Gasoline",
-            "cc": "4700",
+            "engineCode": "",
             "hp": "655",
             "kw": "482",
+            "cc": "4700",
             "tq": "750",
-            "cyl": "V8",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2002",
             "y1": "2003",
-            "euro": "Euro 3",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

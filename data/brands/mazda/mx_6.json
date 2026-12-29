@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4615",
         "width": "1750",
@@ -23,56 +23,64 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "2.0i": [
           {
+            "name": "2.0i",
+            "engineCode": "",
             "hp": "115",
             "kw": "85",
             "cc": "1991",
             "tq": "172",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "8",
             "city": "9.9",
             "hwy": "6.1",
             "co2": "190",
             "top": "200",
             "acc": "10.4",
-            "fsys": "Multipoint Injection",
-            "name": "2.0i",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "2.5i V6": [
           {
+            "name": "2.5i V6",
+            "engineCode": "",
             "hp": "165",
             "kw": "121",
             "cc": "2497",
             "tq": "217",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "9.8",
             "city": "13",
             "hwy": "7.3",
             "co2": "233",
             "top": "220",
             "acc": "8.1",
-            "fsys": "Multipoint Injection",
-            "name": "2.5i V6",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

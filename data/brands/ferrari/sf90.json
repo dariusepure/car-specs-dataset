@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4849",
         "width": "2014",
@@ -29,22 +29,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT AWD (797 HP",
+            "engineCode": "",
             "hp": "797",
             "kw": "586",
             "cc": "3990",
             "tq": "804",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic F1 Dct",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "320",
             "acc": "2.3",
-            "tank": "68.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT AWD (797 HP",
-            "engineCode": ""
+            "tank": "68.1"
           }
         ]
       }
@@ -54,7 +62,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4704",
         "width": "1974",
@@ -89,40 +97,56 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT AWD (780 HP)",
+            "engineCode": "",
             "hp": "780",
             "kw": "574",
             "cc": "3990",
             "tq": "800",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "340",
             "acc": "2.5",
-            "tank": "68.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT AWD (780 HP)",
-            "engineCode": ""
+            "tank": "68.1"
           },
           {
+            "name": "4.0L V8 8AT AWD (1000 HP)",
+            "engineCode": "",
             "hp": "1000",
             "kw": "736",
             "cc": "3990",
             "tq": "800",
             "fuel": "Hybrid",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic F1 Dual-Clutch Transmission",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "340",
             "acc": "2.5",
-            "tank": "68.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT AWD (1000 HP)",
-            "engineCode": ""
+            "tank": "68.1"
           }
         ]
       }

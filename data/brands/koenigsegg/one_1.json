@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4501",
         "width": "2060",
@@ -42,24 +42,30 @@
       "engines": {
         "5.0 V8": [
           {
+            "name": "5.0L V8 7AT (1,360 HP)",
+            "engineCode": "",
             "hp": "1360",
             "kw": "1000",
             "cc": "5065",
             "tq": "1371",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2015",
-            "euro": "Euro 5",
             "comb": "14.7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "452",
             "acc": "2.8",
-            "tank": "73.8",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "5.0L V8 7AT (1,360 HP)",
-            "engineCode": ""
+            "tank": "73.8"
           }
         ]
       }

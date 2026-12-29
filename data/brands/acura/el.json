@@ -7,7 +7,7 @@
         "Canada"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4481",
         "width": "1704",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "175",
@@ -36,25 +36,30 @@
       "engines": {
         "1.6 16V": [
           {
+            "name": "1.6L 16V 5MT (107 HP)",
+            "engineCode": "",
             "hp": "107",
             "kw": "79",
             "cc": "1590",
             "tq": "139",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2000",
-            "euro": "Euro 2",
+            "comb": "",
             "city": "7.1",
             "hwy": "6.2",
+            "co2": "",
             "top": "175",
             "acc": "9.4",
-            "tank": "45.0",
-            "fsys": "Multipoint Injection",
-            "name": "1.6L 16V 5MT (107 HP)",
-            "engineCode": ""
+            "tank": "45.0"
           }
         ]
       }

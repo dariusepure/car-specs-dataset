@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.2L": [
           {
             "name": "2.2L (120 HP)",
-            "fuel": "Gasoline",
-            "cc": "2190",
+            "engineCode": "",
             "hp": "120",
             "kw": "89",
+            "cc": "2190",
             "tq": "176",
-            "cyl": "L4",
-            "gb": "3-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1987",
             "y1": "1996",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

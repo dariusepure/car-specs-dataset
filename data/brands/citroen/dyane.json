@@ -8,7 +8,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3871",
         "width": "1501",
@@ -23,29 +23,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "0.7L": [
           {
+            "name": "0.7 4MT (32 HP)",
+            "engineCode": "",
             "hp": "32",
             "kw": "23",
             "cc": "602",
             "tq": "40",
-            "fuel": "Gasoline",
-            "cyl": "B2",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "2",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1969",
             "y1": "1983",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "120",
             "acc": "34",
-            "fsys": "Carburetor",
-            "name": "0.7 4MT (32 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

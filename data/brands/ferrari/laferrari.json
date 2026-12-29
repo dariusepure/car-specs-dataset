@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4702",
         "width": "1991",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "398 X 223 X 36 Mm Ventilated Ceramic Discs",
-        "rearBrakes": "380 X 253 X 34 Mm Ventilated Ceramic Discs",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
         "tires": [
           {
             "width": "265",
@@ -42,24 +42,30 @@
       "engines": {
         "6.3 V12": [
           {
+            "name": "6.3L V12 7AT RWD (963 HP)",
+            "engineCode": "",
             "hp": "800",
             "kw": "588",
             "cc": "6262",
             "tq": "700",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic (Dct)",
-            "drv": "Rear Wheel Drive",
-            "y0": "2017",
+            "fuel": "Hybrid",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
             "comb": "16.8",
             "city": "19.6",
             "hwy": "14.7",
+            "co2": "",
             "top": "351",
             "acc": "2.8",
-            "fsys": "Direct Injection",
-            "name": "6.3L V12 7AT RWD (963 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -69,7 +75,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4702",
         "width": "1991",
@@ -84,8 +90,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "398 X 223 X 36 Mm Ventilated Ceramic Discs",
-        "rearBrakes": "380 X 253 X 34 Mm Ventilated Ceramic Discs",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
         "tires": [
           {
             "width": "265",
@@ -104,26 +110,30 @@
       "engines": {
         "6.3 V12": [
           {
+            "name": "6.3 V12 7AT (963 HP)",
+            "engineCode": "",
             "hp": "800",
             "kw": "588",
             "cc": "6262",
             "tq": "700",
             "fuel": "Hybrid",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic (Dct)",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2015",
-            "euro": "Euro 5",
             "comb": "16.8",
             "city": "19.6",
             "hwy": "14.7",
             "co2": "330",
             "top": "351",
             "acc": "2.8",
-            "fsys": "Direct Injection",
-            "name": "6.3 V12 7AT (963 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

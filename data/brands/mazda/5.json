@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.0L": [
           {
             "name": "2.0L (150 HP)",
-            "fuel": "Gasoline",
-            "cc": "1999",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
+            "cc": "1999",
             "tq": "191",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2015",
-            "euro": "Euro 5",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4486",
         "width": "1976",
@@ -29,24 +29,30 @@
       "engines": {
         "4.9 B12": [
           {
+            "name": "4.9L B12 5MT (390 HP)",
+            "engineCode": "",
             "hp": "390",
             "kw": "287",
             "cc": "4942",
             "tq": "490",
-            "fuel": "Gasoline",
-            "cyl": "B12",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1984",
             "y1": "1991",
-            "euro": "Non-Euro",
             "comb": "15.1",
+            "city": "",
+            "hwy": "",
             "co2": "371",
             "top": "291",
             "acc": "5.4",
-            "fsys": "Electronic Fuel Injection",
-            "name": "4.9L B12 5MT (390 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

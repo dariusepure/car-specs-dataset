@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4580",
         "width": "1781",
@@ -23,52 +23,64 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "2.0L": [
           {
+            "name": "2.0L 5MT (116 HP)",
+            "engineCode": "",
             "hp": "116",
             "kw": "85",
             "cc": "1991",
             "tq": "170",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "1998",
-            "euro": "Euro 1",
             "comb": "7.8",
+            "city": "",
+            "hwy": "",
             "co2": "186",
             "top": "204",
             "acc": "10.6",
-            "fsys": "Multipoint Injection",
-            "name": "2.0L 5MT (116 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "2.5 V6": [
           {
+            "name": "2.5L V6 5MT (162 HP)",
+            "engineCode": "",
             "hp": "162",
             "kw": "119",
             "cc": "2497",
             "tq": "212",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "1998",
-            "euro": "Euro 1",
             "comb": "10.1",
+            "city": "",
+            "hwy": "",
             "co2": "240",
             "top": "220",
             "acc": "8.5",
-            "fsys": "Multipoint Injection",
-            "name": "2.5L V6 5MT (162 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -5,23 +5,42 @@
     "Mk1 (2022+)": {
       "manufacturingCountries": [],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {},
-      "chassis": {},
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "",
+        "rearBrakes": "",
+        "tires": []
+      },
       "engines": {
         "EV": [
           {
             "name": "Electric 65.7 kWh FWD (193 HP)",
+            "engineCode": "",
             "hp": "193",
             "kw": "142",
+            "cc": "",
             "tq": "340",
             "fuel": "Electric",
-            "gb": "Automatic",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2022",
             "y1": "",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5453",
         "width": "2080",
@@ -29,14 +29,30 @@
       "engines": {
         "563 HP": [
           {
-            "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
-            "euro": "Non-Euro",
-            "acc": "4.5",
-            "fsys": "Electric",
             "name": "563 HP",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "4.5",
+            "tank": ""
           }
         ]
       }

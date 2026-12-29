@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4976",
         "width": "1885",
@@ -42,18 +42,30 @@
       "engines": {
         "134 KW": [
           {
+            "name": "134 KW (174 HP)",
+            "engineCode": "",
             "hp": "174",
             "kw": "128",
+            "cc": "1598",
+            "tq": "",
             "fuel": "Hybrid",
-            "drv": "Rear Wheel Drive",
-            "y0": "2021",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "175",
             "acc": "9.2",
-            "tank": "142.0",
-            "name": "134 KW (174 HP)",
-            "cc": "1598",
-            "engineCode": ""
+            "tank": "142.0"
           }
         ]
       }
@@ -63,7 +75,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4890",
         "width": "1816",
@@ -79,27 +91,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "60 kWh": [
           {
+            "name": "60 kWh (155 HP)",
+            "engineCode": "",
             "hp": "155",
             "kw": "114",
+            "cc": "",
             "tq": "335",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2015",
             "y1": "2021",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "179",
             "acc": "9.3",
-            "tank": "122.3",
-            "fsys": "Hydrogen Fuel Cell + Nickel-Metal 60 Kwh Battery",
-            "name": "60 kWh (155 HP)",
-            "engineCode": ""
+            "tank": "122.3"
           }
         ]
       }

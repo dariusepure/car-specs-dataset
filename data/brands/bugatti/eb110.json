@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,20 +30,29 @@
         "3.5L": [
           {
             "name": "3.5L 6MT (600 HP)",
+            "engineCode": "",
             "hp": "600",
+            "kw": "441",
             "cc": "3498",
             "tq": "637",
-            "fuel": "Gasoline",
-            "cyl": "L12",
-            "gb": "6-Speed manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1995",
-            "euro": "Euro 1",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "349",
             "acc": "3.3",
-            "kw": "441",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -53,7 +62,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -76,21 +85,29 @@
         "3.5 V12": [
           {
             "name": "3.5L V12 6MT AWD (560 HP)",
+            "engineCode": "",
             "hp": "560",
+            "kw": "412",
             "cc": "3500",
             "tq": "611",
-            "fuel": "Gasoline",
-            "cyl": "L12",
-            "gb": "6-Speed manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "1995",
-            "euro": "Non-Euro",
             "comb": "9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "343",
             "acc": "3.6",
-            "kw": "412",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

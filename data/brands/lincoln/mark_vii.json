@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "5.0 V8": [
           {
             "name": "5.0 V8 (225 HP)",
-            "fuel": "Gasoline",
-            "cc": "4942",
+            "engineCode": "",
             "hp": "225",
             "kw": "165",
+            "cc": "4942",
             "tq": "407",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1984",
             "y1": "1992",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4785",
         "width": "1732",
@@ -29,19 +29,30 @@
       "engines": {
         "3.3L": [
           {
+            "name": "3.3",
+            "engineCode": "",
             "hp": "160",
             "kw": "119",
             "cc": "3344",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Front Wheel Drive",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "1997",
-            "euro": "Non-Euro",
-            "fsys": "Electronic Injection",
-            "name": "3.3",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -51,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -73,20 +84,30 @@
       "engines": {
         "5.3 V8": [
           {
+            "name": "5.3L V8 3AT (200 HP)",
+            "engineCode": "",
             "hp": "200",
             "kw": "147",
             "cc": "5277",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "3-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1953",
             "y1": "1954",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "170",
-            "fsys": "Carburetor",
-            "name": "5.3L V8 3AT (200 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

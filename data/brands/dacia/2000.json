@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.6L": [
           {
             "name": "1.6L (90 HP)",
-            "fuel": "Gasoline",
-            "cc": "1565",
+            "engineCode": "",
             "hp": "90",
             "kw": "66",
+            "cc": "1565",
             "tq": "125",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1979",
             "y1": "1985",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

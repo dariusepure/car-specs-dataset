@@ -9,7 +9,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4971",
         "width": "2029",
@@ -25,7 +25,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -44,40 +44,58 @@
       "engines": {
         "2.0 EcoBlue": [
           {
+            "name": "2.0L EcoBlue 6AT (170 HP)",
+            "engineCode": "",
             "hp": "170",
             "kw": "125",
             "cc": "1955",
             "tq": "390",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2019",
-            "euro": "Euro 6",
-            "comb": "7.2",
-            "co2": "186",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
             "fsys": "Common Rail",
-            "name": "2.0L EcoBlue 6AT (170 HP)",
-            "engineCode": ""
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "7.2",
+            "city": "",
+            "hwy": "",
+            "co2": "186",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "2.0 GDI": [
           {
+            "name": "2.0L GDI 8AT (150 HP)",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
             "cc": "1999",
             "tq": "195",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "9",
             "city": "9.8",
             "hwy": "8.1",
-            "tank": "59.8",
-            "fsys": "Sequential Electronic Direct Fuel Injection",
-            "name": "2.0L GDI 8AT (150 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "59.8"
           }
         ]
       }

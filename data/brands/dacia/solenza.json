@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4082",
         "width": "1664",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,50 +36,58 @@
       "engines": {
         "1.4L": [
           {
+            "name": "1.4L 5MT FWD (75 HP)",
+            "engineCode": "E7J",
             "hp": "75",
             "kw": "55",
             "cc": "1390",
             "tq": "114",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2003",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "6.7",
             "city": "8.3",
             "hwy": "5.6",
+            "co2": "",
             "top": "165",
             "acc": "13.1",
-            "tank": "43.9",
-            "fsys": "Electronic Injection",
-            "name": "1.4L 5MT FWD (75 HP)",
-            "engineCode": "E7J"
+            "tank": "43.9"
           }
         ],
         "1.9 D": [
           {
+            "name": "1.9L D 5MT FWD (62 HP)",
+            "engineCode": "F8Q",
             "hp": "61",
             "kw": "45",
             "cc": "1870",
             "tq": "120",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2003",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "5.6",
             "city": "7.2",
             "hwy": "4.7",
+            "co2": "",
             "top": "155",
             "acc": "16.9",
-            "tank": "43.9",
-            "fsys": "Electronic Injection",
-            "name": "1.9L D 5MT FWD (62 HP)",
-            "engineCode": "F8Q"
+            "tank": "43.9"
           }
         ]
       }

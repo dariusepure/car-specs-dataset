@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,17 +29,30 @@
       "engines": {
         "1.5L": [
           {
+            "name": "1.5L 7AT (130 HP)",
+            "engineCode": "",
             "hp": "130",
             "kw": "96",
-            "tq": "240",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "y0": "2022",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "1.5L 7AT (130 HP)",
             "cc": "1500",
-            "engineCode": ""
+            "tq": "240",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

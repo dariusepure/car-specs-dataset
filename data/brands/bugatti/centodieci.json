@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,20 +29,30 @@
       "engines": {
         "8.0 W16": [
           {
+            "name": "8.0L W16 7AT (1600 HP)",
+            "engineCode": "",
             "hp": "1600",
             "kw": "1177",
-            "fuel": "Gasoline",
-            "cyl": "W16",
-            "gb": "7-Automatic Speed Dual Clutch",
-            "drv": "Rear Wheel Drive",
-            "y0": "2019",
+            "cc": "8000",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "W",
+            "numberOfCylinders": "16",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "380",
             "acc": "2.4",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "8.0L W16 7AT (1600 HP)",
-            "cc": "8000",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

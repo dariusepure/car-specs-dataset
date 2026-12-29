@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4996",
         "width": "1963",
@@ -29,14 +29,30 @@
       "engines": {
         "S e-tron": [
           {
-            "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2025",
-            "euro": "Euro 6",
-            "acc": "3.4",
-            "fsys": "Electric",
             "name": "S e-tron GT 105 KWh (679 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "3.4",
+            "tank": ""
           }
         ]
       }
@@ -46,7 +62,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4989",
         "width": "1963",
@@ -68,15 +84,30 @@
       "engines": {
         "93 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "2-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "acc": "4.1",
-            "fsys": "Electric",
             "name": "93 KWh (476 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "2",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "4.1",
+            "tank": ""
           }
         ]
       }

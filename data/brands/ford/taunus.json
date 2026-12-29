@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,16 +29,30 @@
       "engines": {
         "1.2L": [
           {
+            "name": "1.2",
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
             "cc": "1172",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "drv": "Rear Wheel Drive",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1952",
             "y1": "1959",
-            "euro": "Non-Euro",
-            "fsys": "Carburetor",
-            "name": "1.2",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5039",
         "width": "1999",
@@ -29,24 +29,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 9AT (550 HP)",
+            "engineCode": "",
             "hp": "550",
             "kw": "405",
             "cc": "3982",
             "tq": "700",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "9-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
             "comb": "14.3",
+            "city": "",
+            "hwy": "",
             "co2": "269",
             "top": "291",
             "acc": "4.5",
-            "tank": "85.2",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 9AT (550 HP)",
-            "engineCode": ""
+            "tank": "85.2"
           }
         ]
       }

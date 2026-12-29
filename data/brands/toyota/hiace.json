@@ -8,7 +8,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -31,18 +31,29 @@
         "2.5 D-4D": [
           {
             "name": "2.5 D-4D (117 HP)",
-            "fuel": "Diesel",
-            "cc": "2494",
+            "engineCode": "",
             "hp": "117",
             "kw": "86",
+            "cc": "2494",
             "tq": "294",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2019",
-            "euro": "Euro 3",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

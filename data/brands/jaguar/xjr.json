@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5253",
         "width": "1900",
@@ -42,25 +42,30 @@
       "engines": {
         "5.0 SC V8": [
           {
+            "name": "5.0 SC V8 8AT (550 HP)",
+            "engineCode": "",
             "hp": "550",
             "kw": "405",
             "cc": "5000",
             "tq": "681",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic Transmission",
-            "drv": "Rear Wheel Drive",
-            "y0": "2013",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Supercharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2013",
+            "y1": "",
             "comb": "11.6",
             "city": "16.9",
             "hwy": "8.6",
             "co2": "270",
             "top": "280",
             "acc": "4.6",
-            "fsys": "Supercharged Direct Injection",
-            "name": "5.0 SC V8 8AT (550 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -70,7 +75,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5090",
         "width": "1859",
@@ -99,26 +104,30 @@
       "engines": {
         "4.2 V8": [
           {
+            "name": "4.2L V8 S/C 6AT (400 HP)",
+            "engineCode": "",
             "hp": "400",
             "kw": "294",
             "cc": "4196",
             "tq": "553",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Automatic Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2007",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "12.1",
             "city": "18",
             "hwy": "8.7",
             "co2": "289",
             "top": "250",
             "acc": "5.3",
-            "fsys": "Multipoint Injection",
-            "name": "4.2L V8 S/C 6AT (400 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -128,7 +137,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5090",
         "width": "1859",
@@ -157,26 +166,30 @@
       "engines": {
         "4.2 V8": [
           {
+            "name": "4.2L V8 S/C 6AT (400 HP)",
+            "engineCode": "",
             "hp": "400",
             "kw": "294",
             "cc": "4196",
             "tq": "553",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Automatic Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2003",
             "y1": "2007",
-            "euro": "Euro 3",
             "comb": "12.3",
             "city": "18.7",
             "hwy": "9",
             "co2": "299",
             "top": "250",
             "acc": "5.3",
-            "fsys": "Multipoint Injection",
-            "name": "4.2L V8 S/C 6AT (400 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -186,7 +199,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5019",
         "width": "1801",
@@ -221,68 +234,84 @@
       "engines": {
         "4.0 Supercharged": [
           {
+            "name": "4.0L Supercharged 4AT (326 HP)",
+            "engineCode": "",
             "hp": "326",
             "kw": "240",
             "cc": "3980",
             "tq": "512",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "4-Automatic Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "12.5",
+            "city": "",
+            "hwy": "",
             "co2": "278",
             "top": "250",
             "acc": "6.3",
-            "fsys": "Multipoint Injection",
-            "name": "4.0L Supercharged 4AT (326 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "4.0L Supercharged 5MT (326 HP)",
+            "engineCode": "",
             "hp": "326",
             "kw": "240",
             "cc": "3980",
             "tq": "512",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "11.7",
+            "city": "",
+            "hwy": "",
             "co2": "278",
             "top": "250",
             "acc": "6.3",
-            "fsys": "Multipoint Injection",
-            "name": "4.0L Supercharged 5MT (326 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "4.0 Supercharged V8": [
           {
+            "name": "4.0L Supercharged V8 5AT (370 HP)",
+            "engineCode": "",
             "hp": "370",
             "kw": "272",
             "cc": "3996",
             "tq": "525",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Automatic Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2003",
-            "euro": "Euro 2",
             "comb": "13.1",
             "city": "18.5",
             "hwy": "10",
             "co2": "313",
             "top": "250",
             "acc": "5.6",
-            "fsys": "Multipoint Injection",
-            "name": "4.0L Supercharged V8 5AT (370 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

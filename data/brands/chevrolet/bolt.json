@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4145",
         "width": "1765",
@@ -36,24 +36,58 @@
       "engines": {
         "150 Kw": [
           {
-            "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "fsys": "Electric",
             "name": "150 Kw (200 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "150 KWh": [
           {
-            "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "fsys": "Electric",
             "name": "150 KWh (200 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -63,7 +97,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4166",
         "width": "1765",
@@ -79,7 +113,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -92,16 +126,30 @@
       "engines": {
         "60 kWh": [
           {
+            "name": "60 kWh FWD (200 HP)",
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2016",
             "y1": "2021",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
             "acc": "6.7",
-            "fsys": "60 Kwh Lithium-Ion Battery",
-            "name": "60 kWh FWD (200 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

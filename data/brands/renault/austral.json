@@ -7,7 +7,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4511",
         "width": "1524",
@@ -29,14 +29,30 @@
       "engines": {
         "1.2 E-TECH": [
           {
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L3",
-            "y0": "2022",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
             "name": "1.2L E-TECH Hybrid (200 HP)",
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
             "cc": "1200",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

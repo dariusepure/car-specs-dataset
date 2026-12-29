@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "3.0 V6 Twin Turbo": [
           {
             "name": "3.0 V6 Twin Turbo (320 HP)",
-            "fuel": "Gasoline",
-            "cc": "2972",
+            "engineCode": "",
             "hp": "320",
             "kw": "235",
+            "cc": "2972",
             "tq": "427",
-            "cyl": "V6",
-            "gb": "6-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "1996",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

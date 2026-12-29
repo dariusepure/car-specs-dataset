@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4699",
         "width": "2032",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Carbon-Ceramic Ventilated Discs",
-        "rearBrakes": "Carbon-Ceramic Ventilated Discs",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
         "tires": [
           {
             "width": "245",
@@ -42,25 +42,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0 V12 6AT (660 HP)",
+            "engineCode": "",
             "hp": "660",
             "kw": "485",
             "cc": "5998",
             "tq": "657",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2002",
             "y1": "2004",
-            "euro": "Euro 3",
             "comb": "23.1",
             "city": "36.2",
             "hwy": "15.2",
+            "co2": "",
             "top": "349",
             "acc": "3.6",
-            "fsys": "Multipoint Injection",
-            "name": "6.0 V12 6AT (660 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

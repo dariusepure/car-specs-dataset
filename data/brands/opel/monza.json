@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4719",
         "width": "1720",
@@ -23,30 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "3.0 V6": [
           {
+            "name": "3.0 V6",
+            "engineCode": "",
             "hp": "180",
             "kw": "132",
             "cc": "2969",
             "tq": "248",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1983",
             "y1": "1987",
-            "euro": "Non-Euro",
             "comb": "10.3",
+            "city": "",
+            "hwy": "",
             "co2": "245.1",
             "top": "215",
             "acc": "8.5",
-            "fsys": "Multipoint Injection",
-            "name": "3.0 V6",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

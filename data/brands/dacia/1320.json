@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4397",
         "width": "1666",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,44 +36,58 @@
       "engines": {
         "1.3L": [
           {
+            "name": "1.3L 5MT (54 HP)",
+            "engineCode": "810-99",
             "hp": "54",
             "kw": "40",
             "cc": "1289",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1988",
             "y1": "1991",
-            "euro": "Non-Euro",
             "comb": "8.4",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "140",
             "acc": "18.6",
-            "fsys": "Carburetor",
-            "name": "1.3L 5MT (54 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.4L": [
           {
+            "name": "1.4L 5MT (65 HP)",
+            "engineCode": "",
             "hp": "65",
             "kw": "48",
             "cc": "1397",
             "tq": "100",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1988",
             "y1": "1991",
-            "euro": "Non-Euro",
             "comb": "9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "150",
             "acc": "15.4",
-            "fsys": "Carburetor",
-            "name": "1.4L 5MT (65 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

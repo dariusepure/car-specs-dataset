@@ -7,7 +7,7 @@
         "Czechia"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4376",
         "width": "1842",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "245",
@@ -36,25 +36,30 @@
       "engines": {
         "2.0 TSI": [
           {
+            "name": "2.0L TSI 7AT AWD (300 HP)",
+            "engineCode": "",
             "hp": "300",
             "kw": "221",
             "cc": "1984",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "7-Speed Automatic Dsg",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "7.4",
             "city": "8.9",
             "hwy": "6.5",
             "co2": "168",
             "top": "246",
             "acc": "5.2",
-            "fsys": "Turbocharge Direct Injection",
-            "name": "2.0L TSI 7AT AWD (300 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

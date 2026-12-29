@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4724",
         "width": "1847",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "245",
@@ -36,26 +36,30 @@
       "engines": {
         "1.4L": [
           {
+            "name": "1.4L CVT (207 HP)",
+            "engineCode": "",
             "hp": "86",
             "kw": "63",
             "cc": "1398",
             "tq": "400",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Cvt",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "7.1",
             "city": "7.6",
             "hwy": "6.7",
+            "co2": "",
             "top": "209",
             "acc": "6.8",
-            "tank": "35.2",
-            "fsys": "Multipoint Injection",
-            "name": "1.4L CVT (207 HP)",
-            "engineCode": ""
+            "tank": "35.2"
           }
         ]
       }

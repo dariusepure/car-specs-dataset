@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5271",
         "width": "1890",
@@ -23,31 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "3.5L": [
           {
+            "name": "3.5",
+            "engineCode": "",
             "hp": "211",
             "kw": "155",
             "cc": "3523",
             "tq": "303",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "Automatic, 4 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1995",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "12.6",
             "city": "18",
             "hwy": "9.6",
+            "co2": "",
             "top": "205",
             "acc": "10.5",
-            "fsys": "Multipoint Injection",
-            "name": "3.5",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -57,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5476",
         "width": "1971",
@@ -79,21 +84,30 @@
       "engines": {
         "5.4L": [
           {
+            "name": "5.4",
+            "engineCode": "",
             "hp": "198",
             "kw": "146",
             "cc": "5422",
             "tq": "434",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1955",
             "y1": "1961",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "195",
-            "fsys": "Carburetor",
-            "name": "5.4",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

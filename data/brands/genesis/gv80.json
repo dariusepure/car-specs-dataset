@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,30 +29,58 @@
       "engines": {
         "2.5L": [
           {
+            "name": "2.5L (300 HP)",
+            "engineCode": "",
             "hp": "300",
             "kw": "221",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "y0": "2025",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.5L (300 HP)",
             "cc": "2500",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "3.5L": [
           {
+            "name": "3.5L (375 HP)",
+            "engineCode": "",
             "hp": "375",
             "kw": "276",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "y0": "2025",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L (375 HP)",
             "cc": "3500",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -62,7 +90,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4945",
         "width": "1976",
@@ -78,7 +106,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "265",
@@ -91,44 +119,56 @@
       "engines": {
         "3.0L": [
           {
+            "name": "3.0L 8AT 7 Seats (278 HP)",
+            "engineCode": "",
             "hp": "278",
             "kw": "205",
             "cc": "2996",
             "tq": "588",
             "fuel": "Diesel",
-            "cyl": "L6",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2021",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
             "comb": "8.9",
             "city": "9.9",
             "hwy": "7.8",
             "co2": "173",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.0L 8AT 7 Seats (278 HP)",
-            "engineCode": ""
+            "top": "",
+            "acc": "",
+            "tank": "79.9"
           },
           {
+            "name": "3.0L 8AT AWD (278 HP)",
+            "engineCode": "",
             "hp": "278",
             "kw": "205",
             "cc": "2996",
             "tq": "588",
             "fuel": "Diesel",
-            "cyl": "L6",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
             "comb": "9.2",
             "city": "10.2",
             "hwy": "7.9",
             "co2": "179",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.0L 8AT AWD (278 HP)",
-            "engineCode": ""
+            "top": "",
+            "acc": "",
+            "tank": "79.9"
           }
         ]
       }

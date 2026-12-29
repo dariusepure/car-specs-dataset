@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3470",
         "width": "1473",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,48 +36,56 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 4AT (69 HP)",
+            "engineCode": "",
             "hp": "69",
             "kw": "51",
             "cc": "998",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2007",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
             "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "",
             "comb": "5.5",
             "city": "6.6",
             "hwy": "4.8",
             "co2": "129",
             "top": "150",
             "acc": "14.1",
-            "tank": "36.0",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 4AT (69 HP)",
-            "engineCode": ""
+            "tank": "36.0"
           },
           {
+            "name": "1.0L 5MT (69 HP)",
+            "engineCode": "",
             "hp": "69",
             "kw": "51",
             "cc": "998",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2007",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 4",
+            "y0": "2007",
+            "y1": "",
             "comb": "4.4",
             "city": "5.5",
             "hwy": "3.8",
             "co2": "104",
             "top": "159",
             "acc": "11.1",
-            "tank": "36.0",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 5MT (69 HP)",
-            "engineCode": ""
+            "tank": "36.0"
           }
         ]
       }

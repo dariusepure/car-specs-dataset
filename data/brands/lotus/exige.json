@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -42,23 +42,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 6MT (410 HP)",
+            "engineCode": "",
             "hp": "410",
             "kw": "302",
             "cc": "3458",
             "tq": "420",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Supercharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 6",
             "y0": "2017",
             "y1": "2021",
-            "euro": "Euro 6",
+            "comb": "",
+            "city": "",
+            "hwy": "",
             "co2": "240",
             "top": "233",
             "acc": "3.4",
-            "fsys": "Supercharged Direct Injection",
-            "name": "3.5L V6 6MT (410 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -68,7 +75,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4049",
         "width": "1801",
@@ -84,7 +91,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Disc",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "205",
@@ -103,52 +110,58 @@
       "engines": {
         "S 3.5L": [
           {
+            "name": "S 3.5L V6 6MT (350 HP)",
+            "engineCode": "",
             "hp": "349",
             "kw": "257",
             "cc": "3456",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2021",
-            "euro": "Euro 5",
             "comb": "10.1",
             "city": "14.5",
             "hwy": "7.6",
             "co2": "236",
             "top": "274",
             "acc": "3.8",
-            "tank": "40.1",
-            "fsys": "Direct Injection",
-            "name": "S 3.5L V6 6MT (350 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ],
         "S Roadster": [
           {
+            "name": "S Roadster 3.5L V6 6MT (350 HP)",
+            "engineCode": "",
             "hp": "349",
             "kw": "257",
             "cc": "3456",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2021",
-            "euro": "Euro 5",
             "comb": "10.1",
             "city": "14.5",
             "hwy": "7.6",
             "co2": "236",
             "top": "274",
             "acc": "3.8",
-            "tank": "40.1",
-            "fsys": "Direct Injection",
-            "name": "S Roadster 3.5L V6 6MT (350 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ]
       }
@@ -158,7 +171,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3785",
         "width": "1717",
@@ -193,101 +206,114 @@
       "engines": {
         "1.8 CUP": [
           {
+            "name": "1.8L CUP 260 6MT (261 HP)",
+            "engineCode": "",
             "hp": "261",
             "kw": "192",
             "cc": "1796",
             "tq": "236",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "9.1",
             "city": "11.9",
             "hwy": "6.5",
             "co2": "216",
             "top": "245",
             "acc": "4.1",
-            "tank": "40.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.8L CUP 260 6MT (261 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ],
         "1.8 S": [
           {
+            "name": "1.8L S 6MT (220 HP)",
+            "engineCode": "",
             "hp": "223",
             "kw": "164",
             "cc": "1796",
             "tq": "180",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "8.5",
             "city": "11.9",
             "hwy": "6.5",
             "co2": "199",
             "top": "238",
             "acc": "4.3",
-            "tank": "40.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.8L S 6MT (220 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ],
         "1.8 S240": [
           {
+            "name": "1.8L S240 6MT (240 HP)",
+            "engineCode": "",
             "hp": "241",
             "kw": "177",
             "cc": "1796",
             "tq": "230",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "10.2",
             "city": "11.8",
             "hwy": "9",
+            "co2": "",
             "top": "241",
             "acc": "4.2",
-            "tank": "40.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.8L S240 6MT (240 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ],
         "1.8L": [
           {
+            "name": "1.8L 6MT (192 HP)",
+            "engineCode": "",
             "hp": "192",
             "kw": "141",
             "cc": "1796",
             "tq": "180",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "8.8",
             "city": "12.1",
             "hwy": "6.8",
             "co2": "208",
             "top": "237",
             "acc": "5.2",
-            "tank": "40.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.8L 6MT (192 HP)",
-            "engineCode": ""
+            "tank": "40.1"
           }
         ]
       }
@@ -297,7 +323,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3800",
         "width": "1730",
@@ -326,46 +352,56 @@
       "engines": {
         "1.8L": [
           {
+            "name": "1.8 6MT (192 HP)",
+            "engineCode": "",
             "hp": "192",
             "kw": "141",
             "cc": "1796",
             "tq": "181",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2007",
-            "euro": "Euro 3",
             "comb": "8.8",
             "city": "12.1",
             "hwy": "6.8",
             "co2": "208",
             "top": "237",
             "acc": "5.2",
-            "fsys": "Multipoint Injection",
-            "name": "1.8 6MT (192 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "1.8 6MT (225 HP)",
+            "engineCode": "",
             "hp": "225",
             "kw": "163",
             "cc": "1796",
             "tq": "181",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2007",
-            "euro": "Euro 3",
             "comb": "9.1",
+            "city": "",
+            "hwy": "",
             "co2": "216",
             "top": "238",
             "acc": "4.3",
-            "fsys": "Multipoint Injection",
-            "name": "1.8 6MT (225 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -375,7 +411,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3780",
         "width": "1720",
@@ -404,22 +440,30 @@
       "engines": {
         "1.8L": [
           {
+            "name": "1.8 5MT (179 HP)",
+            "engineCode": "",
             "hp": "179",
             "kw": "133",
             "cc": "1796",
             "tq": "171",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2000",
             "y1": "2003",
-            "euro": "Euro 3",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "219",
             "acc": "4.9",
-            "fsys": "Multipoint Injection",
-            "name": "1.8 5MT (179 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

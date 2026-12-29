@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4897",
         "width": "1900",
@@ -54,75 +54,84 @@
       "engines": {
         "4.4 V8": [
           {
+            "name": "4.4L V8 7AT RWD (560 HP)",
+            "engineCode": "",
             "hp": "560",
             "kw": "412",
             "cc": "4395",
             "tq": "681",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2018",
-            "euro": "Euro 5",
             "comb": "9.9",
             "city": "13.9",
             "hwy": "7.6",
             "co2": "231",
             "top": "249",
             "acc": "4.2",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.4L V8 7AT RWD (560 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           },
           {
+            "name": "4.4L V8 (560 HP)",
+            "engineCode": "",
             "hp": "560",
             "kw": "412",
             "cc": "4395",
             "tq": "681",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed M Double Clutch Transmission With Drivelogic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2018",
-            "euro": "Euro 5",
             "comb": "9.8",
             "city": "13.8",
             "hwy": "7.6",
             "co2": "232",
             "top": "306",
             "acc": "4.2",
-            "tank": "79.9",
-            "fsys": "M Twinpower Turbo Technology With Cross-Bank Exhaust Manifold, Twin Scroll Twin Turbo Technology, High Precision Direct Petrol Injection, Valvetronic And Double-Vanos",
-            "name": "4.4L V8 (560 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ],
         "Competition 4.4L": [
           {
+            "name": "Competition 4.4L V8 7AT RWD (600 HP)",
+            "engineCode": "",
             "hp": "600",
             "kw": "441",
             "cc": "4395",
             "tq": "700",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2018",
-            "euro": "Euro 5",
             "comb": "9.9",
             "city": "13.9",
             "hwy": "7.6",
             "co2": "231",
             "top": "249",
             "acc": "3.9",
-            "tank": "79.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "Competition 4.4L V8 7AT RWD (600 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ]
       }
@@ -132,7 +141,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4897",
         "width": "1900",
@@ -147,8 +156,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Six-Piston Fixed-Calliper Compound Disc Brakes 400X36Mm",
-        "rearBrakes": "Single-Piston Floating-Calliper Compound Disc Brakes, 396X24Mm",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "265",
@@ -167,26 +176,30 @@
       "engines": {
         "4.4 v8": [
           {
+            "name": "4.4l v8",
+            "engineCode": "",
             "hp": "560",
             "kw": "412",
             "cc": "4395",
             "tq": "681",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Seven-Speed M Double Clutch Transmission With Drivelogic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2014",
-            "euro": "Euro 5",
             "comb": "10.2",
             "city": "14.7",
             "hwy": "7.8",
             "co2": "239",
             "top": "306",
             "acc": "4.3",
-            "fsys": "M Twinpower Turbo Technology With Cross-Bank Exhaust Manifold, Twin Scroll Twin Turbo Technology, High Precision Direct Petrol Injection, Valvetronic And Double-Vanos",
-            "name": "4.4l v8",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -196,7 +209,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4897",
         "width": "1900",
@@ -211,8 +224,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Six-Piston Fixed-Calliper Compound Disc Brakes 400X36Mm",
-        "rearBrakes": "Single-Piston Floating-Calliper Compound Disc Brakes, 396X24Mm",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "265",
@@ -231,26 +244,30 @@
       "engines": {
         "4.4 V8": [
           {
+            "name": "4.4L V8 7AT (560 HP)",
+            "engineCode": "",
             "hp": "560",
             "kw": "412",
             "cc": "4395",
             "tq": "681",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Seven-Speed M Double Clutch Transmission With Drivelogic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2014",
-            "euro": "Euro 5",
             "comb": "9.8",
             "city": "13.8",
             "hwy": "7.6",
             "co2": "232",
             "top": "306",
             "acc": "4.3",
-            "fsys": "M Twinpower Turbo Technology With Cross-Bank Exhaust Manifold, Twin Scroll Twin Turbo Technology, High Precision Direct Petrol Injection, Valvetronic And Double-Vanos",
-            "name": "4.4L V8 7AT (560 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -260,7 +277,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4872",
         "width": "1854",
@@ -295,26 +312,30 @@
       "engines": {
         "5.0 V10": [
           {
+            "name": "5.0L V10 6MT RWD (507 HP)",
+            "engineCode": "",
             "hp": "507",
             "kw": "373",
             "cc": "4999",
             "tq": "520",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2006",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "15.2",
             "city": "22.8",
             "hwy": "10.7",
             "co2": "366",
             "top": "250",
             "acc": "4.6",
-            "fsys": "Multipoint Injection",
-            "name": "5.0L V10 6MT RWD (507 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -324,7 +345,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4872",
         "width": "1854",
@@ -359,50 +380,56 @@
       "engines": {
         "5.0 V10": [
           {
+            "name": "5.0L V10 6MT RWD (507 HP)",
+            "engineCode": "",
             "hp": "507",
             "kw": "373",
             "cc": "4999",
             "tq": "520",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "14.8",
             "city": "22.6",
             "hwy": "10.2",
             "co2": "357",
             "top": "250",
             "acc": "4.4",
-            "tank": "70.0",
-            "fsys": "Multipoint Injection",
-            "name": "5.0L V10 6MT RWD (507 HP)",
-            "engineCode": ""
+            "tank": "70.0"
           },
           {
+            "name": "5.0L V10 7AT RWD (507 HP)",
+            "engineCode": "",
             "hp": "507",
             "kw": "373",
             "cc": "4999",
             "tq": "520",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "14.8",
             "city": "22.6",
             "hwy": "10.2",
             "co2": "357",
             "top": "250",
             "acc": "4.6",
-            "tank": "70.0",
-            "fsys": "Multipoint Injection",
-            "name": "5.0L V10 7AT RWD (507 HP)",
-            "engineCode": ""
+            "tank": "70.0"
           }
         ]
       }

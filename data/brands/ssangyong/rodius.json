@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5126",
         "width": "1915",
@@ -36,26 +36,30 @@
       "engines": {
         "2.7 Xdi": [
           {
+            "name": "2.7L Xdi 5MT (165 HP)",
+            "engineCode": "",
             "hp": "165",
             "kw": "121",
             "cc": "2696",
             "tq": "342",
             "fuel": "Diesel",
-            "cyl": "L5",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2013",
-            "euro": "Euro 3",
             "comb": "8.6",
             "city": "11",
             "hwy": "7.2",
             "co2": "230",
             "top": "169",
             "acc": "13.5",
-            "fsys": "Direct Injection",
-            "name": "2.7L Xdi 5MT (165 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

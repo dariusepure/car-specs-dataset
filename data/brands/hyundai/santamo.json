@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.0 16V": [
           {
             "name": "2.0 16V (139 HP)",
-            "fuel": "Gasoline",
-            "cc": "1997",
+            "engineCode": "",
             "hp": "139",
             "kw": "102",
+            "cc": "1997",
             "tq": "180",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1998",
             "y1": "2002",
-            "euro": "Euro 2",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

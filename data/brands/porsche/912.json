@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4163",
         "width": "1610",
@@ -22,30 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "1.6L": [
           {
+            "name": "1.6 5MT (90 HP)",
+            "engineCode": "",
             "hp": "90",
             "kw": "66",
             "cc": "1582",
             "tq": "122",
-            "fuel": "Gasoline",
-            "cyl": "H4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1965",
             "y1": "1969",
-            "euro": "Non-Euro",
             "comb": "7.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "192",
             "acc": "11.8",
-            "fsys": "2 Carburetors",
-            "name": "1.6 5MT (90 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

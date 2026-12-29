@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4514",
         "width": "1981",
@@ -42,41 +42,56 @@
       "engines": {
         "5.2 V12": [
           {
+            "name": "5.2L V12 8AT (690 HP)",
+            "engineCode": "",
             "hp": "690",
             "kw": "508",
+            "cc": "5204",
             "tq": "753",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2022",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "322",
             "acc": "3.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "5.2L V12 8AT (690 HP)",
-            "cc": "5204",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "5.2L V12 8AT RWD (700 HP)",
+            "engineCode": "",
             "hp": "700",
             "kw": "515",
             "cc": "5204",
             "tq": "753",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2022",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
             "comb": "13.9",
+            "city": "",
+            "hwy": "",
             "co2": "315",
             "top": "322",
             "acc": "3.6",
-            "tank": "73.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "5.2L V12 8AT RWD (700 HP)",
-            "engineCode": ""
+            "tank": "73.1"
           }
         ]
       }
@@ -86,7 +101,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4465",
         "width": "1943",
@@ -108,25 +123,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 7AT (592 HP)",
+            "engineCode": "",
             "hp": "592",
             "kw": "435",
             "cc": "5935",
             "tq": "620",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "10.5",
             "city": "14.9",
             "hwy": "8.2",
             "co2": "245",
             "top": "314",
             "acc": "4",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 7AT (592 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -136,7 +156,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4384",
         "width": "1864",
@@ -151,8 +171,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Ventilated Carbon Ceramic Discs",
-        "rearBrakes": "Ventilated Carbon Ceramic Discs",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
         "tires": [
           {
             "width": "255",
@@ -171,42 +191,56 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 7AT (573 HP)",
+            "engineCode": "",
             "hp": "573",
             "kw": "421",
             "cc": "5935",
             "tq": "620",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic Sportshift Iii",
-            "drv": "Rear Wheel Drive",
-            "y0": "2014",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
             "comb": "14.7",
             "city": "25.6",
             "hwy": "10.2",
             "co2": "343",
             "top": "232",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "6.0L V12 7AT (573 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "6.0L V12 7AT (573 HP)",
+            "engineCode": "",
             "hp": "573",
             "kw": "421",
             "cc": "5935",
             "tq": "620",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Sportshift Iii Automatic Transmission",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2018",
-            "euro": "Euro 5",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "327",
             "acc": "3.7",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 7AT (573 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -216,7 +250,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4382",
         "width": "1867",
@@ -251,26 +285,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 6MT (517 HP)",
+            "engineCode": "",
             "hp": "517",
             "kw": "380",
             "cc": "5935",
             "tq": "570",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "13.6",
             "city": "20.3",
             "hwy": "9.8",
             "co2": "388",
             "top": "306",
             "acc": "4.2",
-            "fsys": "Direct Injection",
-            "name": "6.0L V12 6MT (517 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

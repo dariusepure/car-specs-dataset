@@ -7,7 +7,7 @@
         "Czechia"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.2L": [
           {
             "name": "1.2L (52 HP)",
-            "fuel": "Gasoline",
-            "cc": "1174",
+            "engineCode": "",
             "hp": "52",
             "kw": "38",
+            "cc": "1174",
             "tq": "85",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1976",
             "y1": "1990",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

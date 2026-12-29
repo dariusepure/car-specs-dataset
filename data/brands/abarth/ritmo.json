@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,39 +30,57 @@
         "2.0 125 TC": [
           {
             "name": "2.0L 125 TC 5MT FWD (125 HP)",
+            "engineCode": "",
             "hp": "125",
             "kw": "92",
             "cc": "1995",
             "tq": "171",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1981",
             "y1": "1983",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "190",
             "acc": "8.7",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "2.0 130 TC": [
           {
             "name": "2.0L 130 TC 5MT FWD (130 HP)",
+            "engineCode": "",
             "hp": "130",
             "kw": "96",
             "cc": "1995",
             "tq": "165",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1983",
             "y1": "1987",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "195",
             "acc": "8.0",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

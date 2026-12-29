@@ -7,7 +7,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4079",
         "width": "1788",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Disc",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -36,15 +36,30 @@
       "engines": {
         "54 kWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2022",
-            "euro": "Non-Euro",
-            "acc": "9",
-            "fsys": "Electric",
             "name": "54 kWh FWD (156 Hp)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "FWD",
+            "euro": "Non-Euro",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "9",
+            "tank": ""
           }
         ]
       }

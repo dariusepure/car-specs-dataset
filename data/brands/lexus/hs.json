@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4694",
         "width": "1786",
@@ -23,31 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "2.4L": [
           {
+            "name": "2.4L Hybrid CVT (187 HP)",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
             "cc": "2362",
             "tq": "187",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Continuously Variable Transmission (Cvt)",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "6.7",
             "city": "6.7",
             "hwy": "6.9",
+            "co2": "",
             "top": "180",
             "acc": "8.7",
-            "fsys": "Multipoint Injection",
-            "name": "2.4L Hybrid CVT (187 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

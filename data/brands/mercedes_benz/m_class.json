@@ -8,7 +8,7 @@
         "Austria"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -31,18 +31,29 @@
         "ML 320 CDI": [
           {
             "name": "ML 320 CDI (224 HP)",
-            "fuel": "Diesel",
-            "cc": "2987",
+            "engineCode": "OM642",
             "hp": "224",
             "kw": "165",
+            "cc": "2987",
             "tq": "510",
-            "cyl": "V6",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2011",
-            "euro": "Euro 4",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4704",
         "width": "1905",
@@ -42,26 +42,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 6AT (496 HP)",
+            "engineCode": "",
             "hp": "496",
             "kw": "365",
             "cc": "5935",
             "tq": "569",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2012",
-            "euro": "Euro 5",
             "comb": "15",
             "city": "22.4",
             "hwy": "10.8",
             "co2": "349",
             "top": "299",
             "acc": "4.6",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 6AT (496 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -71,7 +75,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4770",
         "width": "1869",
@@ -87,7 +91,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "255",
@@ -100,22 +104,30 @@
       "engines": {
         "5.3 V8": [
           {
+            "name": "5.3 V8 5MT (330 HP)",
+            "engineCode": "",
             "hp": "330",
             "kw": "243",
             "cc": "5341",
             "tq": "465",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1996",
-            "euro": "Euro 1",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "235",
             "acc": "6.5",
-            "fsys": "Electronic Injection",
-            "name": "5.3 V8 5MT (330 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -125,7 +137,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4770",
         "width": "1869",
@@ -141,7 +153,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "255",
@@ -154,40 +166,56 @@
       "engines": {
         "5.3 V8": [
           {
+            "name": "5.3L V8 4AT (330 HP)",
+            "engineCode": "",
             "hp": "330",
             "kw": "243",
             "cc": "5431",
             "tq": "475",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1988",
             "y1": "1995",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "250",
             "acc": "6.5",
-            "fsys": "Electronic Injection",
-            "name": "5.3L V8 4AT (330 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "5.3L V8 5MT (330 HP)",
+            "engineCode": "",
             "hp": "330",
             "kw": "243",
             "cc": "5431",
             "tq": "475",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1988",
             "y1": "1995",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "250",
             "acc": "6.5",
-            "fsys": "Electronic Injection",
-            "name": "5.3L V8 5MT (330 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

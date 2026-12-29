@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3886",
         "width": "1590",
@@ -22,55 +22,65 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "1.1L": [
           {
+            "name": "1.1L 4MT (55 HP)",
+            "engineCode": "",
             "hp": "55",
             "kw": "40",
             "cc": "1116",
             "tq": "77",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1969",
             "y1": "1976",
-            "euro": "Non-Euro",
             "comb": "9.2",
             "city": "10.8",
             "hwy": "8.9",
+            "co2": "",
             "top": "140",
             "acc": "19.2",
-            "fsys": "Carburetor",
-            "name": "1.1L 4MT (55 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.3L": [
           {
+            "name": "1.3L 4MT (67 HP)",
+            "engineCode": "",
             "hp": "67",
             "kw": "49",
             "cc": "1290",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1972",
             "y1": "1974",
-            "euro": "Non-Euro",
             "comb": "9.1",
             "city": "9.3",
             "hwy": "10.3",
+            "co2": "",
             "top": "150",
             "acc": "13.6",
-            "fsys": "Carburetor",
-            "name": "1.3L 4MT (67 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

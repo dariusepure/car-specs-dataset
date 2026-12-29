@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4161",
         "width": "1661",
@@ -29,27 +29,30 @@
       "engines": {
         "1.5i": [
           {
+            "name": "1.5i 5MT (90 HP)",
+            "engineCode": "",
             "hp": "90",
             "kw": "66",
             "cc": "1497",
             "tq": "130",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1996",
             "y1": "2000",
-            "euro": "Euro 2",
             "comb": "7.3",
             "city": "10",
             "hwy": "5.6",
             "co2": "173.7",
             "top": "185",
             "acc": "10.9",
-            "tank": "45.0",
-            "fsys": "Multipoint Injection",
-            "name": "1.5i 5MT (90 HP)",
-            "engineCode": ""
+            "tank": "45.0"
           }
         ]
       }

@@ -9,7 +9,7 @@
         "Turkey"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -32,17 +32,29 @@
         "1.5 i-VTEC": [
           {
             "name": "1.5 i-VTEC (121 HP)",
-            "fuel": "Gasoline",
-            "cc": "1498",
+            "engineCode": "",
             "hp": "121",
             "kw": "89",
+            "cc": "1498",
             "tq": "145",
-            "cyl": "L4",
-            "gb": "CVT",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5575",
         "width": "1925",
@@ -36,50 +36,58 @@
       "engines": {
         "6.75L V8": [
           {
+            "name": "6.75L V8 8AT RWD (512 HP)",
+            "engineCode": "",
             "hp": "512",
             "kw": "377",
             "cc": "6752",
             "tq": "1020",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2016",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
             "comb": "18.1",
             "city": "21.4",
             "hwy": "13.1",
             "co2": "342",
             "top": "296",
             "acc": "5.3",
-            "tank": "96.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "6.75L V8 8AT RWD (512 HP)",
-            "engineCode": ""
+            "tank": "96.1"
           }
         ],
         "Speed 6.75L V8 8AT R": [
           {
+            "name": "Speed 6.75L V8 8AT RWD (537 HP)",
+            "engineCode": "",
             "hp": "537",
             "kw": "395",
             "cc": "6752",
             "tq": "1100",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2016",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
             "comb": "18.1",
             "city": "21.4",
             "hwy": "13.1",
             "co2": "342",
             "top": "306",
             "acc": "4.9",
-            "tank": "96.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "Speed 6.75L V8 8AT RWD (537 HP)",
-            "engineCode": ""
+            "tank": "96.1"
           }
         ]
       }
@@ -89,7 +97,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5575",
         "width": "2207",
@@ -118,52 +126,58 @@
       "engines": {
         "6.75L V8": [
           {
+            "name": "6.75L V8 8AT RWD (512 HP)",
+            "engineCode": "",
             "hp": "513",
             "kw": "377",
             "cc": "6750",
             "tq": "1020",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "14.6",
             "city": "22.8",
             "hwy": "9.9",
             "co2": "342",
             "top": "296",
             "acc": "5.3",
-            "tank": "96.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "6.75L V8 8AT RWD (512 HP)",
-            "engineCode": ""
+            "tank": "96.1"
           }
         ],
         "Speed 6.75L V8 8AT R": [
           {
+            "name": "Speed 6.75L V8 8AT RWD (537 HP)",
+            "engineCode": "",
             "hp": "537",
             "kw": "395",
             "cc": "6752",
             "tq": "1100",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "14.6",
             "city": "22.8",
             "hwy": "9.9",
             "co2": "342",
             "top": "306",
             "acc": "4.8",
-            "tank": "96.1",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "Speed 6.75L V8 8AT RWD (537 HP)",
-            "engineCode": ""
+            "tank": "96.1"
           }
         ]
       }

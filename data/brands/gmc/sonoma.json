@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "4.3 V6": [
           {
             "name": "4.3 V6 (190 HP)",
-            "fuel": "Gasoline",
-            "cc": "4300",
+            "engineCode": "",
             "hp": "190",
             "kw": "140",
+            "cc": "4300",
             "tq": "339",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "2004",
-            "euro": "Euro 1",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

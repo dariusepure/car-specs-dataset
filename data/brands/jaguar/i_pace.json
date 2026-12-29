@@ -7,7 +7,7 @@
         "Austria"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4681",
         "width": "2139",
@@ -29,18 +29,30 @@
       "engines": {
         "394 HP": [
           {
+            "name": "394 HP (294 Kw)",
+            "engineCode": "",
             "hp": "394",
             "kw": "290",
+            "cc": "",
+            "tq": "",
             "fuel": "Electric",
-            "cyl": "Ev400",
-            "gb": "Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "200",
             "acc": "4.6",
-            "name": "394 HP (294 Kw)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

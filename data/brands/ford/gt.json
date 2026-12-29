@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4798",
         "width": "2113",
@@ -42,43 +42,56 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 7AT (656 HP)",
+            "engineCode": "",
             "hp": "656",
             "kw": "483",
             "cc": "3497",
             "tq": "746",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 6",
             "y0": "2017",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "16.8",
             "city": "21.4",
             "hwy": "13.1",
             "co2": "347",
             "top": "348",
-            "fsys": "Turbocharged Direct And Indirect Injection",
-            "name": "3.5L V6 7AT (656 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "3.5L V6 7AT (660 HP)",
+            "engineCode": "",
             "hp": "660",
             "kw": "485",
             "cc": "3497",
             "tq": "746",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "348",
             "acc": "3.1",
-            "tank": "57.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L V6 7AT (660 HP)",
-            "engineCode": ""
+            "tank": "57.5"
           }
         ]
       }
@@ -88,7 +101,7 @@
         "United States"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4643",
         "width": "1953",
@@ -123,23 +136,30 @@
       "engines": {
         "5.4L": [
           {
+            "name": "5.4L 6MT (549 HP)",
+            "engineCode": "",
             "hp": "549",
             "kw": "404",
             "cc": "5409",
             "tq": "678",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Manual, 6 Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "2004",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
+            "comb": "",
             "city": "19.6",
             "hwy": "12.4",
+            "co2": "",
             "top": "330",
             "acc": "3.9",
-            "fsys": "Electronic Injection",
-            "name": "5.4L 6MT (549 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

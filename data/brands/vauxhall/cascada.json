@@ -7,7 +7,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.4 Turbo": [
           {
             "name": "1.4 Turbo (140 HP)",
-            "fuel": "Gasoline",
-            "cc": "1364",
+            "engineCode": "",
             "hp": "140",
             "kw": "103",
+            "cc": "1364",
             "tq": "200",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2019",
-            "euro": "Euro 5",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

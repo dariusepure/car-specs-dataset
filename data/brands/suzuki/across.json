@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4636",
         "width": "1854",
@@ -36,21 +36,30 @@
       "engines": {
         "2.5 e-CVT": [
           {
+            "name": "2.5L e-CVT AWD (185 HP)",
+            "engineCode": "",
             "hp": "185",
             "kw": "136",
             "cc": "2487",
             "tq": "227",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "gb": "E-Cvt",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
-            "euro": "Euro 6",
-            "top": "180",
-            "tank": "54.9",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
             "fsys": "Direct Injection",
-            "name": "2.5L e-CVT AWD (185 HP)",
-            "engineCode": ""
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "180",
+            "acc": "",
+            "tank": "54.9"
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4559",
         "width": "2050",
@@ -42,19 +42,30 @@
       "engines": {
         "5.0 V8": [
           {
+            "name": "5.0 V8 (1,509 HP)",
+            "engineCode": "",
             "hp": "1115",
             "kw": "820",
             "cc": "5065",
             "tq": "1001",
             "fuel": "Hybrid",
-            "cyl": "V8",
-            "gb": "Single Gear (Koenigsegg Direct Drive)",
-            "drv": "Rear Wheel Drive",
-            "y0": "2015",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "5.0 V8 (1,509 HP)",
-            "engineCode": ""
+            "y0": "2015",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

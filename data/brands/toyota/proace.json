@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "2.0 D-4D": [
           {
             "name": "2.0 D-4D (150 HP)",
-            "fuel": "Diesel",
-            "cc": "1997",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
+            "cc": "1997",
             "tq": "370",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2016",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2016",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

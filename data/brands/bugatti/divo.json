@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4544",
         "width": "2037",
@@ -29,21 +29,30 @@
       "engines": {
         "8.0 W16": [
           {
+            "name": "8.0L W16 AWD (1500 HP)",
+            "engineCode": "",
             "hp": "1500",
             "kw": "1103",
             "cc": "7993",
             "tq": "1600",
-            "fuel": "Gasoline",
-            "cyl": "W16",
-            "gb": "7-Speed Automatic (Dsg)",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "W",
+            "numberOfCylinders": "16",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "380",
             "acc": "2.3",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "8.0L W16 AWD (1500 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Mexico"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,19 +29,30 @@
       "engines": {
         "2.0L": [
           {
+            "name": "2.0L CVT (268 HP)",
+            "engineCode": "",
             "hp": "268",
             "kw": "197",
-            "tq": "380",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Cvt",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.0L CVT (268 HP)",
             "cc": "2000",
-            "engineCode": ""
+            "tq": "380",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

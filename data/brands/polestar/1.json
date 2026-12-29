@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "2.0L": [
           {
             "name": "2.0L (600 HP)",
+            "engineCode": "",
             "hp": "600",
+            "kw": "441",
+            "cc": "2000",
             "tq": "1000",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
             "y0": "2019",
             "y1": "2022",
-            "euro": "Euro 6",
-            "cc": "2000",
-            "kw": "441",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

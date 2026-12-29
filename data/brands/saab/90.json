@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4580",
         "width": "1689",
@@ -22,31 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "2.0L": [
           {
+            "name": "2.0L 5MT (100 HP)",
+            "engineCode": "",
             "hp": "100",
             "kw": "73",
             "cc": "1985",
             "tq": "162",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1984",
             "y1": "1987",
-            "euro": "Non-Euro",
             "comb": "10",
+            "city": "",
+            "hwy": "",
             "co2": "238",
             "top": "165",
             "acc": "14",
-            "fsys": "Carburetor",
-            "name": "2.0L 5MT (100 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

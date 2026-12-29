@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3604",
         "width": "1666",
@@ -36,23 +36,30 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0l 5MT (69 HP)",
+            "engineCode": "",
             "hp": "69",
             "kw": "51",
             "cc": "998",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "3",
-            "gb": "5-Speed, Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2010",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "",
             "comb": "5",
+            "city": "",
+            "hwy": "",
             "co2": "118",
             "top": "159",
             "acc": "13.9",
-            "fsys": "Multi-Point Fuel Injection",
-            "name": "1.0l 5MT (69 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -62,7 +69,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3599",
         "width": "1661",
@@ -77,7 +84,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -97,52 +104,58 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 5MT FWD (71 HP)",
+            "engineCode": "",
             "hp": "69",
             "kw": "51",
             "cc": "998",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2008",
-            "euro": "Euro 4",
             "comb": "5",
             "city": "6.1",
             "hwy": "4.4",
             "co2": "118",
             "top": "160",
             "acc": "13.9",
-            "tank": "37.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 5MT FWD (71 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           }
         ],
         "1.3L": [
           {
+            "name": "1.3L 5MT FWD (87 HP)",
+            "engineCode": "",
             "hp": "90",
             "kw": "66",
             "cc": "1298",
             "tq": "120",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2008",
-            "euro": "Euro 4",
             "comb": "5.8",
             "city": "7.5",
             "hwy": "4.8",
             "co2": "137",
             "top": "170",
             "acc": "11.3",
-            "tank": "37.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.3L 5MT FWD (87 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           }
         ]
       }
@@ -152,7 +165,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3680",
         "width": "1600",
@@ -167,7 +180,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -187,75 +200,84 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 5MT FWD (55 HP)",
+            "engineCode": "",
             "hp": "54",
             "kw": "40",
             "cc": "989",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2004",
-            "euro": "Euro 3",
             "comb": "5.5",
             "city": "6.6",
             "hwy": "4.8",
             "co2": "131",
             "top": "145",
             "acc": "15.4",
-            "tank": "37.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 5MT FWD (55 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           },
           {
+            "name": "1.0L 5MT FWD (55 HP)",
+            "engineCode": "",
             "hp": "54",
             "kw": "40",
             "cc": "989",
             "tq": "88",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1998",
             "y1": "2002",
-            "euro": "Euro 2",
             "comb": "5.5",
             "city": "6.6",
             "hwy": "4.8",
             "co2": "131",
             "top": "145",
             "acc": "15.4",
-            "tank": "37.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 5MT FWD (55 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           }
         ],
         "1.3L": [
           {
+            "name": "1.3L 5MT FWD (101 HP)",
+            "engineCode": "",
             "hp": "101",
             "kw": "74",
             "cc": "1298",
             "tq": "120",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2004",
-            "euro": "Euro 3",
             "comb": "5.7",
             "city": "7.6",
             "hwy": "4.6",
             "co2": "154",
             "top": "180",
             "acc": "9.6",
-            "tank": "37.1",
-            "fsys": "Multipoint Injection",
-            "name": "1.3L 5MT FWD (101 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           }
         ]
       }

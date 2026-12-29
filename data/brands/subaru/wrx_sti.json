@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4620",
         "width": "1839",
@@ -36,23 +36,30 @@
       "engines": {
         "2.5L": [
           {
+            "name": "2.5L 6MT AWD (346 HP)",
+            "engineCode": "",
             "hp": "346",
             "kw": "254",
             "cc": "2457",
             "tq": "447",
-            "fuel": "Gasoline",
-            "cyl": "B4",
-            "gb": "6-Speed Manual",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
             "comb": "13.8",
             "city": "15.7",
             "hwy": "11.2",
-            "tank": "60.2",
-            "fsys": "Turbocharge Multi-Port Manifold Injection",
-            "name": "2.5L 6MT AWD (346 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "60.2"
           }
         ]
       }
@@ -62,7 +69,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4595",
         "width": "1796",
@@ -91,25 +98,30 @@
       "engines": {
         "2.5 DOHC": [
           {
+            "name": "2.5L DOHC 6MT AWD (309 HP)",
+            "engineCode": "",
             "hp": "309",
             "kw": "227",
             "cc": "2457",
             "tq": "393",
-            "fuel": "Gasoline",
-            "cyl": "H4",
-            "gb": "6-Speed Manual",
-            "drv": "All Wheel Drive",
-            "y0": "2015",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
             "comb": "10.4",
             "city": "14",
             "hwy": "8.4",
             "co2": "242",
             "top": "254",
             "acc": "5.2",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.5L DOHC 6MT AWD (309 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

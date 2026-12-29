@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4150",
         "width": "1636",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,44 +36,58 @@
       "engines": {
         "1.4L": [
           {
+            "name": "1.4L 5MT (62 HP)",
+            "engineCode": "",
             "hp": "62",
             "kw": "46",
             "cc": "1397",
             "tq": "100",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1990",
             "y1": "1996",
-            "euro": "Non-Euro",
             "comb": "8.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "145",
             "acc": "17.5",
-            "fsys": "Carburetor",
-            "name": "1.4L 5MT (62 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.6L": [
           {
+            "name": "1.6L 5MT (75 HP)",
+            "engineCode": "",
             "hp": "75",
             "kw": "55",
             "cc": "1579",
             "tq": "120",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1990",
             "y1": "1996",
-            "euro": "Non-Euro",
             "comb": "9.3",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "159",
             "acc": "13",
-            "fsys": "Carburetor",
-            "name": "1.6L 5MT (75 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

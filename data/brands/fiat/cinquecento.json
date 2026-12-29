@@ -7,7 +7,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3231",
         "width": "1491",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -36,71 +36,86 @@
       "engines": {
         "0.7L": [
           {
+            "name": "0.7L 4MT (30 HP)",
+            "engineCode": "",
             "hp": "30",
             "kw": "22",
             "cc": "704",
             "tq": "47",
-            "fuel": "Gasoline",
-            "cyl": "L2",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "1991",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "2",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "",
             "comb": "5.2",
             "city": "6",
             "hwy": "4.2",
             "co2": "124",
             "top": "126",
             "acc": "30",
-            "fsys": "Carburetor",
-            "name": "0.7L 4MT (30 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "0.9L": [
           {
+            "name": "0.9L 5MT (39 HP)",
+            "engineCode": "",
             "hp": "39",
             "kw": "29",
             "cc": "899",
             "tq": "65",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "1991",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "",
             "comb": "6.1",
             "city": "7.9",
             "hwy": "5.1",
             "co2": "143",
             "top": "140",
             "acc": "18",
-            "fsys": "Multipoint Injection",
-            "name": "0.9L 5MT (39 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.1L": [
           {
+            "name": "1.1L 5MT (54 HP)",
+            "engineCode": "187A1000",
             "hp": "54",
             "kw": "40",
             "cc": "1108",
             "tq": "86",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "1991",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Single Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Non-Euro",
+            "y0": "1991",
+            "y1": "",
             "comb": "6.2",
             "city": "8.5",
             "hwy": "4.9",
             "co2": "147",
             "top": "150",
             "acc": "13.8",
-            "fsys": "Monopoint Injection",
-            "name": "1.1L 5MT (54 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

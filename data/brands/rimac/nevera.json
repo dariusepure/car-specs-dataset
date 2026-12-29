@@ -7,7 +7,7 @@
         "Croatia"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4750",
         "width": "1986",
@@ -42,15 +42,30 @@
       "engines": {
         "120 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "2-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "acc": "1.97",
-            "fsys": "Electric",
             "name": "120 KWh (1888 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "2",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "1.97",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4501",
         "width": "1951",
@@ -29,18 +29,30 @@
       "engines": {
         "568 KW": [
           {
+            "name": "568 KW AWD (772 HP)",
+            "engineCode": "",
             "hp": "772",
             "kw": "568",
+            "cc": "",
+            "tq": "",
             "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "401",
             "acc": "2.1",
-            "fsys": "Electric",
-            "name": "568 KW AWD (772 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -50,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3947",
         "width": "1852",
@@ -85,54 +97,84 @@
       "engines": {
         "AC induction": [
           {
+            "name": "AC induction (248 HP)",
+            "engineCode": "",
             "hp": "248",
             "kw": "182",
+            "cc": "",
             "tq": "370",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "2009",
             "y1": "2012",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "200",
             "acc": "3.9",
-            "fsys": "53 Kwh 375 V Lithium-Ion Battery",
-            "name": "AC induction (248 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "AC induction 1AT (248 HP)",
+            "engineCode": "",
             "hp": "248",
             "kw": "182",
+            "cc": "",
             "tq": "374",
             "fuel": "Electric",
-            "cyl": "375 Volt Ac Induction Air-Cooled Electric Motor With Variable Frequency Drive",
-            "gb": "Single Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "2008",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
+            "y0": "2008",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "209",
             "acc": "4",
-            "fsys": "Ac Induction",
-            "name": "AC induction 1AT (248 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "SPORT AC": [
           {
+            "name": "SPORT AC induction (288 HP)",
+            "engineCode": "",
             "hp": "288",
             "kw": "212",
+            "cc": "",
             "tq": "400",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "2009",
             "y1": "2012",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "200",
             "acc": "3.7",
-            "fsys": "53 Kwh 375 V Lithium-Ion Battery",
-            "name": "SPORT AC induction (288 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

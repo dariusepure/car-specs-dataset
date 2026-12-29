@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4293",
         "width": "1996",
@@ -42,25 +42,30 @@
       "engines": {
         "4.7 V8": [
           {
+            "name": "4.7 V8 6MT (817 HP)",
+            "engineCode": "",
             "hp": "817",
             "kw": "601",
             "cc": "4700",
             "tq": "921",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Supercharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2006",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "17",
             "city": "21",
             "hwy": "13.1",
+            "co2": "",
             "top": "394",
             "acc": "3.2",
-            "fsys": "Supercharged Multipoint Injection",
-            "name": "4.7 V8 6MT (817 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

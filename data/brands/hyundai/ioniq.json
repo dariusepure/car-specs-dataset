@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4470",
         "width": "1821",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "195",
@@ -42,63 +42,86 @@
       "engines": {
         "1.6 GDI": [
           {
+            "name": "1.6L GDI 6AT FWD (141 HP)",
+            "engineCode": "",
             "hp": "105",
             "kw": "77",
             "cc": "1580",
             "tq": "147",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
             "comb": "1.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "187",
             "acc": "10.6",
-            "tank": "43.2",
-            "fsys": "Direct Injection",
-            "name": "1.6L GDI 6AT FWD (141 HP)",
-            "engineCode": ""
+            "tank": "43.2"
           }
         ],
         "1.6L": [
           {
+            "name": "1.6L 6AT FWD (105 HP)",
+            "engineCode": "",
             "hp": "105",
             "kw": "77",
             "cc": "1580",
             "tq": "147",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
             "comb": "3.4",
             "city": "3.4",
             "hwy": "3.6",
             "co2": "79",
             "top": "185",
             "acc": "10.8",
-            "tank": "43.2",
-            "fsys": "Direct Injection",
-            "name": "1.6L 6AT FWD (105 HP)",
-            "engineCode": ""
+            "tank": "43.2"
           }
         ],
         "100 KW": [
           {
+            "name": "100 KW Li-Ion AWD (136 HP)",
+            "engineCode": "",
             "hp": "136",
             "kw": "100",
+            "cc": "",
             "tq": "295",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "166",
             "acc": "10.2",
-            "name": "100 KW Li-Ion AWD (136 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -108,7 +131,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4470",
         "width": "1821",
@@ -124,7 +147,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "195",
@@ -149,68 +172,86 @@
       "engines": {
         "1.6 Plug-In": [
           {
+            "name": "1.6L Plug-In 6AT FWD (139 HP)",
+            "engineCode": "",
             "hp": "106",
             "kw": "78",
             "cc": "1599",
             "tq": "147",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
             "y0": "2016",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "4",
             "city": "3.8",
             "hwy": "3.9",
             "co2": "92",
             "top": "185",
             "acc": "11.1",
-            "fsys": "Direct Injection",
-            "name": "1.6L Plug-In 6AT FWD (139 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.6L": [
           {
+            "name": "1.6L 6AT FWD (141 HP)",
+            "engineCode": "",
             "hp": "106",
             "kw": "78",
             "cc": "1599",
             "tq": "148",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
             "y0": "2016",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "3.4",
             "city": "3.4",
             "hwy": "3.6",
             "co2": "79",
             "top": "185",
             "acc": "10.8",
-            "fsys": "Direct Injection",
-            "name": "1.6L 6AT FWD (141 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "28 kW": [
           {
+            "name": "28 kW Li-Ion (120 HP)",
+            "engineCode": "",
             "hp": "120",
             "kw": "88",
+            "cc": "",
             "tq": "295",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2016",
             "y1": "2019",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "166",
             "acc": "9.9",
-            "fsys": "28 Kwh Li-Ion Polymer Battery",
-            "name": "28 kW Li-Ion (120 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

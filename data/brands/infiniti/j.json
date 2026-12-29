@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,21 +30,29 @@
         "3.0 V6": [
           {
             "name": "3.0L V6 4AT (213 HP)",
+            "engineCode": "",
             "hp": "213",
+            "kw": "157",
             "cc": "2960",
             "tq": "262",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "4-Speed automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
             "y0": "1993",
             "y1": "1997",
-            "euro": "Euro 1",
             "comb": "13.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "204",
             "acc": "8.5",
-            "kw": "157",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

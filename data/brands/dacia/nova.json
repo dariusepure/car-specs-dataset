@@ -7,7 +7,7 @@
         "Romania"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4031",
         "width": "1641",
@@ -22,7 +22,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -42,64 +42,86 @@
       "engines": {
         "1.4 SuperNova": [
           {
+            "name": "1.4L SuperNova 5MT FWD (75 HP)",
+            "engineCode": "",
             "hp": "75",
             "kw": "55",
             "cc": "1390",
             "tq": "114",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "1995",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "",
             "comb": "7.9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "159",
             "acc": "14.7",
-            "tank": "43.9",
-            "fsys": "Carburetor",
-            "name": "1.4L SuperNova 5MT FWD (75 HP)",
-            "engineCode": ""
+            "tank": "43.9"
           }
         ],
         "1.4L": [
           {
+            "name": "1.4L 5MT FWD (62 HP)",
+            "engineCode": "",
             "hp": "62",
             "kw": "46",
             "cc": "1397",
             "tq": "99",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "1995",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "",
             "comb": "7.1",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "150",
             "acc": "18",
-            "tank": "45.0",
-            "fsys": "Carburetor",
-            "name": "1.4L 5MT FWD (62 HP)",
-            "engineCode": ""
+            "tank": "45.0"
           }
         ],
         "1.6L": [
           {
+            "name": "1.6L 5MT FWD (72 HP)",
+            "engineCode": "",
             "hp": "72",
             "kw": "53",
             "cc": "1557",
             "tq": "122",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
-            "y0": "1995",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 1",
+            "y0": "1995",
+            "y1": "",
             "comb": "7.9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "159",
             "acc": "14.7",
-            "fsys": "Carburetor",
-            "name": "1.6L 5MT FWD (72 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

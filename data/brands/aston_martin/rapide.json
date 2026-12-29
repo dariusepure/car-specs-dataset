@@ -8,7 +8,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5019",
         "width": "2141",
@@ -24,7 +24,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "245",
@@ -43,37 +43,58 @@
       "engines": {
         "450 Kw": [
           {
+            "name": "450 Kw (610 HP)",
+            "engineCode": "",
             "hp": "610",
             "kw": "449",
+            "cc": "",
             "tq": "970",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "249",
             "acc": "4.2",
-            "name": "450 Kw (610 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "6.0 V12": [
           {
+            "name": "6.0L V12 8AT RWD (603 HP)",
+            "engineCode": "",
             "hp": "603",
             "kw": "444",
             "cc": "5935",
             "tq": "630",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "8-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2017",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "330",
             "acc": "4.3",
-            "fsys": "Electronic Fuel Injection",
-            "name": "6.0L V12 8AT RWD (603 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -84,7 +105,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5019",
         "width": "2141",
@@ -99,8 +120,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Dual Cast Discs, 398 Mm Diameter With Six-Piston Monobloc Calipers",
-        "rearBrakes": "Dual Cast Discs, 360 Mm Diameter With Four-Piston Monobloc Calipers",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "245",
@@ -131,49 +152,56 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 7AT (476 HP)",
+            "engineCode": "",
             "hp": "476",
             "kw": "350",
             "cc": "5935",
             "tq": "601",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Automatic (Touchtronic 2)",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "14.9",
             "city": "22.6",
             "hwy": "10.4",
             "co2": "355",
             "top": "303",
             "acc": "5.3",
-            "tank": "90.1",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 7AT (476 HP)",
-            "engineCode": ""
+            "tank": "90.1"
           },
           {
+            "name": "6.0L V12 6AT (558 HP)",
+            "engineCode": "",
             "hp": "558",
             "kw": "410",
             "cc": "5935",
             "tq": "620",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "Six-Speed Gearbox With Electronic Shift-By-Wire Control System",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2018",
-            "euro": "Euro 5",
             "comb": "14.3",
             "city": "21.4",
             "hwy": "10.1",
             "co2": "332",
             "top": "306",
             "acc": "4.9",
-            "fsys": "Direct Injection",
-            "name": "6.0L V12 6AT (558 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4011",
         "width": "1720",
@@ -36,49 +36,58 @@
       "engines": {
         "2.0 i4": [
           {
+            "name": "2.0l i4",
+            "engineCode": "",
             "hp": "142",
             "kw": "106",
             "cc": "1999",
             "tq": "254",
-            "fuel": "Gasoline",
-            "cyl": "4",
-            "gb": "Five Speed Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2006",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Euro 4",
+            "y0": "2006",
+            "y1": "",
             "comb": "6.9",
             "city": "9.8",
             "hwy": "5.3",
             "co2": "162",
             "top": "177",
             "acc": "8",
-            "fsys": "Direct Petrol Injection",
-            "name": "2.0l i4",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "2.0L": [
           {
+            "name": "2.0 L",
+            "engineCode": "",
             "hp": "145",
             "kw": "107",
             "cc": "1999",
             "tq": "190",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2020",
-            "euro": "Euro 4",
             "comb": "6.9",
             "city": "9.8",
             "hwy": "5.3",
             "co2": "171",
             "top": "190",
             "acc": "7.5",
-            "fsys": "Multipoint Injection",
-            "name": "2.0 L",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

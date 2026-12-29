@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "2.2 BlueHDi": [
           {
             "name": "2.2 BlueHDi (140 HP)",
-            "fuel": "Diesel",
-            "cc": "2179",
+            "engineCode": "",
             "hp": "140",
             "kw": "103",
+            "cc": "2179",
             "tq": "340",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2014",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 5",
-            "engineCode": ""
+            "y0": "2014",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

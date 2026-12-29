@@ -8,7 +8,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,30 @@
       "engines": {
         "V6": [
           {
+            "name": "V6 10AT FWD (284 HP)",
+            "engineCode": "",
             "hp": "284",
             "kw": "209",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2025",
-            "euro": "Euro 6",
-            "name": "V6 10AT FWD (284 HP)",
             "cc": "2998",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -51,7 +64,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5161",
         "width": "1994",
@@ -67,7 +80,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "235",
@@ -80,61 +93,84 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 10AT FWD (280 HP)",
+            "engineCode": "",
             "hp": "280",
             "kw": "206",
             "cc": "3471",
             "tq": "355",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "10.7",
             "city": "12.4",
             "hwy": "8.4",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L V6 10AT FWD (280 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "3.5L V6 9AT FWD (280 HP)",
+            "engineCode": "",
             "hp": "284",
             "kw": "209",
             "cc": "3471",
             "tq": "355",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "9-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "10.7",
             "city": "12.4",
             "hwy": "8.4",
-            "tank": "73.8",
-            "fsys": "Direct Injection",
-            "name": "3.5L V6 9AT FWD (280 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "73.8"
           }
         ],
         "3.5 V6 i-VTEC": [
           {
+            "name": "3.5L V6 i-VTEC 10AT FWD (280 HP)",
+            "engineCode": "",
             "hp": "280",
             "kw": "206",
             "cc": "3471",
             "tq": "355",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2021",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2021",
+            "y1": "",
             "comb": "10.7",
             "city": "12.4",
             "hwy": "8.4",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L V6 i-VTEC 10AT FWD (280 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -145,7 +181,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5154",
         "width": "2012",
@@ -161,7 +197,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "235",
@@ -174,42 +210,56 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 5AT FWD (248 HP)",
+            "engineCode": "",
             "hp": "251",
             "kw": "185",
             "cc": "3471",
             "tq": "339",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2017",
-            "euro": "Euro 5",
             "comb": "11.2",
             "city": "13.1",
             "hwy": "8.7",
-            "fsys": "Multipoint Injection",
-            "name": "3.5L V6 5AT FWD (248 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           },
           {
+            "name": "3.5L V6 6AT FWD (248 HP)",
+            "engineCode": "",
             "hp": "251",
             "kw": "185",
             "cc": "3471",
             "tq": "339",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2017",
-            "euro": "Euro 5",
             "comb": "10.7",
             "city": "12.4",
             "hwy": "8.4",
-            "fsys": "Multipoint Injection",
-            "name": "3.5L V6 6AT FWD (248 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -220,7 +270,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "5105",
         "width": "1958",
@@ -236,7 +286,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "235",
@@ -249,23 +299,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 5AT (255 HP)",
+            "engineCode": "",
             "hp": "259",
             "kw": "190",
             "cc": "3471",
             "tq": "339",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2011",
-            "euro": "Euro 4",
             "comb": "11.8",
             "city": "13.8",
             "hwy": "9.4",
-            "fsys": "Multipoint Injection",
-            "name": "3.5L V6 5AT (255 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

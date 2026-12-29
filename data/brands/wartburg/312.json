@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,19 +30,29 @@
         "1.0L": [
           {
             "name": "1.0L 2-Stroke 4MT FWD (45 HP)",
+            "engineCode": "",
             "hp": "45",
             "kw": "33",
             "cc": "992",
             "tq": "93",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1965",
             "y1": "1967",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "125",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

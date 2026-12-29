@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4463",
         "width": "1999",
@@ -42,48 +42,56 @@
       "engines": {
         "8.0 W16": [
           {
+            "name": "8.0L W16 7AT (1001 HP)",
+            "engineCode": "",
             "hp": "1001",
             "kw": "736",
             "cc": "7993",
             "tq": "1250",
-            "fuel": "Gasoline",
-            "cyl": "W16",
-            "gb": "7-Speed Automatic (Dsg)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "W",
+            "numberOfCylinders": "16",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2015",
-            "euro": "Euro 5",
             "comb": "26.1",
             "city": "39.2",
             "hwy": "15.7",
             "co2": "574",
             "top": "407",
             "acc": "2.7",
-            "fsys": "Direct Injection",
-            "name": "8.0L W16 7AT (1001 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "8.0 W16 7AT (1200 HP)",
+            "engineCode": "",
             "hp": "1200",
             "kw": "883",
             "cc": "7993",
             "tq": "1500",
-            "fuel": "Gasoline",
-            "cyl": "16",
-            "gb": "7-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "16",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2012",
             "y1": "2015",
-            "euro": "Euro 5",
             "comb": "23.1",
             "city": "37.3",
             "hwy": "14.9",
             "co2": "535",
             "top": "410",
             "acc": "2.6",
-            "fsys": "Direct Injection",
-            "name": "8.0 W16 7AT (1200 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -93,7 +101,7 @@
         "France"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4463",
         "width": "1999",
@@ -115,26 +123,30 @@
       "engines": {
         "8.0 W16": [
           {
+            "name": "8.0L W16 7AT (1001 HP)",
+            "engineCode": "",
             "hp": "1001",
             "kw": "736",
             "cc": "7993",
             "tq": "1250",
-            "fuel": "Gasoline",
-            "cyl": "W16",
-            "gb": "7-Speed Automatic Sequential",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "W",
+            "numberOfCylinders": "16",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2005",
             "y1": "2011",
-            "euro": "Euro 4",
             "comb": "24.2",
             "city": "40.6",
             "hwy": "14.7",
             "co2": "574",
             "top": "407",
             "acc": "3.2",
-            "fsys": "Electronic Injection",
-            "name": "8.0L W16 7AT (1001 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

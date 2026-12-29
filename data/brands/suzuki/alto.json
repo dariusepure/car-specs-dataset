@@ -8,7 +8,7 @@
         "India"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3500",
         "width": "1600",
@@ -37,50 +37,56 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 4AT (68 HP)",
+            "engineCode": "",
             "hp": "68",
             "kw": "50",
             "cc": "997",
             "tq": "89",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "5.2",
             "city": "6.7",
             "hwy": "4.5",
             "co2": "122",
             "top": "150",
             "acc": "17",
-            "tank": "34.8",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 4AT (68 HP)",
-            "engineCode": ""
+            "tank": "34.8"
           },
           {
+            "name": "1.0L 5MT (68 HP)",
+            "engineCode": "",
             "hp": "68",
             "kw": "50",
             "cc": "997",
             "tq": "89",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2009",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "4.4",
             "city": "5.5",
             "hwy": "3.8",
             "co2": "103",
             "top": "154",
             "acc": "14",
-            "tank": "34.8",
-            "fsys": "Multipoint Injection",
-            "name": "1.0L 5MT (68 HP)",
-            "engineCode": ""
+            "tank": "34.8"
           }
         ]
       }
@@ -91,7 +97,7 @@
         "India"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3495",
         "width": "1476",
@@ -120,26 +126,30 @@
       "engines": {
         "1.1L": [
           {
+            "name": "1.1L 5MT (63 HP)",
+            "engineCode": "",
             "hp": "63",
             "kw": "46",
             "cc": "1061",
             "tq": "85",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2002",
             "y1": "2006",
-            "euro": "Euro 3",
             "comb": "4.9",
             "city": "6.5",
             "hwy": "4",
             "co2": "119",
             "top": "154",
             "acc": "14.8",
-            "fsys": "Multipoint Injection",
-            "name": "1.1L 5MT (63 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

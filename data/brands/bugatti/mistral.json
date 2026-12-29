@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,16 +30,29 @@
         "8.0 W16": [
           {
             "name": "8.0L W16 (1600 HP)",
+            "engineCode": "",
             "hp": "1600",
-            "tq": "1600",
-            "cyl": "L16",
-            "y0": "2022",
-            "euro": "Euro 6",
-            "top": "420",
-            "fuel": "Gasoline",
-            "cc": "8000",
             "kw": "1177",
-            "engineCode": ""
+            "cc": "8000",
+            "tq": "1600",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "16",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "420",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

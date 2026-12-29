@@ -7,7 +7,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3480",
         "width": "1461",
@@ -22,33 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "0.9L": [
           {
+            "name": "0.9L 4MT (41 HP)",
+            "engineCode": "",
             "hp": "41",
             "kw": "30",
             "cc": "903",
             "tq": "60",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1986",
             "y1": "1998",
-            "euro": "Non-Euro",
             "comb": "6.6",
             "city": "7.3",
             "hwy": "4.9",
             "co2": "157.1",
             "top": "135",
             "acc": "19.2",
-            "fsys": "Carburetor",
-            "name": "0.9L 4MT (41 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

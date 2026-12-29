@@ -8,7 +8,7 @@
         "United States"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4470",
         "width": "2217",
@@ -43,24 +43,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 9AT AWD (573 HP)",
+            "engineCode": "",
             "hp": "507",
             "kw": "373",
             "cc": "3493",
             "tq": "550",
             "fuel": "Hybrid",
-            "cyl": "V6",
-            "gb": "9-Speed Automatic Dct",
-            "drv": "All Wheel Drive",
-            "y0": "2016",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "9",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
             "comb": "11.2",
             "city": "11.8",
             "hwy": "10.7",
+            "co2": "",
             "top": "307",
             "acc": "3.6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.5L V6 9AT AWD (573 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -71,7 +77,7 @@
         "United States"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4425",
         "width": "1811",
@@ -112,50 +118,58 @@
       "engines": {
         "3.0 V6": [
           {
+            "name": "3.0L V6 4AT (252 HP)",
+            "engineCode": "",
             "hp": "252",
             "kw": "185",
             "cc": "2977",
             "tq": "285",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "12.3",
             "city": "18.4",
             "hwy": "8.8",
             "co2": "287",
             "top": "260",
             "acc": "7.5",
-            "fsys": "Electronic Fuel Injection",
-            "name": "3.0L V6 4AT (252 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "3.2 V6": [
           {
+            "name": "3.2L V6 6MT (240 HP)",
+            "engineCode": "",
             "hp": "290",
             "kw": "213",
             "cc": "3179",
             "tq": "304",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "12.4",
             "city": "18",
             "hwy": "9.1",
             "co2": "291",
             "top": "270",
             "acc": "5.7",
-            "fsys": "Electronic Fuel Injection",
-            "name": "3.2L V6 6MT (240 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -166,7 +180,7 @@
         "United States"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4404",
         "width": "1811",
@@ -195,26 +209,30 @@
       "engines": {
         "3.0 V6": [
           {
+            "name": "3.0L V6 5MT (270 HP)",
+            "engineCode": "",
             "hp": "270",
             "kw": "201",
             "cc": "2977",
             "tq": "285",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "2001",
-            "euro": "Non-Euro",
             "comb": "13.1",
             "city": "14.7",
             "hwy": "10.7",
             "co2": "311",
             "top": "270",
             "acc": "5.9",
-            "fsys": "Electronic Fuel Injection",
-            "name": "3.0L V6 5MT (270 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

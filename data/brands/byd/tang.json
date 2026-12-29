@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,15 +30,29 @@
         "EV AWD": [
           {
             "name": "Electric 86.4 kWh AWD (517 HP)",
-            "fuel": "Electric",
+            "engineCode": "",
             "hp": "517",
             "kw": "380",
+            "cc": "",
             "tq": "680",
-            "gb": "Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
-            "engineCode": ""
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

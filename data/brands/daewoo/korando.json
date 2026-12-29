@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.9 TD": [
           {
             "name": "2.9 TD (120 HP)",
-            "fuel": "Diesel",
-            "cc": "2874",
+            "engineCode": "",
             "hp": "120",
             "kw": "88",
+            "cc": "2874",
             "tq": "250",
-            "cyl": "L5",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
             "y0": "1999",
             "y1": "2002",
-            "euro": "Euro 2",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

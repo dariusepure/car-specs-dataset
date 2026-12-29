@@ -7,7 +7,7 @@
         "Turkey"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.5 dCi": [
           {
             "name": "1.5 dCi (85 HP)",
-            "fuel": "Diesel",
-            "cc": "1461",
+            "engineCode": "K9K",
             "hp": "85",
             "kw": "63",
+            "cc": "1461",
             "tq": "200",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2013",
-            "euro": "Euro 4",
-            "engineCode": "K9K"
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

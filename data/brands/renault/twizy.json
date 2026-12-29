@@ -8,7 +8,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "2319",
         "width": "1910",
@@ -23,8 +23,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "125",
@@ -43,32 +43,58 @@
       "engines": {
         "Urban 45": [
           {
+            "name": "Urban 45 (5 HP)",
+            "engineCode": "",
             "hp": "5",
             "kw": "4",
+            "cc": "",
             "tq": "33",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Rear Wheel Drive",
-            "y0": "2012",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
+            "y0": "2012",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "45",
-            "name": "Urban 45 (5 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ],
         "Urban 80": [
           {
+            "name": "Urban 80 (17 HP)",
+            "engineCode": "",
             "hp": "17",
             "kw": "13",
+            "cc": "",
             "tq": "57",
             "fuel": "Electric",
-            "gb": "Single Gear",
-            "drv": "Rear Wheel Drive",
-            "y0": "2012",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
+            "y0": "2012",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "80",
-            "name": "Urban 80 (17 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4709",
         "width": "1961",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Ventilated Disc",
-        "rearBrakes": "Ventilated Disc",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "285",
@@ -42,25 +42,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 6AT RWD (670 HP)",
+            "engineCode": "",
             "hp": "670",
             "kw": "493",
             "cc": "5999",
             "tq": "620",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Automatic Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2012",
-            "euro": "Euro 5",
             "comb": "21.4",
             "city": "32.7",
             "hwy": "14.7",
+            "co2": "",
             "top": "325",
             "acc": "3.4",
-            "fsys": "Direct Injection",
-            "name": "6.0L V12 6AT RWD (670 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -70,7 +75,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4666",
         "width": "1961",
@@ -105,48 +110,56 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 6AT RWD (620 HP)",
+            "engineCode": "",
             "hp": "620",
             "kw": "456",
             "cc": "5999",
             "tq": "608",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2006",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "21.4",
             "city": "32.7",
             "hwy": "14.7",
             "co2": "490",
             "top": "330",
             "acc": "3.7",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 6AT RWD (620 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "6.0L V12 6MT RWD (620 HP)",
+            "engineCode": "",
             "hp": "620",
             "kw": "456",
             "cc": "5999",
             "tq": "608",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2006",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "21.4",
             "city": "32.7",
             "hwy": "14.7",
             "co2": "490",
             "top": "330",
             "acc": "3.7",
-            "fsys": "Multipoint Injection",
-            "name": "6.0L V12 6MT RWD (620 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

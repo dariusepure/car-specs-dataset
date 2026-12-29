@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4610",
         "width": "2029",
@@ -29,17 +29,30 @@
       "engines": {
         "5.0 V8": [
           {
+            "name": "5.0L V8 9AT AWD (1280 HP)",
+            "engineCode": "",
             "hp": "1280",
             "kw": "941",
-            "tq": "1500",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "9-Speed Automatic Light Speed Transmission (Lst)",
-            "drv": "All Wheel Drive",
-            "fsys": "Turbocharge Direct Injection",
-            "name": "5.0L V8 9AT AWD (1280 HP)",
             "cc": "5000",
-            "engineCode": ""
+            "tq": "1500",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "9",
+            "drv": "AWD",
+            "euro": "",
+            "y0": "",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -42,20 +42,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0 V8 (800 HP)",
+            "engineCode": "",
             "hp": "800",
             "kw": "588",
             "cc": "3999",
             "tq": "800",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "drv": "Rear Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "340",
             "acc": "2.8",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0 V8 (800 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

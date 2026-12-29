@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.1L": [
           {
             "name": "1.1L (46 HP)",
-            "fuel": "Gasoline",
-            "cc": "1108",
+            "engineCode": "C1E",
             "hp": "46",
             "kw": "34",
+            "cc": "1108",
             "tq": "77",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1965",
             "y1": "1971",
-            "euro": "Non-Euro",
-            "engineCode": "C1E"
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4582",
         "width": "1808",
@@ -23,26 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "1.5 range": [
           {
+            "name": "1.5L range extender FWD (150 HP)",
+            "engineCode": "",
             "hp": "101",
             "kw": "74",
             "cc": "1499",
+            "tq": "",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 6",
             "y0": "2016",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "5.6",
-            "tank": "33.7",
-            "fsys": "Direct Injection",
-            "name": "1.5L range extender FWD (150 HP)",
-            "engineCode": ""
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "33.7"
           }
         ]
       }
@@ -52,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4498",
         "width": "1788",
@@ -74,25 +84,30 @@
       "engines": {
         "Electric +": [
           {
+            "name": "Electric + 1.4L range extender (147 HP)",
+            "engineCode": "",
             "hp": "147",
             "kw": "108",
             "cc": "1398",
+            "tq": "",
             "fuel": "Electric",
-            "cyl": "L4",
-            "gb": "Single Gear",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "2011",
             "y1": "2016",
-            "euro": "Non-Euro",
             "comb": "6.4",
             "city": "6.7",
             "hwy": "5.9",
             "co2": "27",
             "top": "161",
             "acc": "9.3",
-            "fsys": "Multipoint Injection",
-            "name": "Electric + 1.4L range extender (147 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

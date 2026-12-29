@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,17 +29,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 10AT (354 HP)",
+            "engineCode": "",
             "hp": "354",
             "kw": "260",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "10-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
-            "euro": "Euro 6",
-            "name": "3.5L V6 10AT (354 HP)",
             "cc": "3500",
-            "engineCode": ""
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "10",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -49,7 +62,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -71,17 +84,30 @@
       "engines": {
         "4.6 V8": [
           {
+            "name": "4.6L V8 (301 HP)",
+            "engineCode": "",
             "hp": "301",
             "kw": "221",
-            "tq": "446",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
-            "euro": "Euro 6",
-            "name": "4.6L V8 (301 HP)",
             "cc": "4600",
-            "engineCode": ""
+            "tq": "446",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -91,7 +117,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4879",
         "width": "1885",
@@ -120,46 +146,58 @@
       "engines": {
         "4.6 V8": [
           {
+            "name": "4.6 V8 6AT (305 HP)",
+            "engineCode": "",
             "hp": "305",
             "kw": "224",
             "cc": "4600",
             "tq": "445",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed, Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2019",
-            "euro": "Euro 5",
             "comb": "13.8",
             "city": "15.7",
             "hwy": "11.8",
-            "fsys": "Multipoint Injection",
-            "name": "4.6 V8 6AT (305 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "460": [
           {
+            "name": "460 6AT (305 HP)",
+            "engineCode": "",
             "hp": "301",
             "kw": "221",
             "cc": "4608",
             "tq": "446",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2013",
-            "euro": "Euro 5",
             "comb": "13.8",
             "city": "15.7",
             "hwy": "11.8",
+            "co2": "",
             "top": "177",
             "acc": "8.2",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "460 6AT (305 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -169,7 +207,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4780",
         "width": "1880",
@@ -198,26 +236,30 @@
       "engines": {
         "470 V8": [
           {
+            "name": "470 V8 5AT AWD (235 HP)",
+            "engineCode": "",
             "hp": "235",
             "kw": "173",
             "cc": "4664",
             "tq": "434",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2003",
             "y1": "2009",
-            "euro": "Euro 3",
             "comb": "15.7",
             "city": "16.8",
             "hwy": "13.8",
             "co2": "373",
             "top": "180",
             "acc": "8.5",
-            "fsys": "Multipoint Injection",
-            "name": "470 V8 5AT AWD (235 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

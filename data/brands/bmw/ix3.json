@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4735",
         "width": "1890",
@@ -36,19 +36,30 @@
       "engines": {
         "80 KWh": [
           {
+            "name": "80 KWh (286 HP)",
+            "engineCode": "",
             "hp": "286",
             "kw": "210",
+            "cc": "",
             "tq": "400",
             "fuel": "Electric",
-            "gb": "Automatic Transmission, Single-Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "",
+            "drv": "RWD",
             "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "180",
             "acc": "6.8",
-            "fsys": "Electric",
-            "name": "80 KWh (286 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -8,7 +8,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -31,18 +31,29 @@
         "2.3 CDTI": [
           {
             "name": "2.3 CDTI (135 HP)",
-            "fuel": "Diesel",
-            "cc": "2299",
+            "engineCode": "",
             "hp": "135",
             "kw": "99",
+            "cc": "2299",
             "tq": "360",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2010",
             "y1": "2021",
-            "euro": "Euro 5",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

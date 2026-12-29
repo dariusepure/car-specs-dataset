@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4613",
         "width": "1920",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs (Composite)",
-        "rearBrakes": "Ventilated Discs (Composite)",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "335",
@@ -36,25 +36,30 @@
       "engines": {
         "5.7 V10": [
           {
+            "name": "5.7L V10 (612 HP) 6MT",
+            "engineCode": "",
             "hp": "612",
             "kw": "450",
             "cc": "5733",
             "tq": "590",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "6 Speed, Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2004",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
             "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
             "comb": "17.8",
             "city": "28",
             "hwy": "11.7",
             "co2": "429",
             "top": "330",
             "acc": "3.9",
-            "fsys": "Multipoint Injection",
-            "name": "5.7L V10 (612 HP) 6MT",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

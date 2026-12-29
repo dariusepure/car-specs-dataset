@@ -9,7 +9,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3609",
         "width": "1664",
@@ -38,26 +38,30 @@
       "engines": {
         "1.0L": [
           {
+            "name": "1.0 5MT (70 HP)",
+            "engineCode": "",
             "hp": "70",
             "kw": "51",
             "cc": "998",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2016",
-            "euro": "Euro 4",
             "comb": "5",
             "city": "6",
             "hwy": "4.4",
             "co2": "118",
             "top": "161",
             "acc": "13.9",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "1.0 5MT (70 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -69,7 +73,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "38405",
         "width": "1590",
@@ -91,27 +95,30 @@
       "engines": {
         "1.3L": [
           {
+            "name": "1.3L 5MT (68 HP)",
+            "engineCode": "",
             "hp": "68",
             "kw": "50",
             "cc": "1298",
             "tq": "99",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Single Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2003",
-            "euro": "Euro 2",
             "comb": "6.9",
             "city": "8.6",
             "hwy": "6",
             "co2": "165",
             "top": "155",
             "acc": "14.2",
-            "tank": "37.1",
-            "fsys": "Monopoint Injection",
-            "name": "1.3L 5MT (68 HP)",
-            "engineCode": ""
+            "tank": "37.1"
           }
         ]
       }
@@ -123,7 +130,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3701",
         "width": "1539",
@@ -139,77 +146,92 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 5MT AWD (50 HP)",
+            "engineCode": "",
             "hp": "50",
             "kw": "37",
             "cc": "997",
             "tq": "76",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1989",
             "y1": "1996",
-            "euro": "Non-Euro",
             "comb": "6.5",
+            "city": "",
+            "hwy": "",
             "co2": "154.7",
             "top": "145",
             "acc": "16.4",
-            "tank": "34.8",
-            "fsys": "Carburetor",
-            "name": "1.0L 5MT AWD (50 HP)",
-            "engineCode": ""
+            "tank": "34.8"
           }
         ],
         "1.2i": [
           {
+            "name": "1.2i 5MT AWD (73 HP)",
+            "engineCode": "",
             "hp": "73",
             "kw": "54",
             "cc": "1189",
             "tq": "96",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1989",
             "y1": "1996",
-            "euro": "Non-Euro",
             "comb": "6.8",
+            "city": "",
+            "hwy": "",
             "co2": "161.8",
             "top": "158",
             "acc": "12.7",
-            "tank": "34.8",
-            "fsys": "Multipoint Injection",
-            "name": "1.2i 5MT AWD (73 HP)",
-            "engineCode": ""
+            "tank": "34.8"
           }
         ],
         "1.2L": [
           {
+            "name": "1.2L 5MT AWD (67 HP)",
+            "engineCode": "",
             "hp": "67",
             "kw": "49",
             "cc": "1189",
             "tq": "95",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1989",
             "y1": "1996",
-            "euro": "Non-Euro",
             "comb": "6.6",
+            "city": "",
+            "hwy": "",
             "co2": "157.1",
             "top": "155",
             "acc": "13.3",
-            "tank": "34.8",
-            "fsys": "Carburetor",
-            "name": "1.2L 5MT AWD (67 HP)",
-            "engineCode": ""
+            "tank": "34.8"
           }
         ]
       }

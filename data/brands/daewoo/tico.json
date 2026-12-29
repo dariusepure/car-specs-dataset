@@ -9,7 +9,7 @@
         "Poland"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3340",
         "width": "1400",
@@ -38,26 +38,30 @@
       "engines": {
         "0.8L": [
           {
+            "name": "0.8",
+            "engineCode": "",
             "hp": "41",
             "kw": "30",
             "cc": "796",
             "tq": "59",
-            "fuel": "Gasoline",
-            "cyl": "L3",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "2001",
-            "euro": "Non-Euro",
             "comb": "6.2",
             "city": "6.9",
             "hwy": "5.5",
             "co2": "148",
             "top": "143",
             "acc": "17.5",
-            "fsys": "Carburetor",
-            "name": "0.8",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

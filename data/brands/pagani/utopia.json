@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -42,19 +42,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 7AT RWD (864 HP)",
+            "engineCode": "",
             "hp": "864",
             "kw": "636",
             "cc": "5980",
             "tq": "1100",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Transversal Amt (Automated Manual Transmission)",
-            "drv": "Rear Wheel Drive",
-            "y0": "2022",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "AMT",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "6.0L V12 7AT RWD (864 HP)",
-            "engineCode": ""
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

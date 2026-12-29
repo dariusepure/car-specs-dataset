@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Rear",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "3990",
         "width": "1486",
@@ -22,46 +22,65 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "1.0L": [
           {
+            "name": "1.0L 4MT (42 HP)",
+            "engineCode": "",
             "hp": "42",
             "kw": "31",
             "cc": "956",
             "tq": "75",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1962",
             "y1": "1971",
-            "euro": "Non-Euro",
-            "fsys": "Carburetor",
-            "name": "1.0L 4MT (42 HP)",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "1.1L": [
           {
+            "name": "1.1L 4MT (43 HP)",
+            "engineCode": "C1E",
             "hp": "43",
             "kw": "32",
             "cc": "1108",
             "tq": "77",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1962",
             "y1": "1971",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "135",
-            "fsys": "Carburetor",
-            "name": "1.1L 4MT (43 HP)",
-            "engineCode": "C1E"
+            "acc": "",
+            "tank": ""
           }
         ]
       }

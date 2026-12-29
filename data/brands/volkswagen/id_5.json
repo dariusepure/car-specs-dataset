@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4600",
         "width": "1852",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Drum",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Drums",
         "tires": [
           {
             "width": "235",
@@ -54,26 +54,56 @@
       "engines": {
         "82 KWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "acc": "10.4",
-            "fsys": "Electric",
             "name": "82 KWh (174 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "10.4",
+            "tank": ""
           },
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2021",
-            "euro": "Non-Euro",
-            "acc": "6.3",
-            "fsys": "Electric",
             "name": "82 KWh (299 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2021",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "6.3",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4460",
         "width": "1999",
@@ -29,18 +29,30 @@
       "engines": {
         "1471 KW": [
           {
+            "name": "1471 KW AWD (2000 HP)",
+            "engineCode": "",
             "hp": "2000",
             "kw": "1471",
+            "cc": "",
             "tq": "1700",
             "fuel": "Electric",
-            "gb": "Single Speed",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "320",
             "acc": "3",
-            "name": "1471 KW AWD (2000 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

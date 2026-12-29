@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -29,52 +29,58 @@
       "engines": {
         "2.0 16V": [
           {
+            "name": "2.0L 16V Turbo 5MT (140 HP)",
+            "engineCode": "",
             "hp": "200",
             "kw": "147",
             "cc": "1998",
             "tq": "249",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "8.5",
             "city": "11.9",
             "hwy": "6.5",
             "co2": "202",
             "top": "243",
             "acc": "4.9",
-            "tank": "36.0",
-            "fsys": "Multipoint Injection",
-            "name": "2.0L 16V Turbo 5MT (140 HP)",
-            "engineCode": ""
+            "tank": "36.0"
           }
         ],
         "2.2 16V": [
           {
+            "name": "2.2L 16V 5MT (147 HP)",
+            "engineCode": "Z22SE",
             "hp": "147",
             "kw": "108",
             "cc": "2198",
             "tq": "203",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2005",
-            "euro": "Euro 3",
             "comb": "8.5",
             "city": "12.3",
             "hwy": "6.4",
             "co2": "205",
             "top": "217",
             "acc": "5.9",
-            "tank": "36.0",
-            "fsys": "Multipoint Injection",
-            "name": "2.2L 16V 5MT (147 HP)",
-            "engineCode": ""
+            "tank": "36.0"
           }
         ]
       }

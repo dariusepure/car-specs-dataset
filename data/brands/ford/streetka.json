@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3650",
         "width": "1694",
@@ -36,26 +36,30 @@
       "engines": {
         "1.6L": [
           {
+            "name": "1.6",
+            "engineCode": "",
             "hp": "95",
             "kw": "70",
             "cc": "1597",
             "tq": "135",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "Manual, 5 Speed",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2003",
             "y1": "2006",
-            "euro": "Euro 3",
             "comb": "7.9",
             "city": "10.6",
             "hwy": "6.4",
             "co2": "189",
             "top": "173",
             "acc": "12.1",
-            "fsys": "Electronic Injection",
-            "name": "1.6",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

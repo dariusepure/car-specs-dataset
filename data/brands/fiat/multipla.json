@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4089",
         "width": "1872",
@@ -29,52 +29,58 @@
       "engines": {
         "1.6L": [
           {
+            "name": "1.6L 5MT FWD (103 HP)",
+            "engineCode": "",
             "hp": "103",
             "kw": "76",
             "cc": "1596",
             "tq": "145",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2010",
-            "euro": "Euro 3",
             "comb": "9",
             "city": "11.5",
             "hwy": "7.5",
             "co2": "205",
             "top": "168",
             "acc": "13.5",
-            "tank": "62.8",
-            "fsys": "Multipoint Injection Naturally Aspirated",
-            "name": "1.6L 5MT FWD (103 HP)",
-            "engineCode": ""
+            "tank": "62.8"
           }
         ],
         "1.9 JTD": [
           {
+            "name": "1.9L JTD 5MT FWD (120 HP)",
+            "engineCode": "192A8000",
             "hp": "120",
             "kw": "88",
             "cc": "1910",
             "tq": "210",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2010",
-            "euro": "Euro 3",
             "comb": "6.4",
             "city": "8",
             "hwy": "5.5",
             "co2": "173",
             "top": "172",
             "acc": "12.2",
-            "tank": "62.8",
-            "fsys": "Turbocharged Common Rail",
-            "name": "1.9L JTD 5MT FWD (120 HP)",
-            "engineCode": ""
+            "tank": "62.8"
           }
         ]
       }
@@ -84,7 +90,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3993",
         "width": "1872",
@@ -106,52 +112,58 @@
       "engines": {
         "1.6L": [
           {
+            "name": "1.6L 5MT (103 HP)",
+            "engineCode": "",
             "hp": "103",
             "kw": "76",
             "cc": "1581",
             "tq": "144",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1998",
             "y1": "2004",
-            "euro": "Euro 2",
             "comb": "8.6",
             "city": "11.1",
             "hwy": "7.2",
             "co2": "205",
             "top": "170",
             "acc": "12.6",
-            "tank": "62.8",
-            "fsys": "Multipoint Injection Naturally Aspirated",
-            "name": "1.6L 5MT (103 HP)",
-            "engineCode": ""
+            "tank": "62.8"
           }
         ],
         "1.9 JTD": [
           {
+            "name": "1.9L JTD 5MT (105 HP)",
+            "engineCode": "",
             "hp": "105",
             "kw": "77",
             "cc": "1910",
             "tq": "200",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 2",
             "y0": "1998",
             "y1": "2004",
-            "euro": "Euro 2",
             "comb": "6.4",
             "city": "8",
             "hwy": "5.5",
             "co2": "167",
             "top": "170",
             "acc": "12.3",
-            "tank": "62.8",
-            "fsys": "Direct Injection",
-            "name": "1.9L JTD 5MT (105 HP)",
-            "engineCode": ""
+            "tank": "62.8"
           }
         ]
       }

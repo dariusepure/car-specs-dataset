@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4501",
         "width": "1709",
@@ -22,30 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "1.5L": [
           {
+            "name": "1.5L 4MT (80 HP)",
+            "engineCode": "",
             "hp": "80",
             "kw": "59",
             "cc": "1499",
             "tq": "118",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1962",
             "y1": "1966",
-            "euro": "Non-Euro",
             "comb": "9.9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "150",
             "acc": "13.5",
-            "fsys": "Carburetor",
-            "name": "1.5L 4MT (80 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

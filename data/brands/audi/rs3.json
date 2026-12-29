@@ -8,7 +8,7 @@
         "Hungary"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4382",
         "width": "1852",
@@ -43,24 +43,30 @@
       "engines": {
         "2.5 TFSI": [
           {
+            "name": "2.5L TFSI quattro S tronic 7AT AWD (400 HP)",
+            "engineCode": "",
             "hp": "400",
             "kw": "294",
             "cc": "2480",
             "tq": "500",
-            "fuel": "Gasoline",
-            "cyl": "L5",
-            "gb": "7- Automatic Speed S Tronic",
-            "drv": "All Wheel Drive",
-            "y0": "2025",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "5",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2025",
+            "y1": "",
             "comb": "9.3",
+            "city": "",
+            "hwy": "",
             "co2": "211",
             "top": "249",
             "acc": "3.8",
-            "tank": "54.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.5L TFSI quattro S tronic 7AT AWD (400 HP)",
-            "engineCode": ""
+            "tank": "54.9"
           }
         ]
       }

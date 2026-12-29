@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4575",
         "width": "1877",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -36,38 +36,56 @@
       "engines": {
         "1.5T GDI": [
           {
+            "name": "1.5T GDI 6MT (162 HP)",
+            "engineCode": "",
             "hp": "162",
             "kw": "119",
             "cc": "1490",
             "tq": "250",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "190",
             "acc": "9.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "1.5T GDI 6MT (162 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "1.5T GDI 7AT (162 HP)",
+            "engineCode": "",
             "hp": "162",
             "kw": "119",
             "cc": "1490",
             "tq": "250",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "7-Speed Automatic",
-            "drv": "Front Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "190",
             "acc": "9.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "1.5T GDI 7AT (162 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

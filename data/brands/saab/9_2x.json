@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4460",
         "width": "1694",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "205",
@@ -36,47 +36,58 @@
       "engines": {
         "2.0L": [
           {
+            "name": "2.0L 5MT (230 HP)",
+            "engineCode": "",
             "hp": "230",
             "kw": "169",
             "cc": "1994",
             "tq": "294",
-            "fuel": "Gasoline",
-            "cyl": "H4",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2006",
-            "euro": "Euro 3",
             "comb": "10.7",
             "city": "11.8",
             "hwy": "9",
             "co2": "254.4",
             "top": "227",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "2.0L 5MT (230 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ],
         "2.5L": [
           {
+            "name": "2.5L 5MT (173 HP)",
+            "engineCode": "",
             "hp": "173",
             "kw": "127",
             "cc": "2457",
             "tq": "225",
-            "fuel": "Gasoline",
-            "cyl": "H4",
-            "gb": "5-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2006",
-            "euro": "Euro 3",
             "comb": "9.4",
             "city": "10.2",
             "hwy": "8.1",
+            "co2": "",
             "top": "195",
-            "fsys": "Multipoint Injection",
-            "name": "2.5L 5MT (173 HP)",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }

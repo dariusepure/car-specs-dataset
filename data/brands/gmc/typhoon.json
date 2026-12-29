@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,19 +30,29 @@
         "4.3i V6": [
           {
             "name": "4.3i V6 4AT AWD (283 HP)",
+            "engineCode": "",
             "hp": "289",
+            "kw": "213",
             "cc": "4500",
             "tq": "475",
-            "fuel": "Gasoline",
-            "cyl": "L6",
-            "gb": "4-speed automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "1993",
-            "euro": "Euro 1",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
             "acc": "5.4",
-            "kw": "213",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5390",
         "width": "1951",
@@ -36,14 +36,30 @@
       "engines": {
         "xDrive 60": [
           {
-            "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2023",
-            "euro": "Non-Euro",
-            "acc": "4.7",
-            "fsys": "Electric",
             "name": "xDrive 60",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "4.7",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4818",
         "width": "1943",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Ventilated Ceramic Discs",
-        "rearBrakes": "Ventilated Ceramic Discs",
+        "frontBrakes": "Ceramic Discs",
+        "rearBrakes": "Ceramic Discs",
         "tires": [
           {
             "width": "255",
@@ -42,23 +42,30 @@
       "engines": {
         "6.3 V12": [
           {
+            "name": "6.3 V12 7AT (740 HP)",
+            "engineCode": "",
             "hp": "740",
             "kw": "544",
             "cc": "6262",
             "tq": "690",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2014",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2014",
+            "y1": "",
             "comb": "15",
+            "city": "",
+            "hwy": "",
             "co2": "350",
             "top": "340",
             "acc": "3.1",
-            "fsys": "Direct Injection",
-            "name": "6.3 V12 7AT (740 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4529",
         "width": "2096",
@@ -29,25 +29,30 @@
       "engines": {
         "3.8 V8": [
           {
+            "name": "3.8 V8 7AT (540 HP)",
+            "engineCode": "",
             "hp": "540",
             "kw": "397",
             "cc": "3799",
             "tq": "540",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic (Ssg)",
-            "drv": "Rear Wheel Drive",
-            "y0": "2015",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "",
             "comb": "11.1",
             "city": "16.6",
             "hwy": "8.1",
             "co2": "258",
             "top": "320",
             "acc": "3.5",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "3.8 V8 7AT (540 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

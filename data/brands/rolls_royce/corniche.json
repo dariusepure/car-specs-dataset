@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5405",
         "width": "1908",
@@ -29,26 +29,30 @@
       "engines": {
         "6.75L V8": [
           {
+            "name": "6.75L V8 4AT RWD (325 HP)",
+            "engineCode": "",
             "hp": "325",
             "kw": "239",
             "cc": "6750",
             "tq": "738",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2000",
             "y1": "2003",
-            "euro": "Euro 3",
             "comb": "19",
             "city": "27.4",
             "hwy": "14.2",
             "co2": "452.2",
             "top": "225",
             "acc": "8.5",
-            "fsys": "Multipoint Injection",
-            "name": "6.75L V8 4AT RWD (325 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -58,7 +62,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5197",
         "width": "1836",
@@ -74,28 +78,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "6.75L V8": [
           {
+            "name": "6.75L V8 3AT RWD (218 HP)",
+            "engineCode": "",
             "hp": "218",
             "kw": "160",
             "cc": "6750",
             "tq": "440",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "3-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1971",
             "y1": "1996",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "209",
             "acc": "10",
-            "fsys": "Mechanical Injection",
-            "name": "6.75L V8 3AT RWD (218 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

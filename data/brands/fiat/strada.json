@@ -7,7 +7,7 @@
         "Brazil"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "1.3L": [
           {
             "name": "1.3L (99 HP)",
-            "fuel": "Gasoline",
-            "cc": "1332",
+            "engineCode": "",
             "hp": "99",
             "kw": "73",
+            "cc": "1332",
             "tq": "128",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

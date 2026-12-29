@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4521",
         "width": "1681",
@@ -22,30 +22,37 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "2.0L": [
           {
+            "name": "2.0 4MT (120 HP)",
+            "engineCode": "",
             "hp": "120",
             "kw": "88",
             "cc": "1991",
             "tq": "167",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1965",
             "y1": "1969",
-            "euro": "Non-Euro",
             "comb": "10.9",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "185",
             "acc": "11",
-            "fsys": "2 Carburetors",
-            "name": "2.0 4MT (120 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

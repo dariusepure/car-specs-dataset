@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4996",
         "width": "1951",
@@ -29,21 +29,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 TSFIQuattro 8AT AWD (630 HP)",
+            "engineCode": "",
             "hp": "630",
             "kw": "463",
             "cc": "3996",
             "tq": "850",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic Triptronic",
-            "drv": "All Wheel Drive",
-            "y0": "2023",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "280",
             "acc": "3.4",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 TSFIQuattro 8AT AWD (630 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -53,7 +62,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4996",
         "width": "1951",
@@ -82,25 +91,30 @@
       "engines": {
         "4.0 TSFI": [
           {
+            "name": "4.0L TSFI quattro 8AT AWD (600 HP)",
+            "engineCode": "",
             "hp": "600",
             "kw": "441",
             "cc": "3996",
             "tq": "800",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic Tiptronic",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2019",
+            "y1": "",
             "comb": "11.7",
             "city": "16.3",
             "hwy": "9.1",
             "co2": "268",
             "top": "249",
             "acc": "3.6",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L TSFI quattro 8AT AWD (600 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -110,7 +124,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4978",
         "width": "1935",
@@ -139,26 +153,30 @@
       "engines": {
         "4.0 TFSI": [
           {
+            "name": "4.0L TFSI Quattro 8AT (560 HP)",
+            "engineCode": "",
             "hp": "560",
             "kw": "412",
             "cc": "3993",
             "tq": "700",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic (Tiptronic)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2013",
             "y1": "2019",
-            "euro": "Euro 5",
             "comb": "9.8",
             "city": "13.9",
             "hwy": "7.5",
             "co2": "229",
             "top": "249",
             "acc": "3.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L TFSI Quattro 8AT (560 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -168,7 +186,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4928",
         "width": "1890",
@@ -197,50 +215,58 @@
       "engines": {
         "5.0 V10 FSI": [
           {
+            "name": "5.0L V10 FSI Biturbo 6AT AWD (580 HP)",
+            "engineCode": "",
             "hp": "579",
             "kw": "426",
             "cc": "4991",
             "tq": "650",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2009",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
             "euro": "Euro 5",
+            "y0": "2009",
+            "y1": "",
             "comb": "14",
             "city": "20.5",
             "hwy": "10.3",
             "co2": "333",
             "top": "250",
             "acc": "4.6",
-            "tank": "79.9",
-            "fsys": "Direct Injection",
-            "name": "5.0L V10 FSI Biturbo 6AT AWD (580 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ],
         "5.2 V10": [
           {
+            "name": "5.2 V10 Quattro 6AT (530 HP)",
+            "engineCode": "",
             "hp": "580",
             "kw": "426",
             "cc": "4991",
             "tq": "649",
-            "fuel": "Gasoline",
-            "cyl": "V10",
-            "gb": "Automatic, 6 Speed",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "10",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "13.9",
             "city": "20.3",
             "hwy": "10.2",
             "co2": "331",
             "top": "249",
             "acc": "4.5",
-            "fsys": "Direct Injection",
-            "name": "5.2 V10 Quattro 6AT (530 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -250,7 +276,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4851",
         "width": "1849",
@@ -285,72 +311,84 @@
       "engines": {
         "4.2 V8": [
           {
+            "name": "4.2L V8 5AT AWD (450 HP)",
+            "engineCode": "",
             "hp": "450",
             "kw": "331",
             "cc": "4172",
             "tq": "560",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2002",
             "y1": "2004",
-            "euro": "Euro 3",
             "comb": "14.6",
             "city": "21.8",
             "hwy": "10.4",
             "co2": "350",
             "top": "250",
             "acc": "4.7",
-            "tank": "82.1",
-            "fsys": "Multipoint Injection",
-            "name": "4.2L V8 5AT AWD (450 HP)",
-            "engineCode": ""
+            "tank": "82.1"
           },
           {
+            "name": "4.2L V8 AWD 5AT (480 HP)",
+            "engineCode": "",
             "hp": "480",
             "kw": "353",
             "cc": "4172",
             "tq": "560",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "5-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2004",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
             "euro": "Euro 3",
+            "y0": "2004",
+            "y1": "",
             "comb": "14.6",
             "city": "22",
             "hwy": "10.4",
             "co2": "350",
             "top": "280",
             "acc": "4.8",
-            "fsys": "Multipoint Injection",
-            "name": "4.2L V8 AWD 5AT (480 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "4.2 V8 BiTurbo": [
           {
+            "name": "4.2L V8 BiTurbo quattro 5AT AWD (450 HP)",
+            "engineCode": "",
             "hp": "450",
             "kw": "331",
             "cc": "4172",
             "tq": "560",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 5 Speed",
-            "drv": "All Wheel Drive",
-            "y0": "2002",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
             "euro": "Euro 3",
+            "y0": "2002",
+            "y1": "",
             "comb": "14.6",
             "city": "21.8",
             "hwy": "10.4",
             "co2": "350",
             "top": "250",
             "acc": "4.7",
-            "tank": "82.1",
-            "fsys": "Multipoint Injection",
-            "name": "4.2L V8 BiTurbo quattro 5AT AWD (450 HP)",
-            "engineCode": ""
+            "tank": "82.1"
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Spain"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "2.0 TDI": [
           {
             "name": "2.0 TDI (150 HP)",
-            "fuel": "Diesel",
-            "cc": "1968",
+            "engineCode": "",
             "hp": "150",
             "kw": "110",
+            "cc": "1968",
             "tq": "340",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2018",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
             "euro": "Euro 6",
-            "fsys": "Turbocharged Common Rail",
-            "engineCode": ""
+            "y0": "2018",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

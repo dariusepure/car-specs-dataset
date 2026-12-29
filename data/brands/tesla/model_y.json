@@ -9,7 +9,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4775",
         "width": "1849",
@@ -25,23 +25,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "Y Standard": [
           {
+            "name": "Y Standard Range 60 KWh (204 HP)",
+            "engineCode": "",
             "hp": "204",
             "kw": "150",
+            "cc": "",
             "tq": "350",
             "fuel": "Electric",
-            "drv": "All Wheel Drive",
-            "y0": "2019",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "AWD",
             "euro": "Non-Euro",
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "200",
             "acc": "6.2",
-            "name": "Y Standard Range 60 KWh (204 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

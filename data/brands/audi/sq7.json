@@ -7,7 +7,7 @@
         "Slovakia"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5065",
         "width": "2212",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "285",
@@ -36,45 +36,58 @@
       "engines": {
         "4.0 TDI V8": [
           {
+            "name": "4.0L TDI V8 8AT AWD (435 HP)",
+            "engineCode": "",
             "hp": "435",
             "kw": "320",
             "cc": "3956",
             "tq": "900",
             "fuel": "Diesel",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic Tiptronic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
             "comb": "6.8",
             "city": "8.6",
             "hwy": "7",
             "co2": "200",
             "top": "249",
             "acc": "4.8",
-            "tank": "85.2",
-            "fsys": "Turbocharged Common Rail",
-            "name": "4.0L TDI V8 8AT AWD (435 HP)",
-            "engineCode": ""
+            "tank": "85.2"
           }
         ],
         "4.0 TSI V8": [
           {
+            "name": "4.0L TSI V8 8AT AWD (507 HP)",
+            "engineCode": "",
             "hp": "507",
             "kw": "373",
             "cc": "3956",
             "tq": "567",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic Tiptronic",
-            "drv": "All Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "249",
             "acc": "4.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L TSI V8 8AT AWD (507 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -84,7 +97,7 @@
         "Slovakia"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5070",
         "width": "1969",
@@ -113,26 +126,30 @@
       "engines": {
         "4.0 TDI": [
           {
+            "name": "4.0L TDI quattro 8AT 5 Seats AWD (435 HP)",
+            "engineCode": "",
             "hp": "435",
             "kw": "320",
             "cc": "3956",
             "tq": "900",
             "fuel": "Diesel",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic (Tiptronic)",
-            "drv": "All Wheel Drive",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
+            "euro": "Euro 6",
             "y0": "2016",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "7.2",
             "city": "8.4",
             "hwy": "5.6",
             "co2": "189",
             "top": "249",
             "acc": "4.8",
-            "fsys": "Turbocharged Common Rail",
-            "name": "4.0L TDI quattro 8AT 5 Seats AWD (435 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

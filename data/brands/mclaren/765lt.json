@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4600",
         "width": "2060",
@@ -29,22 +29,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 7AT (765 HP)",
+            "engineCode": "",
             "hp": "765",
             "kw": "563",
             "cc": "3994",
             "tq": "800",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "330",
             "acc": "2.8",
-            "tank": "71.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 7AT (765 HP)",
-            "engineCode": ""
+            "tank": "71.9"
           }
         ]
       }

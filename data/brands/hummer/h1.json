@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4686",
         "width": "2197",
@@ -22,47 +22,63 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "6.5 V8": [
           {
+            "name": "6.5L V8 4AT AWD (197 HP)",
+            "engineCode": "",
             "hp": "197",
             "kw": "145",
             "cc": "6489",
             "tq": "583",
             "fuel": "Diesel",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "2006",
-            "euro": "Euro 1",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "134",
             "acc": "20.2",
-            "fsys": "Electronic Injection",
-            "name": "6.5L V8 4AT AWD (197 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "6.5L V8 4AT AWD (207 HP)",
+            "engineCode": "",
             "hp": "207",
             "kw": "152",
             "cc": "6489",
             "tq": "597",
             "fuel": "Diesel",
-            "cyl": "V8",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Injection Pump",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 1",
             "y0": "1992",
             "y1": "2006",
-            "euro": "Euro 1",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "105",
             "acc": "20.2",
-            "fsys": "Indirect Injection",
-            "name": "6.5L V8 4AT AWD (207 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

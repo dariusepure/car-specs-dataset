@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4140",
         "width": "1999",
@@ -29,25 +29,30 @@
       "engines": {
         "5.2 V12": [
           {
+            "name": "5.2L V12 5MT (455 HP)",
+            "engineCode": "",
             "hp": "455",
             "kw": "335",
             "cc": "5167",
             "tq": "500",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1989",
             "y1": "1990",
-            "euro": "Non-Euro",
             "comb": "16.3",
             "city": "22.2",
             "hwy": "14.3",
+            "co2": "",
             "top": "306",
             "acc": "5",
-            "fsys": "6 Carburetors",
-            "name": "5.2L V12 5MT (455 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -57,7 +62,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4140",
         "width": "1999",
@@ -79,25 +84,30 @@
       "engines": {
         "5.2 V12": [
           {
+            "name": "5.2 V12 5MT (455 HP)",
+            "engineCode": "",
             "hp": "455",
             "kw": "335",
             "cc": "5167",
             "tq": "500",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1985",
             "y1": "1989",
-            "euro": "Non-Euro",
             "comb": "16.3",
             "city": "22.2",
             "hwy": "14.3",
+            "co2": "",
             "top": "298",
             "acc": "5",
-            "fsys": "6 Carburetors",
-            "name": "5.2 V12 5MT (455 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -107,7 +117,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4140",
         "width": "1890",
@@ -136,23 +146,30 @@
       "engines": {
         "3.9 V12": [
           {
+            "name": "3.9L V12 5MT (375 HP)",
+            "engineCode": "",
             "hp": "375",
             "kw": "276",
             "cc": "3929",
             "tq": "365",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1973",
             "y1": "1981",
-            "euro": "Non-Euro",
             "comb": "11",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "299",
             "acc": "5.4",
-            "fsys": "6 Carburetors",
-            "name": "3.9L V12 5MT (375 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

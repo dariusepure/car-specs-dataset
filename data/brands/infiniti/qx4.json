@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4651",
         "width": "1839",
@@ -36,26 +36,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5L V6 4AT AWD (243 HP)",
+            "engineCode": "",
             "hp": "243",
             "kw": "179",
             "cc": "3507",
             "tq": "3559",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2001",
             "y1": "2003",
-            "euro": "Euro 3",
             "comb": "15.7",
             "city": "16.8",
             "hwy": "13.8",
             "co2": "373",
             "top": "177",
             "acc": "9.1",
-            "fsys": "Electronic Injection",
-            "name": "3.5L V6 4AT AWD (243 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -65,7 +69,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4529",
         "width": "1745",
@@ -80,7 +84,7 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Disks",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": [
           {
@@ -94,50 +98,58 @@
       "engines": {
         "3.3 V6": [
           {
+            "name": "3.3L V6 4AT AWD (170 HP)",
+            "engineCode": "",
             "hp": "170",
             "kw": "125",
             "cc": "3294",
             "tq": "266",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2001",
-            "euro": "Euro 2",
             "comb": "15.7",
             "city": "18.1",
             "hwy": "13.8",
             "co2": "373",
             "top": "177",
             "acc": "11.2",
-            "tank": "79.9",
-            "fsys": "Electronic Injection",
-            "name": "3.3L V6 4AT AWD (170 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ],
         "3.5 V6": [
           {
+            "name": "3.5L V6 4AT AWD (243 HP)",
+            "engineCode": "",
             "hp": "243",
             "kw": "179",
             "cc": "3498",
             "tq": "359",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 2",
             "y0": "1997",
             "y1": "2001",
-            "euro": "Euro 2",
+            "comb": "",
             "city": "15.7",
             "hwy": "12.4",
+            "co2": "",
             "top": "177",
             "acc": "9.1",
-            "tank": "79.9",
-            "fsys": "Electronic Injection",
-            "name": "3.5L V6 4AT AWD (243 HP)",
-            "engineCode": ""
+            "tank": "79.9"
           }
         ]
       }

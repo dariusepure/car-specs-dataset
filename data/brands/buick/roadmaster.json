@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5271",
         "width": "2032",
@@ -29,20 +29,30 @@
       "engines": {
         "5.2L": [
           {
+            "name": "5.2",
+            "engineCode": "",
             "hp": "182",
             "kw": "134",
             "cc": "5230",
             "tq": "407",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "Automatic, 3 Speed",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Automatic",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1949",
             "y1": "1958",
-            "euro": "Non-Euro",
-            "fsys": "Carburetor",
-            "name": "5.2",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -52,7 +62,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5423",
         "width": "1918",
@@ -74,18 +84,30 @@
       "engines": {
         "5.2L": [
           {
+            "name": "5.2",
+            "engineCode": "",
             "hp": "143",
             "kw": "105",
             "cc": "5231",
-            "fuel": "Gasoline",
-            "cyl": "L8",
-            "gb": "Manual, 3 Speed",
-            "drv": "Rear Wheel Drive",
-            "y0": "1940",
-            "euro": "Non-Euro",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
             "fsys": "Carburetor",
-            "name": "5.2",
-            "engineCode": ""
+            "gearboxType": "Manual",
+            "gears": "3",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "1940",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "1.2 Turbo": [
           {
             "name": "1.2 Turbo (102 HP)",
-            "fuel": "Gasoline",
-            "cc": "1198",
+            "engineCode": "B38A12",
             "hp": "102",
             "kw": "75",
+            "cc": "1198",
             "tq": "180",
-            "cyl": "L3",
-            "gb": "6-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2021",
-            "euro": "Euro 5",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

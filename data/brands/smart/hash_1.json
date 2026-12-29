@@ -7,7 +7,7 @@
         "China"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4270",
         "width": "1821",
@@ -36,14 +36,30 @@
       "engines": {
         "66 kWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2023",
-            "euro": "Non-Euro",
-            "fsys": "Electric",
             "name": "66 kWh RWD (272 Hp)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "RWD",
+            "euro": "Non-Euro",
+            "y0": "2023",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

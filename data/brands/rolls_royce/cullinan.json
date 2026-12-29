@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5342",
         "width": "2164",
@@ -23,32 +23,36 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": []
       },
       "engines": {
         "6.75L V12": [
           {
+            "name": "6.75L V12 8AT AWD (571 HP)",
+            "engineCode": "",
             "hp": "571",
             "kw": "420",
             "cc": "6751",
             "tq": "850",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "15",
             "city": "22",
             "hwy": "10.9",
             "co2": "341",
             "top": "249",
             "acc": "5.2",
-            "tank": "90.1",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "6.75L V12 8AT AWD (571 HP)",
-            "engineCode": ""
+            "tank": "90.1"
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3800",
         "width": "1689",
@@ -42,50 +42,58 @@
       "engines": {
         "1.3L": [
           {
+            "name": "1.3L 5MT FWD (91 HP)",
+            "engineCode": "",
             "hp": "91",
             "kw": "67",
             "cc": "1298",
             "tq": "120",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2007",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "6.6",
             "city": "8.3",
             "hwy": "5.7",
             "co2": "156",
             "top": "169",
             "acc": "11.5",
-            "fsys": "Multipoint Injection",
-            "name": "1.3L 5MT FWD (91 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.5L": [
           {
+            "name": "1.5L 5MT FWD (103 HP)",
+            "engineCode": "",
             "hp": "103",
             "kw": "76",
             "cc": "1495",
             "tq": "132",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
             "y0": "2007",
             "y1": "2010",
-            "euro": "Euro 4",
             "comb": "7.2",
             "city": "8.9",
             "hwy": "6.1",
             "co2": "169",
             "top": "170",
             "acc": "10.8",
-            "fsys": "Multipoint Injection",
-            "name": "1.5L 5MT FWD (103 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

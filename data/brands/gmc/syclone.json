@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,18 +30,29 @@
         "4.3 V6 Turbo": [
           {
             "name": "4.3 V6 Turbo (280 HP)",
-            "fuel": "Gasoline",
-            "cc": "4300",
+            "engineCode": "",
             "hp": "280",
             "kw": "206",
+            "cc": "4300",
             "tq": "475",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "AWD",
+            "euro": "Non-Euro",
             "y0": "1991",
             "y1": "1991",
-            "euro": "Non-Euro",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

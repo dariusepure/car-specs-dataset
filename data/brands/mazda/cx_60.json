@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4745",
         "width": "1890",
@@ -42,24 +42,30 @@
       "engines": {
         "2.5 Skyactiv PHEV": [
           {
+            "name": "2.5L Skyactiv PHEV 8AT AWD (328 HP)",
+            "engineCode": "",
             "hp": "192",
             "kw": "141",
             "cc": "2488",
             "tq": "261",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2022",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
             "comb": "1.5",
+            "city": "",
+            "hwy": "",
             "co2": "33",
             "top": "200",
             "acc": "5.8",
-            "tank": "50.0",
-            "fsys": "Direct Injection Naturally Aspirated",
-            "name": "2.5L Skyactiv PHEV 8AT AWD (328 HP)",
-            "engineCode": ""
+            "tank": "50.0"
           }
         ]
       }

@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4907",
         "width": "1953",
@@ -42,26 +42,30 @@
       "engines": {
         "6.3 V12": [
           {
+            "name": "6.3L V12 7AT (660 HP)",
+            "engineCode": "",
             "hp": "660",
             "kw": "485",
             "cc": "6262",
             "tq": "683",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic (Dual Clutch)",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2016",
-            "euro": "Euro 5",
             "comb": "15.4",
             "city": "21.4",
             "hwy": "14.7",
             "co2": "360",
             "top": "335",
             "acc": "3.7",
-            "fsys": "Direct Injection",
-            "name": "6.3L V12 7AT (660 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

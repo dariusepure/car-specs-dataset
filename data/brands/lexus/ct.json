@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "205",
@@ -36,25 +36,30 @@
       "engines": {
         "200h": [
           {
+            "name": "200h (136 HP)",
+            "engineCode": "",
             "hp": "99",
             "kw": "73",
             "cc": "1798",
             "tq": "142",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Ecvt",
-            "drv": "Front Wheel Drive",
-            "y0": "2017",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "",
             "comb": "3.8",
             "city": "3.8",
             "hwy": "3.8",
             "co2": "88",
             "top": "180",
             "acc": "10.3",
-            "fsys": "Multipoint Injection, Atkinson Cycle",
-            "name": "200h (136 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -64,7 +69,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4321",
         "width": "1765",
@@ -80,7 +85,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "195",
@@ -99,75 +104,86 @@
       "engines": {
         "1.8 e-CVT": [
           {
+            "name": "1.8L e-CVT (136 HP)",
+            "engineCode": "",
             "hp": "99",
             "kw": "73",
             "cc": "1798",
             "tq": "142",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Ecvt",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2017",
-            "euro": "Euro 5",
             "comb": "3.8",
             "city": "3.8",
             "hwy": "3.8",
             "co2": "88",
             "top": "182",
             "acc": "10.1",
-            "tank": "45.0",
-            "fsys": "Multipoint Injection, Atkinson Cycle",
-            "name": "1.8L e-CVT (136 HP)",
-            "engineCode": ""
+            "tank": "45.0"
           }
         ],
         "200h e-CVT": [
           {
+            "name": "200h e-CVT (99 HP)",
+            "engineCode": "",
             "hp": "99",
             "kw": "73",
             "cc": "1798",
             "tq": "142",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Ecvt",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2014",
-            "euro": "Euro 5",
             "comb": "3.8",
             "city": "3.7",
             "hwy": "3.7",
             "co2": "87",
             "top": "182",
             "acc": "10.3",
-            "fsys": "Multipoint Injection, Atkinson Cycle",
-            "name": "200h e-CVT (99 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "200h F": [
           {
+            "name": "200h F Sport e-CVT (99 HP)",
+            "engineCode": "",
             "hp": "99",
             "kw": "73",
             "cc": "1798",
             "tq": "142",
             "fuel": "Hybrid",
-            "cyl": "L4",
-            "gb": "Ecvt",
-            "drv": "Front Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
+            "euro": "Euro 5",
             "y0": "2011",
             "y1": "2014",
-            "euro": "Euro 5",
             "comb": "4.1",
             "city": "4.1",
             "hwy": "4",
             "co2": "94",
             "top": "182",
             "acc": "10.3",
-            "fsys": "Multipoint Injection, Atkinson Cycle",
-            "name": "200h F Sport e-CVT (99 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

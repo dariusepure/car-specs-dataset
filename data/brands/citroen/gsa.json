@@ -7,7 +7,7 @@
         "France"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,41 +30,57 @@
         "1.1L": [
           {
             "name": "1.1L 4MT FWD (56 HP)",
+            "engineCode": "",
             "hp": "56",
+            "kw": "41",
             "cc": "1129",
             "tq": "79",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1979",
             "y1": "1986",
-            "euro": "Non-Euro",
             "comb": "7.8",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "148",
             "acc": "17.9",
-            "kw": "41",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.3L": [
           {
             "name": "1.3L 4MT FWD (65 HP)",
+            "engineCode": "",
             "hp": "65",
+            "kw": "48",
             "cc": "1299",
             "tq": "94",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1979",
             "y1": "1986",
-            "euro": "Non-Euro",
             "comb": "7.7",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "160",
             "acc": "14.2",
-            "kw": "48",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

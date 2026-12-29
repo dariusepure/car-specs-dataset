@@ -7,7 +7,7 @@
         "Sweden"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4191",
         "width": "1989",
@@ -42,22 +42,30 @@
       "engines": {
         "4.7 V8": [
           {
+            "name": "4.7 V8 6MT (655 HP)",
+            "engineCode": "",
             "hp": "655",
             "kw": "482",
             "cc": "4700",
             "tq": "752",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2002",
             "y1": "2005",
-            "euro": "Euro 3",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "386",
             "acc": "3.2",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "4.7 V8 6MT (655 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

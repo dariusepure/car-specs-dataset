@@ -8,7 +8,7 @@
         "Brazil"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -31,17 +31,29 @@
         "1.3 MultiJet": [
           {
             "name": "1.3 MultiJet (80 HP)",
-            "fuel": "Diesel",
-            "cc": "1248",
+            "engineCode": "",
             "hp": "80",
             "kw": "59",
+            "cc": "1248",
             "tq": "200",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
-            "y0": "2008",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
             "euro": "Euro 4",
-            "engineCode": ""
+            "y0": "2008",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

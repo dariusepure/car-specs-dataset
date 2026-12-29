@@ -7,7 +7,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4821",
         "width": "1969",
@@ -22,8 +22,8 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
-        "rearBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -36,24 +36,30 @@
       "engines": {
         "4.3 V6": [
           {
+            "name": "4.3L V6 4AT (194 HP)",
+            "engineCode": "",
             "hp": "194",
             "kw": "142",
             "cc": "4300",
             "tq": "339",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Euro 1",
             "y0": "1994",
             "y1": "2005",
-            "euro": "Euro 1",
             "comb": "12.6",
             "city": "14.6",
             "hwy": "10.2",
             "co2": "299",
-            "fsys": "Electronic Injection",
-            "name": "4.3L V6 4AT (194 HP)",
-            "engineCode": ""
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

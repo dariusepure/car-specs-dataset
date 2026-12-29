@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4961",
         "width": "1862",
@@ -42,25 +42,58 @@
       "engines": {
         "86 KWh": [
           {
-            "fuel": "Electric",
-            "y0": "2025",
-            "euro": "Non-Euro",
-            "fsys": "Electric",
             "name": "86 KWh 4MOTION",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Non-Euro",
+            "y0": "2025",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "91 kWh": [
           {
-            "fuel": "Electric",
-            "gb": "1-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2024",
-            "euro": "Non-Euro",
-            "acc": "5.4",
-            "fsys": "Electric",
             "name": "91 kWh AWD (340 HP)",
-            "engineCode": ""
+            "engineCode": "",
+            "hp": "",
+            "kw": "",
+            "cc": "",
+            "tq": "",
+            "fuel": "Electric",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "1",
+            "drv": "AWD",
+            "euro": "Non-Euro",
+            "y0": "2024",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "5.4",
+            "tank": ""
           }
         ]
       }

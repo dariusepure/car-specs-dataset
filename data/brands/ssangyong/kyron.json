@@ -7,7 +7,7 @@
         "South Korea"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4661",
         "width": "1880",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "225",
@@ -36,27 +36,30 @@
       "engines": {
         "2.0 Xdi": [
           {
+            "name": "2.0L Xdi 5MT (141 HP)",
+            "engineCode": "",
             "hp": "141",
             "kw": "104",
             "cc": "1998",
             "tq": "310",
             "fuel": "Diesel",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2014",
-            "euro": "Euro 3",
             "comb": "7.7",
             "city": "9.9",
             "hwy": "6.3",
             "co2": "197",
             "top": "167",
             "acc": "16.2",
-            "tank": "75.0",
-            "fsys": "Direct Injection",
-            "name": "2.0L Xdi 5MT (141 HP)",
-            "engineCode": ""
+            "tank": "75.0"
           }
         ]
       }

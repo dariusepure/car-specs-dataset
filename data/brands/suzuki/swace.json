@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4656",
         "width": "1791",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "205",
@@ -36,22 +36,30 @@
       "engines": {
         "1.8L": [
           {
+            "name": "1.8L CVT (102 HP)",
+            "engineCode": "",
             "hp": "102",
             "kw": "75",
             "cc": "1798",
             "tq": "142",
-            "fuel": "Hybrid Gasoline",
-            "cyl": "L4",
-            "gb": "Cvt",
-            "drv": "Front Wheel Drive",
-            "y0": "2020",
+            "fuel": "Hybrid",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "CVT",
+            "gears": "",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "180",
             "acc": "11.1",
-            "tank": "43.2",
-            "fsys": "Multipoint Injection",
-            "name": "1.8L CVT (102 HP)",
-            "engineCode": ""
+            "tank": "43.2"
           }
         ]
       }

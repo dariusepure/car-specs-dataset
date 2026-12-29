@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3919",
         "width": "1560",
@@ -22,51 +22,65 @@
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
-        "frontBrakes": "Discs",
+        "frontBrakes": "Solid Discs",
         "rearBrakes": "Drums",
         "tires": []
       },
       "engines": {
         "1.1L": [
           {
+            "name": "1.1L 4MT (50 HP)",
+            "engineCode": "",
             "hp": "50",
             "kw": "37",
             "cc": "1093",
             "tq": "76",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1977",
             "y1": "1981",
-            "euro": "Non-Euro",
             "comb": "8.2",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "145",
             "acc": "15.4",
-            "fsys": "Carburetor",
-            "name": "1.1L 4MT (50 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.3L": [
           {
+            "name": "1.3L 4MT (60 HP)",
+            "engineCode": "",
             "hp": "60",
             "kw": "44",
             "cc": "1272",
             "tq": "93",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "4-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1977",
             "y1": "1981",
-            "euro": "Non-Euro",
             "comb": "8.3",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "154",
             "acc": "12.9",
-            "fsys": "Carburetor",
-            "name": "1.3L 4MT (60 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

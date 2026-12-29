@@ -7,7 +7,7 @@
         "Belgium"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "3957",
         "width": "1905",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "215",
@@ -36,26 +36,30 @@
       "engines": {
         "2.0 TFSI": [
           {
+            "name": "2.0L TFSI 6MT (231 hp)",
+            "engineCode": "",
             "hp": "231",
             "kw": "170",
             "cc": "1984",
             "tq": "370",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "6-Speed Manual",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 5",
             "y0": "2014",
             "y1": "2018",
-            "euro": "Euro 5",
             "comb": "7",
             "city": "9.1",
             "hwy": "5.8",
             "co2": "162",
             "top": "249",
             "acc": "5.8",
-            "fsys": "Direct Injection",
-            "name": "2.0L TFSI 6MT (231 hp)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

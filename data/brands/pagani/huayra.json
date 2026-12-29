@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4605",
         "width": "2037",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "255",
@@ -48,41 +48,56 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0L V12 7AT (764 HP)",
+            "engineCode": "",
             "hp": "764",
             "kw": "562",
             "cc": "5980",
             "tq": "1000",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
+            "euro": "Euro 6",
             "y0": "2017",
             "y1": "2019",
-            "euro": "Euro 6",
             "comb": "20.5",
             "city": "23.5",
             "hwy": "16.8",
             "co2": "470",
             "top": "370",
             "acc": "3",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "6.0L V12 7AT (764 HP)",
-            "engineCode": ""
+            "tank": ""
           },
           {
+            "name": "6.0L V12 7AT (802 HP)",
+            "engineCode": "",
             "hp": "802",
             "kw": "590",
             "cc": "5980",
             "tq": "1050",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2019",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 6",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "6.0L V12 7AT (802 HP)",
-            "engineCode": ""
+            "y0": "2019",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -92,7 +107,7 @@
         "Italy"
       ],
       "enginePosition": "Middle",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4651",
         "width": "2037",
@@ -108,7 +123,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Disc",
+        "rearBrakes": "Ventilated Discs",
         "tires": [
           {
             "width": "255",
@@ -121,24 +136,30 @@
       "engines": {
         "6.0 V12": [
           {
+            "name": "6.0 V12 7AT (730 HP)",
+            "engineCode": "",
             "hp": "730",
             "kw": "537",
             "cc": "5980",
             "tq": "1001",
-            "fuel": "Gasoline",
-            "cyl": "V12",
-            "gb": "7-Speed Automatic",
-            "drv": "Rear Wheel Drive",
-            "y0": "2012",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "12",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "7",
+            "drv": "RWD",
             "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "",
             "comb": "20.1",
             "city": "23.5",
             "hwy": "16.8",
+            "co2": "",
             "top": "360",
             "acc": "3.3",
-            "fsys": "Twin-Turbo Direct Injection",
-            "name": "6.0 V12 7AT (730 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

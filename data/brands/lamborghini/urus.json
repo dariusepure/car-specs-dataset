@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5136",
         "width": "2027",
@@ -54,22 +54,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT 4WD (666 HP)",
+            "engineCode": "",
             "hp": "666",
             "kw": "490",
             "cc": "3996",
             "tq": "850",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2022",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "306",
             "acc": "3.3",
-            "tank": "85.2",
-            "fsys": "Bi-Turbo Direct Injection",
-            "name": "4.0L V8 8AT 4WD (666 HP)",
-            "engineCode": ""
+            "tank": "85.2"
           }
         ]
       }
@@ -79,7 +87,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5113",
         "width": "2017",
@@ -114,24 +122,30 @@
       "engines": {
         "4.0 V8": [
           {
+            "name": "4.0L V8 8AT AWD (650 HP)",
+            "engineCode": "",
             "hp": "650",
             "kw": "478",
             "cc": "3996",
             "tq": "850",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "8-Speed Automatic",
-            "drv": "All Wheel Drive",
-            "y0": "2018",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Automatic",
+            "gears": "8",
+            "drv": "AWD",
             "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "",
             "comb": "12.7",
+            "city": "",
+            "hwy": "",
             "co2": "290",
             "top": "306",
             "acc": "3.6",
-            "tank": "85.2",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "4.0L V8 8AT AWD (650 HP)",
-            "engineCode": ""
+            "tank": "85.2"
           }
         ]
       }

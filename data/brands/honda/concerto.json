@@ -8,7 +8,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4260",
         "width": "1689",
@@ -37,46 +37,58 @@
       "engines": {
         "1.5i": [
           {
+            "name": "1.5i 5MT FWD (90 HP)",
+            "engineCode": "",
             "hp": "90",
             "kw": "66",
             "cc": "1493",
             "tq": "119",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1990",
             "y1": "1994",
-            "euro": "Non-Euro",
             "comb": "7.9",
+            "city": "",
+            "hwy": "",
             "co2": "188",
             "top": "172",
             "acc": "12",
-            "fsys": "Multipoint Injection",
-            "name": "1.5i 5MT FWD (90 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ],
         "1.6i": [
           {
+            "name": "1.6i 5MT FWD (112 HP)",
+            "engineCode": "",
             "hp": "112",
             "kw": "82",
             "cc": "1590",
             "tq": "137",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "5-Speed Manual",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Non-Euro",
             "y0": "1990",
             "y1": "1994",
-            "euro": "Non-Euro",
             "comb": "8.7",
+            "city": "",
+            "hwy": "",
             "co2": "214",
             "top": "185",
             "acc": "9.5",
-            "fsys": "Multipoint Injection",
-            "name": "1.6i 5MT FWD (112 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

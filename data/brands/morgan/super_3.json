@@ -7,7 +7,7 @@
         "United Kingdom"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -30,17 +30,29 @@
         "1.5L": [
           {
             "name": "1.5L (118 HP)",
-            "fuel": "Gasoline",
-            "cc": "1498",
+            "engineCode": "",
             "hp": "118",
             "kw": "87",
+            "cc": "1498",
             "tq": "150",
-            "cyl": "L3",
-            "gb": "5-Speed Manual",
-            "drv": "Rear Wheel Drive",
-            "y0": "2022",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "RWD",
             "euro": "Euro 6",
-            "engineCode": ""
+            "y0": "2022",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

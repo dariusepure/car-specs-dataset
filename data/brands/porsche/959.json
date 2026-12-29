@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4260",
         "width": "1839",
@@ -29,25 +29,30 @@
       "engines": {
         "2.9L": [
           {
+            "name": "2.9L 6MT (450 HP)",
+            "engineCode": "",
             "hp": "450",
             "kw": "331",
             "cc": "2851",
             "tq": "500",
-            "fuel": "Gasoline",
-            "cyl": "H6",
-            "gb": "6-Speed Manual",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Boxer",
+            "numberOfCylinders": "6",
+            "aspiration": "Turbocharged",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1987",
             "y1": "1988",
-            "euro": "Non-Euro",
             "comb": "12.5",
             "city": "17.6",
             "hwy": "10.7",
+            "co2": "",
             "top": "317",
             "acc": "3.9",
-            "fsys": "Turbocharged Multipoint Injection",
-            "name": "2.9L 6MT (450 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

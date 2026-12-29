@@ -8,7 +8,7 @@
         "United States"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "",
         "width": "",
@@ -31,18 +31,29 @@
         "3.1 V6": [
           {
             "name": "3.1 V6 (160 HP)",
-            "fuel": "Gasoline",
-            "cc": "3135",
+            "engineCode": "",
             "hp": "160",
             "kw": "119",
+            "cc": "3135",
             "tq": "251",
-            "cyl": "V6",
-            "gb": "4-Speed Automatic",
-            "drv": "Front Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "",
+            "gearboxType": "Automatic",
+            "gears": "4",
+            "drv": "FWD",
+            "euro": "Euro 1",
             "y0": "1995",
             "y1": "2001",
-            "euro": "Euro 1",
-            "engineCode": ""
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ]
       }

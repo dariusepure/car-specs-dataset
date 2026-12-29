@@ -7,7 +7,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4973",
         "width": "1847",
@@ -36,44 +36,56 @@
       "engines": {
         "3.7 V6 VTEC": [
           {
+            "name": "3.7L V6 VTEC AWD 5AT (300 HP)",
+            "engineCode": "",
             "hp": "305",
             "kw": "224",
             "cc": "3664",
             "tq": "367",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "12.4",
             "city": "14.7",
             "hwy": "10.7",
-            "tank": "73.1",
-            "fsys": "Multipoint Injection",
-            "name": "3.7L V6 VTEC AWD 5AT (300 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "73.1"
           },
           {
+            "name": "3.7L V6 VTEC AWD 6AT (300 HP)",
+            "engineCode": "",
             "hp": "305",
             "kw": "224",
             "cc": "3664",
             "tq": "367",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "6-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "AWD",
+            "euro": "Euro 4",
             "y0": "2008",
             "y1": "2012",
-            "euro": "Euro 4",
             "comb": "11.8",
             "city": "13.8",
             "hwy": "9.8",
-            "tank": "73.1",
-            "fsys": "Multipoint Injection",
-            "name": "3.7L V6 VTEC AWD 6AT (300 HP)",
-            "engineCode": ""
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": "73.1"
           }
         ]
       }
@@ -83,7 +95,7 @@
         "Japan"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4917",
         "width": "1847",
@@ -105,25 +117,30 @@
       "engines": {
         "3.5 V6": [
           {
+            "name": "3.5 V6 5AT (300 HP)",
+            "engineCode": "",
             "hp": "300",
             "kw": "221",
             "cc": "3471",
             "tq": "353",
-            "fuel": "Gasoline",
-            "cyl": "V6",
-            "gb": "5-Speed Automatic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "6",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "5",
+            "drv": "AWD",
+            "euro": "Euro 3",
             "y0": "2004",
             "y1": "2008",
-            "euro": "Euro 3",
+            "comb": "",
             "city": "13.1",
             "hwy": "9",
             "co2": "282",
             "top": "250",
             "acc": "7.3",
-            "fsys": "Electronic Injection",
-            "name": "3.5 V6 5AT (300 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

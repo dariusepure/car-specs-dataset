@@ -7,7 +7,7 @@
         "Germany"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Transverse",
+      "engineLayout": "Transverse",
       "dimensions": {
         "length": "4216",
         "width": "1801",
@@ -23,7 +23,7 @@
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Discs",
+        "rearBrakes": "Solid Discs",
         "tires": [
           {
             "width": "235",
@@ -36,48 +36,58 @@
       "engines": {
         "2.0 TFSI": [
           {
+            "name": "2.0L TFSI quattro S tronic 7AT AWD (300 HP)",
+            "engineCode": "",
             "hp": "300",
             "kw": "221",
             "cc": "1984",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "7-Speed Automatic S-Tronic",
-            "drv": "All Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
             "y0": "2018",
             "y1": "2020",
-            "euro": "Euro 6",
             "comb": "7.2",
             "city": "8.8",
             "hwy": "6.2",
             "co2": "163",
             "top": "249",
             "acc": "4.8",
-            "tank": "54.9",
-            "fsys": "Direct Injection",
-            "name": "2.0L TFSI quattro S tronic 7AT AWD (300 HP)",
-            "engineCode": ""
+            "tank": "54.9"
           }
         ],
         "2.0L": [
           {
+            "name": "2.0L 7AT (300 HP)",
+            "engineCode": "",
             "hp": "300",
             "kw": "221",
             "cc": "1984",
             "tq": "400",
-            "fuel": "Gasoline",
-            "cyl": "L4",
-            "gb": "7-Automatic Speed Dual Clutch",
-            "drv": "Front Wheel Drive",
-            "y0": "2020",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "FWD",
             "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
             "comb": "7.7",
+            "city": "",
+            "hwy": "",
             "co2": "176",
             "top": "249",
             "acc": "4.9",
-            "fsys": "Turbocharged Direct Injection",
-            "name": "2.0L 7AT (300 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }

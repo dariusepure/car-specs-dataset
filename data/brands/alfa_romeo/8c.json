@@ -7,7 +7,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4382",
         "width": "1895",
@@ -36,24 +36,30 @@
       "engines": {
         "4.7 V8": [
           {
+            "name": "4.7L V8 6AT (450 HP)",
+            "engineCode": "",
             "hp": "450",
             "kw": "331",
             "cc": "4691",
             "tq": "470",
-            "fuel": "Gasoline",
-            "cyl": "V8",
-            "gb": "6-Speed Automatic",
-            "drv": "Rear Wheel Drive",
+            "fuel": "Petrol",
+            "cylinderLayout": "V",
+            "numberOfCylinders": "8",
+            "aspiration": "",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Automatic",
+            "gears": "6",
+            "drv": "RWD",
+            "euro": "Euro 4",
             "y0": "2007",
             "y1": "2009",
-            "euro": "Euro 4",
             "comb": "15.8",
+            "city": "",
+            "hwy": "",
             "co2": "377",
             "top": "293",
             "acc": "4.2",
-            "fsys": "Multipoint Injection",
-            "name": "4.7L V8 6AT (450 HP)",
-            "engineCode": ""
+            "tank": ""
           }
         ]
       }
@@ -63,7 +69,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "4166",
         "width": "1676",
@@ -85,20 +91,30 @@
       "engines": {
         "2.9L": [
           {
+            "name": "2.9",
+            "engineCode": "",
             "hp": "182",
             "kw": "134",
             "cc": "2905",
-            "fuel": "Gasoline",
-            "cyl": "L8",
-            "gb": "Manual, 4 Speed",
-            "drv": "Rear Wheel Drive",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1936",
             "y1": "1939",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "185",
-            "fsys": "Carburetor",
-            "name": "2.9",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
@@ -108,7 +124,7 @@
         "Italy"
       ],
       "enginePosition": "Front",
-      "engineOrientation": "Longitudinal",
+      "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "",
         "width": "",
@@ -130,20 +146,30 @@
       "engines": {
         "2.3L": [
           {
+            "name": "2.3",
+            "engineCode": "",
             "hp": "180",
             "kw": "133",
             "cc": "2336",
-            "fuel": "Gasoline",
-            "cyl": "L8",
-            "gb": "Manual, 4 Speed",
-            "drv": "Rear Wheel Drive",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "8",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Carburetor",
+            "gearboxType": "Manual",
+            "gears": "4",
+            "drv": "RWD",
+            "euro": "Non-Euro",
             "y0": "1931",
             "y1": "1935",
-            "euro": "Non-Euro",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
             "top": "185",
-            "fsys": "Carburetor",
-            "name": "2.3",
-            "engineCode": ""
+            "acc": "",
+            "tank": ""
           }
         ]
       }
