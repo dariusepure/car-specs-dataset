@@ -18,12 +18,18 @@ car-specs-dataset/
 ├── data/
 │   ├── manifest.json              # Dataset summary stats & brand list
 │   ├── index.json                 # Fast lookup index: brand → [{ model, slug, path, generations }]
+│   ├── logos/                     # 81 transparent brand logos (<brand>.png)
 │   └── brands/
 │       └── <brand>/               # 81 brand folders
 │           └── <model_slug>.json  # 1,341 model files (one JSON per model)
 ├── .gitignore
 └── README.md
 ```
+
+## Sources & Attribution
+
+- Brand logos based on [`filippofilip95/car-logos-dataset`](https://github.com/filippofilip95/car-logos-dataset) (MIT License) — cleaned/transparent PNGs with custom emblems added for `Moskvitch` and `Trabant`. Brand logos remain trademarks of their respective owners.
+- Automotive specifications base data from [`ilyasozkurt/automobile-models-and-specs`](https://github.com/ilyasozkurt/automobile-models-and-specs), extensively cleaned, normalized, and enriched.
 
 ## Normalized Enum Values
 
