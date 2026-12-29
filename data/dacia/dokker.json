@@ -70,7 +70,9 @@
             "co2": "140",
             "top": "175",
             "acc": "10.7",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.5 dCi": [
@@ -97,7 +99,9 @@
             "co2": "118",
             "top": "150",
             "acc": "15.9",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "K9K",
@@ -122,7 +126,9 @@
             "co2": "118",
             "top": "163",
             "acc": "13.9",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "1.6 MPI": [
@@ -149,7 +155,9 @@
             "co2": "165",
             "top": "159",
             "acc": "14.5",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.6 MPI LPG": [
@@ -176,7 +184,9 @@
             "co2": "149",
             "top": "158",
             "acc": "14.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -201,7 +211,9 @@
             "co2": "144",
             "top": "158",
             "acc": "14.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ]
       }

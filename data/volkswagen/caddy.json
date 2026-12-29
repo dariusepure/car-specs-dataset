@@ -65,7 +65,9 @@
             "co2": "",
             "top": "",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "2.0 TDI": [
@@ -92,7 +94,9 @@
             "co2": "",
             "top": "",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "DTRC",
@@ -117,7 +121,9 @@
             "co2": "137",
             "top": "186",
             "acc": "",
-            "tank": "52.5"
+            "tank": "52.5",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ]
       }
@@ -179,7 +185,9 @@
             "co2": "158",
             "top": "154",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -204,7 +212,9 @@
             "co2": "",
             "top": "169",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.4L": [
@@ -231,7 +241,9 @@
             "co2": "197",
             "top": "148",
             "acc": "17.9",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -256,7 +268,9 @@
             "co2": "191",
             "top": "151",
             "acc": "16.6",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.6 BiFuel": [
@@ -283,7 +297,9 @@
             "co2": "169",
             "top": "164",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.6 TDI": [
@@ -310,7 +326,9 @@
             "co2": "149",
             "top": "150",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -335,7 +353,9 @@
             "co2": "149",
             "top": "167",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "1.6L": [
@@ -362,7 +382,9 @@
             "co2": "194",
             "top": "164",
             "acc": "13.7",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "1.9 TDI": [
@@ -389,7 +411,9 @@
             "co2": "167",
             "top": "150",
             "acc": "17.7",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -414,7 +438,9 @@
             "co2": "176",
             "top": "166",
             "acc": "13.9",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -439,7 +465,9 @@
             "co2": "162",
             "top": "166",
             "acc": "13.3",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "",
+            "adBlue": false
           }
         ],
         "2.0 EcoFuel": [
@@ -466,7 +494,9 @@
             "co2": "156",
             "top": "169",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "2.0 SDI": [
@@ -493,7 +523,9 @@
             "co2": "176",
             "top": "142",
             "acc": "20.5",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "",
+            "adBlue": false
           }
         ],
         "2.0 TDI": [
@@ -520,7 +552,9 @@
             "co2": "171",
             "top": "171",
             "acc": "",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "2.0L": [
@@ -547,7 +581,9 @@
             "co2": "169",
             "top": "187",
             "acc": "11.1",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "",
+            "adBlue": false
           }
         ]
       }

@@ -59,7 +59,9 @@
             "co2": "75",
             "top": "254",
             "acc": "5.5",
-            "tank": "75.0"
+            "tank": "75.0",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "4.0 V8": [
@@ -86,7 +88,9 @@
             "co2": "210",
             "top": "270",
             "acc": "4.8",
-            "tank": "85.2"
+            "tank": "85.2",
+            "particulateFilter": "DPF",
+            "adBlue": null
           },
           {
             "engineCode": "",
@@ -111,7 +115,9 @@
             "co2": "294",
             "top": "290",
             "acc": "4.5",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -136,7 +142,9 @@
             "co2": "302",
             "top": "290",
             "acc": "4.5",
-            "tank": "85.2"
+            "tank": "85.2",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "6.0 V12": [
@@ -163,7 +171,9 @@
             "co2": "335",
             "top": "306",
             "acc": "3.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "6.0 W12": [
@@ -190,7 +200,9 @@
             "co2": "292",
             "top": "301",
             "acc": "4.1",
-            "tank": "85.2"
+            "tank": "85.2",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "6.0 W12 TSI": [
@@ -217,7 +229,9 @@
             "co2": "325",
             "top": "306",
             "acc": "3.9",
-            "tank": "85.2"
+            "tank": "85.2",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ]
       }

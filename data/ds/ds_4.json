@@ -58,7 +58,9 @@
             "co2": "116",
             "top": "209",
             "acc": "",
-            "tank": "51.9"
+            "tank": "51.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "1.5 BlueHDi": [
@@ -85,7 +87,9 @@
             "co2": "100",
             "top": "203",
             "acc": "10.9",
-            "tank": "53.0"
+            "tank": "53.0",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "1.6 PureTech": [
@@ -112,7 +116,9 @@
             "co2": "29",
             "top": "233",
             "acc": "7.7",
-            "tank": "40.1"
+            "tank": "40.1",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "EP6DT",
@@ -137,7 +143,9 @@
             "co2": "123",
             "top": "230",
             "acc": "8",
-            "tank": "51.9"
+            "tank": "51.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "EP6DT",
@@ -162,7 +170,9 @@
             "co2": "123",
             "top": "235",
             "acc": "7.9",
-            "tank": "51.9"
+            "tank": "51.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ]
       }

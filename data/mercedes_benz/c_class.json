@@ -61,7 +61,9 @@
             "co2": "149",
             "top": "232",
             "acc": "8.6",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -86,7 +88,9 @@
             "co2": "",
             "top": "232",
             "acc": "8.6",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 200": [
@@ -113,7 +117,9 @@
             "co2": "157",
             "top": "241",
             "acc": "7.1",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -138,7 +144,9 @@
             "co2": "150",
             "top": "246",
             "acc": "7.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -163,7 +171,9 @@
             "co2": "",
             "top": "241",
             "acc": "7.1",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -188,7 +198,9 @@
             "co2": "",
             "top": "246",
             "acc": "7.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -213,7 +225,9 @@
             "co2": "174",
             "top": "232",
             "acc": "7.5",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 220 d": [
@@ -240,7 +254,9 @@
             "co2": "138",
             "top": "245",
             "acc": "7.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "",
@@ -265,7 +281,9 @@
             "co2": "147",
             "top": "232",
             "acc": "7.8",
-            "tank": "40.1"
+            "tank": "40.1",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "C 300": [
@@ -292,7 +310,9 @@
             "co2": "168",
             "top": "249",
             "acc": "6",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -317,7 +337,9 @@
             "co2": "159",
             "top": "249",
             "acc": "6",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 300 d": [
@@ -344,7 +366,9 @@
             "co2": "139",
             "top": "249",
             "acc": "5.7",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ]
       }
@@ -426,7 +450,9 @@
             "co2": "135",
             "top": "225",
             "acc": "8.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -451,7 +477,9 @@
             "co2": "135",
             "top": "224",
             "acc": "8.8",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "200": [
@@ -478,7 +506,9 @@
             "co2": "136",
             "top": "237",
             "acc": "7.7",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -503,7 +533,9 @@
             "co2": "123",
             "top": "235",
             "acc": "7.3",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -528,7 +560,9 @@
             "co2": "162",
             "top": "229",
             "acc": "7.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "220d": [
@@ -555,7 +589,9 @@
             "co2": "116",
             "top": "233",
             "acc": "7.8",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": null
           },
           {
             "engineCode": "OM651",
@@ -580,7 +616,9 @@
             "co2": "132",
             "top": "230",
             "acc": "7.6",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": null
           },
           {
             "engineCode": "OM651",
@@ -605,7 +643,9 @@
             "co2": "106",
             "top": "233",
             "acc": "7.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": null
           }
         ],
         "250": [
@@ -632,7 +672,9 @@
             "co2": "137",
             "top": "249",
             "acc": "6.8",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -657,7 +699,9 @@
             "co2": "140",
             "top": "245",
             "acc": "6.9",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "250d": [
@@ -684,7 +728,9 @@
             "co2": "132",
             "top": "240",
             "acc": "6.9",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": null
           },
           {
             "engineCode": "OM651",
@@ -709,7 +755,9 @@
             "co2": "116",
             "top": "246",
             "acc": "6.7",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": null
           }
         ],
         "300": [
@@ -736,7 +784,9 @@
             "co2": "157",
             "top": "249",
             "acc": "6",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -761,7 +811,9 @@
             "co2": "151",
             "top": "249",
             "acc": "6.4",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "400": [
@@ -788,7 +840,9 @@
             "co2": "181",
             "top": "249",
             "acc": "5.4",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M276",
@@ -813,7 +867,9 @@
             "co2": "181",
             "top": "249",
             "acc": "4.9",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 160": [
@@ -840,7 +896,9 @@
             "co2": "148",
             "top": "208",
             "acc": "10.2",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -865,7 +923,9 @@
             "co2": "150",
             "top": "214",
             "acc": "9.8",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 180": [
@@ -892,7 +952,9 @@
             "co2": "149",
             "top": "225",
             "acc": "8.3",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -917,7 +979,9 @@
             "co2": "127",
             "top": "225",
             "acc": "8.2",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -942,7 +1006,9 @@
             "co2": "130",
             "top": "224",
             "acc": "8.4",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -967,7 +1033,9 @@
             "co2": "135",
             "top": "224",
             "acc": "8.5",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -992,7 +1060,9 @@
             "co2": "135",
             "top": "220",
             "acc": "8.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -1017,7 +1087,9 @@
             "co2": "148",
             "top": "222",
             "acc": "8.5",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 180 BlueTEC": [
@@ -1044,7 +1116,9 @@
             "co2": "109",
             "top": "204",
             "acc": "11.1",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 180d": [
@@ -1071,7 +1145,9 @@
             "co2": "122",
             "top": "208",
             "acc": "9.4",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "",
@@ -1096,7 +1172,9 @@
             "co2": "112",
             "top": "201",
             "acc": "10.2",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "",
@@ -1121,7 +1199,9 @@
             "co2": "122",
             "top": "208",
             "acc": "5.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "C 200": [
@@ -1148,7 +1228,9 @@
             "co2": "109",
             "top": "217",
             "acc": "9.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1173,7 +1255,9 @@
             "co2": "135",
             "top": "233",
             "acc": "7.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1198,7 +1282,9 @@
             "co2": "140",
             "top": "233",
             "acc": "7.5",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1223,7 +1309,9 @@
             "co2": "156",
             "top": "230",
             "acc": "9.1",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -1248,7 +1336,9 @@
             "co2": "132",
             "top": "237",
             "acc": "7.5",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -1273,7 +1363,9 @@
             "co2": "131",
             "top": "235",
             "acc": "7.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1298,7 +1390,9 @@
             "co2": "156",
             "top": "233",
             "acc": "8.1",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1323,7 +1417,9 @@
             "co2": "153",
             "top": "230",
             "acc": "8.4",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 200d": [
@@ -1350,7 +1446,9 @@
             "co2": "118",
             "top": "225",
             "acc": "7.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "OM654",
@@ -1375,7 +1473,9 @@
             "co2": "126",
             "top": "222",
             "acc": "8.1",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "C 220": [
@@ -1402,7 +1502,9 @@
             "co2": "109",
             "top": "233",
             "acc": "7.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -1427,7 +1529,9 @@
             "co2": "117",
             "top": "233",
             "acc": "7.8",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 220 BlueTEC": [
@@ -1454,7 +1558,9 @@
             "co2": "115",
             "top": "233",
             "acc": "7.4",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -1479,7 +1585,9 @@
             "co2": "115",
             "top": "230",
             "acc": "7.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -1504,7 +1612,9 @@
             "co2": "121",
             "top": "229",
             "acc": "7.6",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 220d": [
@@ -1531,7 +1641,9 @@
             "co2": "121",
             "top": "240",
             "acc": "7.2",
-            "tank": "50.0"
+            "tank": "50.0",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "",
@@ -1556,7 +1668,9 @@
             "co2": "",
             "top": "",
             "acc": "",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "C 250": [
@@ -1583,7 +1697,9 @@
             "co2": "140",
             "top": "245",
             "acc": "6.8",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -1608,7 +1724,9 @@
             "co2": "131",
             "top": "249",
             "acc": "6.6",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 250 BlueTEC": [
@@ -1635,7 +1753,9 @@
             "co2": "124",
             "top": "241",
             "acc": "6.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -1660,7 +1780,9 @@
             "co2": "134",
             "top": "240",
             "acc": "6.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -1685,7 +1807,9 @@
             "co2": "117",
             "top": "246",
             "acc": "6.6",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 300": [
@@ -1712,7 +1836,9 @@
             "co2": "108",
             "top": "238",
             "acc": "6.7",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1737,7 +1863,9 @@
             "co2": "",
             "top": "249",
             "acc": "6.5",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1762,7 +1890,9 @@
             "co2": "",
             "top": "249",
             "acc": "6.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -1787,7 +1917,9 @@
             "co2": "158",
             "top": "249",
             "acc": "5.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "C 300 BlueTEC": [
@@ -1814,7 +1946,9 @@
             "co2": "104",
             "top": "245",
             "acc": "6.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 300d": [
@@ -1841,7 +1975,9 @@
             "co2": "141",
             "top": "249",
             "acc": "6",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "OM654",
@@ -1866,7 +2002,9 @@
             "co2": "151",
             "top": "249",
             "acc": "5.7",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "C 350 e": [
@@ -1893,7 +2031,9 @@
             "co2": "55",
             "top": "246",
             "acc": "6.2",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1918,7 +2058,9 @@
             "co2": "54",
             "top": "249",
             "acc": "5.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 400": [
@@ -1945,7 +2087,9 @@
             "co2": "179",
             "top": "249",
             "acc": "5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -1970,7 +2114,9 @@
             "co2": "187",
             "top": "249",
             "acc": "4.9",
-            "tank": "40.9"
+            "tank": "40.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ]
       }
@@ -2040,7 +2186,9 @@
             "co2": "150",
             "top": "217",
             "acc": "8.7",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "M270",
@@ -2065,7 +2213,9 @@
             "co2": "149",
             "top": "216",
             "acc": "8.7",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 180 CDI": [
@@ -2092,7 +2242,9 @@
             "co2": "141",
             "top": "201",
             "acc": "10.8",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -2117,7 +2269,9 @@
             "co2": "144",
             "top": "200",
             "acc": "10.8",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 200": [
@@ -2144,7 +2298,9 @@
             "co2": "177",
             "top": "229",
             "acc": "8.4",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2169,7 +2325,9 @@
             "co2": "162",
             "top": "225",
             "acc": "8.1",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "C 200 CDI": [
@@ -2196,7 +2354,9 @@
             "co2": "141",
             "top": "209",
             "acc": "9.6",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -2221,7 +2381,9 @@
             "co2": "144",
             "top": "208",
             "acc": "9.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 220 CDI": [
@@ -2248,7 +2410,9 @@
             "co2": "135",
             "top": "219",
             "acc": "8.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -2273,7 +2437,9 @@
             "co2": "155",
             "top": "219",
             "acc": "8.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "OM651",
@@ -2298,7 +2464,9 @@
             "co2": "138",
             "top": "219",
             "acc": "8.3",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 250": [
@@ -2325,7 +2493,9 @@
             "co2": "138",
             "top": "237",
             "acc": "7.4",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 250 CDI": [
@@ -2352,7 +2522,9 @@
             "co2": "141",
             "top": "238",
             "acc": "7.3",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2377,7 +2549,9 @@
             "co2": "162",
             "top": "233",
             "acc": "7.4",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2402,7 +2576,9 @@
             "co2": "155",
             "top": "235",
             "acc": "7.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 300 CDI": [
@@ -2429,7 +2605,9 @@
             "co2": "195",
             "top": "241",
             "acc": "6.5",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           }
         ],
         "C 350": [
@@ -2456,7 +2634,9 @@
             "co2": "162",
             "top": "249",
             "acc": "6.3",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "DPF",
+            "adBlue": false
           },
           {
             "engineCode": "M276",
@@ -2481,7 +2661,9 @@
             "co2": "170",
             "top": "249",
             "acc": "6.1",
-            "tank": "65.9"
+            "tank": "65.9",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ]
       }
@@ -2575,7 +2757,9 @@
             "co2": "",
             "top": "201",
             "acc": "11.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2600,7 +2784,9 @@
             "co2": "",
             "top": "208",
             "acc": "11.6",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2625,7 +2811,9 @@
             "co2": "230",
             "top": "206",
             "acc": "11.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2650,7 +2838,9 @@
             "co2": "225",
             "top": "210",
             "acc": "11",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "180 Kompressor": [
@@ -2677,7 +2867,9 @@
             "co2": "",
             "top": "216",
             "acc": "10.2",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2702,7 +2894,9 @@
             "co2": "",
             "top": "220",
             "acc": "9.9",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2727,7 +2921,9 @@
             "co2": "201",
             "top": "216",
             "acc": "10",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2752,7 +2948,9 @@
             "co2": "197",
             "top": "224",
             "acc": "9.7",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "200 CDI": [
@@ -2779,7 +2977,9 @@
             "co2": "",
             "top": "192",
             "acc": "12.8",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "OM611",
@@ -2804,7 +3004,9 @@
             "co2": "177",
             "top": "203",
             "acc": "12.1",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "OM611",
@@ -2829,7 +3031,9 @@
             "co2": "",
             "top": "196",
             "acc": "12.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "OM611",
@@ -2854,7 +3058,9 @@
             "co2": "167",
             "top": "203",
             "acc": "11.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "200 CGI": [
@@ -2881,7 +3087,9 @@
             "co2": "190",
             "top": "229",
             "acc": "9.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "200 Kompressor": [
@@ -2908,7 +3116,9 @@
             "co2": "",
             "top": "225",
             "acc": "9.7",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2933,7 +3143,9 @@
             "co2": "237",
             "top": "229",
             "acc": "9.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2958,7 +3170,9 @@
             "co2": "",
             "top": "227",
             "acc": "9.7",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -2983,7 +3197,9 @@
             "co2": "",
             "top": "227",
             "acc": "9.7",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3008,7 +3224,9 @@
             "co2": "232",
             "top": "230",
             "acc": "9.3",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3033,7 +3251,9 @@
             "co2": "",
             "top": "230",
             "acc": "9.3",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "220 CDI": [
@@ -3060,7 +3280,9 @@
             "co2": "",
             "top": "209",
             "acc": "11",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "OM611",
@@ -3085,7 +3307,9 @@
             "co2": "174",
             "top": "214",
             "acc": "10.7",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3110,7 +3334,9 @@
             "co2": "",
             "top": "216",
             "acc": "10.5",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3135,7 +3361,9 @@
             "co2": "159",
             "top": "220",
             "acc": "10.3",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "230 Kompressor": [
@@ -3162,7 +3390,9 @@
             "co2": "214",
             "top": "240",
             "acc": "8.1",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3187,7 +3417,9 @@
             "co2": "",
             "top": "237",
             "acc": "8.1",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3212,7 +3444,9 @@
             "co2": "222",
             "top": "241",
             "acc": "8",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "240": [
@@ -3239,7 +3473,9 @@
             "co2": "279",
             "top": "219",
             "acc": "10.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3264,7 +3500,9 @@
             "co2": "",
             "top": "225",
             "acc": "9.9",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3289,7 +3527,9 @@
             "co2": "263",
             "top": "229",
             "acc": "9.5",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "240 V6": [
@@ -3316,7 +3556,9 @@
             "co2": "",
             "top": "225",
             "acc": "9.4",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3341,7 +3583,9 @@
             "co2": "267",
             "top": "229",
             "acc": "10",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3366,7 +3610,9 @@
             "co2": "266",
             "top": "235",
             "acc": "9.2",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "270 CDI": [
@@ -3393,7 +3639,9 @@
             "co2": "",
             "top": "220",
             "acc": "9.5",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3418,7 +3666,9 @@
             "co2": "",
             "top": "225",
             "acc": "9.1",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3443,7 +3693,9 @@
             "co2": "181",
             "top": "224",
             "acc": "9.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "30 CDI": [
@@ -3470,7 +3722,9 @@
             "co2": "201",
             "top": "250",
             "acc": "6.8",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3495,7 +3749,9 @@
             "co2": "210",
             "top": "245",
             "acc": "7",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "32 CDI": [
@@ -3522,7 +3778,9 @@
             "co2": "",
             "top": "249",
             "acc": "5.2",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "32 Kompressor": [
@@ -3549,7 +3807,9 @@
             "co2": "285",
             "top": "250",
             "acc": "5.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "320": [
@@ -3576,7 +3836,9 @@
             "co2": "283",
             "top": "235",
             "acc": "8.3",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3601,7 +3863,9 @@
             "co2": "",
             "top": "241",
             "acc": "8.1",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3626,7 +3890,9 @@
             "co2": "271",
             "top": "250",
             "acc": "8.1",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ],
         "320 V6": [
@@ -3653,7 +3919,9 @@
             "co2": "269",
             "top": "241",
             "acc": "8",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3678,7 +3946,9 @@
             "co2": "",
             "top": "245",
             "acc": "7.8",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -3703,7 +3973,9 @@
             "co2": "260",
             "top": "249",
             "acc": "7.7",
-            "tank": "62.1"
+            "tank": "62.1",
+            "particulateFilter": "None",
+            "adBlue": false
           }
         ]
       }

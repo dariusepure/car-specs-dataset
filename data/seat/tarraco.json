@@ -64,7 +64,9 @@
             "co2": "",
             "top": "217",
             "acc": "7.4",
-            "tank": ""
+            "tank": "",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "1.5 TSI": [
@@ -91,7 +93,9 @@
             "co2": "150",
             "top": "201",
             "acc": "9.7",
-            "tank": "57.9"
+            "tank": "57.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           },
           {
             "engineCode": "",
@@ -116,7 +120,9 @@
             "co2": "150",
             "top": "198",
             "acc": "9.5",
-            "tank": "57.9"
+            "tank": "57.9",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "2.0 TDI": [
@@ -143,7 +149,9 @@
             "co2": "",
             "top": "198",
             "acc": "9.8",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "DPF",
+            "adBlue": true
           },
           {
             "engineCode": "",
@@ -168,7 +176,9 @@
             "co2": "",
             "top": "",
             "acc": "",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ],
         "2.0 TDl": [
@@ -195,7 +205,9 @@
             "co2": "",
             "top": "203",
             "acc": "9.8",
-            "tank": "57.9"
+            "tank": "57.9",
+            "particulateFilter": "DPF",
+            "adBlue": true
           }
         ],
         "2.0L": [
@@ -222,7 +234,9 @@
             "co2": "",
             "top": "209",
             "acc": "8",
-            "tank": "60.2"
+            "tank": "60.2",
+            "particulateFilter": "GPF",
+            "adBlue": false
           }
         ]
       }
