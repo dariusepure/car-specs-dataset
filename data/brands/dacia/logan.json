@@ -30,7 +30,6 @@
       "engines": {
         "1.0 SCe": [
           {
-            "name": "1.0L SCe 65 5MT",
             "engineCode": "B4D",
             "hp": "",
             "kw": "",
@@ -58,7 +57,6 @@
         ],
         "1.0 TCe": [
           {
-            "name": "1.0L TCe 90 6MT",
             "engineCode": "H4Dt",
             "hp": "",
             "kw": "",
@@ -84,7 +82,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.0L TCe 100 ECO-G 6MT",
             "engineCode": "",
             "hp": "",
             "kw": "",
@@ -110,7 +107,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.0L TCe 90 CVT",
             "engineCode": "H4Dt",
             "hp": "",
             "kw": "",
@@ -173,7 +169,6 @@
       "engines": {
         "0.9 TCe": [
           {
-            "name": "0.9L TCe 5AT FWD (90 HP)",
             "engineCode": "H4Bt",
             "hp": "90",
             "kw": "66",
@@ -199,7 +194,6 @@
             "tank": "50.0"
           },
           {
-            "name": "0.9L TCe 5MT FWD (90 HP)",
             "engineCode": "H4Bt",
             "hp": "90",
             "kw": "66",
@@ -225,7 +219,6 @@
             "tank": "50.0"
           },
           {
-            "name": "0.9L TCe GPL 5MT FWD (90 HP)",
             "engineCode": "",
             "hp": "90",
             "kw": "66",
@@ -251,7 +244,6 @@
             "tank": "50.0"
           },
           {
-            "name": "0.9L TCe 5MT FWD (90 HP)",
             "engineCode": "H4Bt",
             "hp": "90",
             "kw": "66",
@@ -279,7 +271,6 @@
         ],
         "1.0 12V": [
           {
-            "name": "1.0L 12V 5MT FWD (75 HP)",
             "engineCode": "B4D",
             "hp": "75",
             "kw": "55",
@@ -307,7 +298,6 @@
         ],
         "1.2 16V": [
           {
-            "name": "1.2L 16V GPL 5MT FWD (72 HP)",
             "engineCode": "D4F",
             "hp": "72",
             "kw": "53",
@@ -333,7 +323,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.2L 16V 5MT FWD (75 HP)",
             "engineCode": "D4F",
             "hp": "75",
             "kw": "55",
@@ -361,7 +350,6 @@
         ],
         "1.5 dCi": [
           {
-            "name": "1.5L dCi 5MT FWD (75 HP)",
             "engineCode": "K9K",
             "hp": "75",
             "kw": "55",
@@ -387,7 +375,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCi 5AT FWD (90 HP)",
             "engineCode": "K9K",
             "hp": "90",
             "kw": "66",
@@ -413,7 +400,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCi 5MT FWD (90 HP)",
             "engineCode": "K9K",
             "hp": "90",
             "kw": "66",
@@ -437,11 +423,8 @@
             "top": "167",
             "acc": "",
             "tank": "50.0"
-          }
-        ],
-        "1.5 dCI": [
+          },
           {
-            "name": "1.5L dCI 5MT FWD (75 HP)",
             "engineCode": "K9K",
             "hp": "75",
             "kw": "55",
@@ -467,7 +450,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCI 5MT FWD (90 HP)",
             "engineCode": "K9K",
             "hp": "90",
             "kw": "66",
@@ -530,7 +512,6 @@
       "engines": {
         "1.4 MPI": [
           {
-            "name": "1.4L MPI 5MT FWD (75 HP)",
             "engineCode": "K7J",
             "hp": "75",
             "kw": "55",
@@ -556,7 +537,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.4L MPI 5MT FWD (75 HP)",
             "engineCode": "K7J",
             "hp": "75",
             "kw": "55",
@@ -582,7 +562,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.4L MPI 5MT FWD (75 HP)",
             "engineCode": "K7J",
             "hp": "75",
             "kw": "55",
@@ -608,67 +587,12 @@
             "tank": "50.0"
           }
         ],
-        "1.5 dCI": [
-          {
-            "name": "1.5L dCI 5MT FWD (70 HP)",
-            "engineCode": "K9K",
-            "hp": "68",
-            "kw": "50",
-            "cc": "1461",
-            "tq": "160",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2012",
-            "comb": "4.3",
-            "city": "4.5",
-            "hwy": "5",
-            "co2": "120",
-            "top": "158",
-            "acc": "15",
-            "tank": "50.0"
-          },
-          {
-            "name": "1.5L dCI 5MT FWD (85 HP)",
-            "engineCode": "K9K",
-            "hp": "86",
-            "kw": "63",
-            "cc": "1461",
-            "tq": "200",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2012",
-            "comb": "4.6",
-            "city": "5.3",
-            "hwy": "4.2",
-            "co2": "120",
-            "top": "167",
-            "acc": "13",
-            "tank": "50.0"
-          }
-        ],
         "1.5 dCi": [
           {
-            "name": "1.5L dCi 5MT FWD (68 HP)",
             "engineCode": "K9K",
             "hp": "68",
             "kw": "50",
-            "cc": "1390",
+            "cc": "1461",
             "tq": "160",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -690,7 +614,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCi 5MT FWD (68 HP)",
             "engineCode": "K9K",
             "hp": "68",
             "kw": "50",
@@ -716,7 +639,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCi 5MT FWD (75 HP)",
             "engineCode": "K9K",
             "hp": "75",
             "kw": "55",
@@ -742,7 +664,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.5L dCi 5MT FWD (90 HP)",
             "engineCode": "K9K",
             "hp": "88",
             "kw": "65",
@@ -766,11 +687,60 @@
             "top": "166",
             "acc": "13.6",
             "tank": "50.0"
+          },
+          {
+            "engineCode": "K9K",
+            "hp": "68",
+            "kw": "50",
+            "cc": "1461",
+            "tq": "160",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2012",
+            "comb": "4.3",
+            "city": "4.5",
+            "hwy": "5",
+            "co2": "120",
+            "top": "158",
+            "acc": "15",
+            "tank": "50.0"
+          },
+          {
+            "engineCode": "K9K",
+            "hp": "86",
+            "kw": "63",
+            "cc": "1461",
+            "tq": "200",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2008",
+            "y1": "2012",
+            "comb": "4.6",
+            "city": "5.3",
+            "hwy": "4.2",
+            "co2": "120",
+            "top": "167",
+            "acc": "13",
+            "tank": "50.0"
           }
         ],
         "1.6 16v": [
           {
-            "name": "1.6L 16v 5MT FWD (87 HP)",
             "engineCode": "K4M",
             "hp": "87",
             "kw": "64",
@@ -796,7 +766,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.6L 16v 5MT FWD (115 HP)",
             "engineCode": "K4M",
             "hp": "105",
             "kw": "77",
@@ -824,7 +793,6 @@
         ],
         "1.6 MPI": [
           {
-            "name": "1.6L MPI 5MT FWD (85 HP)",
             "engineCode": "K7M",
             "hp": "84",
             "kw": "62",
@@ -850,7 +818,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.6L MPI 5MT FWD (90 HP)",
             "engineCode": "K7M",
             "hp": "87",
             "kw": "64",
@@ -876,7 +843,6 @@
             "tank": "50.0"
           },
           {
-            "name": "1.6L MPI 5MT FWD (105 HP)",
             "engineCode": "K4M",
             "hp": "105",
             "kw": "77",
