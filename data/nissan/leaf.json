@@ -10,24 +10,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4481",
-        "width": "1791",
-        "height": "1560",
-        "wheelbase": "2700",
-        "weight": "1557",
-        "bootSpace": "668",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4481",
+            "width": "1791",
+            "height": "1560",
+            "wheelbase": "2700",
+            "weight": "1557",
+            "bootSpace": "668"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -110,31 +114,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4445",
-        "width": "1770",
-        "height": "1549",
-        "wheelbase": "2690",
-        "weight": "1567",
-        "bootSpace": "330",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4445",
+            "width": "1770",
+            "height": "1549",
+            "wheelbase": "2690",
+            "weight": "1567",
+            "bootSpace": "330"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

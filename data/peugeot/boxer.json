@@ -8,31 +8,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "6670",
-        "width": "2100",
-        "height": "3330",
-        "wheelbase": "",
-        "weight": "2390",
-        "bootSpace": "",
-        "numberOfSeats": "3",
-        "numberOfDoors": "",
-        "vehicleType": "Chassis Cab"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": [
-          {
-            "width": "225",
-            "aspectRatio": "75",
-            "diameter": "16",
-            "raw": "225/75 R16"
+      "bodyStyles": [
+        {
+          "type": "Chassis Cab",
+          "numberOfDoors": "",
+          "numberOfSeats": "3",
+          "dimensions": {
+            "length": "6670",
+            "width": "2100",
+            "height": "3330",
+            "wheelbase": "",
+            "weight": "2390",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "75",
+                "diameter": "16",
+                "raw": "225/75 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,31 +8,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3231",
-        "width": "1491",
-        "height": "1440",
-        "wheelbase": "2200",
-        "weight": "690",
-        "bootSpace": "170",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "135",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "135/70 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3231",
+            "width": "1491",
+            "height": "1440",
+            "wheelbase": "2200",
+            "weight": "690",
+            "bootSpace": "170"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "135",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "135/70 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

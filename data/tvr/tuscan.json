@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4234",
-        "width": "1811",
-        "height": "1199",
-        "wheelbase": "2362",
-        "weight": "1155",
-        "bootSpace": "275",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "225",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "225/35 R18"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4234",
+            "width": "1811",
+            "height": "1199",
+            "wheelbase": "2362",
+            "weight": "1155",
+            "bootSpace": "275"
           },
-          {
-            "width": "235",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "235/40 R18"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "245/40 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "225/35 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "245/40 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -206,67 +210,71 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4234",
-        "width": "1811",
-        "height": "1199",
-        "wheelbase": "2362",
-        "weight": "1100",
-        "bootSpace": "275",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "225",
-            "aspectRatio": "50",
-            "diameter": "16",
-            "raw": "225/50 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4234",
+            "width": "1811",
+            "height": "1199",
+            "wheelbase": "2362",
+            "weight": "1100",
+            "bootSpace": "275"
           },
-          {
-            "width": "255",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "255/55 R16"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "225/35 R18"
-          },
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "235/35 R18"
-          },
-          {
-            "width": "235",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "235/40 R18"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "245/40 R18"
-          },
-          {
-            "width": "255",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "255/40 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "225/50 R16"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "255/55 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "225/35 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "235/35 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "245/40 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "255/40 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,31 +8,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3957",
-        "width": "1715",
-        "height": "1735",
-        "wheelbase": "2512",
-        "weight": "1255",
-        "bootSpace": "2498",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "185/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3957",
+            "width": "1715",
+            "height": "1735",
+            "wheelbase": "2512",
+            "weight": "1255",
+            "bootSpace": "2498"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "185/65 R15"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

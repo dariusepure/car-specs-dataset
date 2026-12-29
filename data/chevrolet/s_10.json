@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5202",
-        "width": "1725",
-        "height": "1593",
-        "wheelbase": "3122",
-        "weight": "1457",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "75",
-            "diameter": "15",
-            "raw": "205/75 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5202",
+            "width": "1725",
+            "height": "1593",
+            "wheelbase": "3122",
+            "weight": "1457",
+            "bootSpace": ""
           },
-          {
-            "width": "235",
-            "aspectRatio": "70",
-            "diameter": "15",
-            "raw": "235/70 R15"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "75",
+                "diameter": "15",
+                "raw": "205/75 R15"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "70",
+                "diameter": "15",
+                "raw": "235/70 R15"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

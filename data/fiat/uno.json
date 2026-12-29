@@ -10,37 +10,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3769",
-        "width": "1636",
-        "height": "1461",
-        "wheelbase": "2375",
-        "weight": "810",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "165/70 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3769",
+            "width": "1636",
+            "height": "1461",
+            "wheelbase": "2375",
+            "weight": "810",
+            "bootSpace": ""
           },
-          {
-            "width": "175",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "175/70 R14"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "165/70 R13"
+              },
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "175/70 R14"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -150,24 +154,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3691",
-        "width": "1560",
-        "height": "1420",
-        "wheelbase": "2360",
-        "weight": "744",
-        "bootSpace": "224",
-        "numberOfSeats": "",
-        "numberOfDoors": "5",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3691",
+            "width": "1560",
+            "height": "1420",
+            "wheelbase": "2360",
+            "weight": "744",
+            "bootSpace": "224"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -393,24 +401,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3640",
-        "width": "1549",
-        "height": "1430",
-        "wheelbase": "2360",
-        "weight": "740",
-        "bootSpace": "224",
-        "numberOfSeats": "",
-        "numberOfDoors": "3",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "3",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3640",
+            "width": "1549",
+            "height": "1430",
+            "wheelbase": "2360",
+            "weight": "740",
+            "bootSpace": "224"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,24 +8,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4161",
-        "width": "1699",
-        "height": "1410",
-        "wheelbase": "2540",
-        "weight": "1047",
-        "bootSpace": "385",
-        "numberOfSeats": "",
-        "numberOfDoors": "5",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4161",
+            "width": "1699",
+            "height": "1410",
+            "wheelbase": "2540",
+            "weight": "1047",
+            "bootSpace": "385"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

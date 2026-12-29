@@ -8,24 +8,28 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4544",
-        "width": "2162",
-        "height": "1196",
-        "wheelbase": "2670",
-        "weight": "1332",
-        "bootSpace": "150",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4544",
+            "width": "2162",
+            "height": "1196",
+            "wheelbase": "2670",
+            "weight": "1332",
+            "bootSpace": "150"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

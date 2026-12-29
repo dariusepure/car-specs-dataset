@@ -10,31 +10,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3609",
-        "width": "1664",
-        "height": "1549",
-        "wheelbase": "2428",
-        "weight": "890",
-        "bootSpace": "224",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "155",
-            "aspectRatio": "80",
-            "diameter": "13",
-            "raw": "155/80 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3609",
+            "width": "1664",
+            "height": "1549",
+            "wheelbase": "2428",
+            "weight": "890",
+            "bootSpace": "224"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "80",
+                "diameter": "13",
+                "raw": "155/80 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -88,24 +92,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "38405",
-        "width": "1590",
-        "height": "1379",
-        "wheelbase": "2360",
-        "weight": "890",
-        "bootSpace": "249",
-        "numberOfSeats": "",
-        "numberOfDoors": "5",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "38405",
+            "width": "1590",
+            "height": "1379",
+            "wheelbase": "2360",
+            "weight": "890",
+            "bootSpace": "249"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -159,24 +167,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3701",
-        "width": "1539",
-        "height": "1389",
-        "wheelbase": "2281",
-        "weight": "775",
-        "bootSpace": "198",
-        "numberOfSeats": "",
-        "numberOfDoors": "3",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "3",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3701",
+            "width": "1539",
+            "height": "1389",
+            "wheelbase": "2281",
+            "weight": "775",
+            "bootSpace": "198"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

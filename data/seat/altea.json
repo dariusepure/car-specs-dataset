@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4282",
-        "width": "1768",
-        "height": "1580",
-        "wheelbase": "2578",
-        "weight": "1405",
-        "bootSpace": "532",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "195/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4282",
+            "width": "1768",
+            "height": "1580",
+            "wheelbase": "2578",
+            "weight": "1405",
+            "bootSpace": "532"
           },
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "225/45 R17"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "225/50 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "195/65 R15"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "225/45 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "225/50 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

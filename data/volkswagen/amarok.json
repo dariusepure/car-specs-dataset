@@ -10,49 +10,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5362",
-        "width": "1918",
-        "height": "1885",
-        "wheelbase": "3269",
-        "weight": "2240",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "70",
-            "diameter": "16",
-            "raw": "215/70 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5362",
+            "width": "1918",
+            "height": "1885",
+            "wheelbase": "3269",
+            "weight": "2240",
+            "bootSpace": ""
           },
-          {
-            "width": "255",
-            "aspectRatio": "70",
-            "diameter": "16",
-            "raw": "255/70 R16"
-          },
-          {
-            "width": "255",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "255/70 R17"
-          },
-          {
-            "width": "255",
-            "aspectRatio": "65",
-            "diameter": "18",
-            "raw": "255/65 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "215/70 R16"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "255/70 R16"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "255/70 R17"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "65",
+                "diameter": "18",
+                "raw": "255/65 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -299,37 +303,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5253",
-        "width": "1943",
-        "height": "1834",
-        "wheelbase": "3094",
-        "weight": "2027",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "70",
-            "diameter": "16",
-            "raw": "245/70 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5253",
+            "width": "1943",
+            "height": "1834",
+            "wheelbase": "3094",
+            "weight": "2027",
+            "bootSpace": ""
           },
-          {
-            "width": "245",
-            "aspectRatio": "65",
-            "diameter": "17",
-            "raw": "245/65 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "245/70 R16"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "65",
+                "diameter": "17",
+                "raw": "245/65 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

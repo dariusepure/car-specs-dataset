@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5006",
-        "width": "2189",
-        "height": "1707",
-        "wheelbase": "2997",
-        "weight": "2650",
-        "bootSpace": "606",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "285",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "285/45 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5006",
+            "width": "2189",
+            "height": "1707",
+            "wheelbase": "2997",
+            "weight": "2650",
+            "bootSpace": "606"
           },
-          {
-            "width": "285",
-            "aspectRatio": "45",
-            "diameter": "21",
-            "raw": "285/45 R21"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "285",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "285/45 R20"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "45",
+                "diameter": "21",
+                "raw": "285/45 R21"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

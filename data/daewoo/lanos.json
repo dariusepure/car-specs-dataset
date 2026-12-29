@@ -9,31 +9,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4074",
-        "width": "1679",
-        "height": "1433",
-        "wheelbase": "2520",
-        "weight": "1080",
-        "bootSpace": "878",
-        "numberOfSeats": "",
-        "numberOfDoors": "5",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "175/70 R13"
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4074",
+            "width": "1679",
+            "height": "1433",
+            "wheelbase": "2520",
+            "weight": "1080",
+            "bootSpace": "878"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "175/70 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

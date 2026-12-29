@@ -9,37 +9,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4500",
-        "width": "1855",
-        "height": "1816",
-        "wheelbase": "",
-        "weight": "1643",
-        "bootSpace": "",
-        "numberOfSeats": "5",
-        "numberOfDoors": "",
-        "vehicleType": "Estate"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "55",
-            "diameter": "17",
-            "raw": "215/55 R17"
+      "bodyStyles": [
+        {
+          "type": "Estate",
+          "numberOfDoors": "5",
+          "numberOfSeats": "5",
+          "dimensions": {
+            "length": "4500",
+            "width": "1855",
+            "height": "1816",
+            "wheelbase": "",
+            "weight": "1643",
+            "bootSpace": ""
           },
-          {
-            "width": "205",
-            "aspectRatio": "60",
-            "diameter": "16",
-            "raw": "205/60 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "215/55 R17"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "205/60 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -148,31 +152,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4407",
-        "width": "1801",
-        "height": "1829",
-        "wheelbase": "2682",
-        "weight": "1544",
-        "bootSpace": "561",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "195/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4407",
+            "width": "1801",
+            "height": "1829",
+            "wheelbase": "2682",
+            "weight": "1544",
+            "bootSpace": "561"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "195/65 R15"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

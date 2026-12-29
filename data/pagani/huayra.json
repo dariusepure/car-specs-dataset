@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4605",
-        "width": "2037",
-        "height": "1168",
-        "wheelbase": "2794",
-        "weight": "1280",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "255",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "255/35 R20"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4605",
+            "width": "2037",
+            "height": "1168",
+            "wheelbase": "2794",
+            "weight": "1280",
+            "bootSpace": ""
           },
-          {
-            "width": "265",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "265/30 R20"
-          },
-          {
-            "width": "355",
-            "aspectRatio": "25",
-            "diameter": "21",
-            "raw": "355/25 R21"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "255/35 R20"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "265/30 R20"
+              },
+              {
+                "width": "355",
+                "aspectRatio": "25",
+                "diameter": "21",
+                "raw": "355/25 R21"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -123,31 +127,35 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4651",
-        "width": "2037",
-        "height": "1168",
-        "wheelbase": "2794",
-        "weight": "1350",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "255",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "255/35 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4651",
+            "width": "2037",
+            "height": "1168",
+            "wheelbase": "2794",
+            "weight": "1350",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "255/35 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4361",
-        "width": "1801",
-        "height": "1458",
-        "wheelbase": "2670",
-        "weight": "",
-        "bootSpace": "300",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "17",
-            "raw": "205/55 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4361",
+            "width": "1801",
+            "height": "1458",
+            "wheelbase": "2670",
+            "weight": "",
+            "bootSpace": "300"
           },
-          {
-            "width": "225",
-            "aspectRatio": "45",
-            "diameter": "18",
-            "raw": "225/45 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "205/55 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "225/45 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -119,43 +123,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4318",
-        "width": "1798",
-        "height": "1435",
-        "wheelbase": "2670",
-        "weight": "1320",
-        "bootSpace": "379",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4318",
+            "width": "1798",
+            "height": "1435",
+            "wheelbase": "2670",
+            "weight": "1320",
+            "bootSpace": "379"
           },
-          {
-            "width": "225",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "225/45 R17"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "225/40 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "225/45 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "225/40 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -433,55 +441,59 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4328",
-        "width": "1765",
-        "height": "1420",
-        "wheelbase": "2690",
-        "weight": "1425",
-        "bootSpace": "360",
-        "numberOfSeats": "",
-        "numberOfDoors": "5",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "195/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4328",
+            "width": "1765",
+            "height": "1420",
+            "wheelbase": "2690",
+            "weight": "1425",
+            "bootSpace": "360"
           },
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
-          },
-          {
-            "width": "205",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "205/50 R17"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "225/40 R18"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "245/35 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "195/55 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "205/50 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "225/40 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "245/35 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -2499,79 +2511,83 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4361",
-        "width": "1748",
-        "height": "1422",
-        "wheelbase": "2659",
-        "weight": "1395",
-        "bootSpace": "331",
-        "numberOfSeats": "",
-        "numberOfDoors": "3",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "195/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "3",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4361",
+            "width": "1748",
+            "height": "1422",
+            "wheelbase": "2659",
+            "weight": "1395",
+            "bootSpace": "331"
           },
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
-          },
-          {
-            "width": "205",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "205/50 R17"
-          },
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "17",
-            "raw": "205/55 R17"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "225/45 R17"
-          },
-          {
-            "width": "215",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "215/40 R18"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "245/35 R18"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "245/35 R19"
-          },
-          {
-            "width": "265",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "265/35 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "195/55 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "205/50 R17"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "17",
+                "raw": "205/55 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "225/45 R17"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "215/40 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "245/35 R18"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "265/35 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4740",
-        "width": "1760",
-        "height": "1440",
-        "wheelbase": "2761",
-        "weight": "1325",
-        "bootSpace": "490",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Saloon"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "185/70 R14"
+      "bodyStyles": [
+        {
+          "type": "Saloon",
+          "numberOfDoors": "4",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4740",
+            "width": "1760",
+            "height": "1440",
+            "wheelbase": "2761",
+            "weight": "1325",
+            "bootSpace": "490"
           },
-          {
-            "width": "205",
-            "aspectRatio": "50",
-            "diameter": "16",
-            "raw": "205/50 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "185/70 R14"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "50",
+                "diameter": "16",
+                "raw": "205/50 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

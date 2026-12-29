@@ -8,31 +8,35 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4191",
-        "width": "1862",
-        "height": "1110",
-        "wheelbase": "2438",
-        "weight": "900",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "285",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "285/35 R18"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4191",
+            "width": "1862",
+            "height": "1110",
+            "wheelbase": "2438",
+            "weight": "900",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "285",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "285/35 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

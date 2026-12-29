@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4186",
-        "width": "1740",
-        "height": "1420",
-        "wheelbase": "2540",
-        "weight": "1130",
-        "bootSpace": "379",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "165/65 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4186",
+            "width": "1740",
+            "height": "1420",
+            "wheelbase": "2540",
+            "weight": "1130",
+            "bootSpace": "379"
           },
-          {
-            "width": "175",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "175/65 R14"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "165/65 R14"
+              },
+              {
+                "width": "175",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "175/65 R14"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

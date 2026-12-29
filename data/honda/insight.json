@@ -8,24 +8,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4663",
-        "width": "1819",
-        "height": "1412",
-        "wheelbase": "2700",
-        "weight": "",
-        "bootSpace": "428",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4663",
+            "width": "1819",
+            "height": "1412",
+            "wheelbase": "2700",
+            "weight": "",
+            "bootSpace": "428"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -77,37 +81,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4394",
-        "width": "1694",
-        "height": "1425",
-        "wheelbase": "2545",
-        "weight": "1176",
-        "bootSpace": "340",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "175/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4394",
+            "width": "1694",
+            "height": "1425",
+            "wheelbase": "2545",
+            "weight": "1176",
+            "bootSpace": "340"
           },
-          {
-            "width": "185",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "185/55 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "175/65 R15"
+              },
+              {
+                "width": "185",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "185/55 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -217,31 +225,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3945",
-        "width": "1694",
-        "height": "1354",
-        "wheelbase": "2400",
-        "weight": "820",
-        "bootSpace": "139",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "165/65 R14"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3945",
+            "width": "1694",
+            "height": "1354",
+            "wheelbase": "2400",
+            "weight": "820",
+            "bootSpace": "139"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "165/65 R14"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

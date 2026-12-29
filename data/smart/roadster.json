@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Rear",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3426",
-        "width": "1615",
-        "height": "1207",
-        "wheelbase": "2360",
-        "weight": "810",
-        "bootSpace": "249",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "55",
-            "diameter": "15",
-            "raw": "185/55 R15"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3426",
+            "width": "1615",
+            "height": "1207",
+            "wheelbase": "2360",
+            "weight": "810",
+            "bootSpace": "249"
           },
-          {
-            "width": "205",
-            "aspectRatio": "50",
-            "diameter": "15",
-            "raw": "205/50 R15"
-          },
-          {
-            "width": "205",
-            "aspectRatio": "40",
-            "diameter": "17",
-            "raw": "205/40 R17"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "35",
-            "diameter": "17",
-            "raw": "225/35 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "55",
+                "diameter": "15",
+                "raw": "185/55 R15"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "50",
+                "diameter": "15",
+                "raw": "205/50 R15"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "205/40 R17"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "17",
+                "raw": "225/35 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

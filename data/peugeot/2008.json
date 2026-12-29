@@ -9,37 +9,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4300",
-        "width": "1986",
-        "height": "1549",
-        "wheelbase": "2649",
-        "weight": "1205",
-        "bootSpace": "405",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "65",
-            "diameter": "16",
-            "raw": "215/65 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4300",
+            "width": "1986",
+            "height": "1549",
+            "wheelbase": "2649",
+            "weight": "1205",
+            "bootSpace": "405"
           },
-          {
-            "width": "215",
-            "aspectRatio": "55",
-            "diameter": "18",
-            "raw": "215/55 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "65",
+                "diameter": "16",
+                "raw": "215/65 R16"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "55",
+                "diameter": "18",
+                "raw": "215/55 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -397,43 +401,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4158",
-        "width": "1740",
-        "height": "1557",
-        "wheelbase": "2537",
-        "weight": "1160",
-        "bootSpace": "351",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "195",
-            "aspectRatio": "65",
-            "diameter": "15",
-            "raw": "195/65 R15"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4158",
+            "width": "1740",
+            "height": "1557",
+            "wheelbase": "2537",
+            "weight": "1160",
+            "bootSpace": "351"
           },
-          {
-            "width": "195",
-            "aspectRatio": "60",
-            "diameter": "16",
-            "raw": "195/60 R16"
-          },
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "195",
+                "aspectRatio": "65",
+                "diameter": "15",
+                "raw": "195/65 R15"
+              },
+              {
+                "width": "195",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "195/60 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -10,37 +10,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4181",
-        "width": "1656",
-        "height": "1453",
-        "wheelbase": "2441",
-        "weight": "",
-        "bootSpace": "402",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Saloon"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "65",
-            "diameter": "14",
-            "raw": "175/65 R14"
+      "bodyStyles": [
+        {
+          "type": "Saloon",
+          "numberOfDoors": "4",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4181",
+            "width": "1656",
+            "height": "1453",
+            "wheelbase": "2441",
+            "weight": "",
+            "bootSpace": "402"
           },
-          {
-            "width": "195",
-            "aspectRatio": "50",
-            "diameter": "15",
-            "raw": "195/50 R15"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "65",
+                "diameter": "14",
+                "raw": "175/65 R14"
+              },
+              {
+                "width": "195",
+                "aspectRatio": "50",
+                "diameter": "15",
+                "raw": "195/50 R15"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -150,37 +154,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3820",
-        "width": "1651",
-        "height": "1430",
-        "wheelbase": "2441",
-        "weight": "885",
-        "bootSpace": "246",
-        "numberOfSeats": "",
-        "numberOfDoors": "3",
-        "vehicleType": "Hatchback"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "45",
-            "diameter": "16",
-            "raw": "205/45 R16"
+      "bodyStyles": [
+        {
+          "type": "Hatchback",
+          "numberOfDoors": "3",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3820",
+            "width": "1651",
+            "height": "1430",
+            "wheelbase": "2441",
+            "weight": "885",
+            "bootSpace": "246"
           },
-          {
-            "width": "205",
-            "aspectRatio": "40",
-            "diameter": "17",
-            "raw": "205/40 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "45",
+                "diameter": "16",
+                "raw": "205/45 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "205/40 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [
           2,

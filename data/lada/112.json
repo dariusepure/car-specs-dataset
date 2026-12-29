@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4171",
-        "width": "1679",
-        "height": "1420",
-        "wheelbase": "2489",
-        "weight": "1015",
-        "bootSpace": "399",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "175",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "175/70 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4171",
+            "width": "1679",
+            "height": "1420",
+            "wheelbase": "2489",
+            "weight": "1015",
+            "bootSpace": "399"
           },
-          {
-            "width": "175",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "175/70 R14"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "175/70 R13"
+              },
+              {
+                "width": "175",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "175/70 R14"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

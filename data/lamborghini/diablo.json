@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4470",
-        "width": "2040",
-        "height": "1105",
-        "wheelbase": "2649",
-        "weight": "1625",
-        "bootSpace": "139",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "17",
-            "raw": "235/35 R17"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4470",
+            "width": "2040",
+            "height": "1105",
+            "wheelbase": "2649",
+            "weight": "1625",
+            "bootSpace": "139"
           },
-          {
-            "width": "235",
-            "aspectRatio": "40",
-            "diameter": "17",
-            "raw": "235/40 R17"
-          },
-          {
-            "width": "335",
-            "aspectRatio": "30",
-            "diameter": "18",
-            "raw": "335/30 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "17",
+                "raw": "235/35 R17"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "235/40 R17"
+              },
+              {
+                "width": "335",
+                "aspectRatio": "30",
+                "diameter": "18",
+                "raw": "335/30 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -125,55 +129,59 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4458",
-        "width": "2040",
-        "height": "1105",
-        "wheelbase": "2670",
-        "weight": "1625",
-        "bootSpace": "139",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "17",
-            "raw": "235/35 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4458",
+            "width": "2040",
+            "height": "1105",
+            "wheelbase": "2670",
+            "weight": "1625",
+            "bootSpace": "139"
           },
-          {
-            "width": "235",
-            "aspectRatio": "40",
-            "diameter": "17",
-            "raw": "235/40 R17"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "40",
-            "diameter": "17",
-            "raw": "245/40 R17"
-          },
-          {
-            "width": "335",
-            "aspectRatio": "35",
-            "diameter": "17",
-            "raw": "335/35 R17"
-          },
-          {
-            "width": "335",
-            "aspectRatio": "30",
-            "diameter": "18",
-            "raw": "335/30 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "17",
+                "raw": "235/35 R17"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "235/40 R17"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "40",
+                "diameter": "17",
+                "raw": "245/40 R17"
+              },
+              {
+                "width": "335",
+                "aspectRatio": "35",
+                "diameter": "17",
+                "raw": "335/35 R17"
+              },
+              {
+                "width": "335",
+                "aspectRatio": "30",
+                "diameter": "18",
+                "raw": "335/30 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

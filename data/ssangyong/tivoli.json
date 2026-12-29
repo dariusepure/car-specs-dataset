@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4196",
-        "width": "1796",
-        "height": "1590",
-        "wheelbase": "2601",
-        "weight": "1369",
-        "bootSpace": "750",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "60",
-            "diameter": "16",
-            "raw": "205/60 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4196",
+            "width": "1796",
+            "height": "1590",
+            "wheelbase": "2601",
+            "weight": "1369",
+            "bootSpace": "750"
           },
-          {
-            "width": "205",
-            "aspectRatio": "65",
-            "diameter": "16",
-            "raw": "205/65 R16"
-          },
-          {
-            "width": "215",
-            "aspectRatio": "45",
-            "diameter": "18",
-            "raw": "215/45 R18"
-          },
-          {
-            "width": "215",
-            "aspectRatio": "50",
-            "diameter": "18",
-            "raw": "215/50 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "60",
+                "diameter": "16",
+                "raw": "205/60 R16"
+              },
+              {
+                "width": "205",
+                "aspectRatio": "65",
+                "diameter": "16",
+                "raw": "205/65 R16"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "215/45 R18"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "50",
+                "diameter": "18",
+                "raw": "215/50 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

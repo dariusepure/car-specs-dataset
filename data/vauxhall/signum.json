@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4651",
-        "width": "1798",
-        "height": "1466",
-        "wheelbase": "2830",
-        "weight": "1438",
-        "bootSpace": "365",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "205",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "205/55 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4651",
+            "width": "1798",
+            "height": "1466",
+            "wheelbase": "2830",
+            "weight": "1438",
+            "bootSpace": "365"
           },
-          {
-            "width": "215",
-            "aspectRatio": "55",
-            "diameter": "16",
-            "raw": "215/55 R16"
-          },
-          {
-            "width": "215",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "215/50 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "205",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "205/55 R16"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "55",
+                "diameter": "16",
+                "raw": "215/55 R16"
+              },
+              {
+                "width": "215",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "215/50 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

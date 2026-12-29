@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4392",
-        "width": "1661",
-        "height": "1461",
-        "wheelbase": "2441",
-        "weight": "980",
-        "bootSpace": "416",
-        "numberOfSeats": "5",
-        "numberOfDoors": "",
-        "vehicleType": "Saloon"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "165",
-            "aspectRatio": "65",
-            "diameter": "13",
-            "raw": "165/65 R13"
+      "bodyStyles": [
+        {
+          "type": "Saloon",
+          "numberOfDoors": "4",
+          "numberOfSeats": "5",
+          "dimensions": {
+            "length": "4392",
+            "width": "1661",
+            "height": "1461",
+            "wheelbase": "2441",
+            "weight": "980",
+            "bootSpace": "416"
           },
-          {
-            "width": "165",
-            "aspectRatio": "70",
-            "diameter": "13",
-            "raw": "165/70 R13"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "165",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "165/65 R13"
+              },
+              {
+                "width": "165",
+                "aspectRatio": "70",
+                "diameter": "13",
+                "raw": "165/70 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -173,31 +177,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4389",
-        "width": "1636",
-        "height": "1435",
-        "wheelbase": "2441",
-        "weight": "940",
-        "bootSpace": "419",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "155",
-            "aspectRatio": "65",
-            "diameter": "13",
-            "raw": "155/65 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4389",
+            "width": "1636",
+            "height": "1435",
+            "wheelbase": "2441",
+            "weight": "940",
+            "bootSpace": "419"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "155/65 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -334,31 +342,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4404",
-        "width": "1636",
-        "height": "1455",
-        "wheelbase": "2441",
-        "weight": "960",
-        "bootSpace": "419",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "155",
-            "aspectRatio": "65",
-            "diameter": "13",
-            "raw": "155/65 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4404",
+            "width": "1636",
+            "height": "1455",
+            "wheelbase": "2441",
+            "weight": "960",
+            "bootSpace": "419"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "155/65 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -439,31 +451,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4404",
-        "width": "1636",
-        "height": "1455",
-        "wheelbase": "2441",
-        "weight": "960",
-        "bootSpace": "419",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "155",
-            "aspectRatio": "65",
-            "diameter": "13",
-            "raw": "155/65 R13"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4404",
+            "width": "1636",
+            "height": "1455",
+            "wheelbase": "2441",
+            "weight": "960",
+            "bootSpace": "419"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "155",
+                "aspectRatio": "65",
+                "diameter": "13",
+                "raw": "155/65 R13"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

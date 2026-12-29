@@ -9,37 +9,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4409",
-        "width": "1839",
-        "height": "1580",
-        "wheelbase": "5603",
-        "weight": "1630",
-        "bootSpace": "357",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "50",
-            "diameter": "18",
-            "raw": "235/50 R18"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4409",
+            "width": "1839",
+            "height": "1580",
+            "wheelbase": "5603",
+            "weight": "1630",
+            "bootSpace": "357"
           },
-          {
-            "width": "255",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "255/35 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "18",
+                "raw": "235/50 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "255/35 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

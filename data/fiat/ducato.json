@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "6363",
-        "width": "2050",
-        "height": "2760",
-        "wheelbase": "",
-        "weight": "2165",
-        "bootSpace": "",
-        "numberOfSeats": "3",
-        "numberOfDoors": "",
-        "vehicleType": "Van"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "",
-        "rearBrakes": "",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "75",
-            "diameter": "16",
-            "raw": "215/75 R16"
+      "bodyStyles": [
+        {
+          "type": "Van",
+          "numberOfDoors": "",
+          "numberOfSeats": "3",
+          "dimensions": {
+            "length": "6363",
+            "width": "2050",
+            "height": "2760",
+            "wheelbase": "",
+            "weight": "2165",
+            "bootSpace": ""
           },
-          {
-            "width": "225",
-            "aspectRatio": "75",
-            "diameter": "16",
-            "raw": "225/75 R16"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "",
+            "rearBrakes": "",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "75",
+                "diameter": "16",
+                "raw": "215/75 R16"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "75",
+                "diameter": "16",
+                "raw": "225/75 R16"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

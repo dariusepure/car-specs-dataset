@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4661",
-        "width": "1770",
-        "height": "1359",
-        "wheelbase": "2840",
-        "weight": "1370",
-        "bootSpace": "507",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "185",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "185/70 R14"
+      "bodyStyles": [
+        {
+          "type": "Liftback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4661",
+            "width": "1770",
+            "height": "1359",
+            "wheelbase": "2840",
+            "weight": "1370",
+            "bootSpace": "507"
           },
-          {
-            "width": "195",
-            "aspectRatio": "70",
-            "diameter": "14",
-            "raw": "195/70 R14"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "185",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "185/70 R14"
+              },
+              {
+                "width": "195",
+                "aspectRatio": "70",
+                "diameter": "14",
+                "raw": "195/70 R14"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -505,24 +509,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4950",
-        "width": "1750",
-        "height": "1461",
-        "wheelbase": "3099",
-        "weight": "1385",
-        "bootSpace": "456",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "Liftback",
+          "numberOfDoors": "5",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4950",
+            "width": "1750",
+            "height": "1461",
+            "wheelbase": "3099",
+            "weight": "1385",
+            "bootSpace": "456"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

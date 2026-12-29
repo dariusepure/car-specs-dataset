@@ -8,24 +8,28 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "3942",
-        "width": "1628",
-        "height": "1260",
-        "wheelbase": "2375",
-        "weight": "1095",
-        "bootSpace": "210",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3942",
+            "width": "1628",
+            "height": "1260",
+            "wheelbase": "2375",
+            "weight": "1095",
+            "bootSpace": "210"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

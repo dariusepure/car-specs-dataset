@@ -10,37 +10,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4582",
-        "width": "1852",
-        "height": "1615",
-        "wheelbase": "2766",
-        "weight": "2149",
-        "bootSpace": "544",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Solid Discs",
-        "rearBrakes": "Drums",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "50",
-            "diameter": "20",
-            "raw": "235/50 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4582",
+            "width": "1852",
+            "height": "1615",
+            "wheelbase": "2766",
+            "weight": "2149",
+            "bootSpace": "544"
           },
-          {
-            "width": "255",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "255/45 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Solid Discs",
+            "rearBrakes": "Drums",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "20",
+                "raw": "235/50 R20"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -8,55 +8,59 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3495",
-        "width": "2055",
-        "height": "1151",
-        "wheelbase": "2731",
-        "weight": "1210",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": "Convertible"
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "225",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "225/40 R18"
+      "bodyStyles": [
+        {
+          "type": "Convertible",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3495",
+            "width": "2055",
+            "height": "1151",
+            "wheelbase": "2731",
+            "weight": "1210",
+            "bootSpace": ""
           },
-          {
-            "width": "345",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "345/35 R18"
-          },
-          {
-            "width": "255",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "255/35 R19"
-          },
-          {
-            "width": "345",
-            "aspectRatio": "30",
-            "diameter": "19",
-            "raw": "345/30 R19"
-          },
-          {
-            "width": "335",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "335/30 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "225",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "225/40 R18"
+              },
+              {
+                "width": "345",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "345/35 R18"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "255/35 R19"
+              },
+              {
+                "width": "345",
+                "aspectRatio": "30",
+                "diameter": "19",
+                "raw": "345/30 R19"
+              },
+              {
+                "width": "335",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "335/30 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

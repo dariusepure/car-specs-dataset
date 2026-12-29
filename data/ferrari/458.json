@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4526",
-        "width": "1938",
-        "height": "1212",
-        "wheelbase": "2649",
-        "weight": "1445",
-        "bootSpace": "229",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ceramic Discs",
-        "rearBrakes": "Ceramic Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "235/35 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4526",
+            "width": "1938",
+            "height": "1212",
+            "wheelbase": "2649",
+            "weight": "1445",
+            "bootSpace": "229"
           },
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "245/35 R20"
-          },
-          {
-            "width": "295",
-            "aspectRatio": "35",
-            "diameter": "20",
-            "raw": "295/35 R20"
-          },
-          {
-            "width": "305",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "305/30 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ceramic Discs",
+            "rearBrakes": "Ceramic Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "235/35 R20"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "245/35 R20"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "35",
+                "diameter": "20",
+                "raw": "295/35 R20"
+              },
+              {
+                "width": "305",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "305/30 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

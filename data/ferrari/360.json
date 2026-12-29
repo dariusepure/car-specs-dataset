@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4478",
-        "width": "1923",
-        "height": "1214",
-        "wheelbase": "2601",
-        "weight": "1390",
-        "bootSpace": "218",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "45",
-            "diameter": "18",
-            "raw": "215/45 R18"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4478",
+            "width": "1923",
+            "height": "1214",
+            "wheelbase": "2601",
+            "weight": "1390",
+            "bootSpace": "218"
           },
-          {
-            "width": "275",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "275/40 R18"
-          },
-          {
-            "width": "225",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "225/35 R19"
-          },
-          {
-            "width": "285",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "285/35 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "215/45 R18"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "275/40 R18"
+              },
+              {
+                "width": "225",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "225/35 R19"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "285/35 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

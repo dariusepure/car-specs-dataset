@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4587",
-        "width": "1946",
-        "height": "1189",
-        "wheelbase": "2670",
-        "weight": "1395",
-        "bootSpace": "119",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ceramic Discs",
-        "rearBrakes": "Ceramic Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "245/35 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4587",
+            "width": "1946",
+            "height": "1189",
+            "wheelbase": "2670",
+            "weight": "1395",
+            "bootSpace": "119"
           },
-          {
-            "width": "315",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "315/30 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ceramic Discs",
+            "rearBrakes": "Ceramic Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "315/30 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

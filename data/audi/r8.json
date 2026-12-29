@@ -8,37 +8,41 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4430",
-        "width": "1941",
-        "height": "1240",
-        "wheelbase": "2649",
-        "weight": "1695",
-        "bootSpace": "113",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "245/35 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4430",
+            "width": "1941",
+            "height": "1240",
+            "wheelbase": "2649",
+            "weight": "1695",
+            "bootSpace": "113"
           },
-          {
-            "width": "295",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "295/35 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "295/35 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -478,49 +482,53 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4440",
-        "width": "1905",
-        "height": "1252",
-        "wheelbase": "2649",
-        "weight": "1635",
-        "bootSpace": "99",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "40",
-            "diameter": "18",
-            "raw": "235/40 R18"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4440",
+            "width": "1905",
+            "height": "1252",
+            "wheelbase": "2649",
+            "weight": "1635",
+            "bootSpace": "99"
           },
-          {
-            "width": "285",
-            "aspectRatio": "35",
-            "diameter": "18",
-            "raw": "285/35 R18"
-          },
-          {
-            "width": "235",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "235/35 R19"
-          },
-          {
-            "width": "295",
-            "aspectRatio": "30",
-            "diameter": "19",
-            "raw": "295/30 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "40",
+                "diameter": "18",
+                "raw": "235/40 R18"
+              },
+              {
+                "width": "285",
+                "aspectRatio": "35",
+                "diameter": "18",
+                "raw": "285/35 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "235/35 R19"
+              },
+              {
+                "width": "295",
+                "aspectRatio": "30",
+                "diameter": "19",
+                "raw": "295/30 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

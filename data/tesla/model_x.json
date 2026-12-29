@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "5057",
-        "width": "1999",
-        "height": "1679",
-        "wheelbase": "2964",
-        "weight": "2352",
-        "bootSpace": "425",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "255",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "255/45 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5057",
+            "width": "1999",
+            "height": "1679",
+            "wheelbase": "2964",
+            "weight": "2352",
+            "bootSpace": "425"
           },
-          {
-            "width": "265",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "265/45 R20"
-          },
-          {
-            "width": "275",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "275/45 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "255/45 R20"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "265/45 R20"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "275/45 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -183,37 +187,41 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "5037",
-        "width": "2271",
-        "height": "1684",
-        "wheelbase": "2964",
-        "weight": "2390",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "265",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "265/45 R20"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5037",
+            "width": "2271",
+            "height": "1684",
+            "wheelbase": "2964",
+            "weight": "2390",
+            "bootSpace": ""
           },
-          {
-            "width": "275",
-            "aspectRatio": "45",
-            "diameter": "20",
-            "raw": "275/45 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "265",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "265/45 R20"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "45",
+                "diameter": "20",
+                "raw": "275/45 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

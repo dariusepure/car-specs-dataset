@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Transverse",
-      "dimensions": {
-        "length": "4580",
-        "width": "1849",
-        "height": "1699",
-        "wheelbase": "2710",
-        "weight": "1936",
-        "bootSpace": "371",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "215",
-            "aspectRatio": "70",
-            "diameter": "16",
-            "raw": "215/70 R16"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4580",
+            "width": "1849",
+            "height": "1699",
+            "wheelbase": "2710",
+            "weight": "1936",
+            "bootSpace": "371"
           },
-          {
-            "width": "235",
-            "aspectRatio": "60",
-            "diameter": "17",
-            "raw": "235/60 R17"
-          },
-          {
-            "width": "235",
-            "aspectRatio": "55",
-            "diameter": "18",
-            "raw": "235/55 R18"
-          },
-          {
-            "width": "235",
-            "aspectRatio": "50",
-            "diameter": "19",
-            "raw": "235/50 R19"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "215",
+                "aspectRatio": "70",
+                "diameter": "16",
+                "raw": "215/70 R16"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "60",
+                "diameter": "17",
+                "raw": "235/60 R17"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "55",
+                "diameter": "18",
+                "raw": "235/55 R18"
+              },
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "19",
+                "raw": "235/50 R19"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

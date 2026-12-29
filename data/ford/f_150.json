@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5885",
-        "width": "2431",
-        "height": "1920",
-        "wheelbase": "3693",
-        "weight": "2540",
-        "bootSpace": "399",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Solid Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "245/70 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5885",
+            "width": "2431",
+            "height": "1920",
+            "wheelbase": "3693",
+            "weight": "2540",
+            "bootSpace": "399"
           },
-          {
-            "width": "265",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "265/70 R17"
-          },
-          {
-            "width": "265",
-            "aspectRatio": "60",
-            "diameter": "18",
-            "raw": "265/60 R18"
-          },
-          {
-            "width": "275",
-            "aspectRatio": "65",
-            "diameter": "18",
-            "raw": "275/65 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Solid Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "245/70 R17"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "265/70 R17"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "60",
+                "diameter": "18",
+                "raw": "265/60 R18"
+              },
+              {
+                "width": "275",
+                "aspectRatio": "65",
+                "diameter": "18",
+                "raw": "275/65 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -531,49 +535,53 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5890",
-        "width": "2004",
-        "height": "1887",
-        "wheelbase": "3670",
-        "weight": "1837",
-        "bootSpace": "1495",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "235/70 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5890",
+            "width": "2004",
+            "height": "1887",
+            "wheelbase": "3670",
+            "weight": "1837",
+            "bootSpace": "1495"
           },
-          {
-            "width": "245",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "245/70 R17"
-          },
-          {
-            "width": "265",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "265/70 R17"
-          },
-          {
-            "width": "315",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "315/70 R17"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "235/70 R17"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "245/70 R17"
+              },
+              {
+                "width": "265",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "265/70 R17"
+              },
+              {
+                "width": "315",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "315/70 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -1237,31 +1245,35 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5364",
-        "width": "2004",
-        "height": "1920",
-        "wheelbase": "3518",
-        "weight": "2348",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "70",
-            "diameter": "17",
-            "raw": "235/70 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5364",
+            "width": "2004",
+            "height": "1920",
+            "wheelbase": "3518",
+            "weight": "2348",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "70",
+                "diameter": "17",
+                "raw": "235/70 R17"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
@@ -1591,24 +1603,28 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "5255",
-        "width": "2004",
-        "height": "1847",
-        "wheelbase": "3045",
-        "weight": "1809",
-        "bootSpace": "",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "5255",
+            "width": "2004",
+            "height": "1847",
+            "wheelbase": "3045",
+            "weight": "1809",
+            "bootSpace": ""
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

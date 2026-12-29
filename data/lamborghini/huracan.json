@@ -8,49 +8,53 @@
       ],
       "enginePosition": "Middle",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4460",
-        "width": "1923",
-        "height": "1166",
-        "wheelbase": "2619",
-        "weight": "1422",
-        "bootSpace": "99",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "245",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "245/35 R19"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4460",
+            "width": "1923",
+            "height": "1166",
+            "wheelbase": "2619",
+            "weight": "1422",
+            "bootSpace": "99"
           },
-          {
-            "width": "305",
-            "aspectRatio": "35",
-            "diameter": "19",
-            "raw": "305/35 R19"
-          },
-          {
-            "width": "245",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "245/30 R20"
-          },
-          {
-            "width": "305",
-            "aspectRatio": "30",
-            "diameter": "20",
-            "raw": "305/30 R20"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "245",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "245/35 R19"
+              },
+              {
+                "width": "305",
+                "aspectRatio": "35",
+                "diameter": "19",
+                "raw": "305/35 R19"
+              },
+              {
+                "width": "245",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "245/30 R20"
+              },
+              {
+                "width": "305",
+                "aspectRatio": "30",
+                "diameter": "20",
+                "raw": "305/30 R20"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

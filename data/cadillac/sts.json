@@ -8,43 +8,47 @@
       ],
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "4986",
-        "width": "1844",
-        "height": "1463",
-        "wheelbase": "2957",
-        "weight": "1787",
-        "bootSpace": "459",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Ventilated Discs",
-        "rearBrakes": "Ventilated Discs",
-        "tires": [
-          {
-            "width": "235",
-            "aspectRatio": "50",
-            "diameter": "17",
-            "raw": "235/50 R17"
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "4986",
+            "width": "1844",
+            "height": "1463",
+            "wheelbase": "2957",
+            "weight": "1787",
+            "bootSpace": "459"
           },
-          {
-            "width": "255",
-            "aspectRatio": "45",
-            "diameter": "17",
-            "raw": "255/45 R17"
-          },
-          {
-            "width": "255",
-            "aspectRatio": "45",
-            "diameter": "18",
-            "raw": "255/45 R18"
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Ventilated Discs",
+            "rearBrakes": "Ventilated Discs",
+            "tires": [
+              {
+                "width": "235",
+                "aspectRatio": "50",
+                "diameter": "17",
+                "raw": "235/50 R17"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "17",
+                "raw": "255/45 R17"
+              },
+              {
+                "width": "255",
+                "aspectRatio": "45",
+                "diameter": "18",
+                "raw": "255/45 R18"
+              }
+            ]
           }
-        ]
-      },
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,

@@ -9,24 +9,28 @@
       ],
       "enginePosition": "Rear",
       "engineLayout": "Longitudinal",
-      "dimensions": {
-        "length": "3053",
-        "width": "1377",
-        "height": "1336",
-        "wheelbase": "1839",
-        "weight": "580",
-        "bootSpace": "99",
-        "numberOfSeats": "",
-        "numberOfDoors": "",
-        "vehicleType": ""
-      },
-      "chassis": {
-        "frontSuspension": "",
-        "rearSuspension": "",
-        "frontBrakes": "Drums",
-        "rearBrakes": "Drums",
-        "tires": []
-      },
+      "bodyStyles": [
+        {
+          "type": "",
+          "numberOfDoors": "",
+          "numberOfSeats": "",
+          "dimensions": {
+            "length": "3053",
+            "width": "1377",
+            "height": "1336",
+            "wheelbase": "1839",
+            "weight": "580",
+            "bootSpace": "99"
+          },
+          "chassis": {
+            "frontSuspension": "",
+            "rearSuspension": "",
+            "frontBrakes": "Drums",
+            "rearBrakes": "Drums",
+            "tires": []
+          }
+        }
+      ],
       "safety": {
         "airbags": [],
         "euroncapStars": null,
