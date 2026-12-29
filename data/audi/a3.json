@@ -33,6 +33,19 @@
           }
         ]
       },
+      "safety": {
+        "airbags": [],
+        "euroncapStars": null,
+        "abs": true,
+        "esp": true,
+        "tractionControl": true,
+        "tpms": true,
+        "isofix": true,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
+      },
       "engines": {
         "1.5L": [
           {
@@ -492,6 +505,21 @@
             "raw": "225/45 R17"
           }
         ]
+      },
+      "safety": {
+        "airbags": [
+          7
+        ],
+        "euroncapStars": 5,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       },
       "engines": {
         "1.0 TFSI": [
@@ -2598,6 +2626,21 @@
             "raw": "225/45 R17"
           }
         ]
+      },
+      "safety": {
+        "airbags": [
+          6
+        ],
+        "euroncapStars": 4,
+        "abs": true,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       },
       "engines": {
         "1.2 TFSI": [
@@ -4838,6 +4881,22 @@
         "frontBrakes": "Ventilated Discs",
         "rearBrakes": "Solid Discs",
         "tires": []
+      },
+      "safety": {
+        "airbags": [
+          2,
+          4
+        ],
+        "euroncapStars": 4,
+        "abs": null,
+        "esp": null,
+        "tractionControl": null,
+        "tpms": null,
+        "isofix": null,
+        "laneAssist": null,
+        "aeb": null,
+        "blindSpot": null,
+        "adaptiveCruise": null
       },
       "engines": {
         "1.6L": [
