@@ -45,7 +45,8 @@
             "top": "150",
             "acc": "9.7",
             "fsys": "Electric",
-            "name": "100 KWh (136 HP)"
+            "name": "100 KWh (136 HP)",
+            "engineCode": ""
           }
         ],
         "BlueHDI": [
@@ -59,7 +60,8 @@
             "euro": "Euro 6",
             "fsys": "Common Rail",
             "name": "BlueHDI 6MT Start&Stop (110 HP)",
-            "cc": "1499"
+            "cc": "1499",
+            "engineCode": ""
           }
         ],
         "BlueHDi 130": [
@@ -68,7 +70,8 @@
             "y0": "2023",
             "euro": "Euro 6",
             "name": "BlueHDi 130 Start & Stop 8AT",
-            "cc": "1499"
+            "cc": "1499",
+            "engineCode": ""
           }
         ],
         "PureTech": [
@@ -82,7 +85,8 @@
             "euro": "Euro 6",
             "fsys": "Direct Injection",
             "name": "PureTech 6MT Start&Stop (100 HP)",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           },
           {
             "hp": "130",
@@ -94,7 +98,8 @@
             "euro": "Euro 6",
             "fsys": "Direct Injection",
             "name": "PureTech 6MT Start&Stop (130 HP)",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           },
           {
             "hp": "130",
@@ -106,7 +111,8 @@
             "euro": "Euro 6",
             "fsys": "Direct Injection",
             "name": "PureTech 8AT Start&Stop (130 HP)",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           },
           {
             "hp": "130",
@@ -118,7 +124,8 @@
             "euro": "Euro 6",
             "fsys": "Common Rail",
             "name": "PureTech 8AT Start&Stop (130 HP)",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           },
           {
             "hp": "155",
@@ -130,7 +137,8 @@
             "euro": "Euro 6",
             "fsys": "Direct Injection",
             "name": "PureTech 8AT Start&Stop (155 HP)",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           }
         ],
         "PureTech 100": [
@@ -139,7 +147,8 @@
             "y0": "2023",
             "euro": "Euro 6",
             "name": "PureTech 100 Start & Stop 6MT",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           }
         ],
         "PureTech 130": [
@@ -148,7 +157,8 @@
             "y0": "2023",
             "euro": "Euro 6",
             "name": "PureTech 130 8AT",
-            "cc": "1199"
+            "cc": "1199",
+            "engineCode": ""
           }
         ]
       }
@@ -231,7 +241,8 @@
             "acc": "14.9",
             "tank": "50.0",
             "fsys": "Multipoint Injection",
-            "name": "1.2L PureTech 5MT FWD (82 HP)"
+            "name": "1.2L PureTech 5MT FWD (82 HP)",
+            "engineCode": ""
           },
           {
             "hp": "110",
@@ -253,7 +264,8 @@
             "acc": "10.3",
             "tank": "50.0",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.2L PureTech 5MT FWD (110 HP)"
+            "name": "1.2L PureTech 5MT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "110",
@@ -275,7 +287,8 @@
             "acc": "10.9",
             "tank": "50.0",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.2L PureTech 6AT FWD (110 HP)"
+            "name": "1.2L PureTech 6AT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "110",
@@ -296,7 +309,8 @@
             "acc": "11.5",
             "tank": "54.9",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.2L PureTech 6MT FWD (110 HP)"
+            "name": "1.2L PureTech 6MT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "130",
@@ -317,7 +331,8 @@
             "acc": "10.2",
             "tank": "54.9",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.2L PureTech 6AT FWD (130 HP)"
+            "name": "1.2L PureTech 6AT FWD (130 HP)",
+            "engineCode": ""
           },
           {
             "hp": "130",
@@ -339,7 +354,8 @@
             "acc": "9.1",
             "tank": "50.0",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.2L PureTech 6MT FWD (130 HP)"
+            "name": "1.2L PureTech 6MT FWD (130 HP)",
+            "engineCode": ""
           }
         ],
         "1.2 VTi": [
@@ -363,7 +379,8 @@
             "acc": "12.9",
             "tank": "45.0",
             "fsys": "Multipoint Fuel Injection",
-            "name": "1.2L VTi 5MT FWD (75 HP)"
+            "name": "1.2L VTi 5MT FWD (75 HP)",
+            "engineCode": ""
           },
           {
             "hp": "82",
@@ -385,7 +402,8 @@
             "acc": "15",
             "tank": "45.0",
             "fsys": "Multipoint Fuel Injection",
-            "name": "1.2L VTi 5AT FWD (82 HP)"
+            "name": "1.2L VTi 5AT FWD (82 HP)",
+            "engineCode": ""
           },
           {
             "hp": "82",
@@ -407,7 +425,8 @@
             "acc": "12.9",
             "tank": "45.0",
             "fsys": "Multipoint Fuel Injection",
-            "name": "1.2L VTi 5MT FWD (82 HP)"
+            "name": "1.2L VTi 5MT FWD (82 HP)",
+            "engineCode": ""
           },
           {
             "hp": "110",
@@ -429,7 +448,8 @@
             "acc": "9.3",
             "tank": "45.0",
             "fsys": "Direct Injection",
-            "name": "1.2L VTi 5MT FWD (110 HP)"
+            "name": "1.2L VTi 5MT FWD (110 HP)",
+            "engineCode": ""
           }
         ],
         "1.4 VTi": [
@@ -453,7 +473,8 @@
             "acc": "11.4",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.4L VTi 5MT FWD (95 HP)"
+            "name": "1.4L VTi 5MT FWD (95 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 BlueHDi": [
@@ -477,7 +498,8 @@
             "acc": "11.8",
             "tank": "50.0",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L BlueHDi 5MT FWD (100 HP)"
+            "name": "1.6L BlueHDi 5MT FWD (100 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -498,7 +520,8 @@
             "acc": "12.6",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L BlueHDi 6MT FWD (120 HP)"
+            "name": "1.6L BlueHDi 6MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 BlueHDI": [
@@ -521,7 +544,8 @@
             "acc": "12.7",
             "tank": "54.9",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L BlueHDI 5MT FWD (100 HP)"
+            "name": "1.6L BlueHDI 5MT FWD (100 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -542,7 +566,8 @@
             "acc": "11.2",
             "tank": "54.9",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L BlueHDI 6AT FWD (120 HP)"
+            "name": "1.6L BlueHDI 6AT FWD (120 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -563,7 +588,8 @@
             "acc": "11.3",
             "tank": "54.9",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L BlueHDI 6MT FWD (120 HP)"
+            "name": "1.6L BlueHDI 6MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 e-HDI": [
@@ -587,7 +613,8 @@
             "acc": "11.4",
             "tank": "45.0",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L e-HDI 6AT FWD (92 HP)"
+            "name": "1.6L e-HDI 6AT FWD (92 HP)",
+            "engineCode": ""
           },
           {
             "hp": "114",
@@ -608,7 +635,8 @@
             "acc": "11.8",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L e-HDI 6MT FWD (115 HP)"
+            "name": "1.6L e-HDI 6MT FWD (115 HP)",
+            "engineCode": ""
           },
           {
             "hp": "114",
@@ -629,7 +657,8 @@
             "acc": "12.3",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L e-HDI 6AT FWD (115 HP)"
+            "name": "1.6L e-HDI 6AT FWD (115 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 e-HDi": [
@@ -653,7 +682,8 @@
             "acc": "11.2",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L e-HDi 6AT FWD (110 HP)"
+            "name": "1.6L e-HDi 6AT FWD (110 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 eHDi": [
@@ -677,7 +707,8 @@
             "acc": "14.6",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L eHDi 6AT FWD (112 HP)"
+            "name": "1.6L eHDi 6AT FWD (112 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 HDI": [
@@ -700,7 +731,8 @@
             "acc": "12.9",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDI 6MT FWD (90 HP)"
+            "name": "1.6L HDI 6MT FWD (90 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 HDi": [
@@ -724,7 +756,8 @@
             "acc": "12.9",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 5MT FWD (90 HP)"
+            "name": "1.6L HDi 5MT FWD (90 HP)",
+            "engineCode": ""
           },
           {
             "hp": "112",
@@ -746,7 +779,8 @@
             "acc": "14.6",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 6AT FWD (112 HP)"
+            "name": "1.6L HDi 6AT FWD (112 HP)",
+            "engineCode": ""
           },
           {
             "hp": "112",
@@ -768,7 +802,8 @@
             "acc": "14.2",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 6MT FWD (112 HP)"
+            "name": "1.6L HDi 6MT FWD (112 HP)",
+            "engineCode": ""
           },
           {
             "hp": "116",
@@ -790,7 +825,8 @@
             "acc": "11.6",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi FAP 6MT AWD (115 HP)"
+            "name": "1.6L HDi FAP 6MT AWD (115 HP)",
+            "engineCode": ""
           },
           {
             "hp": "116",
@@ -812,7 +848,8 @@
             "acc": "10.8",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi FAP 6MT FWD (115 HP)"
+            "name": "1.6L HDi FAP 6MT FWD (115 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 THP": [
@@ -836,7 +873,8 @@
             "acc": "8.7",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 6AT FWD (155 HP)"
+            "name": "1.6L THP 6AT FWD (155 HP)",
+            "engineCode": ""
           },
           {
             "hp": "156",
@@ -857,7 +895,8 @@
             "acc": "9",
             "tank": "57.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 6MT FWD (155 HP)"
+            "name": "1.6L THP 6MT FWD (155 HP)",
+            "engineCode": ""
           },
           {
             "hp": "165",
@@ -878,7 +917,8 @@
             "acc": "8.4",
             "tank": "54.9",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 6AT FWD (165 HP)"
+            "name": "1.6L THP 6AT FWD (165 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 VTi": [
@@ -901,7 +941,8 @@
             "acc": "12.3",
             "tank": "57.2",
             "fsys": "Direct Injection",
-            "name": "1.6L VTi 5MT FWD (120 HP)"
+            "name": "1.6L VTi 5MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6i VTi": [
@@ -925,7 +966,8 @@
             "acc": "10.8",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6i VTi 5MT FWD (120 HP)"
+            "name": "1.6i VTi 5MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6L": [
@@ -949,7 +991,8 @@
             "acc": "11.3",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 5MT FWD (115 HP)"
+            "name": "1.6L 5MT FWD (115 HP)",
+            "engineCode": ""
           }
         ],
         "1.8 HDi": [
@@ -973,7 +1016,8 @@
             "acc": "11.5",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.8L HDi FAP 6MT AWD (150 HP)"
+            "name": "1.8L HDi FAP 6MT AWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -995,7 +1039,8 @@
             "acc": "10.8",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.8L HDi FAP 6MT FWD (150 HP)"
+            "name": "1.8L HDi FAP 6MT FWD (150 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 BlueHDI": [
@@ -1018,7 +1063,8 @@
             "acc": "10.1",
             "tank": "54.9",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L BlueHDI 6AT FWD (150 HP)"
+            "name": "2.0L BlueHDI 6AT FWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1039,7 +1085,8 @@
             "acc": "9.7",
             "tank": "54.9",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L BlueHDI 6MT FWD (150 HP)"
+            "name": "2.0L BlueHDI 6MT FWD (150 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 BlueHDi": [
@@ -1062,7 +1109,8 @@
             "acc": "10.9",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L BlueHDi 6AT FWD (150 HP)"
+            "name": "2.0L BlueHDi 6AT FWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1083,7 +1131,8 @@
             "acc": "10.9",
             "tank": "57.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L BlueHDi 6MT FWD (150 HP)"
+            "name": "2.0L BlueHDi 6MT FWD (150 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 HDi": [
@@ -1107,7 +1156,8 @@
             "acc": "8.6",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6MT FWD (150 HP)"
+            "name": "2.0L HDi 6MT FWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1129,7 +1179,8 @@
             "acc": "10.7",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6MT FWD (150 HP)"
+            "name": "2.0L HDi 6MT FWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "163",
@@ -1151,7 +1202,8 @@
             "acc": "11.5",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6AT FWD (163 HP)"
+            "name": "2.0L HDi 6AT FWD (163 HP)",
+            "engineCode": ""
           }
         ]
       }
@@ -1233,7 +1285,8 @@
             "acc": "12.8",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.4L 16V 5MT FWD (88 HP)"
+            "name": "1.4L 16V 5MT FWD (88 HP)",
+            "engineCode": ""
           }
         ],
         "1.4L": [
@@ -1257,7 +1310,8 @@
             "acc": "14",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.4L 5MT FWD (88 HP)"
+            "name": "1.4L 5MT FWD (88 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 16V": [
@@ -1278,7 +1332,8 @@
             "top": "194",
             "acc": "10.6",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 16V Bioflex FWD (113 HP)"
+            "name": "1.6L 16V Bioflex FWD (113 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -1299,7 +1354,8 @@
             "acc": "10",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 16V 5MT FWD (120 HP)"
+            "name": "1.6L 16V 5MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 16v": [
@@ -1323,7 +1379,8 @@
             "acc": "11.8",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 16v 5MT (110 HP)"
+            "name": "1.6L 16v 5MT (110 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 HDi": [
@@ -1346,7 +1403,8 @@
             "acc": "12.5",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 5MT FWD (92 HP)"
+            "name": "1.6L HDi 5MT FWD (92 HP)",
+            "engineCode": ""
           },
           {
             "hp": "90",
@@ -1368,7 +1426,8 @@
             "acc": "13.9",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 5MT FWD (90 HP)"
+            "name": "1.6L HDi 5MT FWD (90 HP)",
+            "engineCode": ""
           },
           {
             "hp": "109",
@@ -1389,7 +1448,8 @@
             "acc": "11.2",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 6AT FWD (110 HP)"
+            "name": "1.6L HDi 6AT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "109",
@@ -1411,7 +1471,8 @@
             "acc": "11.2",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 6AT FWD (110 HP)"
+            "name": "1.6L HDi 6AT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "110",
@@ -1432,7 +1493,8 @@
             "top": "192",
             "acc": "12.4",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDi 5MT FWD (110 HP)"
+            "name": "1.6L HDi 5MT FWD (110 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 HDiF": [
@@ -1456,7 +1518,8 @@
             "acc": "12.5",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDiF 5MT FWD (110 HP)"
+            "name": "1.6L HDiF 5MT FWD (110 HP)",
+            "engineCode": ""
           },
           {
             "hp": "109",
@@ -1477,7 +1540,8 @@
             "acc": "13.2",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "1.6L HDiF 6AT FWD (110 HP)"
+            "name": "1.6L HDiF 6AT FWD (110 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 THP": [
@@ -1501,7 +1565,8 @@
             "acc": "10.7",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 4AT FWD (140 HP)"
+            "name": "1.6L THP 4AT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1523,7 +1588,8 @@
             "acc": "10",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 6AT FWD (150 HP)"
+            "name": "1.6L THP 6AT FWD (150 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1544,7 +1610,8 @@
             "acc": "8.4",
             "tank": "60.2",
             "fsys": "Turbocharged Direct Injection",
-            "name": "1.6L THP 6MT FWD (150 HP)"
+            "name": "1.6L THP 6MT FWD (150 HP)",
+            "engineCode": ""
           }
         ],
         "1.6 VTi": [
@@ -1568,7 +1635,8 @@
             "acc": "11.9",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L VTi 4AT FWD (120 HP)"
+            "name": "1.6L VTi 4AT FWD (120 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -1590,7 +1658,8 @@
             "acc": "10",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6 VTi 5MT FWD (120 HP)"
+            "name": "1.6 VTi 5MT FWD (120 HP)",
+            "engineCode": ""
           },
           {
             "hp": "120",
@@ -1612,7 +1681,8 @@
             "acc": "12.1",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L VTi 5MT FWD (120 HP)"
+            "name": "1.6L VTi 5MT FWD (120 HP)",
+            "engineCode": ""
           }
         ],
         "1.6L": [
@@ -1635,7 +1705,8 @@
             "acc": "13.1",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 4AT FWD (109 HP)"
+            "name": "1.6L 4AT FWD (109 HP)",
+            "engineCode": ""
           },
           {
             "hp": "109",
@@ -1657,7 +1728,8 @@
             "acc": "10.6",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.6L 5MT FWD (109 HP)"
+            "name": "1.6L 5MT FWD (109 HP)",
+            "engineCode": ""
           }
         ],
         "1.8L": [
@@ -1681,7 +1753,8 @@
             "acc": "12.7",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "1.8L 5MT FWD (125 HP)"
+            "name": "1.8L 5MT FWD (125 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 16V": [
@@ -1703,7 +1776,8 @@
             "top": "208",
             "acc": "10.1",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 16V 5MT FWD (136 HP)"
+            "name": "2.0L 16V 5MT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -1723,7 +1797,8 @@
             "top": "208",
             "acc": "10.1",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 16V 5MT FWD (140 HP)"
+            "name": "2.0L 16V 5MT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "177",
@@ -1744,7 +1819,8 @@
             "acc": "8.3",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 16V 5MT FWD (180 HP)"
+            "name": "2.0L 16V 5MT FWD (180 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 16v": [
@@ -1768,7 +1844,8 @@
             "acc": "9.3",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 16v 5MT (143 HP)"
+            "name": "2.0L 16v 5MT (143 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 HDi": [
@@ -1790,7 +1867,8 @@
             "top": "206",
             "acc": "11.4",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6AT FWD (136 HP)"
+            "name": "2.0L HDi 6AT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "136",
@@ -1811,7 +1889,8 @@
             "top": "208",
             "acc": "10.5",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6MT FWD (136 HP)"
+            "name": "2.0L HDi 6MT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -1832,7 +1911,8 @@
             "acc": "9.7",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6MT FWD (140 HP)"
+            "name": "2.0L HDi 6MT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -1854,7 +1934,8 @@
             "acc": "11",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6AT FWD (140 HP)"
+            "name": "2.0L HDi 6AT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -1875,7 +1956,8 @@
             "top": "207",
             "acc": "9.7",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDi 6MT FWD (140 HP)"
+            "name": "2.0L HDi 6MT FWD (140 HP)",
+            "engineCode": ""
           }
         ],
         "2.0 HDiF": [
@@ -1899,7 +1981,8 @@
             "acc": "12.4",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDiF 6AT FWD (136 HP)"
+            "name": "2.0L HDiF 6AT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "136",
@@ -1920,7 +2003,8 @@
             "acc": "11.4",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDiF 6AT FWD (136 HP)"
+            "name": "2.0L HDiF 6AT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "136",
@@ -1942,7 +2026,8 @@
             "acc": "10.5",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDiF 6MT FWD (136 HP)"
+            "name": "2.0L HDiF 6MT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "150",
@@ -1964,7 +2049,8 @@
             "acc": "10.7",
             "tank": "60.2",
             "fsys": "Turbocharged Common Rail",
-            "name": "2.0L HDiF 6MT FWD (150 HP)"
+            "name": "2.0L HDiF 6MT FWD (150 HP)",
+            "engineCode": ""
           }
         ],
         "2.0L": [
@@ -1988,7 +2074,8 @@
             "acc": "9.2",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 5MT FWD (136 HP)"
+            "name": "2.0L 5MT FWD (136 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -2009,7 +2096,8 @@
             "acc": "11",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 4AT FWD (140 HP)"
+            "name": "2.0L 4AT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -2030,7 +2118,8 @@
             "acc": "10",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 5MT FWD (140 HP)"
+            "name": "2.0L 5MT FWD (140 HP)",
+            "engineCode": ""
           },
           {
             "hp": "140",
@@ -2052,7 +2141,8 @@
             "acc": "12.1",
             "tank": "60.2",
             "fsys": "Multipoint Injection",
-            "name": "2.0L 6AT FWD (140 HP)"
+            "name": "2.0L 6AT FWD (140 HP)",
+            "engineCode": ""
           }
         ]
       }

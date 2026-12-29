@@ -55,7 +55,7 @@ car-specs-dataset/
         "tires": [{ "width": "...", "aspectRatio": "...", "diameter": "...", "raw": "..." }]
       },
       "engines": {
-        "<engineBadge>": [{ "name": "...", "hp": "...", "kw": "...", "cc": "...", "tq": "...", "fuel": "...", "cyl": "...", "gb": "...", "drv": "...", "y0": "...", "y1": "...", "euro": "...", "comb": "...", "city": "...", "hwy": "...", "co2": "...", "top": "...", "acc": "...", "tank": "...", "fsys": "..." }]
+        "<engineBadge>": [{ "name": "...", "engineCode": "...", "hp": "...", "kw": "...", "cc": "...", "tq": "...", "fuel": "...", "cyl": "...", "gb": "...", "drv": "...", "y0": "...", "y1": "...", "euro": "...", "comb": "...", "city": "...", "hwy": "...", "co2": "...", "top": "...", "acc": "...", "tank": "...", "fsys": "..." }]
       }
     }
   }
