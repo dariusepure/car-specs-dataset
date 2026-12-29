@@ -15,9 +15,9 @@
         "wheelbase": "2918",
         "weight": "1723",
         "bootSpace": "886",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -30,6 +30,12 @@
             "aspectRatio": "60",
             "diameter": "16",
             "raw": "205/60 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
           }
         ]
       },
@@ -85,7 +91,7 @@
             "co2": "143",
             "top": "195",
             "acc": "10.9",
-            "tank": "70.0"
+            "tank": "73.0"
           },
           {
             "engineCode": "CBBB",

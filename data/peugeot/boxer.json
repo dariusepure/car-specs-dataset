@@ -9,22 +9,29 @@
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
+        "length": "6670",
+        "width": "2100",
+        "height": "3330",
         "wheelbase": "",
-        "weight": "",
+        "weight": "2390",
         "bootSpace": "",
-        "numberOfSeats": "",
+        "numberOfSeats": "3",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Chassis Cab"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "",
         "rearBrakes": "",
-        "tires": []
+        "tires": [
+          {
+            "width": "225",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "225/75 R16"
+          }
+        ]
       },
       "engines": {
         "2.2 BlueHDi": [
@@ -52,6 +59,33 @@
             "top": "",
             "acc": "",
             "tank": ""
+          }
+        ],
+        "2.0 BlueHDi": [
+          {
+            "engineCode": "DW10FUD",
+            "hp": "163",
+            "kw": "120",
+            "cc": "1997",
+            "tq": "350",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "2019",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "160",
+            "acc": "",
+            "tank": "80.0"
           }
         ]
       }

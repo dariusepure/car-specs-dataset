@@ -56,6 +56,68 @@
           }
         ]
       }
+    },
+    "Mk2 (2001-2014)": {
+      "manufacturingCountries": [
+        "United Kingdom",
+        "Spain"
+      ],
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
+      "dimensions": {
+        "length": "5182",
+        "width": "1904",
+        "height": "1954",
+        "wheelbase": "3498",
+        "weight": "2073",
+        "bootSpace": "",
+        "numberOfSeats": "9",
+        "numberOfDoors": "4",
+        "vehicleType": "Van"
+      },
+      "chassis": {
+        "frontSuspension": "",
+        "rearSuspension": "",
+        "frontBrakes": "Ventilated Discs",
+        "rearBrakes": "Solid Discs",
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "215/65 R16"
+          }
+        ]
+      },
+      "engines": {
+        "2.0 dCi": [
+          {
+            "engineCode": "M9R",
+            "hp": "114",
+            "kw": "84",
+            "cc": "1995",
+            "tq": "290",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2006",
+            "y1": "2014",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "175",
+            "top": "160",
+            "acc": "",
+            "tank": "80.0"
+          }
+        ]
+      }
     }
   }
 }

@@ -10,25 +10,65 @@
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
+        "length": "4500",
+        "width": "1855",
+        "height": "1816",
         "wheelbase": "",
-        "weight": "",
+        "weight": "1643",
         "bootSpace": "",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "",
         "rearBrakes": "",
-        "tires": []
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "55",
+            "diameter": "17",
+            "raw": "215/55 R17"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "205/60 R16"
+          }
+        ]
       },
       "engines": {
-        "TDI": [
+        "TSI": [
+          {
+            "engineCode": "",
+            "hp": "114",
+            "kw": "84",
+            "cc": "1498",
+            "tq": "",
+            "fuel": "Petrol",
+            "cylinderLayout": "",
+            "numberOfCylinders": "",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "",
+            "gears": "",
+            "drv": "",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
+          }
+        ],
+        "2.0 TDI": [
           {
             "engineCode": "",
             "hp": "74",
@@ -55,9 +95,9 @@
             "tank": ""
           },
           {
-            "engineCode": "",
-            "hp": "120",
-            "kw": "88",
+            "engineCode": "DTRC",
+            "hp": "122",
+            "kw": "90",
             "cc": "1968",
             "tq": "",
             "fuel": "Diesel",
@@ -74,37 +114,10 @@
             "comb": "",
             "city": "",
             "hwy": "",
-            "co2": "",
-            "top": "",
+            "co2": "137",
+            "top": "186",
             "acc": "",
-            "tank": ""
-          }
-        ],
-        "TSI": [
-          {
-            "engineCode": "",
-            "hp": "114",
-            "kw": "84",
-            "cc": "1498",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": ""
+            "tank": "52.5"
           }
         ]
       }

@@ -92,7 +92,7 @@
             "engineCode": "",
             "hp": "150",
             "kw": "110",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "350",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -117,7 +117,7 @@
             "engineCode": "",
             "hp": "150",
             "kw": "110",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -142,7 +142,7 @@
             "engineCode": "",
             "hp": "190",
             "kw": "140",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -167,7 +167,7 @@
             "engineCode": "",
             "hp": "190",
             "kw": "140",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -192,7 +192,7 @@
             "engineCode": "",
             "hp": "240",
             "kw": "177",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -534,9 +534,9 @@
         "wheelbase": "2850",
         "weight": "1605",
         "bootSpace": "328",
-        "numberOfSeats": "",
+        "numberOfSeats": "7",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "MPV"
       },
       "chassis": {
         "frontSuspension": "",
@@ -549,6 +549,12 @@
             "aspectRatio": "60",
             "diameter": "16",
             "raw": "215/60 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "225/50 R17"
           }
         ]
       },
@@ -713,7 +719,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "UFWA",
             "hp": "140",
             "kw": "103",
             "cc": "1997",
@@ -726,7 +732,7 @@
             "gearboxType": "Automatic",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 4",
+            "euro": "Euro 5",
             "y0": "2006",
             "y1": "2016",
             "comb": "5.7",
@@ -738,7 +744,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "UFWA",
             "hp": "140",
             "kw": "103",
             "cc": "1997",
@@ -751,7 +757,7 @@
             "gearboxType": "Manual",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 4",
+            "euro": "Euro 5",
             "y0": "2006",
             "y1": "2016",
             "comb": "6.5",

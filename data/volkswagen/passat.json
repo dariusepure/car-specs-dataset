@@ -225,9 +225,9 @@
         "wheelbase": "2791",
         "weight": "1505",
         "bootSpace": "651",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -574,7 +574,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "DCXA",
             "hp": "120",
             "kw": "88",
             "cc": "1598",
@@ -599,7 +599,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "DCXA",
             "hp": "120",
             "kw": "88",
             "cc": "1598",
@@ -624,7 +624,7 @@
             "tank": "59.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "DCXA",
             "hp": "120",
             "kw": "88",
             "cc": "1598",
@@ -646,56 +646,6 @@
             "co2": "104",
             "top": "204",
             "acc": "11",
-            "tank": "65.9"
-          },
-          {
-            "engineCode": "CBAB",
-            "hp": "140",
-            "kw": "103",
-            "cc": "1968",
-            "tq": "320",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "",
-            "comb": "4",
-            "city": "4.5",
-            "hwy": "3.7",
-            "co2": "103",
-            "top": "206",
-            "acc": "10.8",
-            "tank": "65.9"
-          },
-          {
-            "engineCode": "",
-            "hp": "190",
-            "kw": "140",
-            "cc": "1598",
-            "tq": "400",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "Common Rail",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "5.3",
-            "city": "6.6",
-            "hwy": "4.5",
-            "co2": "120",
-            "top": "241",
-            "acc": "11.9",
             "tank": "65.9"
           }
         ],
@@ -753,7 +703,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -778,7 +728,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -803,7 +753,7 @@
             "tank": "59.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -828,7 +778,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -853,7 +803,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -878,7 +828,7 @@
             "tank": "65.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -903,7 +853,7 @@
             "tank": "59.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "CRLB",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -1126,6 +1076,31 @@
             "top": "241",
             "acc": "6.9",
             "tank": "65.9"
+          },
+          {
+            "engineCode": "DTRA",
+            "hp": "122",
+            "kw": "90",
+            "cc": "1968",
+            "tq": "250",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "2023",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "124",
+            "top": "204",
+            "acc": "",
+            "tank": "59.0"
           }
         ],
         "2.0 TSI": [
@@ -1271,9 +1246,9 @@
         "wheelbase": "2713",
         "weight": "1465",
         "bootSpace": "603",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -1316,6 +1291,18 @@
             "aspectRatio": "45",
             "diameter": "18",
             "raw": "235/45 R18"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "195/60 R16"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "205/50 R17"
           }
         ]
       },
@@ -1421,7 +1408,7 @@
             "co2": "114",
             "top": "195",
             "acc": "12.2",
-            "tank": ""
+            "tank": "70.0"
           }
         ],
         "1.8 TSI": [
@@ -1651,6 +1638,31 @@
             "top": "224",
             "acc": "8.8",
             "tank": "70.0"
+          },
+          {
+            "engineCode": "CFFA",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1968",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2010",
+            "y1": "2015",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "2.0 TSI": [
@@ -1827,9 +1839,9 @@
         "wheelbase": "2710",
         "weight": "1364",
         "bootSpace": "566",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -1860,6 +1872,12 @@
             "aspectRatio": "40",
             "diameter": "18",
             "raw": "235/40 R18"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "205/50 R17"
           }
         ]
       },
@@ -2249,7 +2267,7 @@
             "comb": "6.4",
             "city": "8.7",
             "hwy": "5.2",
-            "co2": "",
+            "co2": "159",
             "top": "206",
             "acc": "9.8",
             "tank": "70.0"
@@ -2274,7 +2292,7 @@
             "comb": "6.4",
             "city": "8.7",
             "hwy": "5.2",
-            "co2": "",
+            "co2": "159",
             "top": "206",
             "acc": "9.8",
             "tank": "70.0"

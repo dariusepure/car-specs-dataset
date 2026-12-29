@@ -15,9 +15,9 @@
         "wheelbase": "2710",
         "weight": "1505",
         "bootSpace": "532",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -30,6 +30,18 @@
             "aspectRatio": "45",
             "diameter": "17",
             "raw": "235/45 R17"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "17",
+            "raw": "205/50 R17"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
           }
         ]
       },
@@ -262,6 +274,31 @@
             "co2": "125",
             "top": "227",
             "acc": "8.4",
+            "tank": "70.0"
+          },
+          {
+            "engineCode": "CFFA",
+            "hp": "136",
+            "kw": "100",
+            "cc": "1968",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 5",
+            "y0": "2012",
+            "y1": "2017",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "125",
+            "top": "211",
+            "acc": "",
             "tank": "70.0"
           }
         ],

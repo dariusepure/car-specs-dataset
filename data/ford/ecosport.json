@@ -17,9 +17,9 @@
         "wheelbase": "2520",
         "weight": "1324",
         "bootSpace": "334",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Hatchback"
       },
       "chassis": {
         "frontSuspension": "",
@@ -121,7 +121,7 @@
         ],
         "1.5 EcoBlue": [
           {
-            "engineCode": "",
+            "engineCode": "ZTJC",
             "hp": "125",
             "kw": "92",
             "cc": "1499",
@@ -143,7 +143,7 @@
             "co2": "119",
             "top": "180",
             "acc": "10.9",
-            "tank": "51.5"
+            "tank": "50.0"
           }
         ],
         "1.5 TDCI": [
@@ -294,6 +294,31 @@
             "top": "159",
             "acc": "14",
             "tank": "51.9"
+          },
+          {
+            "engineCode": "XVJC",
+            "hp": "95",
+            "kw": "70",
+            "cc": "1499",
+            "tq": "215",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2017",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "1.5 Ti-VCT": [

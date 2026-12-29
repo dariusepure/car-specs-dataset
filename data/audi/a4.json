@@ -15,9 +15,9 @@
         "wheelbase": "2819",
         "weight": "1505",
         "bootSpace": "481",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -42,6 +42,12 @@
             "aspectRatio": "50",
             "diameter": "17",
             "raw": "225/50 R17"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "245/40 R18"
           }
         ]
       },
@@ -100,7 +106,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": "DEUA",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -114,7 +120,7 @@
             "gears": "6",
             "drv": "FWD",
             "euro": "Euro 6",
-            "y0": "2018",
+            "y0": "2015",
             "y1": "2019",
             "comb": "4.3",
             "city": "5.1",
@@ -122,10 +128,10 @@
             "co2": "116",
             "top": "216",
             "acc": "9.2",
-            "tank": "57.9"
+            "tank": "54.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "DEUA",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -139,7 +145,7 @@
             "gears": "7",
             "drv": "FWD",
             "euro": "Euro 6",
-            "y0": "2018",
+            "y0": "2015",
             "y1": "2019",
             "comb": "4.4",
             "city": "5.2",
@@ -147,10 +153,10 @@
             "co2": "115",
             "top": "212",
             "acc": "9",
-            "tank": ""
+            "tank": "54.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "DEUA",
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -164,7 +170,7 @@
             "gears": "7",
             "drv": "FWD",
             "euro": "Euro 6",
-            "y0": "2018",
+            "y0": "2015",
             "y1": "2019",
             "comb": "4.1",
             "city": "4.9",
@@ -172,7 +178,7 @@
             "co2": "108",
             "top": "209",
             "acc": "9",
-            "tank": "57.9"
+            "tank": "54.0"
           },
           {
             "engineCode": "",
@@ -375,6 +381,31 @@
             "top": "249",
             "acc": "6.3",
             "tank": "57.9"
+          },
+          {
+            "engineCode": "DMSA",
+            "hp": "204",
+            "kw": "150",
+            "cc": "1984",
+            "tq": "320",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "AWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "2024",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "157",
+            "top": "238",
+            "acc": "",
+            "tank": "58.0"
           }
         ],
         "2.0L": [
@@ -939,9 +970,9 @@
         "wheelbase": "2809",
         "weight": "1615",
         "bootSpace": "490",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -966,6 +997,18 @@
             "aspectRatio": "50",
             "diameter": "17",
             "raw": "225/50 R17"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "45",
+            "diameter": "18",
+            "raw": "225/45 R18"
+          },
+          {
+            "width": "245",
+            "aspectRatio": "40",
+            "diameter": "18",
+            "raw": "245/40 R18"
           }
         ]
       },
@@ -1396,7 +1439,7 @@
             "co2": "117",
             "top": "204",
             "acc": "10.5",
-            "tank": ""
+            "tank": "65.0"
           },
           {
             "engineCode": "CAGC / CJCC",
@@ -1912,7 +1955,7 @@
             "gearboxType": "Manual",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 4",
+            "euro": "Euro 5",
             "y0": "2008",
             "y1": "2012",
             "comb": "5.8",
@@ -3057,7 +3100,7 @@
             "tank": "65.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "CAPA",
             "hp": "240",
             "kw": "176",
             "cc": "2967",
@@ -3079,7 +3122,7 @@
             "co2": "183",
             "top": "250",
             "acc": "6.1",
-            "tank": ""
+            "tank": "63.0"
           },
           {
             "engineCode": "",
@@ -3503,9 +3546,9 @@
         "wheelbase": "2649",
         "weight": "1540",
         "bootSpace": "459",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -3530,6 +3573,12 @@
             "aspectRatio": "40",
             "diameter": "18",
             "raw": "235/40 R18"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
           }
         ]
       },
@@ -3728,7 +3777,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 4",
             "y0": "2004",
             "y1": "2007",
             "comb": "5.6",
@@ -3742,7 +3791,7 @@
         ],
         "1.9 TDIe": [
           {
-            "engineCode": "",
+            "engineCode": "BKE",
             "hp": "115",
             "kw": "85",
             "cc": "1896",
@@ -3755,7 +3804,7 @@
             "gearboxType": "Manual",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 4",
             "y0": "2004",
             "y1": "2007",
             "comb": "5.2",
@@ -4873,9 +4922,9 @@
         "wheelbase": "2649",
         "weight": "1405",
         "bootSpace": "445",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -5351,10 +5400,10 @@
             "co2": "149",
             "top": "204",
             "acc": "10.1",
-            "tank": ""
+            "tank": "62.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "AWX / AVF",
             "hp": "131",
             "kw": "96",
             "cc": "1896",
@@ -5379,7 +5428,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "AWX / AVF",
             "hp": "131",
             "kw": "96",
             "cc": "1896",
@@ -5404,7 +5453,7 @@
             "tank": "70.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "AWX / AVF",
             "hp": "131",
             "kw": "96",
             "cc": "1896",
@@ -6156,16 +6205,29 @@
         "wheelbase": "2619",
         "weight": "1285",
         "bootSpace": "439",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
         "rearBrakes": "Solid Discs",
-        "tires": []
+        "tires": [
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "60",
+            "diameter": "15",
+            "raw": "205/60 R15"
+          }
+        ]
       },
       "engines": {
         "1.6L": [
@@ -6678,7 +6740,7 @@
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AFN",
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -6703,7 +6765,7 @@
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AFN",
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -6728,7 +6790,7 @@
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AFN",
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -6750,10 +6812,10 @@
             "co2": "140",
             "top": "192",
             "acc": "11.5",
-            "tank": ""
+            "tank": "60.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "AFN",
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -6778,7 +6840,7 @@
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AFN",
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -6803,7 +6865,7 @@
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AJM",
             "hp": "116",
             "kw": "85",
             "cc": "1896",
@@ -6816,19 +6878,19 @@
             "gearboxType": "Automatic",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 1",
+            "euro": "Euro 3",
             "y0": "1994",
             "y1": "2001",
             "comb": "6.8",
             "city": "9.6",
             "hwy": "5.3",
-            "co2": "",
+            "co2": "146",
             "top": "196",
             "acc": "11.9",
             "tank": "62.1"
           },
           {
-            "engineCode": "",
+            "engineCode": "AJM",
             "hp": "116",
             "kw": "85",
             "cc": "1896",
@@ -6841,13 +6903,13 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 1",
+            "euro": "Euro 3",
             "y0": "1994",
             "y1": "2001",
             "comb": "5.3",
             "city": "6.8",
             "hwy": "4.4",
-            "co2": "",
+            "co2": "146",
             "top": "196",
             "acc": "10.9",
             "tank": "62.1"

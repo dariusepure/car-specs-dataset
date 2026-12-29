@@ -15,9 +15,9 @@
         "wheelbase": "2652",
         "weight": "1090",
         "bootSpace": "507",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -30,6 +30,12 @@
             "aspectRatio": "65",
             "diameter": "15",
             "raw": "185/65 R15"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "195/55 R16"
           }
         ]
       },
@@ -85,7 +91,7 @@
             "co2": "101",
             "top": "183",
             "acc": "11.9",
-            "tank": ""
+            "tank": "50.0"
           }
         ],
         "1.6 PureTech": [

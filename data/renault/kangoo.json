@@ -10,14 +10,14 @@
       "engineLayout": "Transverse",
       "dimensions": {
         "length": "4486",
-        "width": "1920",
+        "width": "1829",
         "height": "1839",
         "wheelbase": "2715",
         "weight": "1364",
         "bootSpace": "660",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -36,6 +36,12 @@
             "aspectRatio": "65",
             "diameter": "15",
             "raw": "195/65 R15"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
           }
         ]
       },
@@ -108,7 +114,7 @@
             "gears": "6",
             "drv": "FWD",
             "euro": "Euro 6",
-            "y0": "2020",
+            "y0": "2018",
             "y1": "",
             "comb": "5.4",
             "city": "",
@@ -116,7 +122,7 @@
             "co2": "141",
             "top": "151",
             "acc": "19.2",
-            "tank": "54.1"
+            "tank": "60.0"
           },
           {
             "engineCode": "K9K",
@@ -244,6 +250,31 @@
             "top": "169",
             "acc": "13.2",
             "tank": "60.2"
+          },
+          {
+            "engineCode": "K9K",
+            "hp": "75",
+            "kw": "55",
+            "cc": "1461",
+            "tq": "180",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2020",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "112",
+            "top": "150",
+            "acc": "",
+            "tank": "60.0"
           }
         ],
         "1.6 16V": [

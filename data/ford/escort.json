@@ -17,7 +17,7 @@
         "wheelbase": "2520",
         "weight": "1050",
         "bootSpace": "379",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
         "vehicleType": "Hatchback"
       },
@@ -44,6 +44,12 @@
             "aspectRatio": "60",
             "diameter": "14",
             "raw": "185/60 R14"
+          },
+          {
+            "width": "175",
+            "aspectRatio": "65",
+            "diameter": "14",
+            "raw": "175/65 R14"
           }
         ]
       },
@@ -267,7 +273,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 1",
+            "euro": "Euro 2",
             "y0": "1995",
             "y1": "2000",
             "comb": "8",
@@ -292,7 +298,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 1",
+            "euro": "Euro 2",
             "y0": "1995",
             "y1": "2000",
             "comb": "8",
@@ -301,7 +307,7 @@
             "co2": "188",
             "top": "177",
             "acc": "12.5",
-            "tank": ""
+            "tank": "55.0"
           },
           {
             "engineCode": "",
@@ -344,7 +350,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Non-Euro",
+            "euro": "Euro 2",
             "y0": "1991",
             "y1": "1992",
             "comb": "7.2",

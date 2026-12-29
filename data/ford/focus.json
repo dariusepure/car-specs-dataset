@@ -17,9 +17,9 @@
         "wheelbase": "2649",
         "weight": "1530",
         "bootSpace": "490",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "5",
-        "vehicleType": ""
+        "vehicleType": "Hatchback"
       },
       "chassis": {
         "frontSuspension": "",
@@ -44,6 +44,12 @@
             "aspectRatio": "40",
             "diameter": "18",
             "raw": "235/40 R18"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "16",
+            "raw": "195/65 R16"
           }
         ]
       },
@@ -202,7 +208,7 @@
         ],
         "1.5 EcoBlue": [
           {
-            "engineCode": "",
+            "engineCode": "Z2DA",
             "hp": "95",
             "kw": "70",
             "cc": "1499",
@@ -227,7 +233,7 @@
             "tank": "46.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "Z2DA",
             "hp": "95",
             "kw": "70",
             "cc": "1499",
@@ -252,7 +258,7 @@
             "tank": "51.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "ZTDA",
             "hp": "120",
             "kw": "88",
             "cc": "1499",
@@ -277,7 +283,7 @@
             "tank": "46.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "ZTDA",
             "hp": "120",
             "kw": "88",
             "cc": "1499",
@@ -384,7 +390,7 @@
             "engineCode": "",
             "hp": "150",
             "kw": "110",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "370",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -409,7 +415,7 @@
             "engineCode": "",
             "hp": "150",
             "kw": "110",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "370",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -434,7 +440,7 @@
             "engineCode": "",
             "hp": "190",
             "kw": "140",
-            "cc": "1997",
+            "cc": "1995",
             "tq": "400",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -731,7 +737,7 @@
             "gearboxType": "Manual",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 5",
+            "euro": "Euro 6",
             "y0": "2014",
             "y1": "2018",
             "comb": "3.8",
@@ -1530,9 +1536,9 @@
         "wheelbase": "2639",
         "weight": "1330",
         "bootSpace": "396",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -1718,7 +1724,7 @@
         ],
         "1.6 TDCi": [
           {
-            "engineCode": "",
+            "engineCode": "GPDA",
             "hp": "90",
             "kw": "66",
             "cc": "1560",
@@ -1731,9 +1737,9 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 4",
+            "euro": "Euro 5",
             "y0": "2005",
-            "y1": "2007",
+            "y1": "2011",
             "comb": "4.7",
             "city": "5.9",
             "hwy": "4",
@@ -1743,7 +1749,7 @@
             "tank": "53.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "GPDA",
             "hp": "90",
             "kw": "66",
             "cc": "1560",
@@ -1756,9 +1762,9 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 5",
             "y0": "2004",
-            "y1": "2007",
+            "y1": "2011",
             "comb": "4.7",
             "city": "5.9",
             "hwy": "4",
@@ -1768,7 +1774,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "GPDA",
             "hp": "90",
             "kw": "66",
             "cc": "1560",
@@ -1781,9 +1787,9 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 4",
+            "euro": "Euro 5",
             "y0": "2005",
-            "y1": "2008",
+            "y1": "2011",
             "comb": "4.7",
             "city": "5.9",
             "hwy": "4",
@@ -2607,9 +2613,9 @@
         "wheelbase": "2619",
         "weight": "1321",
         "bootSpace": "527",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -2664,6 +2670,12 @@
             "aspectRatio": "40",
             "diameter": "18",
             "raw": "225/40 R18"
+          },
+          {
+            "width": "205",
+            "aspectRatio": "50",
+            "diameter": "16",
+            "raw": "205/50 R16"
           }
         ]
       },
@@ -2776,7 +2788,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "FYDD",
             "hp": "100",
             "kw": "74",
             "cc": "1596",
@@ -2789,7 +2801,7 @@
             "gearboxType": "Automatic",
             "gears": "4",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 4",
             "y0": "2001",
             "y1": "2005",
             "comb": "7.8",
@@ -2880,7 +2892,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "FYDD",
             "hp": "100",
             "kw": "74",
             "cc": "1596",
@@ -2893,7 +2905,7 @@
             "gearboxType": "Automatic",
             "gears": "4",
             "drv": "FWD",
-            "euro": "Euro 2",
+            "euro": "Euro 4",
             "y0": "1999",
             "y1": "2001",
             "comb": "5.5",
@@ -2905,7 +2917,7 @@
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "FYDD",
             "hp": "101",
             "kw": "74",
             "cc": "1596",
@@ -2918,7 +2930,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 2",
+            "euro": "Euro 4",
             "y0": "1999",
             "y1": "2001",
             "comb": "7",
@@ -2932,7 +2944,7 @@
         ],
         "1.6L": [
           {
-            "engineCode": "",
+            "engineCode": "FYDD",
             "hp": "101",
             "kw": "74",
             "cc": "1596",
@@ -2945,19 +2957,19 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 4",
             "y0": "2003",
             "y1": "2007",
             "comb": "6.9",
             "city": "8.9",
             "hwy": "5.7",
-            "co2": "",
+            "co2": "167",
             "top": "175",
             "acc": "12.9",
             "tank": "54.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "FYDD",
             "hp": "101",
             "kw": "74",
             "cc": "1596",
@@ -2970,7 +2982,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 3",
+            "euro": "Euro 4",
             "y0": "2001",
             "y1": "2005",
             "comb": "6.8",
@@ -3414,7 +3426,7 @@
             "co2": "143",
             "top": "177",
             "acc": "12.8",
-            "tank": ""
+            "tank": "55.0"
           }
         ],
         "1.8i": [

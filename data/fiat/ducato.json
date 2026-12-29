@@ -9,22 +9,35 @@
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
+        "length": "6363",
+        "width": "2050",
+        "height": "2760",
         "wheelbase": "",
-        "weight": "",
+        "weight": "2165",
         "bootSpace": "",
-        "numberOfSeats": "",
+        "numberOfSeats": "3",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Van"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "",
         "rearBrakes": "",
-        "tires": []
+        "tires": [
+          {
+            "width": "215",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "215/75 R16"
+          },
+          {
+            "width": "225",
+            "aspectRatio": "75",
+            "diameter": "16",
+            "raw": "225/75 R16"
+          }
+        ]
       },
       "engines": {
         "2.3 MultiJet": [
@@ -52,6 +65,31 @@
             "top": "",
             "acc": "",
             "tank": ""
+          },
+          {
+            "engineCode": "F1AGL411D",
+            "hp": "131",
+            "kw": "96",
+            "cc": "2287",
+            "tq": "320",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2016",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "173",
+            "top": "145",
+            "acc": "",
+            "tank": "120.0"
           }
         ]
       }

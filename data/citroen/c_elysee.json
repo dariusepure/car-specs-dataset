@@ -30,6 +30,12 @@
             "aspectRatio": "65",
             "diameter": "15",
             "raw": "185/65 R15"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "195/55 R16"
           }
         ]
       },
@@ -162,6 +168,33 @@
             "co2": "151",
             "top": "188",
             "acc": "9.4",
+            "tank": "50.0"
+          }
+        ],
+        "1.6 BlueHDi": [
+          {
+            "engineCode": "DV6FD",
+            "hp": "100",
+            "kw": "73",
+            "cc": "1560",
+            "tq": "254",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2019",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
             "tank": "50.0"
           }
         ]

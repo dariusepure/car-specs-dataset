@@ -9,22 +9,29 @@
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "dimensions": {
-        "length": "",
-        "width": "",
-        "height": "",
+        "length": "4393",
+        "width": "1775",
+        "height": "1843",
         "wheelbase": "",
-        "weight": "",
+        "weight": "1378",
         "bootSpace": "",
-        "numberOfSeats": "",
+        "numberOfSeats": "2",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Van"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "",
         "rearBrakes": "",
-        "tires": []
+        "tires": [
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
+          }
+        ]
       },
       "engines": {
         "1.5 dCi": [
@@ -48,10 +55,10 @@
             "comb": "",
             "city": "",
             "hwy": "",
-            "co2": "",
-            "top": "",
+            "co2": "131",
+            "top": "166",
             "acc": "",
-            "tank": ""
+            "tank": "50.0"
           }
         ]
       }

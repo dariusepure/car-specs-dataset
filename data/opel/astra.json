@@ -2511,7 +2511,7 @@
         ],
         "1.4 16V": [
           {
-            "engineCode": "",
+            "engineCode": "Z14XEP",
             "hp": "90",
             "kw": "66",
             "cc": "1364",
@@ -2536,7 +2536,7 @@
             "tank": "51.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "Z14XEP",
             "hp": "90",
             "kw": "66",
             "cc": "1364",
@@ -2561,7 +2561,7 @@
             "tank": "51.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "Z14XEP",
             "hp": "90",
             "kw": "66",
             "cc": "1364",
@@ -2586,7 +2586,7 @@
             "tank": "4.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "Z14XEP",
             "hp": "90",
             "kw": "66",
             "cc": "1364",
@@ -3690,9 +3690,9 @@
         "wheelbase": "2611",
         "weight": "1063",
         "bootSpace": "459",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -3723,6 +3723,12 @@
             "aspectRatio": "45",
             "diameter": "17",
             "raw": "215/45 R17"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "70",
+            "diameter": "14",
+            "raw": "185/70 R14"
           }
         ]
       },
@@ -4757,6 +4763,33 @@
             "top": "214",
             "acc": "8.8",
             "tank": "51.9"
+          }
+        ],
+        "1.4 Twinport": [
+          {
+            "engineCode": "Z14XEP",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1364",
+            "tq": "125",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 4",
+            "y0": "2004",
+            "y1": "2009",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "144",
+            "top": "182",
+            "acc": "",
+            "tank": "52.0"
           }
         ]
       }

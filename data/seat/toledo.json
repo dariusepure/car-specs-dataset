@@ -15,9 +15,9 @@
         "wheelbase": "2601",
         "weight": "1175",
         "bootSpace": "549",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -48,7 +48,7 @@
       "engines": {
         "1.0 TSI": [
           {
-            "engineCode": "",
+            "engineCode": "DKLD",
             "hp": "95",
             "kw": "70",
             "cc": "999",
@@ -61,9 +61,9 @@
             "gearboxType": "Manual",
             "gears": "6",
             "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2018",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2019",
             "comb": "",
             "city": "",
             "hwy": "",
@@ -304,6 +304,33 @@
             "top": "201",
             "acc": "10",
             "tank": "54.9"
+          }
+        ],
+        "1.4 TDI": [
+          {
+            "engineCode": "CUSB",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1422",
+            "tq": "230",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2019",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "94",
+            "top": "183",
+            "acc": "",
+            "tank": "45.0"
           }
         ]
       }

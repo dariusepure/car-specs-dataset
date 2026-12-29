@@ -182,9 +182,9 @@
         "wheelbase": "2700",
         "weight": "1385",
         "bootSpace": "430",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -197,6 +197,12 @@
             "aspectRatio": "55",
             "diameter": "16",
             "raw": "215/55 R16"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "195/65 R15"
           }
         ]
       },
@@ -803,7 +809,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 2",
+            "euro": "Euro 3",
             "y0": "1999",
             "y1": "2004",
             "comb": "5.7",
@@ -812,7 +818,7 @@
             "co2": "150",
             "top": "180",
             "acc": "13",
-            "tank": ""
+            "tank": "70.0"
           },
           {
             "engineCode": "DW10ATED",

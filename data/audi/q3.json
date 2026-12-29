@@ -336,9 +336,9 @@
         "wheelbase": "2604",
         "weight": "1385",
         "bootSpace": "459",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -363,6 +363,12 @@
             "aspectRatio": "65",
             "diameter": "17",
             "raw": "235/65 R17"
+          },
+          {
+            "width": "235",
+            "aspectRatio": "50",
+            "diameter": "18",
+            "raw": "235/50 R18"
           }
         ]
       },
@@ -698,7 +704,7 @@
             "tank": "60.2"
           },
           {
-            "engineCode": "",
+            "engineCode": "CFGC",
             "hp": "177",
             "kw": "130",
             "cc": "1968",
@@ -720,7 +726,7 @@
             "co2": "156",
             "top": "212",
             "acc": "8.2",
-            "tank": ""
+            "tank": "64.0"
           },
           {
             "engineCode": "",

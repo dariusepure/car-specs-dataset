@@ -13,18 +13,25 @@
         "width": "1800",
         "height": "1447",
         "wheelbase": "2650",
-        "weight": "",
+        "weight": "1260",
         "bootSpace": "395",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Hatchback"
       },
       "chassis": {
         "frontSuspension": "",
         "rearSuspension": "",
         "frontBrakes": "Ventilated Discs",
         "rearBrakes": "Solid Discs",
-        "tires": []
+        "tires": [
+          {
+            "width": "205",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "205/55 R16"
+          }
+        ]
       },
       "engines": {
         "1.5 T-GDi": [
@@ -208,6 +215,60 @@
             "top": "",
             "acc": "",
             "tank": ""
+          }
+        ],
+        "1.4 MPI": [
+          {
+            "engineCode": "G4LC",
+            "hp": "100",
+            "kw": "73",
+            "cc": "1368",
+            "tq": "134",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2018",
+            "y1": "2020",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "161",
+            "top": "183",
+            "acc": "",
+            "tank": "50.0"
+          }
+        ],
+        "1.5 DPi": [
+          {
+            "engineCode": "G4LG",
+            "hp": "110",
+            "kw": "81",
+            "cc": "1498",
+            "tq": "144",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Naturally Aspirated",
+            "fsys": "Multi Point Injection",
+            "gearboxType": "Manual",
+            "gears": "6",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "139",
+            "top": "",
+            "acc": "",
+            "tank": "50.0"
           }
         ]
       }
@@ -583,9 +644,9 @@
         "wheelbase": "2649",
         "weight": "1163",
         "bootSpace": "340",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "MPV"
       },
       "chassis": {
         "frontSuspension": "",
@@ -604,6 +665,12 @@
             "aspectRatio": "55",
             "diameter": "16",
             "raw": "205/55 R16"
+          },
+          {
+            "width": "185",
+            "aspectRatio": "65",
+            "diameter": "15",
+            "raw": "185/65 R15"
           }
         ]
       },
@@ -632,7 +699,7 @@
             "co2": "139",
             "top": "180",
             "acc": "13",
-            "tank": ""
+            "tank": "53.0"
           },
           {
             "engineCode": "G4FA",

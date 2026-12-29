@@ -407,6 +407,31 @@
             "top": "212",
             "acc": "7.9",
             "tank": "60.2"
+          },
+          {
+            "engineCode": "DTRA",
+            "hp": "122",
+            "kw": "90",
+            "cc": "1968",
+            "tq": "300",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "DCT",
+            "gears": "7",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2020",
+            "y1": "",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
+            "tank": ""
           }
         ],
         "2.0 TSI": [
@@ -502,9 +527,9 @@
         "wheelbase": "2604",
         "weight": "1541",
         "bootSpace": "470",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -529,6 +554,12 @@
             "aspectRatio": "55",
             "diameter": "17",
             "raw": "235/55 R17"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "17",
+            "raw": "215/60 R17"
           }
         ]
       },

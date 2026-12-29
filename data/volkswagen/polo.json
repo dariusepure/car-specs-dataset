@@ -1247,7 +1247,7 @@
             "tank": "45.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CUSB",
             "hp": "90",
             "kw": "66",
             "cc": "1422",
@@ -1260,7 +1260,7 @@
             "gearboxType": "Manual",
             "gears": "5",
             "drv": "FWD",
-            "euro": "Euro 5",
+            "euro": "Euro 6",
             "y0": "2014",
             "y1": "2017",
             "comb": "3.6",
@@ -1272,7 +1272,7 @@
             "tank": "45.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CUSB",
             "hp": "90",
             "kw": "66",
             "cc": "1422",
@@ -1285,7 +1285,7 @@
             "gearboxType": "DCT",
             "gears": "7",
             "drv": "FWD",
-            "euro": "Euro 5",
+            "euro": "Euro 6",
             "y0": "2014",
             "y1": "2017",
             "comb": "3.5",
@@ -1297,7 +1297,7 @@
             "tank": "45.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "CUSB",
             "hp": "90",
             "kw": "66",
             "cc": "1422",
@@ -1310,7 +1310,7 @@
             "gearboxType": "DCT",
             "gears": "",
             "drv": "FWD",
-            "euro": "Euro 5",
+            "euro": "Euro 6",
             "y0": "2014",
             "y1": "2017",
             "comb": "3.5",
@@ -1804,6 +1804,33 @@
             "co2": "129",
             "top": "237",
             "acc": "6.7",
+            "tank": "45.0"
+          }
+        ],
+        "1.0 TSI": [
+          {
+            "engineCode": "CHZB",
+            "hp": "95",
+            "kw": "70",
+            "cc": "999",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2017",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "",
+            "top": "",
+            "acc": "",
             "tank": "45.0"
           }
         ]

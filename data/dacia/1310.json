@@ -15,9 +15,9 @@
         "wheelbase": "2441",
         "weight": "980",
         "bootSpace": "416",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -30,6 +30,12 @@
             "aspectRatio": "65",
             "diameter": "13",
             "raw": "165/65 R13"
+          },
+          {
+            "width": "165",
+            "aspectRatio": "70",
+            "diameter": "13",
+            "raw": "165/70 R13"
           }
         ]
       },
@@ -58,7 +64,7 @@
             "co2": "",
             "top": "143",
             "acc": "17.9",
-            "tank": ""
+            "tank": "47.5"
           },
           {
             "engineCode": "",
@@ -83,7 +89,7 @@
             "co2": "",
             "top": "140",
             "acc": "17.1",
-            "tank": ""
+            "tank": "47.5"
           }
         ],
         "1.6L": [

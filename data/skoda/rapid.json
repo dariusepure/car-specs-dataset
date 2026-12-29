@@ -15,9 +15,9 @@
         "wheelbase": "2601",
         "weight": "1260",
         "bootSpace": "549",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -42,7 +42,7 @@
       "engines": {
         "1.2 MPI": [
           {
-            "engineCode": "",
+            "engineCode": "CGPC",
             "hp": "75",
             "kw": "55",
             "cc": "1198",
@@ -448,6 +448,60 @@
             "top": "190",
             "acc": "10.3",
             "tank": "54.9"
+          }
+        ],
+        "1.0 TSI": [
+          {
+            "engineCode": "DKLD",
+            "hp": "95",
+            "kw": "70",
+            "cc": "999",
+            "tq": "160",
+            "fuel": "Petrol",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Direct Injection",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2017",
+            "y1": "2019",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "124",
+            "top": "189",
+            "acc": "",
+            "tank": "55.0"
+          }
+        ],
+        "1.4 TDI": [
+          {
+            "engineCode": "CUSB",
+            "hp": "90",
+            "kw": "66",
+            "cc": "1422",
+            "tq": "230",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "3",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2019",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "94",
+            "top": "183",
+            "acc": "",
+            "tank": "55.0"
           }
         ]
       }

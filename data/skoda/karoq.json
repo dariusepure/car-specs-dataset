@@ -16,9 +16,9 @@
         "wheelbase": "2624",
         "weight": "1355",
         "bootSpace": "521",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Estate"
       },
       "chassis": {
         "frontSuspension": "",
@@ -31,6 +31,12 @@
             "aspectRatio": "55",
             "diameter": "17",
             "raw": "215/55 R17"
+          },
+          {
+            "width": "215",
+            "aspectRatio": "60",
+            "diameter": "16",
+            "raw": "215/60 R16"
           }
         ]
       },
@@ -89,7 +95,7 @@
             "tank": ""
           },
           {
-            "engineCode": "",
+            "engineCode": "DXDB",
             "hp": "150",
             "kw": "110",
             "cc": "1498",
@@ -108,10 +114,10 @@
             "comb": "",
             "city": "",
             "hwy": "",
-            "co2": "",
-            "top": "",
+            "co2": "139",
+            "top": "210",
             "acc": "",
-            "tank": ""
+            "tank": "50.8"
           }
         ],
         "2.0 TDI": [

@@ -12,14 +12,14 @@
       "engineLayout": "Longitudinal",
       "dimensions": {
         "length": "5362",
-        "width": "1976",
+        "width": "1860",
         "height": "1816",
         "wheelbase": "3221",
         "weight": "1954",
         "bootSpace": "1232",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Pickup"
       },
       "chassis": {
         "frontSuspension": "",
@@ -50,6 +50,12 @@
             "aspectRatio": "70",
             "diameter": "17",
             "raw": "285/70 R17"
+          },
+          {
+            "width": "265",
+            "aspectRatio": "60",
+            "diameter": "18",
+            "raw": "265/60 R18"
           }
         ]
       },
@@ -187,7 +193,7 @@
         ],
         "2.2 TDCi": [
           {
-            "engineCode": "",
+            "engineCode": "QJ2W",
             "hp": "160",
             "kw": "118",
             "cc": "2198",
@@ -212,7 +218,7 @@
             "tank": "79.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "QJ2W",
             "hp": "160",
             "kw": "118",
             "cc": "2198",
@@ -237,7 +243,7 @@
             "tank": "79.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "QJ2W",
             "hp": "160",
             "kw": "118",
             "cc": "2198",
@@ -262,7 +268,7 @@
             "tank": "79.9"
           },
           {
-            "engineCode": "",
+            "engineCode": "QJ2W",
             "hp": "160",
             "kw": "118",
             "cc": "2198",
@@ -289,7 +295,7 @@
         ],
         "2.2L": [
           {
-            "engineCode": "",
+            "engineCode": "QJ2W",
             "hp": "160",
             "kw": "118",
             "cc": "2198",
@@ -311,7 +317,7 @@
             "co2": "177",
             "top": "175",
             "acc": "11.8",
-            "tank": ""
+            "tank": "80.0"
           }
         ],
         "2.3 EcoBoost": [

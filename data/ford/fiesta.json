@@ -17,7 +17,7 @@
         "wheelbase": "2492",
         "weight": "1166",
         "bootSpace": "292",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
         "vehicleType": "Hatchback"
       },
@@ -44,6 +44,12 @@
             "aspectRatio": "45",
             "diameter": "17",
             "raw": "205/45 R17"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "55",
+            "diameter": "16",
+            "raw": "195/55 R16"
           }
         ]
       },
@@ -458,7 +464,7 @@
         ],
         "1.5 TDCi": [
           {
-            "engineCode": "",
+            "engineCode": "XUJG",
             "hp": "85",
             "kw": "63",
             "cc": "1498",
@@ -483,7 +489,7 @@
             "tank": "42.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "XUJG",
             "hp": "85",
             "kw": "63",
             "cc": "1498",
@@ -508,7 +514,7 @@
             "tank": "42.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "XUJG",
             "hp": "85",
             "kw": "63",
             "cc": "1499",
@@ -595,12 +601,12 @@
       "engineLayout": "Transverse",
       "dimensions": {
         "length": "3970",
-        "width": "1979",
+        "width": "1722",
         "height": "1496",
         "wheelbase": "2489",
         "weight": "1045",
         "bootSpace": "275",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "3",
         "vehicleType": "Hatchback"
       },
@@ -651,6 +657,12 @@
             "aspectRatio": "40",
             "diameter": "17",
             "raw": "205/40 R17"
+          },
+          {
+            "width": "195",
+            "aspectRatio": "50",
+            "diameter": "15",
+            "raw": "195/50 R15"
           }
         ]
       },
@@ -942,10 +954,10 @@
         ],
         "1.4 TDCi": [
           {
-            "engineCode": "",
+            "engineCode": "F6JD",
             "hp": "68",
             "kw": "50",
-            "cc": "1398",
+            "cc": "1399",
             "tq": "160",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -967,10 +979,10 @@
             "tank": "45.0"
           },
           {
-            "engineCode": "",
+            "engineCode": "F6JD",
             "hp": "70",
             "kw": "52",
-            "cc": "1392",
+            "cc": "1399",
             "tq": "103",
             "fuel": "Diesel",
             "cylinderLayout": "Inline",
@@ -1144,6 +1156,31 @@
             "top": "",
             "acc": "",
             "tank": "45.0"
+          },
+          {
+            "engineCode": "XVJC",
+            "hp": "95",
+            "kw": "70",
+            "cc": "1499",
+            "tq": "215",
+            "fuel": "Diesel",
+            "cylinderLayout": "Inline",
+            "numberOfCylinders": "4",
+            "aspiration": "Turbocharged",
+            "fsys": "Common Rail",
+            "gearboxType": "Manual",
+            "gears": "5",
+            "drv": "FWD",
+            "euro": "Euro 6",
+            "y0": "2015",
+            "y1": "2017",
+            "comb": "",
+            "city": "",
+            "hwy": "",
+            "co2": "94",
+            "top": "181",
+            "acc": "",
+            "tank": "42.8"
           }
         ],
         "1.5 Ti-VCT": [

@@ -485,15 +485,15 @@
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "dimensions": {
-        "length": "4450",
+        "length": "4288",
         "width": "1740",
-        "height": "1641",
+        "height": "1534",
         "wheelbase": "2629",
-        "weight": "1219",
+        "weight": "1105",
         "bootSpace": "510",
-        "numberOfSeats": "",
+        "numberOfSeats": "5",
         "numberOfDoors": "",
-        "vehicleType": ""
+        "vehicleType": "Saloon"
       },
       "chassis": {
         "frontSuspension": "",
@@ -506,6 +506,12 @@
             "aspectRatio": "65",
             "diameter": "15",
             "raw": "185/65 R15"
+          },
+          {
+            "width": "165",
+            "aspectRatio": "80",
+            "diameter": "14",
+            "raw": "165/80 R14"
           }
         ]
       },
@@ -556,7 +562,7 @@
             "comb": "7.6",
             "city": "10",
             "hwy": "6.2",
-            "co2": "",
+            "co2": "166",
             "top": "154",
             "acc": "15.6",
             "tank": "50.0"
