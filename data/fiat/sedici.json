@@ -54,7 +54,7 @@
       "engines": {
         "1.6 16V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "109",
             "kw": "80",
             "cc": "1586",
@@ -81,7 +81,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1586",
@@ -108,7 +108,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1586",
@@ -135,7 +135,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1586",
@@ -162,7 +162,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "192A8000",
+            "engineCode": [
+              "192A8000"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "1910",
@@ -191,7 +193,9 @@
         ],
         "1.9 Multijet": [
           {
-            "engineCode": "192A8000",
+            "engineCode": [
+              "192A8000"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "1910",
@@ -220,7 +224,7 @@
         ],
         "2.0 Multijet": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "135",
             "kw": "99",
             "cc": "1956",

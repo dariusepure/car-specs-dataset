@@ -54,7 +54,7 @@
       "engines": {
         "1.0 MPI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "65",
             "kw": "48",
             "cc": "999",
@@ -81,7 +81,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "999",
@@ -110,7 +110,7 @@
         ],
         "1.0 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "95",
             "kw": "70",
             "cc": "999",
@@ -137,7 +137,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "999",
@@ -164,7 +164,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "999",
@@ -193,7 +193,7 @@
         ],
         "1.5 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1500",
@@ -286,7 +286,7 @@
       "engines": {
         "1.0 MPI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "60",
             "kw": "44",
             "cc": "999",
@@ -313,7 +313,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "60",
             "kw": "44",
             "cc": "999",
@@ -340,7 +340,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "999",
@@ -367,7 +367,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "999",
@@ -396,7 +396,7 @@
         ],
         "1.0 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "95",
             "kw": "70",
             "cc": "999",
@@ -423,7 +423,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "95",
             "kw": "70",
             "cc": "999",
@@ -450,7 +450,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "999",
@@ -477,7 +477,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "999",
@@ -504,7 +504,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "999",
@@ -531,7 +531,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "95",
             "kw": "70",
             "cc": "999",
@@ -560,7 +560,7 @@
         ],
         "1.2 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1129",
@@ -587,7 +587,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1197",
@@ -614,7 +614,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "1197",
@@ -641,7 +641,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "1197",
@@ -668,7 +668,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "1197",
@@ -697,7 +697,9 @@
         ],
         "1.4 TDI": [
           {
-            "engineCode": "CUSB",
+            "engineCode": [
+              "CUSB"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1422",
@@ -724,7 +726,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "CUSB",
+            "engineCode": [
+              "CUSB"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1422",
@@ -751,7 +755,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1422",
@@ -850,7 +854,7 @@
       "engines": {
         "1.2 12V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "69",
             "kw": "51",
             "cc": "1198",
@@ -879,7 +883,7 @@
         ],
         "1.2 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1199",
@@ -908,7 +912,7 @@
         ],
         "1.2 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "86",
             "kw": "63",
             "cc": "1197",
@@ -935,7 +939,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "86",
             "kw": "63",
             "cc": "1197",
@@ -962,7 +966,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1197",
@@ -989,7 +993,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1197",
@@ -1018,7 +1022,7 @@
         ],
         "1.2L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "60",
             "kw": "44",
             "cc": "1198",
@@ -1045,7 +1049,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "69",
             "kw": "51",
             "cc": "1198",
@@ -1074,7 +1078,7 @@
         ],
         "1.4 16V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "86",
             "kw": "63",
             "cc": "1390",
@@ -1103,7 +1107,7 @@
         ],
         "1.4 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "70",
             "kw": "52",
             "cc": "1422",
@@ -1130,7 +1134,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "1422",
@@ -1157,7 +1161,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "1422",
@@ -1186,7 +1190,7 @@
         ],
         "1.4 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "180",
             "kw": "132",
             "cc": "1390",
@@ -1215,7 +1219,7 @@
         ],
         "1.6 16V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -1244,7 +1248,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1598",
@@ -1271,7 +1275,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1598",
@@ -1298,7 +1302,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -1325,7 +1329,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -1354,7 +1358,7 @@
         ],
         "1.9 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1896",
@@ -1435,7 +1439,7 @@
       "engines": {
         "1.2 12V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "64",
             "kw": "47",
             "cc": "1198",
@@ -1464,7 +1468,7 @@
         ],
         "1.2 16V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "64",
             "kw": "47",
             "cc": "1198",
@@ -1493,7 +1497,7 @@
         ],
         "1.2 HTP": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "64",
             "kw": "47",
             "cc": "1198",
@@ -1522,7 +1526,7 @@
         ],
         "1.2L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "54",
             "kw": "40",
             "cc": "1198",
@@ -1551,7 +1555,7 @@
         ],
         "1.4 16V": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1390",
@@ -1578,7 +1582,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1390",
@@ -1605,7 +1609,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1390",
@@ -1632,7 +1636,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1390",
@@ -1661,7 +1665,7 @@
         ],
         "1.4 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "69",
             "kw": "51",
             "cc": "1422",
@@ -1688,7 +1692,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "69",
             "kw": "51",
             "cc": "1896",
@@ -1715,7 +1719,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1422",
@@ -1742,7 +1746,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1422",
@@ -1769,7 +1773,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "1422",
@@ -1796,7 +1800,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "1896",
@@ -1825,7 +1829,7 @@
         ],
         "1.4L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "60",
             "kw": "44",
             "cc": "1397",
@@ -1854,7 +1858,7 @@
         ],
         "1.9 SDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "64",
             "kw": "47",
             "cc": "1896",
@@ -1883,7 +1887,7 @@
         ],
         "1.9 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1896",
@@ -1910,7 +1914,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "130",
             "kw": "96",
             "cc": "1896",
@@ -1939,7 +1943,7 @@
         ],
         "1.9L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1896",
@@ -1968,7 +1972,7 @@
         ],
         "2.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "116",
             "kw": "85",
             "cc": "1984",

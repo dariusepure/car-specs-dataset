@@ -60,7 +60,7 @@
       "engines": {
         "1.5 BlueHDi": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1499",
@@ -87,7 +87,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1499",
@@ -116,7 +116,9 @@
         ],
         "2.0 BlueHDi": [
           {
-            "engineCode": "DW10FD",
+            "engineCode": [
+              "DW10FD"
+            ],
             "hp": "150",
             "kw": "110",
             "cc": "1997",
@@ -143,7 +145,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "DW10FD",
+            "engineCode": [
+              "DW10FD"
+            ],
             "hp": "180",
             "kw": "132",
             "cc": "1997",

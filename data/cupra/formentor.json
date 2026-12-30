@@ -66,7 +66,7 @@
       "engines": {
         "1.4 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1395",
@@ -95,7 +95,7 @@
         ],
         "1.5 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1498",
@@ -122,7 +122,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1498",
@@ -151,7 +151,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -178,7 +178,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -207,7 +207,7 @@
         ],
         "2.0 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "190",
             "kw": "140",
             "cc": "1984",
@@ -234,7 +234,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "245",
             "kw": "180",
             "cc": "1984",
@@ -263,7 +263,7 @@
         ],
         "VZ 2.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "310",
             "kw": "228",
             "cc": "1984",
@@ -292,7 +292,9 @@
         ],
         "VZ5 2.5L": [
           {
-            "engineCode": "DNWA",
+            "engineCode": [
+              "DNWA"
+            ],
             "hp": "310",
             "kw": "228",
             "cc": "2480",

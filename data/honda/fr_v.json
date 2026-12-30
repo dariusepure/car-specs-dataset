@@ -60,7 +60,7 @@
       "engines": {
         "1.7i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "125",
             "kw": "92",
             "cc": "1668",
@@ -89,7 +89,7 @@
         ],
         "1.8L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "140",
             "kw": "103",
             "cc": "1799",
@@ -116,7 +116,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "140",
             "kw": "103",
             "cc": "1799",
@@ -145,7 +145,7 @@
         ],
         "2.0i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1998",
@@ -174,7 +174,9 @@
         ],
         "2.2 CDTi": [
           {
-            "engineCode": "N22A",
+            "engineCode": [
+              "N22A"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "2204",
@@ -201,7 +203,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "N22A",
+            "engineCode": [
+              "N22A"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "2204",

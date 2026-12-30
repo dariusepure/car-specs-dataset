@@ -78,7 +78,7 @@
       "engines": {
         "C 180": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "1496",
@@ -105,7 +105,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "1946",
@@ -134,7 +134,7 @@
         ],
         "C 200": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1496",
@@ -161,7 +161,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1496",
@@ -188,7 +188,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1946",
@@ -215,7 +215,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1946",
@@ -242,7 +242,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1496",
@@ -271,7 +271,7 @@
         ],
         "C 220 d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "200",
             "kw": "147",
             "cc": "1992",
@@ -298,7 +298,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "200",
             "kw": "147",
             "cc": "1993",
@@ -327,7 +327,7 @@
         ],
         "C 300": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "258",
             "kw": "190",
             "cc": "1999",
@@ -354,7 +354,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "258",
             "kw": "190",
             "cc": "1999",
@@ -383,7 +383,7 @@
         ],
         "C 300 d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "265",
             "kw": "195",
             "cc": "1992",
@@ -506,7 +506,9 @@
       "engines": {
         "180": [
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -533,7 +535,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -562,7 +566,9 @@
         ],
         "200": [
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "184",
             "kw": "135",
             "cc": "1991",
@@ -589,7 +595,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "184",
             "kw": "135",
             "cc": "1991",
@@ -616,7 +624,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "184",
             "kw": "135",
             "cc": "1991",
@@ -645,7 +655,9 @@
         ],
         "220d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -672,7 +684,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -699,7 +713,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -728,7 +744,9 @@
         ],
         "250": [
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -755,7 +773,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -784,7 +804,9 @@
         ],
         "250d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -811,7 +833,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -840,7 +864,9 @@
         ],
         "300": [
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1991",
@@ -867,7 +893,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1991",
@@ -896,7 +924,9 @@
         ],
         "400": [
           {
-            "engineCode": "M276",
+            "engineCode": [
+              "M276"
+            ],
             "hp": "333",
             "kw": "245",
             "cc": "2996",
@@ -923,7 +953,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M276",
+            "engineCode": [
+              "M276"
+            ],
             "hp": "333",
             "kw": "245",
             "cc": "2996",
@@ -952,7 +984,7 @@
         ],
         "C 160": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1595",
@@ -979,7 +1011,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1595",
@@ -1008,7 +1040,7 @@
         ],
         "C 180": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1595",
@@ -1035,7 +1067,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "156",
             "kw": "115",
             "cc": "1991",
@@ -1062,7 +1094,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -1089,7 +1123,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "156",
             "kw": "115",
             "cc": "1991",
@@ -1116,7 +1150,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -1143,7 +1179,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -1172,7 +1210,9 @@
         ],
         "C 180 BlueTEC": [
           {
-            "engineCode": "OM626",
+            "engineCode": [
+              "OM626"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "1598",
@@ -1201,7 +1241,7 @@
         ],
         "C 180d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "122",
             "kw": "90",
             "cc": "1597",
@@ -1228,7 +1268,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "122",
             "kw": "90",
             "cc": "1597",
@@ -1255,7 +1295,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "122",
             "kw": "90",
             "cc": "1597",
@@ -1284,7 +1324,9 @@
         ],
         "C 200": [
           {
-            "engineCode": "OM626",
+            "engineCode": [
+              "OM626"
+            ],
             "hp": "136",
             "kw": "100",
             "cc": "1598",
@@ -1311,7 +1353,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "182",
             "kw": "134",
             "cc": "1991",
@@ -1338,7 +1380,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "182",
             "kw": "134",
             "cc": "1991",
@@ -1365,7 +1407,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "184",
             "kw": "135",
             "cc": "1497",
@@ -1392,7 +1434,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "184",
             "kw": "135",
             "cc": "1991",
@@ -1419,7 +1463,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "184",
             "kw": "135",
             "cc": "1991",
@@ -1446,7 +1492,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "184",
             "kw": "135",
             "cc": "1497",
@@ -1473,7 +1519,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "198",
             "kw": "146",
             "cc": "1497",
@@ -1502,7 +1548,7 @@
         ],
         "C 200d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1597",
@@ -1529,7 +1575,9 @@
             "adBlue": true
           },
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "150",
             "kw": "110",
             "cc": "1950",
@@ -1558,7 +1606,9 @@
         ],
         "C 220": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -1585,7 +1635,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -1614,7 +1666,9 @@
         ],
         "C 220 BlueTEC": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "163",
             "kw": "120",
             "cc": "2143",
@@ -1641,7 +1695,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -1668,7 +1724,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -1697,7 +1755,7 @@
         ],
         "C 220d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "194",
             "kw": "143",
             "cc": "1951",
@@ -1724,7 +1782,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "",
             "kw": "",
             "cc": "2143",
@@ -1753,7 +1811,7 @@
         ],
         "C 250": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "209",
             "kw": "154",
             "cc": "1991",
@@ -1780,7 +1838,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -1809,7 +1869,9 @@
         ],
         "C 250 BlueTEC": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -1836,7 +1898,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -1863,7 +1927,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -1892,7 +1958,7 @@
         ],
         "C 300": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -1919,7 +1985,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "244",
             "kw": "180",
             "cc": "1991",
@@ -1946,7 +2012,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "244",
             "kw": "180",
             "cc": "1991",
@@ -1973,7 +2039,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "258",
             "kw": "190",
             "cc": "1991",
@@ -2002,7 +2070,7 @@
         ],
         "C 300 BlueTEC": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "231",
             "kw": "170",
             "cc": "2143",
@@ -2031,7 +2099,9 @@
         ],
         "C 300d": [
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1950",
@@ -2058,7 +2128,9 @@
             "adBlue": true
           },
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1950",
@@ -2087,7 +2159,7 @@
         ],
         "C 350 e": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -2114,7 +2186,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -2143,7 +2215,9 @@
         ],
         "C 400": [
           {
-            "engineCode": "M276",
+            "engineCode": [
+              "M276"
+            ],
             "hp": "333",
             "kw": "245",
             "cc": "2996",
@@ -2170,7 +2244,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "333",
             "kw": "245",
             "cc": "2996",
@@ -2281,7 +2355,9 @@
       "engines": {
         "C 180": [
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -2308,7 +2384,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M270",
+            "engineCode": [
+              "M270"
+            ],
             "hp": "156",
             "kw": "115",
             "cc": "1595",
@@ -2337,7 +2415,9 @@
         ],
         "C 180 CDI": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "2143",
@@ -2364,7 +2444,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "2143",
@@ -2393,7 +2475,7 @@
         ],
         "C 200": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "185",
             "kw": "136",
             "cc": "1796",
@@ -2420,7 +2502,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "185",
             "kw": "136",
             "cc": "1796",
@@ -2449,7 +2531,9 @@
         ],
         "C 200 CDI": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "136",
             "kw": "100",
             "cc": "2143",
@@ -2476,7 +2560,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "136",
             "kw": "100",
             "cc": "2143",
@@ -2505,7 +2591,9 @@
         ],
         "C 220 CDI": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -2532,7 +2620,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -2559,7 +2649,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -2588,7 +2680,9 @@
         ],
         "C 250": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -2617,7 +2711,9 @@
         ],
         "C 250 CDI": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -2644,7 +2740,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1796",
@@ -2671,7 +2767,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -2700,7 +2796,9 @@
         ],
         "C 300 CDI": [
           {
-            "engineCode": "OM642",
+            "engineCode": [
+              "OM642"
+            ],
             "hp": "231",
             "kw": "170",
             "cc": "2987",
@@ -2729,7 +2827,9 @@
         ],
         "C 350": [
           {
-            "engineCode": "OM642",
+            "engineCode": [
+              "OM642"
+            ],
             "hp": "265",
             "kw": "195",
             "cc": "2987",
@@ -2756,7 +2856,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M276",
+            "engineCode": [
+              "M276"
+            ],
             "hp": "306",
             "kw": "225",
             "cc": "3498",
@@ -2891,7 +2993,7 @@
       "engines": {
         "180": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1998",
@@ -2918,7 +3020,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1998",
@@ -2945,7 +3047,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1998",
@@ -2972,7 +3074,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "129",
             "kw": "95",
             "cc": "1998",
@@ -3001,7 +3103,7 @@
         ],
         "180 Kompressor": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "143",
             "kw": "107",
             "cc": "1796",
@@ -3028,7 +3130,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "143",
             "kw": "105",
             "cc": "1998",
@@ -3055,7 +3157,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "143",
             "kw": "107",
             "cc": "1796",
@@ -3082,7 +3184,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "143",
             "kw": "105",
             "cc": "1998",
@@ -3111,7 +3213,9 @@
         ],
         "200 CDI": [
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "2148",
@@ -3138,7 +3242,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "2148",
@@ -3165,7 +3271,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "2148",
@@ -3192,7 +3300,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "2148",
@@ -3221,7 +3331,7 @@
         ],
         "200 CGI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "1796",
@@ -3250,7 +3360,7 @@
         ],
         "200 Kompressor": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "163",
             "kw": "120",
             "cc": "1998",
@@ -3277,7 +3387,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "163",
             "kw": "120",
             "cc": "1998",
@@ -3304,7 +3414,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "165",
             "kw": "121",
             "cc": "1796",
@@ -3331,7 +3441,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "165",
             "kw": "121",
             "cc": "1998",
@@ -3358,7 +3468,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "165",
             "kw": "121",
             "cc": "1796",
@@ -3385,7 +3495,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "165",
             "kw": "121",
             "cc": "1998",
@@ -3414,7 +3524,9 @@
         ],
         "220 CDI": [
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "143",
             "kw": "107",
             "cc": "2148",
@@ -3441,7 +3553,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "OM611",
+            "engineCode": [
+              "OM611"
+            ],
             "hp": "143",
             "kw": "107",
             "cc": "2148",
@@ -3468,7 +3582,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "145",
             "kw": "107",
             "cc": "2148",
@@ -3495,7 +3609,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "145",
             "kw": "107",
             "cc": "2148",
@@ -3524,7 +3638,7 @@
         ],
         "230 Kompressor": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "192",
             "kw": "141",
             "cc": "1796",
@@ -3551,7 +3665,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "2295",
@@ -3578,7 +3692,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "2295",
@@ -3607,7 +3721,7 @@
         ],
         "240": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2597",
@@ -3634,7 +3748,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2597",
@@ -3661,7 +3775,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2597",
@@ -3690,7 +3804,7 @@
         ],
         "240 V6": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "173",
             "kw": "127",
             "cc": "2597",
@@ -3717,7 +3831,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "173",
             "kw": "127",
             "cc": "2597",
@@ -3744,7 +3858,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "173",
             "kw": "127",
             "cc": "2597",
@@ -3773,7 +3887,7 @@
         ],
         "270 CDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2685",
@@ -3800,7 +3914,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2685",
@@ -3827,7 +3941,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2685",
@@ -3856,7 +3970,7 @@
         ],
         "30 CDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "231",
             "kw": "170",
             "cc": "2950",
@@ -3883,7 +3997,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "231",
             "kw": "170",
             "cc": "2950",
@@ -3912,7 +4026,7 @@
         ],
         "32 CDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "354",
             "kw": "260",
             "cc": "3199",
@@ -3941,7 +4055,7 @@
         ],
         "32 Kompressor": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "354",
             "kw": "260",
             "cc": "3199",
@@ -3970,7 +4084,7 @@
         ],
         "320": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",
@@ -3997,7 +4111,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",
@@ -4024,7 +4138,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",
@@ -4053,7 +4167,7 @@
         ],
         "320 V6": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",
@@ -4080,7 +4194,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",
@@ -4107,7 +4221,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "218",
             "kw": "160",
             "cc": "3199",

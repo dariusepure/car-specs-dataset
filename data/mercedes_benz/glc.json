@@ -67,7 +67,7 @@
       "engines": {
         "200": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1999",
@@ -96,7 +96,7 @@
         ],
         "200 MHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1999",
@@ -125,7 +125,7 @@
         ],
         "220d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "1993",
@@ -154,7 +154,7 @@
         ],
         "220d MHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "1993",
@@ -183,7 +183,7 @@
         ],
         "300": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "258",
             "kw": "190",
             "cc": "1999",
@@ -212,7 +212,7 @@
         ],
         "300 MHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "258",
             "kw": "190",
             "cc": "1999",
@@ -241,7 +241,7 @@
         ],
         "300d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "269",
             "kw": "198",
             "cc": "1993",
@@ -270,7 +270,7 @@
         ],
         "300de PHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "1993",
@@ -299,7 +299,7 @@
         ],
         "300e PHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "1999",
@@ -328,7 +328,7 @@
         ],
         "400e PHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "252",
             "kw": "185",
             "cc": "1999",
@@ -355,7 +355,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "252",
             "kw": "185",
             "cc": "1999",
@@ -449,7 +449,7 @@
       "engines": {
         "200": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "1991",
@@ -476,7 +476,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "197",
             "kw": "145",
             "cc": "1991",
@@ -505,7 +505,9 @@
         ],
         "200 d": [
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "163",
             "kw": "120",
             "cc": "1950",
@@ -534,7 +536,9 @@
         ],
         "200d": [
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "163",
             "kw": "120",
             "cc": "1950",
@@ -563,7 +567,9 @@
         ],
         "220 d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -590,7 +596,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "194",
             "kw": "143",
             "cc": "2143",
@@ -619,7 +625,9 @@
         ],
         "220d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "170",
             "kw": "125",
             "cc": "2143",
@@ -646,7 +654,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "194",
             "kw": "143",
             "cc": "1950",
@@ -675,7 +685,9 @@
         ],
         "250": [
           {
-            "engineCode": "M274",
+            "engineCode": [
+              "M274"
+            ],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -704,7 +716,9 @@
         ],
         "250 d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -733,7 +747,9 @@
         ],
         "250d": [
           {
-            "engineCode": "OM651",
+            "engineCode": [
+              "OM651"
+            ],
             "hp": "204",
             "kw": "150",
             "cc": "2143",
@@ -762,7 +778,9 @@
         ],
         "300": [
           {
-            "engineCode": "M274",
+            "engineCode": [
+              "M274"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1991",
@@ -789,7 +807,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M264",
+            "engineCode": [
+              "M264"
+            ],
             "hp": "258",
             "kw": "190",
             "cc": "1991",
@@ -816,7 +836,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "M264",
+            "engineCode": [
+              "M264"
+            ],
             "hp": "258",
             "kw": "190",
             "cc": "1991",
@@ -845,7 +867,9 @@
         ],
         "300 d": [
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1950",
@@ -874,7 +898,9 @@
         ],
         "300d": [
           {
-            "engineCode": "OM654",
+            "engineCode": [
+              "OM654"
+            ],
             "hp": "245",
             "kw": "180",
             "cc": "1950",
@@ -903,7 +929,7 @@
         ],
         "300e": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "320",
             "kw": "235",
             "cc": "1991",
@@ -932,7 +958,9 @@
         ],
         "350 d": [
           {
-            "engineCode": "OM642",
+            "engineCode": [
+              "OM642"
+            ],
             "hp": "258",
             "kw": "190",
             "cc": "2987",
@@ -961,7 +989,7 @@
         ],
         "350 e": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -988,7 +1016,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "211",
             "kw": "155",
             "cc": "1991",
@@ -1017,7 +1045,7 @@
         ],
         "350d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "258",
             "kw": "190",
             "cc": "2987",

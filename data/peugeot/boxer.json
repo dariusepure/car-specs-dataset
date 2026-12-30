@@ -54,7 +54,7 @@
       "engines": {
         "2.2 BlueHDi": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "140",
             "kw": "103",
             "cc": "2179",
@@ -83,7 +83,9 @@
         ],
         "2.0 BlueHDi": [
           {
-            "engineCode": "DW10FUD",
+            "engineCode": [
+              "DW10FUD"
+            ],
             "hp": "163",
             "kw": "120",
             "cc": "1997",

@@ -47,7 +47,7 @@
       "engines": {
         "1.4 Turbo": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "160",
             "kw": "118",
             "cc": "1397",
@@ -121,7 +121,7 @@
       "engines": {
         "0.8L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "34",
             "kw": "25",
             "cc": "782",
@@ -150,7 +150,7 @@
         ],
         "0.9L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "35",
             "kw": "26",
             "cc": "845",
@@ -177,7 +177,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "44",
             "kw": "32",
             "cc": "956",
@@ -206,7 +206,9 @@
         ],
         "1.1L": [
           {
-            "engineCode": "C1E",
+            "engineCode": [
+              "C1E"
+            ],
             "hp": "44",
             "kw": "32",
             "cc": "1108",
@@ -235,7 +237,9 @@
         ],
         "1.3L": [
           {
-            "engineCode": "810",
+            "engineCode": [
+              "810"
+            ],
             "hp": "54",
             "kw": "40",
             "cc": "1289",
@@ -262,7 +266,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "63",
             "kw": "46",
             "cc": "1289",
@@ -291,7 +295,7 @@
         ],
         "1.4 Alpine": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "92",
             "kw": "68",
             "cc": "1397",
@@ -320,7 +324,7 @@
         ],
         "1.4 Alpine Turbo": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "1397",

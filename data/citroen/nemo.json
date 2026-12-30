@@ -54,7 +54,7 @@
       "engines": {
         "1.4 HDi": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "70",
             "kw": "50",
             "cc": "1399",
@@ -83,7 +83,9 @@
         ],
         "1.4L": [
           {
-            "engineCode": "TU3JP",
+            "engineCode": [
+              "TU3JP"
+            ],
             "hp": "73",
             "kw": "54",
             "cc": "1360",

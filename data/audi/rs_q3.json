@@ -61,7 +61,7 @@
       "engines": {
         "2.5 TFSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "310",
             "kw": "228",
             "cc": "2480",
@@ -88,7 +88,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CEPA",
+            "engineCode": [
+              "CEPA"
+            ],
             "hp": "340",
             "kw": "250",
             "cc": "2480",
@@ -115,7 +117,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CZGB",
+            "engineCode": [
+              "CZGB"
+            ],
             "hp": "367",
             "kw": "270",
             "cc": "2480",

@@ -54,7 +54,7 @@
       "engines": {
         "1.6 BlueHDi": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1598",
@@ -81,7 +81,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1598",
@@ -110,7 +110,9 @@
         ],
         "1.6 THP": [
           {
-            "engineCode": "EP6DT",
+            "engineCode": [
+              "EP6DT"
+            ],
             "hp": "165",
             "kw": "121",
             "cc": "1598",
@@ -137,7 +139,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "210",
             "kw": "155",
             "cc": "1598",
@@ -166,7 +168,9 @@
         ],
         "2.0 BlueHDi": [
           {
-            "engineCode": "DW10",
+            "engineCode": [
+              "DW10"
+            ],
             "hp": "150",
             "kw": "110",
             "cc": "1997",
@@ -193,7 +197,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "DW10",
+            "engineCode": [
+              "DW10"
+            ],
             "hp": "180",
             "kw": "132",
             "cc": "1997",
@@ -222,7 +228,7 @@
         ],
         "2.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "163",
             "kw": "120",
             "cc": "1997",

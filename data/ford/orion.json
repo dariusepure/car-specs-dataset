@@ -49,7 +49,7 @@
       "engines": {
         "1.3i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "60",
             "kw": "44",
             "cc": "1264",
@@ -78,7 +78,7 @@
         ],
         "1.4i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "71",
             "kw": "52",
             "cc": "1392",
@@ -107,7 +107,7 @@
         ],
         "1.6i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1596",
@@ -136,7 +136,7 @@
         ],
         "1.6L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1596",
@@ -165,7 +165,9 @@
         ],
         "1.8 D": [
           {
-            "engineCode": "Endura-DE",
+            "engineCode": [
+              "Endura-DE"
+            ],
             "hp": "60",
             "kw": "44",
             "cc": "1753",
@@ -194,7 +196,7 @@
         ],
         "1.8i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1796",

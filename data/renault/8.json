@@ -47,7 +47,7 @@
       "engines": {
         "1.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "42",
             "kw": "31",
             "cc": "956",
@@ -76,7 +76,9 @@
         ],
         "1.1L": [
           {
-            "engineCode": "C1E",
+            "engineCode": [
+              "C1E"
+            ],
             "hp": "43",
             "kw": "32",
             "cc": "1108",

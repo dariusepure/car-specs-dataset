@@ -49,7 +49,7 @@
       "engines": {
         "1.6L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "100",
             "kw": "74",
             "cc": "1595",
@@ -78,7 +78,7 @@
         ],
         "2.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "1984",
@@ -167,7 +167,7 @@
       "engines": {
         "1.4L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1390",
@@ -196,7 +196,7 @@
         ],
         "1.6 FSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "110",
             "kw": "81",
             "cc": "1598",
@@ -225,7 +225,7 @@
         ],
         "1.6L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1595",
@@ -252,7 +252,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "101",
             "kw": "74",
             "cc": "1595",
@@ -279,7 +279,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -308,7 +308,7 @@
         ],
         "1.8 Turbo": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1781",
@@ -335,7 +335,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1781",
@@ -364,7 +364,7 @@
         ],
         "1.8L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "125",
             "kw": "92",
             "cc": "1781",
@@ -393,7 +393,7 @@
         ],
         "1.9 SDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "68",
             "kw": "50",
             "cc": "1896",
@@ -422,7 +422,10 @@
         ],
         "1.9 TDI": [
           {
-            "engineCode": "AGR / ALH",
+            "engineCode": [
+              "AGR",
+              "ALH"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -449,7 +452,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AGR / ALH",
+            "engineCode": [
+              "AGR",
+              "ALH"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -476,7 +482,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AGR / ALH",
+            "engineCode": [
+              "AGR",
+              "ALH"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -503,7 +512,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "ATD / AXR",
+            "engineCode": [
+              "ATD",
+              "AXR"
+            ],
             "hp": "100",
             "kw": "74",
             "cc": "1896",
@@ -530,7 +542,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "ATD / AXR",
+            "engineCode": [
+              "ATD",
+              "AXR"
+            ],
             "hp": "100",
             "kw": "74",
             "cc": "1896",
@@ -557,7 +572,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AHF / ASV",
+            "engineCode": [
+              "AHF",
+              "ASV"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -584,7 +602,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AHF / ASV",
+            "engineCode": [
+              "AHF",
+              "ASV"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1896",
@@ -611,7 +632,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AJM / AUY",
+            "engineCode": [
+              "AJM",
+              "AUY"
+            ],
             "hp": "115",
             "kw": "85",
             "cc": "1896",
@@ -638,7 +662,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AJM / AUY",
+            "engineCode": [
+              "AJM",
+              "AUY"
+            ],
             "hp": "115",
             "kw": "85",
             "cc": "1896",
@@ -665,7 +692,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "AJM / AUY",
+            "engineCode": [
+              "AJM",
+              "AUY"
+            ],
             "hp": "115",
             "kw": "85",
             "cc": "1896",
@@ -692,7 +722,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "ASZ",
+            "engineCode": [
+              "ASZ"
+            ],
             "hp": "130",
             "kw": "96",
             "cc": "1896",
@@ -719,7 +751,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "ASZ",
+            "engineCode": [
+              "ASZ"
+            ],
             "hp": "130",
             "kw": "96",
             "cc": "1896",
@@ -746,7 +780,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "ASZ",
+            "engineCode": [
+              "ASZ"
+            ],
             "hp": "130",
             "kw": "96",
             "cc": "1896",
@@ -773,7 +809,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "ARL",
+            "engineCode": [
+              "ARL"
+            ],
             "hp": "150",
             "kw": "110",
             "cc": "1896",
@@ -800,7 +838,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "ARL",
+            "engineCode": [
+              "ARL"
+            ],
             "hp": "150",
             "kw": "110",
             "cc": "1896",
@@ -829,7 +869,7 @@
         ],
         "2.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "116",
             "kw": "85",
             "cc": "1984",
@@ -856,7 +896,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "116",
             "kw": "85",
             "cc": "1984",
@@ -885,7 +925,7 @@
         ],
         "2.3 VR5": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "2324",
@@ -912,7 +952,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "2324",
@@ -939,7 +979,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2324",
@@ -966,7 +1006,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2324",
@@ -993,7 +1033,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2324",
@@ -1020,7 +1060,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "170",
             "kw": "125",
             "cc": "2324",
@@ -1049,7 +1089,7 @@
         ],
         "2.8 V6": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "2792",
@@ -1078,7 +1118,7 @@
         ],
         "2.8 VR6": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "204",
             "kw": "150",
             "cc": "2792",

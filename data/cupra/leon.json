@@ -54,7 +54,7 @@
       "engines": {
         "1.0 EcoTSi": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "115",
             "kw": "85",
             "cc": "999",
@@ -83,7 +83,7 @@
         ],
         "1.4 TSI PHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "245",
             "kw": "180",
             "cc": "1395",
@@ -112,7 +112,9 @@
         ],
         "1.5 EcoTSI": [
           {
-            "engineCode": "DACA",
+            "engineCode": [
+              "DACA"
+            ],
             "hp": "130",
             "kw": "96",
             "cc": "1498",
@@ -139,7 +141,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1498",
@@ -166,7 +168,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1498",
@@ -195,7 +197,7 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "115",
             "kw": "85",
             "cc": "1598",
@@ -224,7 +226,7 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -251,7 +253,7 @@
             "adBlue": true
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1968",
@@ -280,7 +282,7 @@
         ],
         "2.0 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "245",
             "kw": "180",
             "cc": "1984",
@@ -307,7 +309,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "300",
             "kw": "221",
             "cc": "1984",

@@ -60,7 +60,7 @@
       "engines": {
         "40d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "340",
             "kw": "250",
             "cc": "2993",
@@ -89,7 +89,7 @@
         ],
         "40d MHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "340",
             "kw": "250",
             "cc": "2993",
@@ -118,7 +118,7 @@
         ],
         "40i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "380",
             "kw": "280",
             "cc": "2998",
@@ -147,7 +147,7 @@
         ],
         "40i MHEV": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "333",
             "kw": "245",
             "cc": "2998",
@@ -176,7 +176,9 @@
         ],
         "M50d": [
           {
-            "engineCode": "B57S",
+            "engineCode": [
+              "B57S"
+            ],
             "hp": "400",
             "kw": "294",
             "cc": "2993",
@@ -205,7 +207,7 @@
         ],
         "M50i V8": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "530",
             "kw": "390",
             "cc": "4395",
@@ -234,7 +236,7 @@
         ],
         "M60i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "530",
             "kw": "390",
             "cc": "4395",
@@ -263,7 +265,9 @@
         ],
         "xDrive30d": [
           {
-            "engineCode": "B57D30",
+            "engineCode": [
+              "B57D30"
+            ],
             "hp": "265",
             "kw": "195",
             "cc": "2993",
@@ -292,7 +296,9 @@
         ],
         "xDrive40i": [
           {
-            "engineCode": "B58B30",
+            "engineCode": [
+              "B58B30"
+            ],
             "hp": "340",
             "kw": "250",
             "cc": "2998",
@@ -321,7 +327,7 @@
         ],
         "xDrive50i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "462",
             "kw": "340",
             "cc": "4395",

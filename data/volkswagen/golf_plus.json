@@ -60,7 +60,7 @@
       "engines": {
         "1.2 TSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "85",
             "kw": "63",
             "cc": "1197",
@@ -87,7 +87,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "85",
             "kw": "63",
             "cc": "1197",
@@ -114,7 +114,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1197",
@@ -141,7 +141,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1197",
@@ -170,7 +170,7 @@
         ],
         "1.4 FSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1390",
@@ -199,7 +199,9 @@
         ],
         "1.4 TSI": [
           {
-            "engineCode": "CAXA",
+            "engineCode": [
+              "CAXA"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "1390",
@@ -226,7 +228,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CAXA",
+            "engineCode": [
+              "CAXA"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "1390",
@@ -253,7 +257,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "BMY",
+            "engineCode": [
+              "BMY"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "1390",
@@ -280,7 +286,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CAVD",
+            "engineCode": [
+              "CAVD"
+            ],
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -307,7 +315,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CAVD",
+            "engineCode": [
+              "CAVD"
+            ],
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -334,7 +344,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CAVD",
+            "engineCode": [
+              "CAVD"
+            ],
             "hp": "160",
             "kw": "118",
             "cc": "1390",
@@ -363,7 +375,7 @@
         ],
         "1.4L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "75",
             "kw": "55",
             "cc": "1390",
@@ -390,7 +402,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "80",
             "kw": "59",
             "cc": "1390",
@@ -419,7 +431,9 @@
         ],
         "1.6 FSI": [
           {
-            "engineCode": "BLF",
+            "engineCode": [
+              "BLF"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "1598",
@@ -448,7 +462,9 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "CAYC",
+            "engineCode": [
+              "CAYC"
+            ],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -475,7 +491,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CAYC",
+            "engineCode": [
+              "CAYC"
+            ],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -504,7 +522,7 @@
         ],
         "1.6L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "102",
             "kw": "75",
             "cc": "1595",
@@ -533,7 +551,10 @@
         ],
         "1.9 TDI": [
           {
-            "engineCode": "BRU / BXF",
+            "engineCode": [
+              "BRU",
+              "BXF"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -560,7 +581,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "90",
             "kw": "66",
             "cc": "1896",
@@ -587,7 +608,11 @@
             "adBlue": false
           },
           {
-            "engineCode": "BKC / BXE / BLS",
+            "engineCode": [
+              "BKC",
+              "BXE",
+              "BLS"
+            ],
             "hp": "105",
             "kw": "77",
             "cc": "1896",
@@ -614,7 +639,11 @@
             "adBlue": false
           },
           {
-            "engineCode": "BKC / BXE / BLS",
+            "engineCode": [
+              "BKC",
+              "BXE",
+              "BLS"
+            ],
             "hp": "105",
             "kw": "77",
             "cc": "1896",
@@ -643,7 +672,7 @@
         ],
         "2.0 FSI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "150",
             "kw": "110",
             "cc": "1984",
@@ -672,7 +701,9 @@
         ],
         "2.0 TDI": [
           {
-            "engineCode": "CBDC",
+            "engineCode": [
+              "CBDC"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -699,7 +730,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CBDC",
+            "engineCode": [
+              "CBDC"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1968",
@@ -726,7 +759,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CBAB",
+            "engineCode": [
+              "CBAB"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -753,7 +788,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CBAB",
+            "engineCode": [
+              "CBAB"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -780,7 +817,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CBAB",
+            "engineCode": [
+              "CBAB"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "1968",
@@ -807,7 +846,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "CBAB",
+            "engineCode": [
+              "CBAB"
+            ],
             "hp": "140",
             "kw": "103",
             "cc": "1968",

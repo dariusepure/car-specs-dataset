@@ -60,7 +60,10 @@
       "engines": {
         "1.0 T-GDi": [
           {
-            "engineCode": "G3LE / G3LF",
+            "engineCode": [
+              "G3LE",
+              "G3LF"
+            ],
             "hp": "100",
             "kw": "74",
             "cc": "1000",
@@ -87,7 +90,10 @@
             "adBlue": false
           },
           {
-            "engineCode": "G3LE / G3LF",
+            "engineCode": [
+              "G3LE",
+              "G3LF"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "1000",
@@ -116,7 +122,7 @@
         ],
         "1.0L": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "998",
@@ -145,7 +151,9 @@
         ],
         "1.2L": [
           {
-            "engineCode": "G4LA",
+            "engineCode": [
+              "G4LA"
+            ],
             "hp": "84",
             "kw": "62",
             "cc": "1248",
@@ -174,7 +182,9 @@
         ],
         "1.4L": [
           {
-            "engineCode": "G4LC",
+            "engineCode": [
+              "G4LC"
+            ],
             "hp": "99",
             "kw": "73",
             "cc": "1368",
@@ -203,7 +213,9 @@
         ],
         "1.6 CRDi": [
           {
-            "engineCode": "D4FB",
+            "engineCode": [
+              "D4FB"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1582",
@@ -230,7 +242,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "D4FB",
+            "engineCode": [
+              "D4FB"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "1582",
@@ -257,7 +271,9 @@
             "adBlue": null
           },
           {
-            "engineCode": "D4FB",
+            "engineCode": [
+              "D4FB"
+            ],
             "hp": "116",
             "kw": "85",
             "cc": "1582",

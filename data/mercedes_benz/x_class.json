@@ -54,7 +54,7 @@
       "engines": {
         "200": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "166",
             "kw": "122",
             "cc": "1598",
@@ -83,7 +83,7 @@
         ],
         "220d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "163",
             "kw": "120",
             "cc": "2298",
@@ -110,7 +110,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "163",
             "kw": "120",
             "cc": "2298",
@@ -139,7 +139,7 @@
         ],
         "250d": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "190",
             "kw": "140",
             "cc": "2298",
@@ -166,7 +166,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "190",
             "kw": "140",
             "cc": "2298",
@@ -193,7 +193,7 @@
             "adBlue": null
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "190",
             "kw": "140",
             "cc": "2298",
@@ -222,7 +222,9 @@
         ],
         "350 d": [
           {
-            "engineCode": "OM642",
+            "engineCode": [
+              "OM642"
+            ],
             "hp": "258",
             "kw": "190",
             "cc": "2987",

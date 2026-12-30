@@ -54,7 +54,7 @@
       "engines": {
         "1.2 TCe": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "116",
             "kw": "85",
             "cc": "1198",
@@ -83,7 +83,9 @@
         ],
         "1.5 dCi": [
           {
-            "engineCode": "K9K",
+            "engineCode": [
+              "K9K"
+            ],
             "hp": "90",
             "kw": "66",
             "cc": "1461",
@@ -110,7 +112,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "K9K",
+            "engineCode": [
+              "K9K"
+            ],
             "hp": "110",
             "kw": "81",
             "cc": "1461",
@@ -139,7 +143,9 @@
         ],
         "1.6 MPI": [
           {
-            "engineCode": "K7M",
+            "engineCode": [
+              "K7M"
+            ],
             "hp": "82",
             "kw": "61",
             "cc": "1598",

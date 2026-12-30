@@ -60,7 +60,7 @@
       "engines": {
         "1.6 MPI": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -87,7 +87,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "105",
             "kw": "77",
             "cc": "1598",
@@ -116,7 +116,9 @@
         ],
         "1.6 TDI": [
           {
-            "engineCode": "CAYC",
+            "engineCode": [
+              "CAYC"
+            ],
             "hp": "105",
             "kw": "77",
             "cc": "1598",

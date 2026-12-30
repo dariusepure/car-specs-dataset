@@ -62,7 +62,7 @@
       "engines": {
         "1.8 SKYACTIVE-D": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "116",
             "kw": "85",
             "cc": "1759",
@@ -91,7 +91,9 @@
         ],
         "2.0 SKYACTIVE": [
           {
-            "engineCode": "PE-VPS",
+            "engineCode": [
+              "PE-VPS"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "1998",
@@ -118,7 +120,9 @@
             "adBlue": false
           },
           {
-            "engineCode": "PE-VPS",
+            "engineCode": [
+              "PE-VPS"
+            ],
             "hp": "122",
             "kw": "90",
             "cc": "1998",
@@ -147,7 +151,7 @@
         ],
         "2.0 SKYACTIVE-X": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "180",
             "kw": "132",
             "cc": "1998",
@@ -174,7 +178,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "180",
             "kw": "132",
             "cc": "1998",

@@ -54,7 +54,10 @@
       "engines": {
         "1.0 T-GDi": [
           {
-            "engineCode": "G3LE / G3LF",
+            "engineCode": [
+              "G3LE",
+              "G3LF"
+            ],
             "hp": "120",
             "kw": "88",
             "cc": "998",
@@ -83,7 +86,7 @@
         ],
         "1.0 TGD-i": [
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "100",
             "kw": "74",
             "cc": "998",
@@ -110,7 +113,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "100",
             "kw": "74",
             "cc": "998",
@@ -137,7 +140,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "100",
             "kw": "74",
             "cc": "998",
@@ -164,7 +167,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "100",
             "kw": "74",
             "cc": "998",
@@ -191,7 +194,7 @@
             "adBlue": false
           },
           {
-            "engineCode": "",
+            "engineCode": [],
             "hp": "120",
             "kw": "88",
             "cc": "998",
@@ -220,7 +223,9 @@
         ],
         "1.2 MPi": [
           {
-            "engineCode": "G4LF",
+            "engineCode": [
+              "G4LF"
+            ],
             "hp": "84",
             "kw": "62",
             "cc": "1197",
