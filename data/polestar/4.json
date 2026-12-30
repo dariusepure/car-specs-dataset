@@ -20,7 +20,6 @@
             "width": "2139",
             "height": "1544",
             "wheelbase": "3000",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -29,6 +28,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "Long range": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "3.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -44,39 +77,6 @@
         "aeb": true,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "Long range": [
-          {
-            "engineCode": [],
-            "hp": "",
-            "kw": "",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "3.8",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

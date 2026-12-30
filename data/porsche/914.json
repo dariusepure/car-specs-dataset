@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "100",
+                "kw": "74",
+                "cc": "1971",
+                "tq": "159",
+                "fuel": "Petrol",
+                "cylinderLayout": "Boxer",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1973",
+                "y1": "1976",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "2.0L": [
-          {
-            "engineCode": [],
-            "hp": "100",
-            "kw": "74",
-            "cc": "1971",
-            "tq": "159",
-            "fuel": "Petrol",
-            "cylinderLayout": "Boxer",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1973",
-            "y1": "1976",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

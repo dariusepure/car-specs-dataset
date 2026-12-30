@@ -19,7 +19,6 @@
             "width": "1890",
             "height": "1674",
             "wheelbase": "72898",
-            "weight": "",
             "bootSpace": "476"
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "235/50 R20"
               }
             ]
+          },
+          "engines": {
+            "2.5 Skyactiv PHEV": [
+              {
+                "engineCode": [],
+                "hp": "192",
+                "kw": "141",
+                "cc": "2488",
+                "tq": "261",
+                "fuel": "Hybrid",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "1.5",
+                "city": "",
+                "hwy": "",
+                "co2": "33",
+                "top": "200",
+                "acc": "5.8",
+                "tank": "50.0",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "2.5 Skyactiv PHEV": [
-          {
-            "engineCode": [],
-            "hp": "192",
-            "kw": "141",
-            "cc": "2488",
-            "tq": "261",
-            "fuel": "Hybrid",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2022",
-            "y1": "",
-            "comb": "1.5",
-            "city": "",
-            "hwy": "",
-            "co2": "33",
-            "top": "200",
-            "acc": "5.8",
-            "tank": "50.0",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

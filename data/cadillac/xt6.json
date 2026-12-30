@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "3.6 V6": [
+              {
+                "engineCode": [],
+                "hp": "310",
+                "kw": "228",
+                "cc": "3649",
+                "tq": "367",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.6 V6": [
-          {
-            "engineCode": [],
-            "hp": "310",
-            "kw": "228",
-            "cc": "3649",
-            "tq": "367",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "9",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

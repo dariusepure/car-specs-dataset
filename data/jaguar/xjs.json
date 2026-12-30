@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "5.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "285",
+                "kw": "210",
+                "cc": "5343",
+                "tq": "431",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "3",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1975",
+                "y1": "1992",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "5.3 V12": [
-          {
-            "engineCode": [],
-            "hp": "285",
-            "kw": "210",
-            "cc": "5343",
-            "tq": "431",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "3",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1975",
-            "y1": "1992",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

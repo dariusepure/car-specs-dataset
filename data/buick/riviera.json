@@ -19,7 +19,6 @@
             "width": "1857",
             "height": "1344",
             "wheelbase": "2743",
-            "weight": "1585",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Solid Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "3.8L": [
+              {
+                "engineCode": [],
+                "hp": "172",
+                "kw": "127",
+                "cc": "3791",
+                "tq": "298",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "3",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1986",
+                "y1": "1993",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "193",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1585"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.8L": [
-          {
-            "engineCode": [],
-            "hp": "172",
-            "kw": "127",
-            "cc": "3791",
-            "tq": "298",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "3",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1986",
-            "y1": "1993",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "193",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (1963-1965)": {
@@ -95,7 +95,6 @@
             "width": "1938",
             "height": "1346",
             "wheelbase": "2972",
-            "weight": "1901",
             "bootSpace": ""
           },
           "chassis": {
@@ -104,6 +103,40 @@
             "frontBrakes": "Drums",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "6.6L": [
+              {
+                "engineCode": [],
+                "hp": "330",
+                "kw": "242",
+                "cc": "6555",
+                "tq": "603",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Automatic",
+                "gears": "3",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1963",
+                "y1": "1965",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1901"
+              }
+            ]
           }
         }
       ],
@@ -119,39 +152,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.6L": [
-          {
-            "engineCode": [],
-            "hp": "330",
-            "kw": "242",
-            "cc": "6555",
-            "tq": "603",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Automatic",
-            "gears": "3",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1963",
-            "y1": "1965",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

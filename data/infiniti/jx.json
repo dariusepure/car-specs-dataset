@@ -19,7 +19,6 @@
             "width": "1961",
             "height": "1722",
             "wheelbase": "2901",
-            "weight": "2004",
             "bootSpace": "447"
           },
           "chassis": {
@@ -33,6 +32,40 @@
                 "aspectRatio": "65",
                 "diameter": "18",
                 "raw": "235/65 R18"
+              }
+            ]
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "269",
+                "kw": "198",
+                "cc": "3498",
+                "tq": "336",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "AWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2014",
+                "comb": "11.8",
+                "city": "13.1",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "",
+                "acc": "9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2004"
               }
             ]
           }
@@ -50,39 +83,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.5 V6": [
-          {
-            "engineCode": [],
-            "hp": "269",
-            "kw": "198",
-            "cc": "3498",
-            "tq": "336",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "AWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2014",
-            "comb": "11.8",
-            "city": "13.1",
-            "hwy": "10.2",
-            "co2": "",
-            "top": "",
-            "acc": "9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

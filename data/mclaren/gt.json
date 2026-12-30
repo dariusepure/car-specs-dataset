@@ -19,7 +19,6 @@
             "width": "2096",
             "height": "1214",
             "wheelbase": "2675",
-            "weight": "1530",
             "bootSpace": "569"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "620",
+                "kw": "456",
+                "cc": "3994",
+                "tq": "630",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2020",
+                "y1": "",
+                "comb": "10.8",
+                "city": "14.6",
+                "hwy": "8.7",
+                "co2": "245",
+                "top": "327",
+                "acc": "3.2",
+                "tank": "71.9",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1530"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": [],
-            "hp": "620",
-            "kw": "456",
-            "cc": "3994",
-            "tq": "630",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2020",
-            "y1": "",
-            "comb": "10.8",
-            "city": "14.6",
-            "hwy": "8.7",
-            "co2": "245",
-            "top": "327",
-            "acc": "3.2",
-            "tank": "71.9",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

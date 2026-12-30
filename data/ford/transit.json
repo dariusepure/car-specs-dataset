@@ -21,7 +21,6 @@
             "width": "2029",
             "height": "1963",
             "wheelbase": "2934",
-            "weight": "1800",
             "bootSpace": "1702"
           },
           "chassis": {
@@ -43,6 +42,72 @@
                 "raw": "215/55 R16"
               }
             ]
+          },
+          "engines": {
+            "2.0 EcoBlue": [
+              {
+                "engineCode": [],
+                "hp": "170",
+                "kw": "125",
+                "cc": "1995",
+                "tq": "390",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Common Rail",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "7.2",
+                "city": "",
+                "hwy": "",
+                "co2": "186",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "DPF",
+                "adBlue": true,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1800"
+              }
+            ],
+            "2.0 GDI": [
+              {
+                "engineCode": [],
+                "hp": "150",
+                "kw": "110",
+                "cc": "1999",
+                "tq": "195",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "9",
+                "city": "9.8",
+                "hwy": "8.1",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "59.8",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1800"
+              }
+            ]
           }
         }
       ],
@@ -58,70 +123,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "2.0 EcoBlue": [
-          {
-            "engineCode": [],
-            "hp": "170",
-            "kw": "125",
-            "cc": "1995",
-            "tq": "390",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Common Rail",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "7.2",
-            "city": "",
-            "hwy": "",
-            "co2": "186",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "DPF",
-            "adBlue": true,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "2.0 GDI": [
-          {
-            "engineCode": [],
-            "hp": "150",
-            "kw": "110",
-            "cc": "1999",
-            "tq": "195",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "",
-            "euro": "Euro 6",
-            "y0": "2018",
-            "y1": "",
-            "comb": "9",
-            "city": "9.8",
-            "hwy": "8.1",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "59.8",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

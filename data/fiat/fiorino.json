@@ -20,7 +20,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -29,6 +28,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "1.3 MultiJet": [
+              {
+                "engineCode": [],
+                "hp": "80",
+                "kw": "59",
+                "cc": "1248",
+                "tq": "200",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -44,39 +77,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "1.3 MultiJet": [
-          {
-            "engineCode": [],
-            "hp": "80",
-            "kw": "59",
-            "cc": "1248",
-            "tq": "200",
-            "fuel": "Diesel",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Turbocharged",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

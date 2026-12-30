@@ -19,7 +19,6 @@
             "width": "1852",
             "height": "1615",
             "wheelbase": "2771",
-            "weight": "2042",
             "bootSpace": "549"
           },
           "chassis": {
@@ -53,6 +52,70 @@
                 "raw": "255/45 R20"
               }
             ]
+          },
+          "engines": {
+            "82 KWh": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "10.4",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2042"
+              },
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "AWD",
+                "euro": "Non-Euro",
+                "y0": "2021",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "6.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2042"
+              }
+            ]
           }
         }
       ],
@@ -68,68 +131,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "82 KWh": [
-          {
-            "engineCode": [],
-            "hp": "",
-            "kw": "",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "1",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2021",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "10.4",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "",
-            "kw": "",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "1",
-            "drv": "AWD",
-            "euro": "Non-Euro",
-            "y0": "2021",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "6.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

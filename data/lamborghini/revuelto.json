@@ -19,7 +19,6 @@
             "width": "2032",
             "height": "1161",
             "wheelbase": "2779",
-            "weight": "1772",
             "bootSpace": ""
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "345/30 R21"
               }
             ]
+          },
+          "engines": {
+            "6.5 V12": [
+              {
+                "engineCode": [],
+                "hp": "825",
+                "kw": "607",
+                "cc": "6498",
+                "tq": "",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "DCT",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2024",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "349",
+                "acc": "2.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1772"
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": true,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.5 V12": [
-          {
-            "engineCode": [],
-            "hp": "825",
-            "kw": "607",
-            "cc": "6498",
-            "tq": "",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "DCT",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2024",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "349",
-            "acc": "2.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

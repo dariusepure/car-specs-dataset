@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "6.75 V12": [
+              {
+                "engineCode": [],
+                "hp": "571",
+                "kw": "420",
+                "cc": "6752",
+                "tq": "900",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75 V12": [
-          {
-            "engineCode": [],
-            "hp": "571",
-            "kw": "420",
-            "cc": "6752",
-            "tq": "900",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2017",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk5 (2012-2017)": {
@@ -95,7 +95,6 @@
             "width": "1989",
             "height": "1638",
             "wheelbase": "3571",
-            "weight": "2649",
             "bootSpace": "399"
           },
           "chassis": {
@@ -117,6 +116,72 @@
                 "raw": "285/45 R21"
               }
             ]
+          },
+          "engines": {
+            "6.75 V12": [
+              {
+                "engineCode": [],
+                "hp": "460",
+                "kw": "338",
+                "cc": "6749",
+                "tq": "720",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2016",
+                "comb": "14.8",
+                "city": "22.8",
+                "hwy": "10.2",
+                "co2": "347",
+                "top": "249",
+                "acc": "5.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2649"
+              }
+            ],
+            "6.75L V12": [
+              {
+                "engineCode": [],
+                "hp": "460",
+                "kw": "338",
+                "cc": "6752",
+                "tq": "720",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "2017",
+                "comb": "",
+                "city": "21.4",
+                "hwy": "12.4",
+                "co2": "",
+                "top": "240",
+                "acc": "5.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2649"
+              }
+            ]
           }
         }
       ],
@@ -132,70 +197,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75 V12": [
-          {
-            "engineCode": [],
-            "hp": "460",
-            "kw": "338",
-            "cc": "6749",
-            "tq": "720",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2016",
-            "comb": "14.8",
-            "city": "22.8",
-            "hwy": "10.2",
-            "co2": "347",
-            "top": "249",
-            "acc": "5.8",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "6.75L V12": [
-          {
-            "engineCode": [],
-            "hp": "460",
-            "kw": "338",
-            "cc": "6752",
-            "tq": "720",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "2017",
-            "comb": "",
-            "city": "21.4",
-            "hwy": "12.4",
-            "co2": "",
-            "top": "240",
-            "acc": "5.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk4 (2003-2013)": {
@@ -215,7 +216,6 @@
             "width": "1989",
             "height": "1633",
             "wheelbase": "3571",
-            "weight": "2630",
             "bootSpace": "459"
           },
           "chassis": {
@@ -237,6 +237,102 @@
                 "raw": "285/45 R21"
               }
             ]
+          },
+          "engines": {
+            "6.75 V12": [
+              {
+                "engineCode": [],
+                "hp": "460",
+                "kw": "338",
+                "cc": "6749",
+                "tq": "720",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2008",
+                "y1": "2012",
+                "comb": "16.8",
+                "city": "21.4",
+                "hwy": "13.1",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2630"
+              },
+              {
+                "engineCode": [],
+                "hp": "460",
+                "kw": "338",
+                "cc": "6749",
+                "tq": "720",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2009",
+                "comb": "15.9",
+                "city": "24.5",
+                "hwy": "11",
+                "co2": "385",
+                "top": "240",
+                "acc": "5.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2630"
+              }
+            ],
+            "6.75L V12": [
+              {
+                "engineCode": [],
+                "hp": "460",
+                "kw": "338",
+                "cc": "6752",
+                "tq": "720",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2012",
+                "comb": "",
+                "city": "21.4",
+                "hwy": "13.1",
+                "co2": "",
+                "top": "240",
+                "acc": "5.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2630"
+              }
+            ]
           }
         }
       ],
@@ -252,99 +348,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75 V12": [
-          {
-            "engineCode": [],
-            "hp": "460",
-            "kw": "338",
-            "cc": "6749",
-            "tq": "720",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 4",
-            "y0": "2008",
-            "y1": "2012",
-            "comb": "16.8",
-            "city": "21.4",
-            "hwy": "13.1",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "460",
-            "kw": "338",
-            "cc": "6749",
-            "tq": "720",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2003",
-            "y1": "2009",
-            "comb": "15.9",
-            "city": "24.5",
-            "hwy": "11",
-            "co2": "385",
-            "top": "240",
-            "acc": "5.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "6.75L V12": [
-          {
-            "engineCode": [],
-            "hp": "460",
-            "kw": "338",
-            "cc": "6752",
-            "tq": "720",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2012",
-            "comb": "",
-            "city": "21.4",
-            "hwy": "13.1",
-            "co2": "",
-            "top": "240",
-            "acc": "5.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk3 (1936-1939)": {
@@ -364,7 +367,6 @@
             "width": "1905",
             "height": "",
             "wheelbase": "3607",
-            "weight": "2642",
             "bootSpace": ""
           },
           "chassis": {
@@ -373,6 +375,40 @@
             "frontBrakes": "Drums",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "7.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "165",
+                "kw": "122",
+                "cc": "7340",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1936",
+                "y1": "1939",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "153",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2642"
+              }
+            ]
           }
         }
       ],
@@ -388,39 +424,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "7.3 V12": [
-          {
-            "engineCode": [],
-            "hp": "165",
-            "kw": "122",
-            "cc": "7340",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1936",
-            "y1": "1939",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "153",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk2 (1929-1936)": {
@@ -440,7 +443,6 @@
             "width": "1524",
             "height": "",
             "wheelbase": "3658",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -449,6 +451,40 @@
             "frontBrakes": "Drums",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "7.7L": [
+              {
+                "engineCode": [],
+                "hp": "120",
+                "kw": "88",
+                "cc": "7668",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1930",
+                "y1": "1936",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "146",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -464,39 +500,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "7.7L": [
-          {
-            "engineCode": [],
-            "hp": "120",
-            "kw": "88",
-            "cc": "7668",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1930",
-            "y1": "1936",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "146",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (1925-1929)": {
@@ -516,7 +519,6 @@
             "width": "1829",
             "height": "",
             "wheelbase": "3658",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -525,6 +527,40 @@
             "frontBrakes": "Drums",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "7.7L": [
+              {
+                "engineCode": [],
+                "hp": "95",
+                "kw": "70",
+                "cc": "7668",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1925",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "145",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -540,39 +576,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "7.7L": [
-          {
-            "engineCode": [],
-            "hp": "95",
-            "kw": "70",
-            "cc": "7668",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1925",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "145",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

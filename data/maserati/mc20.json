@@ -19,7 +19,6 @@
             "width": "1966",
             "height": "1219",
             "wheelbase": "2700",
-            "weight": "1540",
             "bootSpace": "150"
           },
           "chassis": {
@@ -41,6 +40,70 @@
                 "raw": "305/30 R20"
               }
             ]
+          },
+          "engines": {
+            "3.0 V6": [
+              {
+                "engineCode": [],
+                "hp": "630",
+                "kw": "463",
+                "cc": "2998",
+                "tq": "730",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "320",
+                "acc": "3",
+                "tank": "60.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1540"
+              },
+              {
+                "engineCode": [],
+                "hp": "630",
+                "kw": "463",
+                "cc": "3000",
+                "tq": "730",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2021",
+                "y1": "",
+                "comb": "11.6",
+                "city": "",
+                "hwy": "",
+                "co2": "262",
+                "top": "325",
+                "acc": "2.9",
+                "tank": "60.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1540"
+              }
+            ]
           }
         }
       ],
@@ -56,68 +119,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.0 V6": [
-          {
-            "engineCode": [],
-            "hp": "630",
-            "kw": "463",
-            "cc": "2998",
-            "tq": "730",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2022",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "320",
-            "acc": "3",
-            "tank": "60.2",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "630",
-            "kw": "463",
-            "cc": "3000",
-            "tq": "730",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2021",
-            "y1": "",
-            "comb": "11.6",
-            "city": "",
-            "hwy": "",
-            "co2": "262",
-            "top": "325",
-            "acc": "2.9",
-            "tank": "60.2",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

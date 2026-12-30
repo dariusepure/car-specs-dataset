@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,42 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "1.2 Turbo": [
+              {
+                "engineCode": [
+                  "B38A12"
+                ],
+                "hp": "102",
+                "kw": "75",
+                "cc": "1198",
+                "tq": "180",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2014",
+                "y1": "2021",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,41 +78,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "1.2 Turbo": [
-          {
-            "engineCode": [
-              "B38A12"
-            ],
-            "hp": "102",
-            "kw": "75",
-            "cc": "1198",
-            "tq": "180",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "Turbocharged",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2014",
-            "y1": "2021",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

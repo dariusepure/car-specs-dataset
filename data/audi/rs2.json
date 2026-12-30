@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "2.2 Turbo": [
+              {
+                "engineCode": [],
+                "hp": "315",
+                "kw": "232",
+                "cc": "2226",
+                "tq": "410",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "5",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "AWD",
+                "euro": "Euro 1",
+                "y0": "1994",
+                "y1": "1995",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "2.2 Turbo": [
-          {
-            "engineCode": [],
-            "hp": "315",
-            "kw": "232",
-            "cc": "2226",
-            "tq": "410",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "5",
-            "aspiration": "Turbocharged",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "AWD",
-            "euro": "Euro 1",
-            "y0": "1994",
-            "y1": "1995",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

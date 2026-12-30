@@ -21,7 +21,6 @@
             "width": "1496",
             "height": "1501",
             "wheelbase": "2344",
-            "weight": "775",
             "bootSpace": "838"
           },
           "chassis": {
@@ -30,6 +29,72 @@
             "frontBrakes": "Solid Discs",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "0.8L": [
+              {
+                "engineCode": [],
+                "hp": "52",
+                "kw": "38",
+                "cc": "796",
+                "tq": "72",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2009",
+                "comb": "4.8",
+                "city": "6.9",
+                "hwy": "4.2",
+                "co2": "114",
+                "top": "145",
+                "acc": "18.2",
+                "tank": "37.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "775"
+              }
+            ],
+            "1.0L": [
+              {
+                "engineCode": [],
+                "hp": "67",
+                "kw": "49",
+                "cc": "995",
+                "tq": "91",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2009",
+                "comb": "5.6",
+                "city": "7.2",
+                "hwy": "4.7",
+                "co2": "133",
+                "top": "156",
+                "acc": "14.1",
+                "tank": "37.9",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "775"
+              }
+            ]
           }
         }
       ],
@@ -45,70 +110,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "0.8L": [
-          {
-            "engineCode": [],
-            "hp": "52",
-            "kw": "38",
-            "cc": "796",
-            "tq": "72",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2009",
-            "comb": "4.8",
-            "city": "6.9",
-            "hwy": "4.2",
-            "co2": "114",
-            "top": "145",
-            "acc": "18.2",
-            "tank": "37.9",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "1.0L": [
-          {
-            "engineCode": [],
-            "hp": "67",
-            "kw": "49",
-            "cc": "995",
-            "tq": "91",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2009",
-            "comb": "5.6",
-            "city": "7.2",
-            "hwy": "4.7",
-            "co2": "133",
-            "top": "156",
-            "acc": "14.1",
-            "tank": "37.9",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "M150 (2001-2005)": {
@@ -130,7 +131,6 @@
             "width": "1499",
             "height": "1478",
             "wheelbase": "2339",
-            "weight": "751",
             "bootSpace": "824"
           },
           "chassis": {
@@ -152,6 +152,72 @@
                 "raw": "155/65 R13"
               }
             ]
+          },
+          "engines": {
+            "0.8L": [
+              {
+                "engineCode": [],
+                "hp": "52",
+                "kw": "38",
+                "cc": "796",
+                "tq": "69",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2005",
+                "comb": "6.1",
+                "city": "7.9",
+                "hwy": "5.1",
+                "co2": "160",
+                "top": "144",
+                "acc": "17",
+                "tank": "35.0",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "751"
+              }
+            ],
+            "1.0L": [
+              {
+                "engineCode": [],
+                "hp": "64",
+                "kw": "47",
+                "cc": "995",
+                "tq": "87",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2001",
+                "y1": "2005",
+                "comb": "6.4",
+                "city": "8.2",
+                "hwy": "5.3",
+                "co2": "158",
+                "top": "152",
+                "acc": "15.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "751"
+              }
+            ]
           }
         }
       ],
@@ -167,70 +233,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "0.8L": [
-          {
-            "engineCode": [],
-            "hp": "52",
-            "kw": "38",
-            "cc": "796",
-            "tq": "69",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2001",
-            "y1": "2005",
-            "comb": "6.1",
-            "city": "7.9",
-            "hwy": "5.1",
-            "co2": "160",
-            "top": "144",
-            "acc": "17",
-            "tank": "35.0",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "1.0L": [
-          {
-            "engineCode": [],
-            "hp": "64",
-            "kw": "47",
-            "cc": "995",
-            "tq": "87",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2001",
-            "y1": "2005",
-            "comb": "6.4",
-            "city": "8.2",
-            "hwy": "5.3",
-            "co2": "158",
-            "top": "152",
-            "acc": "15.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "M100 (1998-2000)": {
@@ -252,7 +254,6 @@
             "width": "1499",
             "height": "1478",
             "wheelbase": "2339",
-            "weight": "751",
             "bootSpace": "824"
           },
           "chassis": {
@@ -274,6 +275,40 @@
                 "raw": "155/65 R13"
               }
             ]
+          },
+          "engines": {
+            "0.8L": [
+              {
+                "engineCode": [],
+                "hp": "51",
+                "kw": "38",
+                "cc": "796",
+                "tq": "69",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 2",
+                "y0": "1998",
+                "y1": "2000",
+                "comb": "6.1",
+                "city": "7.9",
+                "hwy": "5.1",
+                "co2": "160",
+                "top": "144",
+                "acc": "17",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "751"
+              }
+            ]
           }
         }
       ],
@@ -289,39 +324,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "0.8L": [
-          {
-            "engineCode": [],
-            "hp": "51",
-            "kw": "38",
-            "cc": "796",
-            "tq": "69",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 2",
-            "y0": "1998",
-            "y1": "2000",
-            "comb": "6.1",
-            "city": "7.9",
-            "hwy": "5.1",
-            "co2": "160",
-            "top": "144",
-            "acc": "17",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

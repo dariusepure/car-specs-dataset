@@ -20,7 +20,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -29,6 +28,42 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "ML 320 CDI": [
+              {
+                "engineCode": [
+                  "OM642"
+                ],
+                "hp": "224",
+                "kw": "165",
+                "cc": "2987",
+                "tq": "510",
+                "fuel": "Diesel",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "AWD",
+                "euro": "Euro 4",
+                "y0": "2005",
+                "y1": "2011",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -44,41 +79,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "ML 320 CDI": [
-          {
-            "engineCode": [
-              "OM642"
-            ],
-            "hp": "224",
-            "kw": "165",
-            "cc": "2987",
-            "tq": "510",
-            "fuel": "Diesel",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "AWD",
-            "euro": "Euro 4",
-            "y0": "2005",
-            "y1": "2011",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

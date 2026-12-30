@@ -19,7 +19,6 @@
             "width": "1971",
             "height": "1816",
             "wheelbase": "3000",
-            "weight": "1937",
             "bootSpace": "323"
           },
           "chassis": {
@@ -28,6 +27,72 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "235",
+                "kw": "173",
+                "cc": "3494",
+                "tq": "329",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2011",
+                "comb": "12.4",
+                "city": "14.7",
+                "hwy": "10.2",
+                "co2": "",
+                "top": "185",
+                "acc": "9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1937"
+              }
+            ],
+            "3.5L": [
+              {
+                "engineCode": [],
+                "hp": "260",
+                "kw": "191",
+                "cc": "3498",
+                "tq": "325",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "CVT",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2011",
+                "y1": "",
+                "comb": "",
+                "city": "12.4",
+                "hwy": "9.8",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1937"
+              }
+            ]
           }
         }
       ],
@@ -43,70 +108,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.5 V6": [
-          {
-            "engineCode": [],
-            "hp": "235",
-            "kw": "173",
-            "cc": "3494",
-            "tq": "329",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2009",
-            "y1": "2011",
-            "comb": "12.4",
-            "city": "14.7",
-            "hwy": "10.2",
-            "co2": "",
-            "top": "185",
-            "acc": "9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "3.5L": [
-          {
-            "engineCode": [],
-            "hp": "260",
-            "kw": "191",
-            "cc": "3498",
-            "tq": "325",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "CVT",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Euro 5",
-            "y0": "2011",
-            "y1": "",
-            "comb": "",
-            "city": "12.4",
-            "hwy": "9.8",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2004-2008)": {
@@ -126,7 +127,6 @@
             "width": "1971",
             "height": "1826",
             "wheelbase": "3150",
-            "weight": "1833",
             "bootSpace": "926"
           },
           "chassis": {
@@ -135,6 +135,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "243",
+                "kw": "179",
+                "cc": "3500",
+                "tq": "241",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2008",
+                "comb": "",
+                "city": "12.4",
+                "hwy": "9",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "76.1",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1833"
+              }
+            ]
           }
         }
       ],
@@ -150,39 +184,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.5 V6": [
-          {
-            "engineCode": [],
-            "hp": "243",
-            "kw": "179",
-            "cc": "3500",
-            "tq": "241",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Euro 3",
-            "y0": "2004",
-            "y1": "2008",
-            "comb": "",
-            "city": "12.4",
-            "hwy": "9",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "76.1",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "8.0 V10": [
+              {
+                "engineCode": [],
+                "hp": "450",
+                "kw": "331",
+                "cc": "7990",
+                "tq": "664",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "10",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1996",
+                "y1": "2002",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "8.0 V10": [
-          {
-            "engineCode": [],
-            "hp": "450",
-            "kw": "331",
-            "cc": "7990",
-            "tq": "664",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "10",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 2",
-            "y0": "1996",
-            "y1": "2002",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

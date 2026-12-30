@@ -19,7 +19,6 @@
             "width": "2027",
             "height": "1618",
             "wheelbase": "3005",
-            "weight": "2150",
             "bootSpace": "617"
           },
           "chassis": {
@@ -53,6 +52,40 @@
                 "raw": "325/35 R22"
               }
             ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "666",
+                "kw": "490",
+                "cc": "3996",
+                "tq": "850",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2022",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "306",
+                "acc": "3.3",
+                "tank": "85.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2150"
+              }
+            ]
           }
         }
       ],
@@ -68,39 +101,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": [],
-            "hp": "666",
-            "kw": "490",
-            "cc": "3996",
-            "tq": "850",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2022",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "306",
-            "acc": "3.3",
-            "tank": "85.2",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2018-2022)": {
@@ -120,7 +120,6 @@
             "width": "2017",
             "height": "1638",
             "wheelbase": "3002",
-            "weight": "2200",
             "bootSpace": "617"
           },
           "chassis": {
@@ -142,6 +141,40 @@
                 "raw": "315/40 R21"
               }
             ]
+          },
+          "engines": {
+            "4.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "650",
+                "kw": "478",
+                "cc": "3996",
+                "tq": "850",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "12.7",
+                "city": "",
+                "hwy": "",
+                "co2": "290",
+                "top": "306",
+                "acc": "3.6",
+                "tank": "85.2",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2200"
+              }
+            ]
           }
         }
       ],
@@ -157,39 +190,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.0 V8": [
-          {
-            "engineCode": [],
-            "hp": "650",
-            "kw": "478",
-            "cc": "3996",
-            "tq": "850",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2018",
-            "y1": "",
-            "comb": "12.7",
-            "city": "",
-            "hwy": "",
-            "co2": "290",
-            "top": "306",
-            "acc": "3.6",
-            "tank": "85.2",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

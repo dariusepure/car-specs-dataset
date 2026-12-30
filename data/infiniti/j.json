@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "3.0 V6": [
+              {
+                "engineCode": [],
+                "hp": "213",
+                "kw": "157",
+                "cc": "2960",
+                "tq": "262",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1993",
+                "y1": "1997",
+                "comb": "13.1",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "204",
+                "acc": "8.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.0 V6": [
-          {
-            "engineCode": [],
-            "hp": "213",
-            "kw": "157",
-            "cc": "2960",
-            "tq": "262",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Euro 1",
-            "y0": "1993",
-            "y1": "1997",
-            "comb": "13.1",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "204",
-            "acc": "8.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

@@ -19,7 +19,6 @@
             "width": "1699",
             "height": "1476",
             "wheelbase": "2385",
-            "weight": "939",
             "bootSpace": "207"
           },
           "chassis": {
@@ -33,6 +32,40 @@
                 "aspectRatio": "65",
                 "diameter": "14",
                 "raw": "165/65 R14"
+              }
+            ]
+          },
+          "engines": {
+            "1.0 Ecotec": [
+              {
+                "engineCode": [],
+                "hp": "75",
+                "kw": "55",
+                "cc": "999",
+                "tq": "96",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "FWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "2019",
+                "comb": "4.5",
+                "city": "5.6",
+                "hwy": "3.9",
+                "co2": "104",
+                "top": "171",
+                "acc": "13.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "939"
               }
             ]
           }
@@ -50,39 +83,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "1.0 Ecotec": [
-          {
-            "engineCode": [],
-            "hp": "75",
-            "kw": "55",
-            "cc": "999",
-            "tq": "96",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "FWD",
-            "euro": "Euro 6",
-            "y0": "2015",
-            "y1": "2019",
-            "comb": "4.5",
-            "city": "5.6",
-            "hwy": "3.9",
-            "co2": "104",
-            "top": "171",
-            "acc": "13.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

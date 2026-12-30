@@ -19,7 +19,6 @@
             "width": "2096",
             "height": "1201",
             "wheelbase": "2670",
-            "weight": "1350",
             "bootSpace": "150"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "3.8 V8": [
+              {
+                "engineCode": [],
+                "hp": "540",
+                "kw": "397",
+                "cc": "3799",
+                "tq": "540",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2015",
+                "y1": "",
+                "comb": "11.1",
+                "city": "16.6",
+                "hwy": "8.1",
+                "co2": "258",
+                "top": "320",
+                "acc": "3.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1350"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.8 V8": [
-          {
-            "engineCode": [],
-            "hp": "540",
-            "kw": "397",
-            "cc": "3799",
-            "tq": "540",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2015",
-            "y1": "",
-            "comb": "11.1",
-            "city": "16.6",
-            "hwy": "8.1",
-            "co2": "258",
-            "top": "320",
-            "acc": "3.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

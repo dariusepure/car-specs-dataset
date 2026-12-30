@@ -19,7 +19,6 @@
             "width": "1946",
             "height": "1189",
             "wheelbase": "2670",
-            "weight": "1395",
             "bootSpace": "119"
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "315/30 R20"
               }
             ]
+          },
+          "engines": {
+            "3.8 V8": [
+              {
+                "engineCode": [],
+                "hp": "737",
+                "kw": "542",
+                "cc": "3799",
+                "tq": "720",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "",
+                "comb": "",
+                "city": "14.7",
+                "hwy": "11.2",
+                "co2": "200",
+                "top": "349",
+                "acc": "2.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1395"
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.8 V8": [
-          {
-            "engineCode": [],
-            "hp": "737",
-            "kw": "542",
-            "cc": "3799",
-            "tq": "720",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2013",
-            "y1": "",
-            "comb": "",
-            "city": "14.7",
-            "hwy": "11.2",
-            "co2": "200",
-            "top": "349",
-            "acc": "2.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

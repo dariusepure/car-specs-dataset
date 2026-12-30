@@ -19,7 +19,6 @@
             "width": "1984",
             "height": "1938",
             "wheelbase": "2987",
-            "weight": "2459",
             "bootSpace": "1121"
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "255/55 R18"
               }
             ]
+          },
+          "engines": {
+            "82 KWh": [
+              {
+                "engineCode": [],
+                "hp": "",
+                "kw": "",
+                "cc": "",
+                "tq": "",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "1",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2023",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "10.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2459"
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "82 KWh": [
-          {
-            "engineCode": [],
-            "hp": "",
-            "kw": "",
-            "cc": "",
-            "tq": "",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "1",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2023",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "10.2",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

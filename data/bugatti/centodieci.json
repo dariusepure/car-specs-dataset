@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "8.0 W16": [
+              {
+                "engineCode": [],
+                "hp": "1600",
+                "kw": "1177",
+                "cc": "8000",
+                "tq": "",
+                "fuel": "Petrol",
+                "cylinderLayout": "W",
+                "numberOfCylinders": "16",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "380",
+                "acc": "2.4",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "8.0 W16": [
-          {
-            "engineCode": [],
-            "hp": "1600",
-            "kw": "1177",
-            "cc": "8000",
-            "tq": "",
-            "fuel": "Petrol",
-            "cylinderLayout": "W",
-            "numberOfCylinders": "16",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "380",
-            "acc": "2.4",
-            "tank": "",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

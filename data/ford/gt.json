@@ -19,7 +19,6 @@
             "width": "2113",
             "height": "1110",
             "wheelbase": "2710",
-            "weight": "1385",
             "bootSpace": "11"
           },
           "chassis": {
@@ -41,6 +40,70 @@
                 "raw": "325/30 R20"
               }
             ]
+          },
+          "engines": {
+            "3.5 V6": [
+              {
+                "engineCode": [],
+                "hp": "656",
+                "kw": "483",
+                "cc": "3497",
+                "tq": "746",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2019",
+                "comb": "16.8",
+                "city": "21.4",
+                "hwy": "13.1",
+                "co2": "347",
+                "top": "348",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1385"
+              },
+              {
+                "engineCode": [],
+                "hp": "660",
+                "kw": "485",
+                "cc": "3497",
+                "tq": "746",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "348",
+                "acc": "3.1",
+                "tank": "57.5",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1385"
+              }
+            ]
           }
         }
       ],
@@ -56,68 +119,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.5 V6": [
-          {
-            "engineCode": [],
-            "hp": "656",
-            "kw": "483",
-            "cc": "3497",
-            "tq": "746",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2017",
-            "y1": "2019",
-            "comb": "16.8",
-            "city": "21.4",
-            "hwy": "13.1",
-            "co2": "347",
-            "top": "348",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "660",
-            "kw": "485",
-            "cc": "3497",
-            "tq": "746",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "348",
-            "acc": "3.1",
-            "tank": "57.5",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2004-2017)": {
@@ -137,7 +138,6 @@
             "width": "1953",
             "height": "1125",
             "wheelbase": "2710",
-            "weight": "1580",
             "bootSpace": "57"
           },
           "chassis": {
@@ -159,6 +159,40 @@
                 "raw": "315/40 R19"
               }
             ]
+          },
+          "engines": {
+            "5.4L": [
+              {
+                "engineCode": [],
+                "hp": "549",
+                "kw": "404",
+                "cc": "5409",
+                "tq": "678",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "",
+                "comb": "",
+                "city": "19.6",
+                "hwy": "12.4",
+                "co2": "",
+                "top": "330",
+                "acc": "3.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1580"
+              }
+            ]
           }
         }
       ],
@@ -174,39 +208,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "5.4L": [
-          {
-            "engineCode": [],
-            "hp": "549",
-            "kw": "404",
-            "cc": "5409",
-            "tq": "678",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2004",
-            "y1": "",
-            "comb": "",
-            "city": "19.6",
-            "hwy": "12.4",
-            "co2": "",
-            "top": "330",
-            "acc": "3.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

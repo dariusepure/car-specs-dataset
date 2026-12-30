@@ -19,7 +19,6 @@
             "width": "1928",
             "height": "1890",
             "wheelbase": "3200",
-            "weight": "",
             "bootSpace": "1000"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "eVito 90": [
+              {
+                "engineCode": [],
+                "hp": "204",
+                "kw": "150",
+                "cc": "",
+                "tq": "362",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "140",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "eVito 90": [
-          {
-            "engineCode": [],
-            "hp": "204",
-            "kw": "150",
-            "cc": "",
-            "tq": "362",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2020",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "140",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

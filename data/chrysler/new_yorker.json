@@ -19,7 +19,6 @@
             "width": "1890",
             "height": "1420",
             "wheelbase": "2870",
-            "weight": "1640",
             "bootSpace": "507"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "3.5L": [
+              {
+                "engineCode": [],
+                "hp": "211",
+                "kw": "155",
+                "cc": "3523",
+                "tq": "303",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "6",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Euro 1",
+                "y0": "1995",
+                "y1": "1997",
+                "comb": "12.6",
+                "city": "18",
+                "hwy": "9.6",
+                "co2": "",
+                "top": "205",
+                "acc": "10.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1640"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.5L": [
-          {
-            "engineCode": [],
-            "hp": "211",
-            "kw": "155",
-            "cc": "3523",
-            "tq": "303",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "6",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Euro 1",
-            "y0": "1995",
-            "y1": "1997",
-            "comb": "12.6",
-            "city": "18",
-            "hwy": "9.6",
-            "co2": "",
-            "top": "205",
-            "acc": "10.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (1955-1961)": {
@@ -95,7 +95,6 @@
             "width": "1971",
             "height": "1638",
             "wheelbase": "3188",
-            "weight": "1801",
             "bootSpace": ""
           },
           "chassis": {
@@ -104,6 +103,40 @@
             "frontBrakes": "Drums",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "5.4L": [
+              {
+                "engineCode": [],
+                "hp": "198",
+                "kw": "146",
+                "cc": "5422",
+                "tq": "434",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Automatic",
+                "gears": "3",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1955",
+                "y1": "1961",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "195",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1801"
+              }
+            ]
           }
         }
       ],
@@ -119,39 +152,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "5.4L": [
-          {
-            "engineCode": [],
-            "hp": "198",
-            "kw": "146",
-            "cc": "5422",
-            "tq": "434",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Automatic",
-            "gears": "3",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1955",
-            "y1": "1961",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "195",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

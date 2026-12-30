@@ -19,7 +19,6 @@
             "width": "1979",
             "height": "1207",
             "wheelbase": "2649",
-            "weight": "1435",
             "bootSpace": "201"
           },
           "chassis": {
@@ -41,6 +40,72 @@
                 "raw": "305/30 R20"
               }
             ]
+          },
+          "engines": {
+            "3.9 V8": [
+              {
+                "engineCode": [],
+                "hp": "720",
+                "kw": "530",
+                "cc": "3902",
+                "tq": "770",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "340",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1435"
+              }
+            ],
+            "V8 Turbo": [
+              {
+                "engineCode": [],
+                "hp": "710",
+                "kw": "522",
+                "cc": "3902",
+                "tq": "770",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "340",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1435"
+              }
+            ]
           }
         }
       ],
@@ -56,70 +121,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "3.9 V8": [
-          {
-            "engineCode": [],
-            "hp": "720",
-            "kw": "530",
-            "cc": "3902",
-            "tq": "770",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "340",
-            "acc": "2.9",
-            "tank": "",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "V8 Turbo": [
-          {
-            "engineCode": [],
-            "hp": "710",
-            "kw": "522",
-            "cc": "3902",
-            "tq": "770",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "340",
-            "acc": "2.9",
-            "tank": "",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

@@ -19,7 +19,6 @@
             "width": "1890",
             "height": "1669",
             "wheelbase": "2865",
-            "weight": "2260",
             "bootSpace": "510"
           },
           "chassis": {
@@ -33,6 +32,40 @@
                 "aspectRatio": "50",
                 "diameter": "19",
                 "raw": "245/50 R19"
+              }
+            ]
+          },
+          "engines": {
+            "80 KWh": [
+              {
+                "engineCode": [],
+                "hp": "286",
+                "kw": "210",
+                "cc": "",
+                "tq": "400",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Automatic",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2020",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "180",
+                "acc": "6.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2260"
               }
             ]
           }
@@ -50,39 +83,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "80 KWh": [
-          {
-            "engineCode": [],
-            "hp": "286",
-            "kw": "210",
-            "cc": "",
-            "tq": "400",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Automatic",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2020",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "180",
-            "acc": "6.8",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

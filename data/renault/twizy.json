@@ -20,7 +20,6 @@
             "width": "1910",
             "height": "1461",
             "wheelbase": "1687",
-            "weight": "450",
             "bootSpace": "181"
           },
           "chassis": {
@@ -42,6 +41,72 @@
                 "raw": "145/80 R13"
               }
             ]
+          },
+          "engines": {
+            "Urban 45": [
+              {
+                "engineCode": [],
+                "hp": "5",
+                "kw": "4",
+                "cc": "",
+                "tq": "33",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2012",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "45",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "450"
+              }
+            ],
+            "Urban 80": [
+              {
+                "engineCode": [],
+                "hp": "17",
+                "kw": "13",
+                "cc": "",
+                "tq": "57",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "2012",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "80",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "450"
+              }
+            ]
           }
         }
       ],
@@ -57,70 +122,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "Urban 45": [
-          {
-            "engineCode": [],
-            "hp": "5",
-            "kw": "4",
-            "cc": "",
-            "tq": "33",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2012",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "45",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "Urban 80": [
-          {
-            "engineCode": [],
-            "hp": "17",
-            "kw": "13",
-            "cc": "",
-            "tq": "57",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "2012",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "80",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

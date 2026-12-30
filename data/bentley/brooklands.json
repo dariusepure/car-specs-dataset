@@ -19,7 +19,6 @@
             "width": "",
             "height": "1473",
             "wheelbase": "3117",
-            "weight": "2655",
             "bootSpace": ""
           },
           "chassis": {
@@ -33,6 +32,40 @@
                 "aspectRatio": "40",
                 "diameter": "20",
                 "raw": "255/40 R20"
+              }
+            ]
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "537",
+                "kw": "395",
+                "cc": "6761",
+                "tq": "1050",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2011",
+                "comb": "18.7",
+                "city": "29",
+                "hwy": "14.2",
+                "co2": "465",
+                "top": "296",
+                "acc": "5.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2655"
               }
             ]
           }
@@ -50,39 +83,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": [],
-            "hp": "537",
-            "kw": "395",
-            "cc": "6761",
-            "tq": "1050",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 4",
-            "y0": "2007",
-            "y1": "2011",
-            "comb": "18.7",
-            "city": "29",
-            "hwy": "14.2",
-            "co2": "465",
-            "top": "296",
-            "acc": "5.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (1992-1997)": {
@@ -102,7 +102,6 @@
             "width": "2007",
             "height": "1486",
             "wheelbase": "3061",
-            "weight": "2385",
             "bootSpace": ""
           },
           "chassis": {
@@ -111,6 +110,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "6.75L V8": [
+              {
+                "engineCode": [],
+                "hp": "224",
+                "kw": "165",
+                "cc": "6750",
+                "tq": "450",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1992",
+                "y1": "1997",
+                "comb": "17.2",
+                "city": "",
+                "hwy": "",
+                "co2": "408",
+                "top": "206",
+                "acc": "9.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2385"
+              }
+            ]
           }
         }
       ],
@@ -126,39 +159,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75L V8": [
-          {
-            "engineCode": [],
-            "hp": "224",
-            "kw": "165",
-            "cc": "6750",
-            "tq": "450",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Euro 1",
-            "y0": "1992",
-            "y1": "1997",
-            "comb": "17.2",
-            "city": "",
-            "hwy": "",
-            "co2": "408",
-            "top": "206",
-            "acc": "9.7",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

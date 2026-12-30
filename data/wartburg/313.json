@@ -19,7 +19,6 @@
             "width": "",
             "height": "",
             "wheelbase": "",
-            "weight": "",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "",
             "rearBrakes": "",
             "tires": []
+          },
+          "engines": {
+            "0.9L": [
+              {
+                "engineCode": [],
+                "hp": "50",
+                "kw": "37",
+                "cc": "900",
+                "tq": "88",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "Manual",
+                "gears": "4",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "1957",
+                "y1": "1960",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "140",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "0.9L": [
-          {
-            "engineCode": [],
-            "hp": "50",
-            "kw": "37",
-            "cc": "900",
-            "tq": "88",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "Manual",
-            "gears": "4",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "1957",
-            "y1": "1960",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "140",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

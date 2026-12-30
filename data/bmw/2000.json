@@ -19,7 +19,6 @@
             "width": "1681",
             "height": "1407",
             "wheelbase": "2553",
-            "weight": "1150",
             "bootSpace": "450"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Solid Discs",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "2.0L": [
+              {
+                "engineCode": [],
+                "hp": "120",
+                "kw": "88",
+                "cc": "1991",
+                "tq": "167",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "aspiration": "Naturally Aspirated",
+                "fsys": "Carburetor",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Non-Euro",
+                "y0": "1965",
+                "y1": "1969",
+                "comb": "10.9",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "185",
+                "acc": "11",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1150"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "2.0L": [
-          {
-            "engineCode": [],
-            "hp": "120",
-            "kw": "88",
-            "cc": "1991",
-            "tq": "167",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "4",
-            "aspiration": "Naturally Aspirated",
-            "fsys": "Carburetor",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Non-Euro",
-            "y0": "1965",
-            "y1": "1969",
-            "comb": "10.9",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "185",
-            "acc": "11",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

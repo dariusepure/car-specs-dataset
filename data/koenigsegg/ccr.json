@@ -19,7 +19,6 @@
             "width": "1989",
             "height": "1069",
             "wheelbase": "2659",
-            "weight": "1180",
             "bootSpace": "119"
           },
           "chassis": {
@@ -33,6 +32,40 @@
                 "aspectRatio": "40",
                 "diameter": "19",
                 "raw": "245/40 R19"
+              }
+            ]
+          },
+          "engines": {
+            "4.7 V8": [
+              {
+                "engineCode": [],
+                "hp": "806",
+                "kw": "593",
+                "cc": "4700",
+                "tq": "921",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Supercharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2004",
+                "y1": "2006",
+                "comb": "17",
+                "city": "22",
+                "hwy": "13",
+                "co2": "",
+                "top": "394",
+                "acc": "3.2",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1180"
               }
             ]
           }
@@ -50,39 +83,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.7 V8": [
-          {
-            "engineCode": [],
-            "hp": "806",
-            "kw": "593",
-            "cc": "4700",
-            "tq": "921",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Supercharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2004",
-            "y1": "2006",
-            "comb": "17",
-            "city": "22",
-            "hwy": "13",
-            "co2": "",
-            "top": "394",
-            "acc": "3.2",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

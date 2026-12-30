@@ -19,7 +19,6 @@
             "width": "2029",
             "height": "1209",
             "wheelbase": "2700",
-            "weight": "1420",
             "bootSpace": "150"
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Ventilated Discs",
             "tires": []
+          },
+          "engines": {
+            "5.0 V8": [
+              {
+                "engineCode": [],
+                "hp": "1280",
+                "kw": "941",
+                "cc": "5000",
+                "tq": "1500",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "9",
+                "drv": "AWD",
+                "euro": "",
+                "y0": "",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "",
+                "adBlue": null,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1420"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "5.0 V8": [
-          {
-            "engineCode": [],
-            "hp": "1280",
-            "kw": "941",
-            "cc": "5000",
-            "tq": "1500",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "9",
-            "drv": "AWD",
-            "euro": "",
-            "y0": "",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "",
-            "adBlue": null,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

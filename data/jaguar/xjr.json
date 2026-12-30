@@ -19,7 +19,6 @@
             "width": "1900",
             "height": "1458",
             "wheelbase": "3157",
-            "weight": "1880",
             "bootSpace": "521"
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "295/30 R20"
               }
             ]
+          },
+          "engines": {
+            "5.0 SC V8": [
+              {
+                "engineCode": [],
+                "hp": "550",
+                "kw": "405",
+                "cc": "5000",
+                "tq": "681",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Supercharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "",
+                "comb": "11.6",
+                "city": "16.9",
+                "hwy": "8.6",
+                "co2": "270",
+                "top": "280",
+                "acc": "4.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1880"
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "5.0 SC V8": [
-          {
-            "engineCode": [],
-            "hp": "550",
-            "kw": "405",
-            "cc": "5000",
-            "tq": "681",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Supercharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2013",
-            "y1": "",
-            "comb": "11.6",
-            "city": "16.9",
-            "hwy": "8.6",
-            "co2": "270",
-            "top": "280",
-            "acc": "4.6",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk3 (2007-2010)": {
@@ -108,7 +108,6 @@
             "width": "1859",
             "height": "1448",
             "wheelbase": "3033",
-            "weight": "1660",
             "bootSpace": "470"
           },
           "chassis": {
@@ -122,6 +121,40 @@
                 "aspectRatio": "35",
                 "diameter": "20",
                 "raw": "255/35 R20"
+              }
+            ]
+          },
+          "engines": {
+            "4.2 V8": [
+              {
+                "engineCode": [],
+                "hp": "400",
+                "kw": "294",
+                "cc": "4196",
+                "tq": "553",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 4",
+                "y0": "2007",
+                "y1": "2010",
+                "comb": "12.1",
+                "city": "18",
+                "hwy": "8.7",
+                "co2": "289",
+                "top": "250",
+                "acc": "5.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1660"
               }
             ]
           }
@@ -139,39 +172,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.2 V8": [
-          {
-            "engineCode": [],
-            "hp": "400",
-            "kw": "294",
-            "cc": "4196",
-            "tq": "553",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 4",
-            "y0": "2007",
-            "y1": "2010",
-            "comb": "12.1",
-            "city": "18",
-            "hwy": "8.7",
-            "co2": "289",
-            "top": "250",
-            "acc": "5.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk2 (2003-2007)": {
@@ -191,7 +191,6 @@
             "width": "1859",
             "height": "1448",
             "wheelbase": "3033",
-            "weight": "1628",
             "bootSpace": "470"
           },
           "chassis": {
@@ -205,6 +204,40 @@
                 "aspectRatio": "50",
                 "diameter": "18",
                 "raw": "235/50 R18"
+              }
+            ]
+          },
+          "engines": {
+            "4.2 V8": [
+              {
+                "engineCode": [],
+                "hp": "400",
+                "kw": "294",
+                "cc": "4196",
+                "tq": "553",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2007",
+                "comb": "12.3",
+                "city": "18.7",
+                "hwy": "9",
+                "co2": "299",
+                "top": "250",
+                "acc": "5.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1628"
               }
             ]
           }
@@ -222,39 +255,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.2 V8": [
-          {
-            "engineCode": [],
-            "hp": "400",
-            "kw": "294",
-            "cc": "4196",
-            "tq": "553",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2003",
-            "y1": "2007",
-            "comb": "12.3",
-            "city": "18.7",
-            "hwy": "9",
-            "co2": "299",
-            "top": "250",
-            "acc": "5.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (1994-2003)": {
@@ -274,7 +274,6 @@
             "width": "1801",
             "height": "1300",
             "wheelbase": "2870",
-            "weight": "1775",
             "bootSpace": "411"
           },
           "chassis": {
@@ -296,6 +295,102 @@
                 "raw": "255/40 R18"
               }
             ]
+          },
+          "engines": {
+            "4.0 Supercharged": [
+              {
+                "engineCode": [],
+                "hp": "326",
+                "kw": "240",
+                "cc": "3980",
+                "tq": "512",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Supercharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "4",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1994",
+                "y1": "1997",
+                "comb": "12.5",
+                "city": "",
+                "hwy": "",
+                "co2": "278",
+                "top": "250",
+                "acc": "6.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1775"
+              },
+              {
+                "engineCode": [],
+                "hp": "326",
+                "kw": "240",
+                "cc": "3980",
+                "tq": "512",
+                "fuel": "Petrol",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "6",
+                "aspiration": "Supercharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 1",
+                "y0": "1994",
+                "y1": "1997",
+                "comb": "11.7",
+                "city": "",
+                "hwy": "",
+                "co2": "278",
+                "top": "250",
+                "acc": "6.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1775"
+              }
+            ],
+            "4.0 Supercharged V8": [
+              {
+                "engineCode": [],
+                "hp": "370",
+                "kw": "272",
+                "cc": "3996",
+                "tq": "525",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "8",
+                "aspiration": "Supercharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 2",
+                "y0": "1997",
+                "y1": "2003",
+                "comb": "13.1",
+                "city": "18.5",
+                "hwy": "10",
+                "co2": "313",
+                "top": "250",
+                "acc": "5.6",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1775"
+              }
+            ]
           }
         }
       ],
@@ -311,99 +406,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.0 Supercharged": [
-          {
-            "engineCode": [],
-            "hp": "326",
-            "kw": "240",
-            "cc": "3980",
-            "tq": "512",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Supercharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "4",
-            "drv": "RWD",
-            "euro": "Euro 1",
-            "y0": "1994",
-            "y1": "1997",
-            "comb": "12.5",
-            "city": "",
-            "hwy": "",
-            "co2": "278",
-            "top": "250",
-            "acc": "6.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "326",
-            "kw": "240",
-            "cc": "3980",
-            "tq": "512",
-            "fuel": "Petrol",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "6",
-            "aspiration": "Supercharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "RWD",
-            "euro": "Euro 1",
-            "y0": "1994",
-            "y1": "1997",
-            "comb": "11.7",
-            "city": "",
-            "hwy": "",
-            "co2": "278",
-            "top": "250",
-            "acc": "6.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "4.0 Supercharged V8": [
-          {
-            "engineCode": [],
-            "hp": "370",
-            "kw": "272",
-            "cc": "3996",
-            "tq": "525",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "8",
-            "aspiration": "Supercharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "5",
-            "drv": "RWD",
-            "euro": "Euro 2",
-            "y0": "1997",
-            "y1": "2003",
-            "comb": "13.1",
-            "city": "18.5",
-            "hwy": "10",
-            "co2": "313",
-            "top": "250",
-            "acc": "5.6",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

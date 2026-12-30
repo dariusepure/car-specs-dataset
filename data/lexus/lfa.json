@@ -19,7 +19,6 @@
             "width": "1895",
             "height": "1219",
             "wheelbase": "2606",
-            "weight": "1480",
             "bootSpace": ""
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "305/30 R20"
               }
             ]
+          },
+          "engines": {
+            "4.8 V10": [
+              {
+                "engineCode": [],
+                "hp": "560",
+                "kw": "412",
+                "cc": "4805",
+                "tq": "480",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "10",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "6",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2010",
+                "y1": "",
+                "comb": "19.6",
+                "city": "21.4",
+                "hwy": "14.7",
+                "co2": "",
+                "top": "325",
+                "acc": "3.7",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1480"
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "4.8 V10": [
-          {
-            "engineCode": [],
-            "hp": "560",
-            "kw": "412",
-            "cc": "4805",
-            "tq": "480",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "10",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "6",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2010",
-            "y1": "",
-            "comb": "19.6",
-            "city": "21.4",
-            "hwy": "14.7",
-            "co2": "",
-            "top": "325",
-            "acc": "3.7",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

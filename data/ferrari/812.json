@@ -19,7 +19,6 @@
             "width": "1971",
             "height": "1275",
             "wheelbase": "2720",
-            "weight": "1600",
             "bootSpace": "210"
           },
           "chassis": {
@@ -41,6 +40,70 @@
                 "raw": "315/35 R20"
               }
             ]
+          },
+          "engines": {
+            "6.5 V12": [
+              {
+                "engineCode": [],
+                "hp": "800",
+                "kw": "588",
+                "cc": "6496",
+                "tq": "718",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "14.9",
+                "city": "",
+                "hwy": "",
+                "co2": "340",
+                "top": "340",
+                "acc": "2.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1600"
+              },
+              {
+                "engineCode": [],
+                "hp": "800",
+                "kw": "588",
+                "cc": "6496",
+                "tq": "718",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "340",
+                "acc": "3",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1600"
+              }
+            ]
           }
         }
       ],
@@ -56,68 +119,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.5 V12": [
-          {
-            "engineCode": [],
-            "hp": "800",
-            "kw": "588",
-            "cc": "6496",
-            "tq": "718",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2017",
-            "y1": "",
-            "comb": "14.9",
-            "city": "",
-            "hwy": "",
-            "co2": "340",
-            "top": "340",
-            "acc": "2.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "800",
-            "kw": "588",
-            "cc": "6496",
-            "tq": "718",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "340",
-            "acc": "3",
-            "tank": "",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

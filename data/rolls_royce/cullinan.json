@@ -19,7 +19,6 @@
             "width": "2164",
             "height": "1834",
             "wheelbase": "3294",
-            "weight": "2753",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "6.75L V12": [
+              {
+                "engineCode": [],
+                "hp": "571",
+                "kw": "420",
+                "cc": "6751",
+                "tq": "850",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "8",
+                "drv": "AWD",
+                "euro": "Euro 6",
+                "y0": "2018",
+                "y1": "",
+                "comb": "15",
+                "city": "22",
+                "hwy": "10.9",
+                "co2": "341",
+                "top": "249",
+                "acc": "5.2",
+                "tank": "90.1",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "2753"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.75L V12": [
-          {
-            "engineCode": [],
-            "hp": "571",
-            "kw": "420",
-            "cc": "6751",
-            "tq": "850",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "8",
-            "drv": "AWD",
-            "euro": "Euro 6",
-            "y0": "2018",
-            "y1": "",
-            "comb": "15",
-            "city": "22",
-            "hwy": "10.9",
-            "co2": "341",
-            "top": "249",
-            "acc": "5.2",
-            "tank": "90.1",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

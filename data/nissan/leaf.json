@@ -21,7 +21,6 @@
             "width": "1791",
             "height": "1560",
             "wheelbase": "2700",
-            "weight": "1557",
             "bootSpace": "668"
           },
           "chassis": {
@@ -30,6 +29,72 @@
             "frontBrakes": "Ventilated Discs",
             "rearBrakes": "Solid Discs",
             "tires": []
+          },
+          "engines": {
+            "40 Kw": [
+              {
+                "engineCode": [],
+                "hp": "150",
+                "kw": "110",
+                "cc": "",
+                "tq": "320",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "143",
+                "acc": "7.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1557"
+              }
+            ],
+            "e+ 62": [
+              {
+                "engineCode": [],
+                "hp": "218",
+                "kw": "160",
+                "cc": "",
+                "tq": "340",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2018",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "158",
+                "acc": "6.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1557"
+              }
+            ]
           }
         }
       ],
@@ -45,70 +110,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "40 Kw": [
-          {
-            "engineCode": [],
-            "hp": "150",
-            "kw": "110",
-            "cc": "",
-            "tq": "320",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2018",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "143",
-            "acc": "7.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "e+ 62": [
-          {
-            "engineCode": [],
-            "hp": "218",
-            "kw": "160",
-            "cc": "",
-            "tq": "340",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2018",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "158",
-            "acc": "6.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2010-2017)": {
@@ -130,7 +131,6 @@
             "width": "1770",
             "height": "1549",
             "wheelbase": "2690",
-            "weight": "1567",
             "bootSpace": "330"
           },
           "chassis": {
@@ -144,6 +144,72 @@
                 "aspectRatio": "55",
                 "diameter": "16",
                 "raw": "205/55 R16"
+              }
+            ]
+          },
+          "engines": {
+            "24 kW": [
+              {
+                "engineCode": [],
+                "hp": "109",
+                "kw": "80",
+                "cc": "",
+                "tq": "254",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2010",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "145",
+                "acc": "11.9",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1567"
+              }
+            ],
+            "30 kWh": [
+              {
+                "engineCode": [],
+                "hp": "109",
+                "kw": "80",
+                "cc": "",
+                "tq": "254",
+                "fuel": "Electric",
+                "cylinderLayout": "",
+                "numberOfCylinders": "",
+                "aspiration": "",
+                "fsys": "",
+                "gearboxType": "",
+                "gears": "",
+                "drv": "FWD",
+                "euro": "Non-Euro",
+                "y0": "2010",
+                "y1": "2017",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "145",
+                "acc": "11.5",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1567"
               }
             ]
           }
@@ -161,70 +227,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "24 kW": [
-          {
-            "engineCode": [],
-            "hp": "109",
-            "kw": "80",
-            "cc": "",
-            "tq": "254",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2010",
-            "y1": "2017",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "145",
-            "acc": "11.9",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ],
-        "30 kWh": [
-          {
-            "engineCode": [],
-            "hp": "109",
-            "kw": "80",
-            "cc": "",
-            "tq": "254",
-            "fuel": "Electric",
-            "cylinderLayout": "",
-            "numberOfCylinders": "",
-            "aspiration": "",
-            "fsys": "",
-            "gearboxType": "",
-            "gears": "",
-            "drv": "FWD",
-            "euro": "Non-Euro",
-            "y0": "2010",
-            "y1": "2017",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "145",
-            "acc": "11.5",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

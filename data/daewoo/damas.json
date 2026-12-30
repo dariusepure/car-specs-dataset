@@ -19,7 +19,6 @@
             "width": "1400",
             "height": "1920",
             "wheelbase": "1839",
-            "weight": "880",
             "bootSpace": ""
           },
           "chassis": {
@@ -28,6 +27,40 @@
             "frontBrakes": "Solid Discs",
             "rearBrakes": "Drums",
             "tires": []
+          },
+          "engines": {
+            "0.8 LPG": [
+              {
+                "engineCode": [],
+                "hp": "38",
+                "kw": "28",
+                "cc": "796",
+                "tq": "62",
+                "fuel": "LPG",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "3",
+                "aspiration": "",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Manual",
+                "gears": "5",
+                "drv": "RWD",
+                "euro": "Euro 3",
+                "y0": "2003",
+                "y1": "2011",
+                "comb": "9.4",
+                "city": "",
+                "hwy": "",
+                "co2": "224",
+                "top": "112",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "880"
+              }
+            ]
           }
         }
       ],
@@ -43,39 +76,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "0.8 LPG": [
-          {
-            "engineCode": [],
-            "hp": "38",
-            "kw": "28",
-            "cc": "796",
-            "tq": "62",
-            "fuel": "LPG",
-            "cylinderLayout": "Inline",
-            "numberOfCylinders": "3",
-            "aspiration": "",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Manual",
-            "gears": "5",
-            "drv": "RWD",
-            "euro": "Euro 3",
-            "y0": "2003",
-            "y1": "2011",
-            "comb": "9.4",
-            "city": "",
-            "hwy": "",
-            "co2": "224",
-            "top": "112",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

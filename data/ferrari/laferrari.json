@@ -19,7 +19,6 @@
             "width": "1991",
             "height": "1115",
             "wheelbase": "2649",
-            "weight": "",
             "bootSpace": "85"
           },
           "chassis": {
@@ -41,6 +40,40 @@
                 "raw": "345/30 R20"
               }
             ]
+          },
+          "engines": {
+            "6.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "800",
+                "kw": "588",
+                "cc": "6262",
+                "tq": "700",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "",
+                "comb": "16.8",
+                "city": "19.6",
+                "hwy": "14.7",
+                "co2": "",
+                "top": "351",
+                "acc": "2.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": ""
+              }
+            ]
           }
         }
       ],
@@ -56,39 +89,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.3 V12": [
-          {
-            "engineCode": [],
-            "hp": "800",
-            "kw": "588",
-            "cc": "6262",
-            "tq": "700",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2017",
-            "y1": "",
-            "comb": "16.8",
-            "city": "19.6",
-            "hwy": "14.7",
-            "co2": "",
-            "top": "351",
-            "acc": "2.8",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2013-2015)": {
@@ -108,7 +108,6 @@
             "width": "1991",
             "height": "1115",
             "wheelbase": "2649",
-            "weight": "1350",
             "bootSpace": "85"
           },
           "chassis": {
@@ -130,6 +129,40 @@
                 "raw": "345/30 R20"
               }
             ]
+          },
+          "engines": {
+            "6.3 V12": [
+              {
+                "engineCode": [],
+                "hp": "800",
+                "kw": "588",
+                "cc": "6262",
+                "tq": "700",
+                "fuel": "Hybrid",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "",
+                "fsys": "Direct Injection",
+                "gearboxType": "DCT",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2013",
+                "y1": "2015",
+                "comb": "16.8",
+                "city": "19.6",
+                "hwy": "14.7",
+                "co2": "330",
+                "top": "351",
+                "acc": "2.8",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1350"
+              }
+            ]
           }
         }
       ],
@@ -145,39 +178,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.3 V12": [
-          {
-            "engineCode": [],
-            "hp": "800",
-            "kw": "588",
-            "cc": "6262",
-            "tq": "700",
-            "fuel": "Hybrid",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "",
-            "fsys": "Direct Injection",
-            "gearboxType": "DCT",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2013",
-            "y1": "2015",
-            "comb": "16.8",
-            "city": "19.6",
-            "hwy": "14.7",
-            "co2": "330",
-            "top": "351",
-            "acc": "2.8",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }

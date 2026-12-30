@@ -19,7 +19,6 @@
             "width": "2037",
             "height": "1168",
             "wheelbase": "2794",
-            "weight": "1280",
             "bootSpace": ""
           },
           "chassis": {
@@ -47,6 +46,70 @@
                 "raw": "355/25 R21"
               }
             ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "764",
+                "kw": "562",
+                "cc": "5980",
+                "tq": "1000",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2017",
+                "y1": "2019",
+                "comb": "20.5",
+                "city": "23.5",
+                "hwy": "16.8",
+                "co2": "470",
+                "top": "370",
+                "acc": "3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              },
+              {
+                "engineCode": [],
+                "hp": "802",
+                "kw": "590",
+                "cc": "5980",
+                "tq": "1050",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Multi Point Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 6",
+                "y0": "2019",
+                "y1": "",
+                "comb": "",
+                "city": "",
+                "hwy": "",
+                "co2": "",
+                "top": "",
+                "acc": "",
+                "tank": "",
+                "particulateFilter": "GPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1280"
+              }
+            ]
           }
         }
       ],
@@ -62,68 +125,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.0 V12": [
-          {
-            "engineCode": [],
-            "hp": "764",
-            "kw": "562",
-            "cc": "5980",
-            "tq": "1000",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2017",
-            "y1": "2019",
-            "comb": "20.5",
-            "city": "23.5",
-            "hwy": "16.8",
-            "co2": "470",
-            "top": "370",
-            "acc": "3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          },
-          {
-            "engineCode": [],
-            "hp": "802",
-            "kw": "590",
-            "cc": "5980",
-            "tq": "1050",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Multi Point Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 6",
-            "y0": "2019",
-            "y1": "",
-            "comb": "",
-            "city": "",
-            "hwy": "",
-            "co2": "",
-            "top": "",
-            "acc": "",
-            "tank": "",
-            "particulateFilter": "GPF",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     },
     "Mk1 (2012-2017)": {
@@ -143,7 +144,6 @@
             "width": "2037",
             "height": "1168",
             "wheelbase": "2794",
-            "weight": "1350",
             "bootSpace": ""
           },
           "chassis": {
@@ -157,6 +157,40 @@
                 "aspectRatio": "35",
                 "diameter": "19",
                 "raw": "255/35 R19"
+              }
+            ]
+          },
+          "engines": {
+            "6.0 V12": [
+              {
+                "engineCode": [],
+                "hp": "730",
+                "kw": "537",
+                "cc": "5980",
+                "tq": "1001",
+                "fuel": "Petrol",
+                "cylinderLayout": "V",
+                "numberOfCylinders": "12",
+                "aspiration": "Turbocharged",
+                "fsys": "Direct Injection",
+                "gearboxType": "Automatic",
+                "gears": "7",
+                "drv": "RWD",
+                "euro": "Euro 5",
+                "y0": "2012",
+                "y1": "",
+                "comb": "20.1",
+                "city": "23.5",
+                "hwy": "16.8",
+                "co2": "",
+                "top": "360",
+                "acc": "3.3",
+                "tank": "",
+                "particulateFilter": "None",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1350"
               }
             ]
           }
@@ -174,39 +208,6 @@
         "aeb": null,
         "blindSpot": null,
         "adaptiveCruise": null
-      },
-      "engines": {
-        "6.0 V12": [
-          {
-            "engineCode": [],
-            "hp": "730",
-            "kw": "537",
-            "cc": "5980",
-            "tq": "1001",
-            "fuel": "Petrol",
-            "cylinderLayout": "V",
-            "numberOfCylinders": "12",
-            "aspiration": "Turbocharged",
-            "fsys": "Direct Injection",
-            "gearboxType": "Automatic",
-            "gears": "7",
-            "drv": "RWD",
-            "euro": "Euro 5",
-            "y0": "2012",
-            "y1": "",
-            "comb": "20.1",
-            "city": "23.5",
-            "hwy": "16.8",
-            "co2": "",
-            "top": "360",
-            "acc": "3.3",
-            "tank": "",
-            "particulateFilter": "None",
-            "adBlue": false,
-            "facelift": false,
-            "faceliftName": ""
-          }
-        ]
       }
     }
   }
