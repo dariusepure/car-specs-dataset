@@ -79,7 +79,7 @@
             "2.0 TDI": [
               {
                 "engineCode": [
-                  "CBAB"
+                  "CFFB"
                 ],
                 "hp": "140",
                 "kw": "103",
@@ -113,7 +113,7 @@
               },
               {
                 "engineCode": [
-                  "CBBB"
+                  "CFGB"
                 ],
                 "hp": "170",
                 "kw": "125",
@@ -435,9 +435,7 @@
             ],
             "2.0 TDI": [
               {
-                "engineCode": [
-                  "CBAB"
-                ],
+                "engineCode": [],
                 "hp": "140",
                 "kw": "103",
                 "cc": "1968",
@@ -445,8 +443,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": 4,
-                "valvetrain": "DOHC",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
                 "aspiration": "Turbocharged",
                 "fsys": "Pumpe Duse",
                 "gearboxType": "Manual",

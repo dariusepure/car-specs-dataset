@@ -180,8 +180,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "Manual",
@@ -248,8 +248,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "Manual",
@@ -280,8 +280,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "DCT",
@@ -312,8 +312,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "DCT",
@@ -346,8 +346,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "DCT",
@@ -1112,7 +1112,7 @@
                 "engineCode": [],
                 "hp": "136",
                 "kw": "100",
-                "cc": "1986",
+                "cc": "1968",
                 "tq": "320",
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
@@ -1142,7 +1142,7 @@
               },
               {
                 "engineCode": [
-                  "CBAB"
+                  "CFHC"
                 ],
                 "hp": "140",
                 "kw": "103",
@@ -1175,9 +1175,7 @@
                 "weight": "1473"
               },
               {
-                "engineCode": [
-                  "CBAB"
-                ],
+                "engineCode": [],
                 "hp": "140",
                 "kw": "103",
                 "cc": "1968",
@@ -1185,8 +1183,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": 4,
-                "valvetrain": "DOHC",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
                 "aspiration": "Turbocharged",
                 "fsys": "Pumpe Duse",
                 "gearboxType": "Manual",
@@ -1209,9 +1207,7 @@
                 "weight": "1473"
               },
               {
-                "engineCode": [
-                  "CBAB"
-                ],
+                "engineCode": [],
                 "hp": "140",
                 "kw": "103",
                 "cc": "1968",
@@ -1219,8 +1215,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": 4,
-                "valvetrain": "DOHC",
+                "valvesPerCylinder": null,
+                "valvetrain": "",
                 "aspiration": "Turbocharged",
                 "fsys": "Pumpe Duse",
                 "gearboxType": "Manual",
@@ -1308,7 +1304,7 @@
               },
               {
                 "engineCode": [
-                  "CBBB"
+                  "CFJA"
                 ],
                 "hp": "170",
                 "kw": "125",

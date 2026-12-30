@@ -115,7 +115,7 @@
             "2.0 TDI": [
               {
                 "engineCode": [
-                  "CBAB"
+                  "CFFB"
                 ],
                 "hp": "140",
                 "kw": "103",
@@ -358,7 +358,7 @@
                 "drv": "FWD",
                 "euro": "Euro 4",
                 "y0": "2006",
-                "y1": "2011",
+                "y1": "2009",
                 "comb": "6.1",
                 "city": "8.1",
                 "hwy": "5.1",
@@ -366,7 +366,41 @@
                 "top": "205",
                 "acc": "10.3",
                 "tank": "54.9",
-                "particulateFilter": "",
+                "particulateFilter": "DPF",
+                "adBlue": false,
+                "facelift": false,
+                "faceliftName": "",
+                "weight": "1523"
+              },
+              {
+                "engineCode": [
+                  "CBAB"
+                ],
+                "hp": "140",
+                "kw": "103",
+                "cc": "1968",
+                "tq": "320",
+                "fuel": "Diesel",
+                "cylinderLayout": "Inline",
+                "numberOfCylinders": "4",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
+                "aspiration": "Turbocharged",
+                "fsys": "Pumpe Duse",
+                "gearboxType": "Manual",
+                "gears": "6",
+                "drv": "FWD",
+                "euro": "Euro 5",
+                "y0": "2009",
+                "y1": "2010",
+                "comb": "6.1",
+                "city": "8.1",
+                "hwy": "5.1",
+                "co2": "156",
+                "top": "205",
+                "acc": "10.3",
+                "tank": "54.9",
+                "particulateFilter": "DPF",
                 "adBlue": false,
                 "facelift": false,
                 "faceliftName": "",

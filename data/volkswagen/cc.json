@@ -187,7 +187,7 @@
             "2.0 TDI": [
               {
                 "engineCode": [
-                  "CBAB"
+                  "CFFB"
                 ],
                 "hp": "140",
                 "kw": "103",
@@ -221,7 +221,7 @@
               },
               {
                 "engineCode": [
-                  "CBAB"
+                  "CFFB"
                 ],
                 "hp": "140",
                 "kw": "103",
@@ -254,7 +254,9 @@
                 "weight": "1505"
               },
               {
-                "engineCode": [],
+                "engineCode": [
+                  "CFGC"
+                ],
                 "hp": "177",
                 "kw": "130",
                 "cc": "1968",
@@ -262,8 +264,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "DCT",
@@ -286,7 +288,9 @@
                 "weight": "1505"
               },
               {
-                "engineCode": [],
+                "engineCode": [
+                  "CFGC"
+                ],
                 "hp": "177",
                 "kw": "130",
                 "cc": "1968",
@@ -294,8 +298,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "DCT",
@@ -318,7 +322,9 @@
                 "weight": "1505"
               },
               {
-                "engineCode": [],
+                "engineCode": [
+                  "CFGC"
+                ],
                 "hp": "177",
                 "kw": "130",
                 "cc": "1968",
@@ -326,8 +332,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "Manual",
@@ -360,8 +366,8 @@
                 "fuel": "Diesel",
                 "cylinderLayout": "Inline",
                 "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
+                "valvesPerCylinder": 4,
+                "valvetrain": "DOHC",
                 "aspiration": "Turbocharged",
                 "fsys": "Common Rail",
                 "gearboxType": "Manual",
