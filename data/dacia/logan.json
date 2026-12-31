@@ -43,6 +43,7 @@
                 "wheelbase": "2649",
                 "bootSpace": "527"
               },
+              "tank": "50.0",
               "chassis": {
                 "frontSuspension": "",
                 "rearSuspension": "",
@@ -236,6 +237,7 @@
                 "wheelbase": "2634",
                 "bootSpace": "510"
               },
+              "tank": "50.0",
               "chassis": {
                 "frontSuspension": "",
                 "rearSuspension": "",
@@ -590,6 +592,7 @@
                 "wheelbase": "2634",
                 "bootSpace": "510"
               },
+              "tank": "50.0",
               "chassis": {
                 "frontSuspension": "",
                 "rearSuspension": "",
@@ -853,10 +856,9 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2004",
-          "y1": "2010",
+          "y1": "2008",
           "manufacturingCountries": [
-            "Romania",
-            "Morocco"
+            "Romania"
           ],
           "enginePosition": "Front",
           "engineLayout": "Transverse",
@@ -879,29 +881,25 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
-              "numberOfDoors": "",
-              "numberOfSeats": "",
+              "numberOfDoors": "4",
+              "numberOfSeats": "5",
               "dimensions": {
-                "length": "4450",
+                "length": "4250",
                 "width": "1740",
-                "height": "1534",
-                "wheelbase": "2629",
+                "height": "1525",
+                "wheelbase": "2630",
                 "bootSpace": "510"
               },
+              "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Torsion Beam",
                 "frontBrakes": "Solid Discs",
                 "rearBrakes": "Drums",
                 "tires": [
-                  {
-                    "width": "185",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "185/65 R15"
-                  }
+                  "185/65 R15"
                 ]
               },
               "engines": {
@@ -958,7 +956,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "2010",
+                    "y1": "2008",
                     "comb": "7",
                     "city": "9.6",
                     "hwy": "5.4",
@@ -1024,7 +1022,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "2010",
+                    "y1": "2008",
                     "comb": "5.3",
                     "city": "6.2",
                     "hwy": "4.8",
@@ -1056,7 +1054,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "2010",
+                    "y1": "2008",
                     "comb": "4.6",
                     "city": "5.3",
                     "hwy": "4.2",
@@ -1171,7 +1169,7 @@
                 ]
               },
               "y0": "2004",
-              "y1": "2010"
+              "y1": "2008"
             }
           ]
         },
@@ -1205,29 +1203,25 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Saloon",
               "name": "",
-              "numberOfDoors": "",
-              "numberOfSeats": "",
+              "numberOfDoors": "4",
+              "numberOfSeats": "5",
               "dimensions": {
-                "length": "4450",
+                "length": "4288",
                 "width": "1740",
                 "height": "1534",
-                "wheelbase": "2629",
+                "wheelbase": "2630",
                 "bootSpace": "510"
               },
+              "tank": "50.0",
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Torsion Beam",
                 "frontBrakes": "Solid Discs",
                 "rearBrakes": "Drums",
                 "tires": [
-                  {
-                    "width": "185",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "185/65 R15"
-                  }
+                  "185/65 R15"
                 ]
               },
               "engines": {
@@ -1393,6 +1387,70 @@
                     "particulateFilter": "DPF",
                     "adBlue": false,
                     "weight": "1219"
+                  },
+                  {
+                    "engineCode": [
+                      "K9K"
+                    ],
+                    "hp": "68",
+                    "kw": "50",
+                    "cc": "1461",
+                    "tq": "160",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2008",
+                    "y1": "2010",
+                    "comb": "5.3",
+                    "city": "6.2",
+                    "hwy": "4.8",
+                    "co2": "",
+                    "top": "150",
+                    "acc": "17.7",
+                    "tank": "50.0",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1219"
+                  },
+                  {
+                    "engineCode": [
+                      "K9K"
+                    ],
+                    "hp": "86",
+                    "kw": "63",
+                    "cc": "1461",
+                    "tq": "200",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2008",
+                    "y1": "2010",
+                    "comb": "4.6",
+                    "city": "5.3",
+                    "hwy": "4.2",
+                    "co2": "120",
+                    "top": "167",
+                    "acc": "13",
+                    "tank": "50.0",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1219"
                   }
                 ],
                 "1.6 16v": [
@@ -1446,7 +1504,7 @@
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
-                    "euro": "Euro 4",
+                    "euro": "Euro 5",
                     "y0": "2010",
                     "y1": "2012",
                     "comb": "7.1",
@@ -1521,6 +1579,40 @@
                     "co2": "172",
                     "top": "163",
                     "acc": "14.1",
+                    "tank": "50.0",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": "1219"
+                  }
+                ],
+                "1.4 MPI": [
+                  {
+                    "engineCode": [
+                      "K7J"
+                    ],
+                    "hp": "75",
+                    "kw": "55",
+                    "cc": "1390",
+                    "tq": "112",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2008",
+                    "y1": "2010",
+                    "comb": "7",
+                    "city": "9.6",
+                    "hwy": "5.4",
+                    "co2": "165",
+                    "top": "162",
+                    "acc": "13",
                     "tank": "50.0",
                     "particulateFilter": "None",
                     "adBlue": false,

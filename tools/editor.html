@@ -626,6 +626,7 @@ let curBodyIdx = 0;
 let engineFilter = "";
 let openVariants = new Set();
 let openArrays = new Set();
+let openBadgeCore = new Set();
 let dirty = false;
 let undoStack = [];
 let redoStack = [];
@@ -781,13 +782,23 @@ function totalValvesLabel(v) {
   return "";
 }
 
-function makeSelectOptions(options, current) {
-  const pairs = options.map(o => Array.isArray(o) ? o : [o, o || "—"]);
+function makeSelectOptions(options, current, emptyLabel = "—") {
+  const pairs = options.map(o => Array.isArray(o) ? o : [o, o || emptyLabel]);
   const curStr = String(current ?? "");
   if (curStr !== "" && !pairs.some(([val]) => String(val) === curStr)) {
     pairs.push([curStr, `${curStr} (custom)`]);
   }
   return pairs.map(([ov, ol]) => `<option value="${esc(ov)}"${curStr === String(ov) ? " selected" : ""}>${esc(ol)}</option>`).join("");
+}
+
+const CHASSIS_OVERRIDE_KEYS = ["frontSuspension", "rearSuspension", "frontBrakes", "rearBrakes"];
+const CORE_KEYS = ["engineCode","hp","kw","cc","tq","fuel","cylinderLayout","numberOfCylinders","valvesPerCylinder","valvetrain","aspiration","fsys","euro","particulateFilter","adBlue"];
+
+function hasChassisOverride(v) {
+  if (!v) return false;
+  if (CHASSIS_OVERRIDE_KEYS.some(k => v[k] !== undefined && v[k] !== null && String(v[k]).trim() !== "")) return true;
+  if (Array.isArray(v.tires) && v.tires.length > 0) return true;
+  return false;
 }
 
 function renderArrayDropdown(id, label, items, suggestions = [], placeholder = "Add value...", extraButtons = "") {
@@ -1081,6 +1092,7 @@ async function loadCar(brand, model) {
   curBodyIdx = 0;
   openVariants.clear();
   openArrays.clear();
+  openBadgeCore.clear();
   selectedBadges.clear();
   selectedVariants.clear();
   engineFilter = "";
@@ -1283,8 +1295,12 @@ function renderMain() {
     if (!Array.isArray(ch.tires)) ch.tires = ch.tires ? String(ch.tires).split(",").map(s => s.trim()).filter(Boolean) : [];
     html += `<div class="card">
       <div class="card-header">
-        <div class="card-title">Body Style, Dimensions & Chassis</div>
-        <button class="btn btn-sm btn-danger" id="delBsBtn">Delete body style</button>
+        <div class="card-title">Body Style, Dimensions &amp; Chassis <span class="muted-hint">(defaults inherited by engines)</span></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button class="btn btn-sm" id="applyBsDefaultsBtn" title="Copy suspension, brakes, tires and default tank onto all engine variants in this body style">Apply to all engines</button>
+          <button class="btn btn-sm" id="clearBsOverridesBtn" title="Clear per-variant chassis overrides so all engines inherit from this body style">Reset overrides</button>
+          <button class="btn btn-sm btn-danger" id="delBsBtn">Delete body style</button>
+        </div>
       </div>
       <div class="grid">
         <div class="field"><label>Body Type</label><select data-bs-field="type">${makeSelectOptions(OPTS.bodyType, bs.type)}</select></div>
@@ -1298,6 +1314,7 @@ function renderMain() {
         <div class="field"><label>Height (mm)</label><input data-dim-field="height" value="${esc(dim.height)}"></div>
         <div class="field"><label>Wheelbase (mm)</label><input data-dim-field="wheelbase" value="${esc(dim.wheelbase)}"></div>
         <div class="field"><label>Boot Space (L)</label><input data-dim-field="bootSpace" value="${esc(dim.bootSpace)}"></div>
+        <div class="field"><label>Default Fuel Tank (L)</label><input data-bs-field="tank" value="${esc(bs.tank || "")}" placeholder="e.g. 50.0"></div>
         <div class="field"><label>Front Suspension</label><select data-ch-field="frontSuspension">${makeSelectOptions(OPTS.frontSuspension, ch.frontSuspension)}</select></div>
         <div class="field"><label>Rear Suspension</label><select data-ch-field="rearSuspension">${makeSelectOptions(OPTS.rearSuspension, ch.rearSuspension)}</select></div>
         <div class="field"><label>Front Brakes</label><select data-ch-field="frontBrakes">${makeSelectOptions(OPTS.brakes, ch.frontBrakes)}</select></div>
@@ -1363,6 +1380,7 @@ function renderMain() {
             <div class="engine-badge-name">${esc(badge)} <span class="badge">${vs.length}</span></div>
           </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;">
+            ${vs.length > 0 ? `<button class="btn btn-sm" data-toggle-core="${esc(badge)}" title="Edit shared Engine Core specs and apply to all variants of this badge">Shared Core</button>` : ""}
             <button class="btn btn-sm" data-copy-badge="${esc(badge)}" title="Copy entire engine badge + all variants">Copy</button>
             ${canPasteVariant ? `<button class="btn btn-sm btn-paste" data-paste-var="${esc(badge)}" title="Paste copied variant into this badge">Paste Variant</button>` : ""}
             <button class="btn btn-sm" data-rename-badge="${esc(badge)}">Rename</button>
@@ -1370,6 +1388,41 @@ function renderMain() {
             <button class="btn btn-sm btn-danger" data-del-badge="${esc(badge)}">Delete</button>
           </div>
         </div>`;
+      if (openBadgeCore.has(badge) && vs.length > 0) {
+        const ref = vs[0];
+        const bEsc = esc(badge);
+        const adVal = ref.adBlue === true ? "true" : ref.adBlue === false ? "false" : "";
+        const vpcVal = ref.valvesPerCylinder == null ? "" : String(ref.valvesPerCylinder);
+        const codesStr = Array.isArray(ref.engineCode) ? ref.engineCode.join(", ") : "";
+        html += `<div class="variant-card" style="background:rgba(91,140,255,0.06);border-bottom:1px solid rgba(91,140,255,0.3);">
+          <div class="form-section-title" style="justify-content:space-between;flex-wrap:wrap;">
+            <span>Shared Engine Core — ${bEsc} <span class="muted-hint">(applies to all ${vs.length} variant(s))</span></span>
+            <button type="button" class="btn btn-sm btn-primary" data-apply-core="${bEsc}">Apply to all ${vs.length} variant(s)</button>
+          </div>
+          <div class="grid">
+            <div class="field grid-wide"><label>Engine Codes (comma separated)</label><input data-core-badge="${bEsc}" data-core-field="engineCode" value="${esc(codesStr)}" placeholder="e.g. K9K, B4D"></div>
+            <div class="field"><label>Power (HP)</label><input data-core-badge="${bEsc}" data-core-field="hp" value="${esc(ref.hp)}"></div>
+            <div class="field"><label>Power (kW)</label><input data-core-badge="${bEsc}" data-core-field="kw" value="${esc(ref.kw)}"></div>
+            <div class="field"><label>Displacement (cc)</label><input data-core-badge="${bEsc}" data-core-field="cc" value="${esc(ref.cc)}"></div>
+            <div class="field"><label>Torque (Nm)</label><input data-core-badge="${bEsc}" data-core-field="tq" value="${esc(ref.tq)}"></div>
+            <div class="field"><label>Fuel</label><select data-core-badge="${bEsc}" data-core-field="fuel">${makeSelectOptions(OPTS.fuel, ref.fuel)}</select></div>
+            <div class="field"><label>Cylinder Layout</label><select data-core-badge="${bEsc}" data-core-field="cylinderLayout">${makeSelectOptions(OPTS.cylinderLayout, ref.cylinderLayout)}</select></div>
+            <div class="field"><label>Cylinders</label><select data-core-badge="${bEsc}" data-core-field="numberOfCylinders">${makeSelectOptions(OPTS.numberOfCylinders, ref.numberOfCylinders)}</select></div>
+            <div class="field"><label>Valves / Cylinder</label><select data-core-badge="${bEsc}" data-core-field="valvesPerCylinder">${makeSelectOptions(OPTS.valvesPerCylinder, vpcVal)}</select></div>
+            <div class="field"><label>Valvetrain</label><select data-core-badge="${bEsc}" data-core-field="valvetrain">${makeSelectOptions(OPTS.valvetrain, ref.valvetrain)}</select></div>
+            <div class="field"><label>Aspiration</label><select data-core-badge="${bEsc}" data-core-field="aspiration">${makeSelectOptions(OPTS.aspiration, ref.aspiration)}</select></div>
+            <div class="field"><label>Fuel System</label><select data-core-badge="${bEsc}" data-core-field="fsys">${makeSelectOptions(OPTS.fsys, ref.fsys)}</select></div>
+            <div class="field"><label>Euro Norm</label><select data-core-badge="${bEsc}" data-core-field="euro">${makeSelectOptions(OPTS.euro, ref.euro)}</select></div>
+            <div class="field"><label>Particulate Filter</label><select data-core-badge="${bEsc}" data-core-field="particulateFilter">${makeSelectOptions(OPTS.particulateFilter, ref.particulateFilter)}</select></div>
+            <div class="field"><label>AdBlue</label><select data-core-badge="${bEsc}" data-core-field="adBlue">${makeSelectOptions(OPTS.adBlue, adVal)}</select></div>
+            <div class="field"><label>Front Suspension (override)</label><select data-core-badge="${bEsc}" data-core-field="frontSuspension">${makeSelectOptions(OPTS.frontSuspension, ref.frontSuspension || "", (bs.chassis && bs.chassis.frontSuspension) ? `— Inherit (${bs.chassis.frontSuspension})` : "— Inherit (none)")}</select></div>
+            <div class="field"><label>Rear Suspension (override)</label><select data-core-badge="${bEsc}" data-core-field="rearSuspension">${makeSelectOptions(OPTS.rearSuspension, ref.rearSuspension || "", (bs.chassis && bs.chassis.rearSuspension) ? `— Inherit (${bs.chassis.rearSuspension})` : "— Inherit (none)")}</select></div>
+            <div class="field"><label>Front Brakes (override)</label><select data-core-badge="${bEsc}" data-core-field="frontBrakes">${makeSelectOptions(OPTS.brakes, ref.frontBrakes || "", (bs.chassis && bs.chassis.frontBrakes) ? `— Inherit (${bs.chassis.frontBrakes})` : "— Inherit (none)")}</select></div>
+            <div class="field"><label>Rear Brakes (override)</label><select data-core-badge="${bEsc}" data-core-field="rearBrakes">${makeSelectOptions(OPTS.brakes, ref.rearBrakes || "", (bs.chassis && bs.chassis.rearBrakes) ? `— Inherit (${bs.chassis.rearBrakes})` : "— Inherit (none)")}</select></div>
+            <div class="field grid-wide"><label>Tires override (comma separated, empty = inherit)</label><input data-core-badge="${bEsc}" data-core-field="tires" value="${esc(Array.isArray(ref.tires) ? ref.tires.join(", ") : "")}" placeholder="${esc((bs.chassis && Array.isArray(bs.chassis.tires) && bs.chassis.tires.length) ? `Inherit: ${bs.chassis.tires.join(", ")}` : "e.g. 205/55 R16")}"></div>
+          </div>
+        </div>`;
+      }
       vs.forEach((v, idx) => {
         const key = `${badge}::${idx}`;
         const isOpen = openVariants.has(key);
@@ -1394,6 +1447,7 @@ function renderMain() {
               ${v.valvetrain || tv ? `<span class="badge valves">${esc([tv, v.valvetrain].filter(Boolean).join(" "))}</span>` : ""}
               ${v.particulateFilter ? `<span class="pill">${esc(v.particulateFilter)}</span>` : ""}
               ${v.adBlue === true ? `<span class="pill">AdBlue</span>` : ""}
+              ${hasChassisOverride(v) ? `<span class="pill pill-fl">Custom chassis</span>` : ""}
             </div>
             <div style="display:flex;gap:4px;">
               <button class="btn btn-sm" data-copy-var="${esc(badge)}" data-idx="${idx}" title="Copy variant to clipboard">Copy</button>
@@ -1402,7 +1456,7 @@ function renderMain() {
             </div>
           </div>`;
         if (isOpen) {
-          html += renderVariantForm(badge, idx, v, bs.y0 || effPhaseY0, bs.y1 || effPhaseY1);
+          html += renderVariantForm(badge, idx, v, bs.y0 || effPhaseY0, bs.y1 || effPhaseY1, bs);
         }
         html += `</div>`;
       });
@@ -1419,12 +1473,14 @@ function renderMain() {
   bindArrayDropdowns(phase, bs);
 }
 
-function renderVariantForm(badge, idx, v, bsY0 = "", bsY1 = "") {
+function renderVariantForm(badge, idx, v, bsY0 = "", bsY1 = "", bs = null) {
   const b = esc(badge);
-  const inp = (field, label, val) => `
+  const ch = (bs && bs.chassis) || {};
+  const inheritLabel = (defVal) => defVal ? `— Inherit (${defVal})` : "— Inherit (none)";
+  const inp = (field, label, val, placeholder = "") => `
     <div class="field">
       <label>${label}</label>
-      <input data-v-badge="${b}" data-v-idx="${idx}" data-v-field="${field}" value="${esc(val)}">
+      <input data-v-badge="${b}" data-v-idx="${idx}" data-v-field="${field}" value="${esc(val)}"${placeholder ? ` placeholder="${esc(placeholder)}"` : ""}>
     </div>`;
   const yearInp = (field, label, val) => {
     const otherVal = field === "y0" ? v.y1 : v.y0;
@@ -1436,16 +1492,34 @@ function renderVariantForm(badge, idx, v, bsY0 = "", bsY1 = "") {
       </select>
     </div>`;
   };
-  const sel = (field, label, opts, cur) => `
+  const sel = (field, label, opts, cur, emptyLabel = "—") => `
     <div class="field">
       <label>${label}</label>
       <select data-v-badge="${b}" data-v-idx="${idx}" data-v-field="${field}">
-        ${makeSelectOptions(opts, cur)}
+        ${makeSelectOptions(opts, cur, emptyLabel)}
       </select>
     </div>`;
   const adVal = v.adBlue === true ? "true" : v.adBlue === false ? "false" : "";
   const vpcVal = v.valvesPerCylinder == null ? "" : String(v.valvesPerCylinder);
   if (!Array.isArray(v.engineCode)) v.engineCode = [];
+  const hasCustomTires = Array.isArray(v.tires) && v.tires.length > 0;
+  const defTiresLabel = Array.isArray(ch.tires) && ch.tires.length ? ch.tires.join(", ") : "none";
+  const tiresWidget = hasCustomTires
+    ? renderArrayDropdown(
+        `vt::${badge}::${idx}`,
+        "Tires (override)",
+        v.tires,
+        [],
+        "e.g. 205/55 R16",
+        `<button type="button" class="btn btn-sm" data-reset-vtires="${b}" data-idx="${idx}" title="Revert to Body Style default tires">Inherit</button>`
+      )
+    : `<div class="field grid-wide">
+        <label style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+          <span>Tires <span class="muted-hint">(inherited: ${esc(defTiresLabel)})</span></span>
+          <button type="button" class="btn btn-sm" data-override-vtires="${b}" data-idx="${idx}" title="Customize tires for this specific variant">Override</button>
+        </label>
+        <input disabled value="Inherit: ${esc(defTiresLabel)}" style="opacity:0.65;">
+      </div>`;
 
   return `<div class="variant-form">
     <div class="form-section">
@@ -1486,13 +1560,18 @@ function renderVariantForm(badge, idx, v, bsY0 = "", bsY1 = "") {
         ${sel("gears", "Gears (empty for CVT)", OPTS.gears, v.gears)}
         ${sel("drv", "Drivetrain", OPTS.drv, v.drv)}
         ${inp("weight", "Weight (kg)", v.weight)}
-        ${inp("tank", "Fuel Tank (L)", v.tank)}
+        ${inp("tank", "Fuel Tank (L)", v.tank, bs && bs.tank ? `Inherit: ${bs.tank}` : "")}
         ${inp("co2", "CO2 (g/km)", v.co2)}
         ${inp("acc", "0–100 km/h (s)", v.acc)}
         ${inp("top", "Top Speed (km/h)", v.top)}
         ${inp("comb", "Combined (L/100km)", v.comb)}
         ${inp("city", "City (L/100km)", v.city)}
         ${inp("hwy", "Highway (L/100km)", v.hwy)}
+        ${sel("frontSuspension", "Front Suspension (override)", OPTS.frontSuspension, v.frontSuspension || "", inheritLabel(ch.frontSuspension))}
+        ${sel("rearSuspension", "Rear Suspension (override)", OPTS.rearSuspension, v.rearSuspension || "", inheritLabel(ch.rearSuspension))}
+        ${sel("frontBrakes", "Front Brakes (override)", OPTS.brakes, v.frontBrakes || "", inheritLabel(ch.frontBrakes))}
+        ${sel("rearBrakes", "Rear Brakes (override)", OPTS.brakes, v.rearBrakes || "", inheritLabel(ch.rearBrakes))}
+        ${tiresWidget}
       </div>
     </div>
   </div>`;
@@ -1508,6 +1587,15 @@ function getArrayRef(id, phase, bs) {
     const badge = rest.slice(0, sep);
     const idx = parseInt(rest.slice(sep + 2), 10);
     return { arr: bs.engines[badge][idx].engineCode, type: "str" };
+  }
+  if (id.startsWith("vt::")) {
+    const rest = id.slice(4);
+    const sep = rest.lastIndexOf("::");
+    const badge = rest.slice(0, sep);
+    const idx = parseInt(rest.slice(sep + 2), 10);
+    const v = bs.engines[badge][idx];
+    if (!Array.isArray(v.tires)) v.tires = [];
+    return { arr: v.tires, type: "str" };
   }
   return null;
 }
@@ -1766,6 +1854,47 @@ function bindBodyStyle(gen, phase, bs) {
     setDirty(true);
     renderMain();
   };
+  const applyBsDefaultsBtn = $("applyBsDefaultsBtn");
+  if (applyBsDefaultsBtn) applyBsDefaultsBtn.onclick = () => {
+    const ch = bs.chassis || {};
+    const allBadges = Object.keys(bs.engines || {});
+    let count = 0;
+    allBadges.forEach(b => { count += (bs.engines[b] || []).length; });
+    if (!count) { showToast("No engine variants in this body style", true); return; }
+    if (!confirm(`Apply body style defaults (suspension, brakes, tires, tank) to all ${count} engine variant(s)?`)) return;
+    pushUndo();
+    for (const b of allBadges) {
+      for (const v of (bs.engines[b] || [])) {
+        for (const k of CHASSIS_OVERRIDE_KEYS) {
+          if (ch[k]) v[k] = ch[k];
+        }
+        if (Array.isArray(ch.tires) && ch.tires.length) v.tires = deepClone(ch.tires);
+        if (bs.tank !== undefined && String(bs.tank).trim() !== "") v.tank = String(bs.tank).trim();
+      }
+    }
+    setDirty(true);
+    renderMain();
+    showToast(`Applied defaults to ${count} variant(s)`);
+  };
+  const clearBsOverridesBtn = $("clearBsOverridesBtn");
+  if (clearBsOverridesBtn) clearBsOverridesBtn.onclick = () => {
+    const allBadges = Object.keys(bs.engines || {});
+    let cleared = 0;
+    pushUndo();
+    for (const b of allBadges) {
+      for (const v of (bs.engines[b] || [])) {
+        let had = false;
+        for (const k of CHASSIS_OVERRIDE_KEYS) {
+          if (k in v) { delete v[k]; had = true; }
+        }
+        if ("tires" in v) { delete v.tires; had = true; }
+        if (had) cleared++;
+      }
+    }
+    setDirty(true);
+    renderMain();
+    showToast(cleared ? `Reset chassis overrides on ${cleared} variant(s)` : "No chassis overrides to reset");
+  };
   $("delBsBtn").onclick = () => {
     if (!confirm("Delete this body style?")) return;
     pushUndo();
@@ -1869,6 +1998,8 @@ function bindBodyStyle(gen, phase, bs) {
       for (const f of ["y0","y1","gearboxType","gears","drv","weight","tank","co2","acc","top","comb","city","hwy"]) {
         v[f] = "";
       }
+      for (const k of CHASSIS_OVERRIDE_KEYS) delete v[k];
+      delete v.tires;
       setDirty(true);
       renderMain();
       showToast("Section 2 fields reset");
@@ -1991,6 +2122,82 @@ function bindBodyStyle(gen, phase, bs) {
     showToast(`Pasted variant into "${k}"`);
   };
 
+  document.querySelectorAll("[data-toggle-core]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.toggleCore;
+      if (openBadgeCore.has(b)) openBadgeCore.delete(b); else openBadgeCore.add(b);
+      renderMain();
+    };
+  });
+  document.querySelectorAll("[data-apply-core]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.applyCore;
+      const vs = bs.engines[b] || [];
+      if (!vs.length) return;
+      const inputs = document.querySelectorAll(`[data-core-badge="${CSS.escape(b)}"]`);
+      pushUndo();
+      inputs.forEach(inp => {
+        const f = inp.dataset.coreField;
+        if (CHASSIS_OVERRIDE_KEYS.includes(f)) {
+          for (const v of vs) {
+            if (inp.value === "") delete v[f];
+            else v[f] = inp.value;
+          }
+          return;
+        }
+        if (f === "tires") {
+          const parsedTires = inp.value.split(",").map(s => s.trim()).filter(Boolean);
+          for (const v of vs) {
+            if (parsedTires.length === 0) delete v.tires;
+            else v.tires = deepClone(parsedTires);
+          }
+          return;
+        }
+        let val;
+        if (f === "engineCode") {
+          val = inp.value.split(",").map(s => s.trim()).filter(Boolean);
+        } else if (f === "valvesPerCylinder") {
+          val = inp.value === "" ? null : parseInt(inp.value, 10);
+        } else if (f === "adBlue") {
+          val = inp.value === "true" ? true : inp.value === "false" ? false : null;
+        } else {
+          val = inp.value;
+        }
+        for (const v of vs) {
+          v[f] = Array.isArray(val) ? deepClone(val) : val;
+        }
+      });
+      setDirty(true);
+      renderMain();
+      showToast(`Applied shared core to ${vs.length} variant(s) in "${b}"`);
+    };
+  });
+  document.querySelectorAll("[data-override-vtires]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.overrideVtires;
+      const i = parseInt(btn.dataset.idx, 10);
+      const v = bs.engines[b][i];
+      pushUndo();
+      v.tires = Array.isArray(bs.chassis && bs.chassis.tires) && bs.chassis.tires.length
+        ? deepClone(bs.chassis.tires)
+        : [""];
+      if (v.tires.length === 1 && v.tires[0] === "") v.tires = ["205/55 R16"];
+      openArrays.add(`vt::${b}::${i}`);
+      setDirty(true);
+      renderMain();
+    };
+  });
+  document.querySelectorAll("[data-reset-vtires]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.resetVtires;
+      const i = parseInt(btn.dataset.idx, 10);
+      pushUndo();
+      delete bs.engines[b][i].tires;
+      openArrays.delete(`vt::${b}::${i}`);
+      setDirty(true);
+      renderMain();
+    };
+  });
   document.querySelectorAll("[data-copy-badge]").forEach(btn => {
     btn.onclick = () => {
       const b = btn.dataset.copyBadge;
@@ -2041,7 +2248,15 @@ function bindBodyStyle(gen, phase, bs) {
     btn.onclick = () => {
       const b = btn.dataset.addVar;
       pushUndo();
-      bs.engines[b].push(emptyVariant());
+      const nv = emptyVariant();
+      const existing = bs.engines[b];
+      if (existing && existing.length > 0) {
+        const ref = existing[0];
+        for (const k of CORE_KEYS) {
+          if (ref[k] !== undefined) nv[k] = Array.isArray(ref[k]) ? deepClone(ref[k]) : ref[k];
+        }
+      }
+      bs.engines[b].push(nv);
       openVariants.add(`${b}::${bs.engines[b].length - 1}`);
       setDirty(true);
       renderMain();
@@ -2106,6 +2321,13 @@ function bindBodyStyle(gen, phase, bs) {
         }
         pushUndo();
         v[f] = res.val;
+        setDirty(true);
+        renderMain();
+        return;
+      } else if (CHASSIS_OVERRIDE_KEYS.includes(f)) {
+        pushUndo();
+        if (el.value === "") delete v[f];
+        else v[f] = el.value;
         setDirty(true);
         renderMain();
         return;
