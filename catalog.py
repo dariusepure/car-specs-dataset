@@ -493,6 +493,66 @@ function renderBrand() {
   document.getElementById('view').innerHTML = html;
 }
 
+function uniqSorted(arr) {
+  return Array.from(new Set(arr.filter(Boolean))).sort();
+}
+
+function mergeRows(rawRows) {
+  const byKey = new Map();
+  const order = [];
+  for (const { badge, v } of rawRows) {
+    const key = [
+      badge, v.fuel || '', v.cc || '', v.numberOfCylinders || '', v.cylinderLayout || '',
+      v.hp || '', v.tq || '',
+      v.valvesPerCylinder ?? '', v.valvetrain || '',
+      v.aspiration || '', v.fsys || '',
+    ].join('|');
+    const codes = Array.isArray(v.engineCode) ? v.engineCode.filter(Boolean) : (v.engineCode ? [String(v.engineCode)] : []);
+    const gb = [v.gears ? `${v.gears}-sp` : '', v.gearboxType].filter(Boolean).join(' ');
+    const drv = v.drv || '';
+    const euro = v.euro || '';
+    const y0 = v.y0 ? String(v.y0) : '';
+    const y1 = v.y1 ? String(v.y1) : '';
+
+    if (!byKey.has(key)) {
+      const mergedV = Object.assign({}, v, {
+        engineCode: uniqSorted(codes),
+        _gearboxes: gb ? [gb] : [],
+        _drvs: drv ? [drv] : [],
+        _euros: euro ? [euro] : [],
+        _y0: y0,
+        _y1: y1,
+        _openEnd: !y1,
+        _variantCount: 1,
+      });
+      byKey.set(key, { badge, v: mergedV });
+      order.push(key);
+    } else {
+      const cur = byKey.get(key).v;
+      cur._variantCount += 1;
+      cur.engineCode = uniqSorted([...(cur.engineCode || []), ...codes]);
+      cur._gearboxes = uniqSorted([...(cur._gearboxes || []), ...(gb ? [gb] : [])]);
+      cur._drvs = uniqSorted([...(cur._drvs || []), ...(drv ? [drv] : [])]);
+      cur._euros = uniqSorted([...(cur._euros || []), ...(euro ? [euro] : [])]);
+      if (y0 && (!cur._y0 || y0 < cur._y0)) cur._y0 = y0;
+      if (!y1) cur._openEnd = true;
+      else if (!cur._openEnd && (!cur._y1 || y1 > cur._y1)) cur._y1 = y1;
+      if (cur._openEnd) cur._y1 = '';
+      for (const [k, val] of Object.entries(v)) {
+        if (k === 'engineCode' || k.startsWith('_')) continue;
+        if ((cur[k] === undefined || cur[k] === null || cur[k] === '') && val !== undefined && val !== null && val !== '') {
+          cur[k] = val;
+        }
+      }
+    }
+  }
+  return order.map(k => {
+    const item = byKey.get(k);
+    item.v._yearsText = fmtYears(item.v._y0, item.v._y1);
+    return item;
+  });
+}
+
 function renderModel() {
   const d = CURRENT_DATA;
   if (!d || !d.generations) {
@@ -530,13 +590,14 @@ function renderModel() {
     for (const ph of (gen.phases || [])) {
       let phHtml = '';
       for (const bs of (ph.bodyStyles || [])) {
-        const rows = [];
+        const rawRows = [];
         for (const [badge, vs] of Object.entries(bs.engines || {})) {
           for (const v of (vs || [])) {
             if (STATE.fuel !== 'All' && v.fuel !== STATE.fuel) continue;
-            rows.push({ badge, v });
+            rawRows.push({ badge, v });
           }
         }
+        const rows = mergeRows(rawRows);
         if (!rows.length) continue;
         genCount += rows.length;
         const bTitle = [bs.type, bs.name].filter(Boolean).join(' · ') || 'Body';
@@ -555,7 +616,7 @@ function renderModel() {
         </div>`;
         phHtml += `<div class="table-wrap"><table><thead><tr>
           <th>Engine</th><th>Fuel</th><th>cc</th><th>Cyl</th><th>HP / kW</th><th>Nm</th>
-          <th>Valves / VT</th><th>Aspiration</th><th>Injection</th><th>Gearbox</th><th>Drive</th><th>Euro</th><th>Years</th>
+          <th>Valves / VT</th><th>Aspiration</th><th>Injection</th><th>Gearbox</th><th>Drive</th><th>Euro</th><th>Codes</th><th>Years</th>
         </tr></thead><tbody>`;
         for (const { badge, v } of rows) {
           const idx = ROW_CACHE.length;
@@ -563,7 +624,11 @@ function renderModel() {
           const cyl = [v.numberOfCylinders, v.cylinderLayout].filter(Boolean).join(' ');
           const hpKw = [v.hp ? `${v.hp} HP` : '', v.kw ? `${v.kw} kW` : ''].filter(Boolean).join(' / ');
           const vt = [v.valvesPerCylinder !== null && v.valvesPerCylinder !== undefined && v.valvesPerCylinder !== '' ? `${v.valvesPerCylinder}v` : '', v.valvetrain].filter(Boolean).join(' ');
-          const gb = [v.gears ? `${v.gears}-sp` : '', v.gearboxType].filter(Boolean).join(' ');
+          const gb = (v._gearboxes && v._gearboxes.length) ? v._gearboxes.join(' / ') : [v.gears ? `${v.gears}-sp` : '', v.gearboxType].filter(Boolean).join(' ');
+          const drvTxt = (v._drvs && v._drvs.length) ? v._drvs.join(' / ') : (v.drv || '-');
+          const euroTxt = (v._euros && v._euros.length) ? v._euros.join(' / ') : (v.euro || '-');
+          const yearsTxt = v._yearsText || fmtYears(v.y0, v.y1) || '-';
+          const codesTxt = Array.isArray(v.engineCode) && v.engineCode.length ? v.engineCode.join(', ') : '-';
           phHtml += `<tr onclick="openEngine(${idx})">
             <td class="eng-badge">${esc(badge)}</td>
             <td><span class="pill ${fuelClass(v.fuel)}">${esc(v.fuel || '-')}</span></td>
@@ -575,9 +640,10 @@ function renderModel() {
             <td>${esc(v.aspiration || '-')}</td>
             <td>${esc(v.fsys || '-')}</td>
             <td>${esc(gb || '-')}</td>
-            <td class="mono">${esc(v.drv || '-')}</td>
-            <td class="mono">${esc(v.euro || '-')}</td>
-            <td class="mono">${fmtYears(v.y0, v.y1) || '-'}</td>
+            <td class="mono">${esc(drvTxt)}</td>
+            <td class="mono">${esc(euroTxt)}</td>
+            <td class="mono">${esc(codesTxt)}</td>
+            <td class="mono">${esc(yearsTxt)}</td>
           </tr>`;
         }
         phHtml += `</tbody></table></div>`;
@@ -653,9 +719,10 @@ function renderEnginePage() {
     ${kpis.length ? `<div class="kpi-grid">${kpis.map(([k, val]) => `<div class="kpi"><div class="k">${esc(k)}</div><div class="v">${esc(val)}</div></div>`).join('')}</div>` : ''}
   </div>`;
 
+  const codeLabel = Array.isArray(v.engineCode) && v.engineCode.length > 1 ? `Engine Codes (${v.engineCode.length})` : 'Engine Code';
   const engineCode = Array.isArray(v.engineCode) ? v.engineCode.join(', ') : v.engineCode;
   const engCard = specCard('Engine & Valvetrain', [
-    ['Engine Code', engineCode],
+    [codeLabel, engineCode],
     ['Fuel Type', v.fuel],
     ['Displacement', v.cc ? `${v.cc} cc` : null],
     ['Power', [v.hp ? `${v.hp} HP` : '', v.kw ? `${v.kw} kW` : ''].filter(Boolean).join(' / ')],
@@ -680,14 +747,14 @@ function renderEnginePage() {
   ]);
 
   const transCard = specCard('Transmission & Drivetrain', [
-    ['Gearbox Type', v.gearboxType],
-    ['Number of Gears', v.gears],
-    ['Drivetrain', v.drv],
-    ['Production Years', fmtYears(v.y0, v.y1)],
+    ['Gearbox(es)', (v._gearboxes && v._gearboxes.length) ? v._gearboxes.join(' / ') : [v.gears ? `${v.gears}-sp` : '', v.gearboxType].filter(Boolean).join(' ')],
+    ['Drivetrain', (v._drvs && v._drvs.length) ? v._drvs.join(' / ') : v.drv],
+    ['Production Years', v._yearsText || fmtYears(v.y0, v.y1)],
+    ['Combined Variants', v._variantCount > 1 ? v._variantCount : null],
   ]);
 
   const emisCard = specCard('Emissions & Aftertreatment', [
-    ['Emission Standard', v.euro],
+    ['Emission Standard', (v._euros && v._euros.length) ? v._euros.join(' / ') : v.euro],
     ['CO2 Emissions', v.co2 ? `${v.co2} g/km` : null],
     ['Particulate Filter', v.particulateFilter],
     ['AdBlue (SCR)', boolPill(v.adBlue), true],
