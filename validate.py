@@ -19,10 +19,35 @@ import collections
 import glob
 import json
 import os
+import re
 import sys
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
+
+# Matches explicit liter displacement badges like "1.0 TSI", "1.2L", "1.5 dCi", "2.0 TDI", "6.75 V8"
+# Excludes BMW/Audi/Mercedes-style model badges such as "316d", "320i", "40 TDI", "50 TDI", "C 220"
+LITER_BADGE_RE = re.compile(r"(?<![A-Za-z0-9.])(\d\.\d{1,2})(?![0-9])(?=\s*(?:[LlIiDdTtHhVv]|TSI|TFSI|TDI|CDI|dCi|HDi|BlueHDi|TCE|TCe|GDI|TGDI|T-GDI|MPI|FSI|SFI|JTD|MHEV|PHEV|EcoBoost|VVT|DOHC|SOHC|Turbo|Biturbo|Hybrid|CNG|LPG|eTSI|e-TSI|GTI|GTD|CRD|Duramax|HEMI|VTEC|CRDi|SkyActiv|PureTech|Multijet|TwinAir|Boxer|Eco|Diesel|Petrol|$|[-/]))")
+
+
+# Genuine manufacturer marketing badges whose numeric label does not match cc (e.g. Saab 1.8t = 1998 cc)
+DISP_BADGE_ALLOWLIST = {
+    ("saab", "1.8t"),
+    ("saab", "1.8t BioPower"),
+}
+
+
+def parse_badge_liters(badge, brand=None):
+    b = str(badge or "").strip()
+    if brand and (brand, b) in DISP_BADGE_ALLOWLIST:
+        return None
+    m = LITER_BADGE_RE.search(b)
+    if not m:
+        return None
+    val = float(m.group(1))
+    if 0.5 <= val <= 8.5:
+        return val
+    return None
 
 
 def parse_year(val):
@@ -139,6 +164,15 @@ def main():
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: absurd power hp={hp}")
                             if fuel != "Electric" and cc is not None and (cc < 350 or cc > 9000):
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: absurd displacement cc={cc}")
+                            if fuel != "Electric" and cc is not None:
+                                brand_slug = rel.split("/")[1] if "/" in rel else ""
+                                liters = parse_badge_liters(badge, brand_slug)
+                                if liters is not None:
+                                    expected_cc = liters * 1000.0
+                                    if abs(cc - expected_cc) > 100:
+                                        cats["DISP_BADGE"].append(
+                                            f"[DISP_BADGE] {vlabel}: badge implies {liters:g}L (~{int(round(expected_cc))} cc) but cc={int(cc)}"
+                                        )
                             if hp and kw and hp > 20 and abs(kw - hp * 0.7355) > max(12, hp * 0.15):
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: hp/kw mismatch (hp={hp}, kw={kw})")
 
@@ -166,7 +200,7 @@ def main():
     print("Missing non-electric fields:", {k: missing_ne[k] for k in ("fsys", "aspiration", "valvesPerCylinder", "valvetrain", "euro", "gearboxType")})
 
     total_errors = 0
-    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "ELECTRIC", "DUP"):
+    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "ELECTRIC", "DUP"):
         items = cats[cat]
         total_errors += len(items)
         print(f"\n[{cat}] {len(items)} issue(s)")
