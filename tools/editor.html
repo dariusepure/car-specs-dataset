@@ -445,6 +445,51 @@
   .pill-fl { color: #fde68a; border-color: rgba(253,230,138,0.35); }
   .pill-warn { color: #fca5a5; border-color: rgba(239,68,68,0.5); }
   .variant-form { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
+  .form-section {
+    background: rgba(15,17,23,0.35);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+  }
+  .form-section:last-child { margin-bottom: 0; }
+  .form-section.dep {
+    border-color: rgba(91,140,255,0.35);
+    background: rgba(91,140,255,0.05);
+  }
+  .form-section-title {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .form-section-title .muted-hint { font-weight: 400; }
+  .sel-cb {
+    width: 15px;
+    height: 15px;
+    accent-color: var(--accent);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .engine-group-head-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .sel-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    background: rgba(91,140,255,0.12);
+    border: 1px solid rgba(91,140,255,0.38);
+    flex-wrap: wrap;
+  }
 
   .toast {
     position: fixed;
@@ -465,6 +510,43 @@
   }
   .toast.show { opacity: 1; transform: translateY(0); }
   .toast.error { background: var(--danger); }
+
+  .save-error-banner {
+    margin: 12px 20px 0;
+    padding: 10px 14px;
+    border-radius: 7px;
+    background: rgba(239,68,68,0.14);
+    border: 1px solid rgba(239,68,68,0.55);
+    color: #fecaca;
+    font-size: 12.5px;
+    display: none;
+  }
+  .save-error-banner.show { display: block; }
+  .save-error-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  .save-error-banner ul {
+    margin: 0;
+    padding-left: 18px;
+    max-height: 140px;
+    overflow-y: auto;
+  }
+  .save-error-banner li { margin: 2px 0; }
+  .save-error-close {
+    background: transparent;
+    border: none;
+    color: #fecaca;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+  }
+  .save-error-close:hover { color: #fff; }
 </style>
 </head>
 <body>
@@ -488,10 +570,13 @@
       <span id="clipBadge" class="badge clip" style="display:none;"></span>
     </div>
     <div class="actions">
+      <button id="undoBtn" class="btn" disabled title="Undo (Ctrl+Z)">Undo</button>
+      <button id="redoBtn" class="btn" disabled title="Redo (Ctrl+Y)">Redo</button>
       <button id="reloadBtn" class="btn" disabled>Reload</button>
       <button id="saveBtn" class="btn btn-primary" disabled>Save (Ctrl+S)</button>
     </div>
   </div>
+  <div id="saveErrorBanner" class="save-error-banner"></div>
   <div id="content" class="content">
     <div class="empty">Choose a brand and model from the left sidebar.</div>
   </div>
@@ -507,6 +592,9 @@ const SAFETY_BOOL_KEYS = [
 
 const OPTS = {
   bodyType: ["","Hatchback","Saloon","Estate","Liftback","Coupe","Convertible","SUV","Crossover","MPV","Van","Pickup","Roadster","Targa"],
+  frontSuspension: ["","MacPherson","Double Wishbone","Multi-link"],
+  rearSuspension: ["","Torsion Beam","Multi-link","Solid Axle"],
+  brakes: ["","Ventilated Discs","Solid Discs","Drums","Ceramic Discs"],
   enginePosition: ["","Front","Middle","Rear"],
   engineLayout: ["","Transverse","Longitudinal"],
   fuel: ["","Petrol","Diesel","LPG","CNG","Hybrid","Plug-in Hybrid","Mild Hybrid","Electric","Ethanol"],
@@ -539,10 +627,20 @@ let engineFilter = "";
 let openVariants = new Set();
 let openArrays = new Set();
 let dirty = false;
+let undoStack = [];
+let redoStack = [];
+let savedJson = "";
+const MAX_UNDO = 60;
+let saveErrors = [];
 
 // Cross-car / cross-phase / cross-generation clipboard
-// { type: "variant", badge: "...", data: {...} } OR { type: "engine", badge: "...", data: [...] }
+// { type: "variant", badge: "...", data: {...} }
+// OR { type: "engine", badge: "...", data: [...] }
+// OR { type: "multi", engines: { badge: [...] }, variants: [{ badge, data }] }
 let engineClipboard = null;
+let tiresClipboard = null; // array of tire objects/strings
+let selectedBadges = new Set();
+let selectedVariants = new Set(); // "badge::idx"
 
 const $ = (id) => document.getElementById(id);
 
@@ -563,6 +661,87 @@ function setDirty(val) {
   $("dirtyBadge").style.display = dirty ? "inline-block" : "none";
 }
 
+function updateUndoButtons() {
+  const ub = $("undoBtn");
+  const rb = $("redoBtn");
+  if (ub) {
+    ub.disabled = undoStack.length === 0;
+    ub.title = undoStack.length ? `Undo (Ctrl+Z) — ${undoStack.length} step(s)` : "Undo (Ctrl+Z)";
+  }
+  if (rb) {
+    rb.disabled = redoStack.length === 0;
+    rb.title = redoStack.length ? `Redo (Ctrl+Y) — ${redoStack.length} step(s)` : "Redo (Ctrl+Y)";
+  }
+}
+
+function snapshotState() {
+  return {
+    data: JSON.stringify(curData),
+    curGen,
+    curPhaseIdx,
+    curBodyIdx
+  };
+}
+
+function pushUndo() {
+  if (!curData) return;
+  undoStack.push(snapshotState());
+  if (undoStack.length > MAX_UNDO) undoStack.shift();
+  redoStack = [];
+  updateUndoButtons();
+}
+
+function restoreSnapshot(snap) {
+  curData = JSON.parse(snap.data);
+  curGen = snap.curGen;
+  curPhaseIdx = snap.curPhaseIdx;
+  curBodyIdx = snap.curBodyIdx;
+  selectedBadges.clear();
+  selectedVariants.clear();
+  setDirty(JSON.stringify(curData) !== savedJson);
+  if (saveErrors.length) {
+    saveErrors = validateAllYears(curData);
+    renderSaveErrorBanner();
+  }
+  updateUndoButtons();
+  renderMain();
+}
+
+function undo() {
+  if (!undoStack.length || !curData) return;
+  redoStack.push(snapshotState());
+  const prev = undoStack.pop();
+  restoreSnapshot(prev);
+  showToast("Undid last change");
+}
+
+function redo() {
+  if (!redoStack.length || !curData) return;
+  undoStack.push(snapshotState());
+  const next = redoStack.pop();
+  restoreSnapshot(next);
+  showToast("Redid change");
+}
+
+function renderSaveErrorBanner() {
+  const el = $("saveErrorBanner");
+  if (!el) return;
+  if (!saveErrors.length) {
+    el.className = "save-error-banner";
+    el.innerHTML = "";
+    return;
+  }
+  const items = saveErrors.slice(0, 15).map(e => `<li>${esc(e)}</li>`).join("");
+  const extra = saveErrors.length > 15 ? `<li><em>...and ${saveErrors.length - 15} more issue(s)</em></li>` : "";
+  el.className = "save-error-banner show";
+  el.innerHTML = `<div class="save-error-head">
+    <span>Cannot save: ${saveErrors.length} year interval error(s)</span>
+    <button type="button" class="save-error-close" id="dismissSaveErrBtn" title="Dismiss">×</button>
+  </div><ul>${items}${extra}</ul>`;
+  const btn = $("dismissSaveErrBtn");
+  if (btn) btn.onclick = () => { saveErrors = []; renderSaveErrorBanner(); };
+}
+
 function updateClipBadge() {
   const el = $("clipBadge");
   if (!engineClipboard) {
@@ -570,9 +749,19 @@ function updateClipBadge() {
     el.innerHTML = "";
     return;
   }
-  const label = engineClipboard.type === "engine"
-    ? `Copied engine: ${engineClipboard.badge} (${engineClipboard.data.length})`
-    : `Copied variant: ${engineClipboard.badge} (${engineClipboard.data.hp || "?"} HP)`;
+  let label;
+  if (engineClipboard.type === "engine") {
+    label = `Copied engine: ${engineClipboard.badge} (${engineClipboard.data.length})`;
+  } else if (engineClipboard.type === "multi") {
+    const eCount = Object.keys(engineClipboard.engines || {}).length;
+    const vCount = (engineClipboard.variants || []).length;
+    const parts = [];
+    if (eCount) parts.push(`${eCount} engine(s)`);
+    if (vCount) parts.push(`${vCount} variant(s)`);
+    label = `Copied: ${parts.join(" + ")}`;
+  } else {
+    label = `Copied variant: ${engineClipboard.badge} (${engineClipboard.data.hp || "?"} HP)`;
+  }
   el.style.display = "inline-flex";
   el.innerHTML = `<span>${esc(label)}</span><button type="button" id="clearClipBtn" title="Clear clipboard">×</button>`;
   const cb = $("clearClipBtn");
@@ -601,7 +790,7 @@ function makeSelectOptions(options, current) {
   return pairs.map(([ov, ol]) => `<option value="${esc(ov)}"${curStr === String(ov) ? " selected" : ""}>${esc(ol)}</option>`).join("");
 }
 
-function renderArrayDropdown(id, label, items, suggestions = [], placeholder = "Add value...") {
+function renderArrayDropdown(id, label, items, suggestions = [], placeholder = "Add value...", extraButtons = "") {
   const arr = Array.isArray(items) ? items : [];
   const summaryText = arr.length ? `${arr.join(", ")}` : "Empty [ ]";
   const isOpen = openArrays.has(id) ? " open" : "";
@@ -615,7 +804,10 @@ function renderArrayDropdown(id, label, items, suggestions = [], placeholder = "
        </select>`
     : "";
   return `<div class="field grid-wide">
-    <label>${esc(label)} <span class="muted-hint">[${arr.length}]</span></label>
+    <label style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+      <span>${esc(label)} <span class="muted-hint">[${arr.length}]</span></span>
+      ${extraButtons ? `<span style="display:inline-flex;gap:4px;">${extraButtons}</span>` : ""}
+    </label>
     <details class="array-dd" data-arr-dd="${esc(id)}"${isOpen}>
       <summary><span>${esc(summaryText)}</span></summary>
       <div class="array-body">
@@ -687,9 +879,10 @@ function emptyVariant() {
   };
 }
 
-function emptyBodyStyle() {
+function emptyBodyStyle(y0 = "", y1 = "") {
   return {
     type: "", name: "", numberOfDoors: "", numberOfSeats: "",
+    y0, y1,
     dimensions: { length: "", width: "", height: "", wheelbase: "", bootSpace: "" },
     chassis: { frontSuspension: "", rearSuspension: "", frontBrakes: "", rearBrakes: "", tires: [] },
     engines: {}
@@ -718,6 +911,156 @@ function emptyPhase(name = "Pre-facelift", facelift = false) {
   };
 }
 
+function parseYear(val) {
+  const s = String(val ?? "").trim();
+  if (!/^\d{4}$/.test(s)) return null;
+  return parseInt(s, 10);
+}
+
+function parseGenYearsFromKey(gk) {
+  const m = String(gk || "").match(/\((\d{4})\s*-\s*(\d{4})\)/);
+  if (m) return { y0: m[1], y1: m[2] };
+  const m2 = String(gk || "").match(/\((\d{4})\+\)/);
+  if (m2) return { y0: m2[1], y1: "" };
+  return { y0: "", y1: "" };
+}
+
+function ensureGenYears(gen, gk) {
+  if (gen.y0 === undefined || gen.y1 === undefined) {
+    const parsed = parseGenYearsFromKey(gk);
+    if (gen.y0 === undefined) gen.y0 = parsed.y0;
+    if (gen.y1 === undefined) gen.y1 = parsed.y1;
+  }
+}
+
+function updateGenKeyYears(oldKey, y0, y1) {
+  const suffix = (y0 && y1) ? `(${y0}-${y1})` : (y0 ? `(${y0}+)` : "");
+  if (!suffix) return oldKey;
+  if (/\(\d{4}(?:\s*-\s*\d{4}|\+)\)$/.test(oldKey)) {
+    return oldKey.replace(/\(\d{4}(?:\s*-\s*\d{4}|\+)\)$/, suffix);
+  }
+  return oldKey;
+}
+
+function rangeHint(y0, y1) {
+  if (y0 && y1) return ` [${y0}–${y1}]`;
+  if (y0) return ` [${y0}+]`;
+  if (y1) return ` [≤${y1}]`;
+  return "";
+}
+
+function makeYearSelectOptions(minY, maxY, current, otherVal, field) {
+  const curStr = String(current ?? "").trim();
+  const pMin = parseYear(minY);
+  const pMax = parseYear(maxY);
+  const nowY = new Date().getFullYear() + 1;
+  let start = pMin !== null ? pMin : 1950;
+  let end = pMax !== null ? pMax : Math.max(nowY, start);
+  const oNum = parseYear(otherVal);
+  if (field === "y0" && oNum !== null) end = Math.min(end, oNum);
+  if (field === "y1" && oNum !== null) start = Math.max(start, oNum);
+
+  const opts = [`<option value=""${curStr === "" ? " selected" : ""}>—</option>`];
+  const curNum = parseYear(curStr);
+  const curInRange = curNum !== null && curNum >= start && curNum <= end;
+  if (curStr !== "" && !curInRange) {
+    opts.push(`<option value="${esc(curStr)}" selected>${esc(curStr)} (out of range)</option>`);
+  }
+  for (let y = start; y <= end; y++) {
+    const sel = String(y) === curStr ? " selected" : "";
+    opts.push(`<option value="${y}"${sel}>${y}</option>`);
+  }
+  return opts.join("");
+}
+
+function validateYearChange(rawVal, field, curY0, curY1, parentY0, parentY1, parentLabel) {
+  const trimmed = String(rawVal ?? "").trim();
+  if (trimmed === "") return { ok: true, val: "" };
+  if (!/^\d{4}$/.test(trimmed)) {
+    return { ok: false, error: `Invalid year "${trimmed}" (use 4 digits, e.g. 2015).` };
+  }
+  const num = parseInt(trimmed, 10);
+  const pMin = parseYear(parentY0);
+  const pMax = parseYear(parentY1);
+  if (pMin !== null && num < pMin) {
+    return { ok: false, error: `Year ${num} is before ${parentLabel} start (${pMin}).` };
+  }
+  if (pMax !== null && num > pMax) {
+    return { ok: false, error: `Year ${num} is after ${parentLabel} end (${pMax}).` };
+  }
+  if (field === "y0") {
+    const oMax = parseYear(curY1);
+    if (oMax !== null && num > oMax) {
+      return { ok: false, error: `Year From (${num}) cannot be greater than Year To (${oMax}).` };
+    }
+  } else if (field === "y1") {
+    const oMin = parseYear(curY0);
+    if (oMin !== null && num < oMin) {
+      return { ok: false, error: `Year To (${num}) cannot be less than Year From (${oMin}).` };
+    }
+  }
+  return { ok: true, val: trimmed };
+}
+
+function validateAllYears(data) {
+  const errors = [];
+  const gens = (data && data.generations) || {};
+  const checkPair = (label, raw0, raw1, p0, p1, parentLabel) => {
+    const s0 = String(raw0 ?? "").trim();
+    const s1 = String(raw1 ?? "").trim();
+    let y0 = null;
+    let y1 = null;
+    if (s0 !== "") {
+      if (!/^\d{4}$/.test(s0)) errors.push(`${label}: invalid start year "${s0}"`);
+      else y0 = parseInt(s0, 10);
+    }
+    if (s1 !== "") {
+      if (!/^\d{4}$/.test(s1)) errors.push(`${label}: invalid end year "${s1}"`);
+      else y1 = parseInt(s1, 10);
+    }
+    if (y0 !== null && y1 !== null && y0 > y1) {
+      errors.push(`${label}: start year (${y0}) > end year (${y1})`);
+    }
+    if (parentLabel) {
+      const hint = rangeHint(p0 ?? "", p1 ?? "").trim();
+      if (y0 !== null && p0 !== null && y0 < p0) errors.push(`${label}: start year ${y0} is before ${parentLabel} ${hint}`);
+      if (y0 !== null && p1 !== null && y0 > p1) errors.push(`${label}: start year ${y0} is after ${parentLabel} ${hint}`);
+      if (y1 !== null && p0 !== null && y1 < p0) errors.push(`${label}: end year ${y1} is before ${parentLabel} ${hint}`);
+      if (y1 !== null && p1 !== null && y1 > p1) errors.push(`${label}: end year ${y1} is after ${parentLabel} ${hint}`);
+    }
+    return [y0, y1];
+  };
+
+  for (const [gk, gen] of Object.entries(gens)) {
+    if (!gen || typeof gen !== "object") continue;
+    const [gy0, gy1] = checkPair(`Gen "${gk}"`, gen.y0, gen.y1, null, null, null);
+    (gen.phases || []).forEach((phase, pIdx) => {
+      if (!phase || typeof phase !== "object") return;
+      const pname = phase.name || `Phase ${pIdx + 1}`;
+      const pLabel = `Gen "${gk}" > Phase "${pname}"`;
+      const [py0, py1] = checkPair(pLabel, phase.y0, phase.y1, gy0, gy1, `Gen "${gk}"`);
+      const effPy0 = py0 !== null ? py0 : gy0;
+      const effPy1 = py1 !== null ? py1 : gy1;
+      (phase.bodyStyles || []).forEach((bs, bIdx) => {
+        if (!bs || typeof bs !== "object") return;
+        const bname = [bs.type, bs.name].filter(Boolean).join(" ") || `Body ${bIdx + 1}`;
+        const bLabel = `${pLabel} > Body "${bname}"`;
+        const [by0, by1] = checkPair(bLabel, bs.y0, bs.y1, effPy0, effPy1, `Phase "${pname}"`);
+        const effBy0 = by0 !== null ? by0 : effPy0;
+        const effBy1 = by1 !== null ? by1 : effPy1;
+        for (const [badge, variants] of Object.entries(bs.engines || {})) {
+          (variants || []).forEach((v, vIdx) => {
+            if (!v || typeof v !== "object") return;
+            const vLabel = `${bLabel} > ${badge} #${vIdx + 1} (${v.hp || "?"} HP)`;
+            checkPair(vLabel, v.y0, v.y1, effBy0, effBy1, `Body "${bname}"`);
+          });
+        }
+      });
+    });
+  }
+  return errors;
+}
+
 function ensureGenPhases(gen) {
   if (!Array.isArray(gen.phases)) {
     gen.phases = [emptyPhase()];
@@ -738,7 +1081,15 @@ async function loadCar(brand, model) {
   curBodyIdx = 0;
   openVariants.clear();
   openArrays.clear();
+  selectedBadges.clear();
+  selectedVariants.clear();
   engineFilter = "";
+  undoStack = [];
+  redoStack = [];
+  savedJson = JSON.stringify(curData);
+  saveErrors = [];
+  renderSaveErrorBanner();
+  updateUndoButtons();
   setDirty(false);
   $("carTitle").textContent = `${brand.replace(/_/g, " ")} / ${curData.model || model}`;
   const logoImg = $("topbarLogo");
@@ -755,6 +1106,13 @@ async function loadCar(brand, model) {
 
 async function saveCar() {
   if (!curBrand || !curModel || !curData) return;
+  const yearErrors = validateAllYears(curData);
+  if (yearErrors.length > 0) {
+    saveErrors = yearErrors;
+    renderSaveErrorBanner();
+    showToast(`Cannot save: ${yearErrors.length} year interval error(s)`, true);
+    return;
+  }
   const res = await fetch(`/api/car?brand=${encodeURIComponent(curBrand)}&model=${encodeURIComponent(curModel)}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -762,9 +1120,16 @@ async function saveCar() {
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({}));
+    if (Array.isArray(err.yearErrors) && err.yearErrors.length) {
+      saveErrors = err.yearErrors;
+      renderSaveErrorBanner();
+    }
     showToast(err.error || "Failed to save file", true);
     return;
   }
+  saveErrors = [];
+  renderSaveErrorBanner();
+  savedJson = JSON.stringify(curData);
   setDirty(false);
   showToast(`Saved: data/${curBrand}/${curModel}.json`);
 }
@@ -795,8 +1160,19 @@ function renderMain() {
   }
 
   const gen = curData.generations[curGen];
+  ensureGenYears(gen, curGen);
   const phases = ensureGenPhases(gen);
   if (curPhaseIdx >= phases.length) curPhaseIdx = 0;
+
+  // Editable Generation years bar
+  html += `<div class="tabs" style="margin-top:-4px;">
+    <span class="tabs-label">Gen Years</span>
+    <div style="display:inline-flex;align-items:center;gap:6px;">
+      <input id="genY0" type="number" class="search" style="width:92px;padding:4px 8px;" placeholder="From" value="${esc(gen.y0)}">
+      <span class="muted-hint">–</span>
+      <input id="genY1" type="number" class="search" style="width:92px;padding:4px 8px;" placeholder="To (open)" value="${esc(gen.y1)}">
+    </div>
+  </div>`;
 
   // Phase tabs (Pre-facelift / Facelift / custom)
   html += `<div class="tabs"><span class="tabs-label">Phase</span>`;
@@ -844,12 +1220,12 @@ function renderMain() {
         <select id="phaseFacelift">${makeSelectOptions(OPTS.facelift, phase.facelift ? "true" : "false")}</select>
       </div>
       <div class="field">
-        <label>Year From</label>
-        <input id="phaseY0" value="${esc(phase.y0)}" placeholder="2015">
+        <label>Year From${esc(rangeHint(gen.y0, gen.y1))}</label>
+        <input id="phaseY0" type="number" ${gen.y0 ? `min="${esc(gen.y0)}"` : ""} ${gen.y1 ? `max="${esc(gen.y1)}"` : ""} value="${esc(phase.y0)}" placeholder="2015">
       </div>
       <div class="field">
-        <label>Year To</label>
-        <input id="phaseY1" value="${esc(phase.y1)}" placeholder="2018">
+        <label>Year To${esc(rangeHint(gen.y0, gen.y1))}</label>
+        <input id="phaseY1" type="number" ${gen.y0 ? `min="${esc(gen.y0)}"` : ""} ${gen.y1 ? `max="${esc(gen.y1)}"` : ""} value="${esc(phase.y1)}" placeholder="2018">
       </div>
       ${renderArrayDropdown("ph::countries", "Manufacturing Countries", phase.manufacturingCountries, OPTS.countries, "Type country...")}
       <div class="field">
@@ -897,7 +1273,11 @@ function renderMain() {
   html += `<button class="btn btn-sm" id="addBsBtn">+ Body Style</button></div>`;
 
   const bs = phase.bodyStyles[curBodyIdx];
+  const effPhaseY0 = phase.y0 || gen.y0 || "";
+  const effPhaseY1 = phase.y1 || gen.y1 || "";
   if (bs) {
+    if (bs.y0 === undefined) bs.y0 = effPhaseY0;
+    if (bs.y1 === undefined) bs.y1 = effPhaseY1;
     const dim = bs.dimensions || (bs.dimensions = {});
     const ch = bs.chassis || (bs.chassis = {});
     if (!Array.isArray(ch.tires)) ch.tires = ch.tires ? String(ch.tires).split(",").map(s => s.trim()).filter(Boolean) : [];
@@ -909,6 +1289,8 @@ function renderMain() {
       <div class="grid">
         <div class="field"><label>Body Type</label><select data-bs-field="type">${makeSelectOptions(OPTS.bodyType, bs.type)}</select></div>
         <div class="field"><label>Commercial Name</label><input data-bs-field="name" value="${esc(bs.name)}" placeholder="Variant, Avant..."></div>
+        <div class="field"><label>Year From${esc(rangeHint(effPhaseY0, effPhaseY1))}</label><select id="bsY0">${makeYearSelectOptions(effPhaseY0, effPhaseY1, bs.y0, bs.y1, "y0")}</select></div>
+        <div class="field"><label>Year To${esc(rangeHint(effPhaseY0, effPhaseY1))}</label><select id="bsY1">${makeYearSelectOptions(effPhaseY0, effPhaseY1, bs.y1, bs.y0, "y1")}</select></div>
         <div class="field"><label>Doors</label><input data-bs-field="numberOfDoors" value="${esc(bs.numberOfDoors)}"></div>
         <div class="field"><label>Seats</label><input data-bs-field="numberOfSeats" value="${esc(bs.numberOfSeats)}"></div>
         <div class="field"><label>Length (mm)</label><input data-dim-field="length" value="${esc(dim.length)}"></div>
@@ -916,11 +1298,19 @@ function renderMain() {
         <div class="field"><label>Height (mm)</label><input data-dim-field="height" value="${esc(dim.height)}"></div>
         <div class="field"><label>Wheelbase (mm)</label><input data-dim-field="wheelbase" value="${esc(dim.wheelbase)}"></div>
         <div class="field"><label>Boot Space (L)</label><input data-dim-field="bootSpace" value="${esc(dim.bootSpace)}"></div>
-        <div class="field"><label>Front Suspension</label><input data-ch-field="frontSuspension" value="${esc(ch.frontSuspension)}"></div>
-        <div class="field"><label>Rear Suspension</label><input data-ch-field="rearSuspension" value="${esc(ch.rearSuspension)}"></div>
-        <div class="field"><label>Front Brakes</label><input data-ch-field="frontBrakes" value="${esc(ch.frontBrakes)}"></div>
-        <div class="field"><label>Rear Brakes</label><input data-ch-field="rearBrakes" value="${esc(ch.rearBrakes)}"></div>
-        ${renderArrayDropdown("bs::tires", "Tires", ch.tires, [], "e.g. 205/55 R16")}
+        <div class="field"><label>Front Suspension</label><select data-ch-field="frontSuspension">${makeSelectOptions(OPTS.frontSuspension, ch.frontSuspension)}</select></div>
+        <div class="field"><label>Rear Suspension</label><select data-ch-field="rearSuspension">${makeSelectOptions(OPTS.rearSuspension, ch.rearSuspension)}</select></div>
+        <div class="field"><label>Front Brakes</label><select data-ch-field="frontBrakes">${makeSelectOptions(OPTS.brakes, ch.frontBrakes)}</select></div>
+        <div class="field"><label>Rear Brakes</label><select data-ch-field="rearBrakes">${makeSelectOptions(OPTS.brakes, ch.rearBrakes)}</select></div>
+        ${renderArrayDropdown(
+          "bs::tires",
+          "Tires",
+          ch.tires,
+          [],
+          "e.g. 205/55 R16",
+          `<button type="button" class="btn btn-sm" id="copyTiresBtn" title="Copy tire set">Copy</button>` +
+          (tiresClipboard ? `<button type="button" class="btn btn-sm btn-paste" id="pasteTiresBtn" title="Paste copied tire set (${tiresClipboard.length})">Paste (${tiresClipboard.length})</button>` : "")
+        )}
       </div>
     </div>`;
 
@@ -938,23 +1328,40 @@ function renderMain() {
 
     const canPasteEngine = engineClipboard && engineClipboard.type === "engine";
     const canPasteVariant = engineClipboard && engineClipboard.type === "variant";
+    const canPasteMulti = engineClipboard && engineClipboard.type === "multi";
+    const selCount = selectedBadges.size + selectedVariants.size;
 
     html += `<div class="card">
       <div class="card-header">
         <div class="card-title">Engines (${Object.keys(engines).length} badges)</div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <input id="engineSearch" class="search" style="width:200px;" placeholder="Filter engine / code / HP..." value="${esc(engineFilter)}">
+          ${canPasteMulti ? `<button class="btn btn-sm btn-paste" id="pasteMultiBtn">Paste Selected</button>` : ""}
           ${canPasteEngine ? `<button class="btn btn-sm btn-paste" id="pasteEngineBtn">Paste Engine: ${esc(engineClipboard.badge)}</button>` : ""}
           ${canPasteVariant ? `<button class="btn btn-sm btn-paste" id="pasteVariantAsNewBtn">Paste as New Badge</button>` : ""}
           <button class="btn btn-sm btn-primary" id="addBadgeBtn">+ Engine</button>
         </div>
       </div>`;
 
+    if (selCount > 0) {
+      html += `<div class="sel-bar">
+        <strong>${selCount} selected</strong>
+        <span class="muted-hint">(${selectedBadges.size} badge(s), ${selectedVariants.size} variant(s))</span>
+        <button class="btn btn-sm btn-primary" id="copySelectedBtn">Copy Selected</button>
+        <button class="btn btn-sm btn-danger" id="deleteSelectedBtn">Delete Selected</button>
+        <button class="btn btn-sm" id="clearSelectedBtn">Clear Selection</button>
+      </div>`;
+    }
+
     for (const badge of badges) {
       const vs = engines[badge] || [];
+      const bChecked = selectedBadges.has(badge) ? " checked" : "";
       html += `<div class="engine-group">
         <div class="engine-group-head">
-          <div class="engine-badge-name">${esc(badge)} <span class="badge">${vs.length}</span></div>
+          <div class="engine-group-head-left">
+            <input type="checkbox" class="sel-cb" data-sel-badge="${esc(badge)}" title="Select entire engine badge"${bChecked}>
+            <div class="engine-badge-name">${esc(badge)} <span class="badge">${vs.length}</span></div>
+          </div>
           <div style="display:flex;gap:5px;flex-wrap:wrap;">
             <button class="btn btn-sm" data-copy-badge="${esc(badge)}" title="Copy entire engine badge + all variants">Copy</button>
             ${canPasteVariant ? `<button class="btn btn-sm btn-paste" data-paste-var="${esc(badge)}" title="Paste copied variant into this badge">Paste Variant</button>` : ""}
@@ -966,12 +1373,14 @@ function renderMain() {
       vs.forEach((v, idx) => {
         const key = `${badge}::${idx}`;
         const isOpen = openVariants.has(key);
+        const vChecked = selectedVariants.has(key) ? " checked" : "";
         const codes = Array.isArray(v.engineCode) ? v.engineCode : [];
         const hasSlash = codes.some(x => String(x).includes("/"));
         const tv = totalValvesLabel(v);
         html += `<div class="variant-card">
           <div class="variant-summary" data-toggle-var="${esc(key)}">
             <div class="variant-summary-left">
+              <input type="checkbox" class="sel-cb" data-sel-var="${esc(key)}" title="Select variant"${vChecked}>
               <strong>${esc(v.hp || "?")} HP</strong>
               <span class="pill">${esc(v.kw || "?")} kW</span>
               <span class="pill">${esc(v.cc || "?")} cc</span>
@@ -993,7 +1402,7 @@ function renderMain() {
             </div>
           </div>`;
         if (isOpen) {
-          html += renderVariantForm(badge, idx, v);
+          html += renderVariantForm(badge, idx, v, bs.y0 || effPhaseY0, bs.y1 || effPhaseY1);
         }
         html += `</div>`;
       });
@@ -1005,18 +1414,28 @@ function renderMain() {
   c.innerHTML = html;
   bindTopTabs();
   bindPhaseTabs(gen);
-  bindPhaseAndSafety(phase);
-  if (bs) bindBodyStyle(phase, bs);
+  bindPhaseAndSafety(gen, phase);
+  if (bs) bindBodyStyle(gen, phase, bs);
   bindArrayDropdowns(phase, bs);
 }
 
-function renderVariantForm(badge, idx, v) {
+function renderVariantForm(badge, idx, v, bsY0 = "", bsY1 = "") {
   const b = esc(badge);
   const inp = (field, label, val) => `
     <div class="field">
       <label>${label}</label>
       <input data-v-badge="${b}" data-v-idx="${idx}" data-v-field="${field}" value="${esc(val)}">
     </div>`;
+  const yearInp = (field, label, val) => {
+    const otherVal = field === "y0" ? v.y1 : v.y0;
+    return `
+    <div class="field">
+      <label>${label}${esc(rangeHint(bsY0, bsY1))}</label>
+      <select data-v-badge="${b}" data-v-idx="${idx}" data-v-field="${field}">
+        ${makeYearSelectOptions(bsY0, bsY1, val, otherVal, field)}
+      </select>
+    </div>`;
+  };
   const sel = (field, label, opts, cur) => `
     <div class="field">
       <label>${label}</label>
@@ -1029,35 +1448,52 @@ function renderVariantForm(badge, idx, v) {
   if (!Array.isArray(v.engineCode)) v.engineCode = [];
 
   return `<div class="variant-form">
-    <div class="grid">
-      ${renderArrayDropdown(`ec::${badge}::${idx}`, "Engine Code (no /)", v.engineCode, [], "e.g. CFFB, K9K...")}
-      ${inp("hp", "Power (HP)", v.hp)}
-      ${inp("kw", "Power (kW)", v.kw)}
-      ${inp("cc", "Displacement (cc)", v.cc)}
-      ${inp("tq", "Torque (Nm)", v.tq)}
-      ${inp("weight", "Weight (kg)", v.weight)}
-      ${sel("fuel", "Fuel", OPTS.fuel, v.fuel)}
-      ${sel("cylinderLayout", "Cylinder Layout", OPTS.cylinderLayout, v.cylinderLayout)}
-      ${sel("numberOfCylinders", "Cylinders", OPTS.numberOfCylinders, v.numberOfCylinders)}
-      ${sel("valvesPerCylinder", "Valves / Cylinder", OPTS.valvesPerCylinder, vpcVal)}
-      ${sel("valvetrain", "Valvetrain", OPTS.valvetrain, v.valvetrain)}
-      ${sel("aspiration", "Aspiration", OPTS.aspiration, v.aspiration)}
-      ${sel("fsys", "Fuel System", OPTS.fsys, v.fsys)}
-      ${sel("gearboxType", "Gearbox Type", OPTS.gearboxType, v.gearboxType)}
-      ${sel("gears", "Gears (empty for CVT)", OPTS.gears, v.gears)}
-      ${sel("drv", "Drivetrain", OPTS.drv, v.drv)}
-      ${sel("euro", "Euro Norm", OPTS.euro, v.euro)}
-      ${inp("y0", "Year From", v.y0)}
-      ${inp("y1", "Year To", v.y1)}
-      ${inp("comb", "Combined (L/100km)", v.comb)}
-      ${inp("city", "City (L/100km)", v.city)}
-      ${inp("hwy", "Highway (L/100km)", v.hwy)}
-      ${inp("co2", "CO2 (g/km)", v.co2)}
-      ${inp("top", "Top Speed (km/h)", v.top)}
-      ${inp("acc", "0–100 km/h (s)", v.acc)}
-      ${inp("tank", "Fuel Tank (L)", v.tank)}
-      ${sel("particulateFilter", "Particulate Filter", OPTS.particulateFilter, v.particulateFilter)}
-      ${sel("adBlue", "AdBlue", OPTS.adBlue, adVal)}
+    <div class="form-section">
+      <div class="form-section-title">
+        <span>1. Engine Core</span>
+        <span class="muted-hint">(same regardless of body style or gearbox)</span>
+      </div>
+      <div class="grid">
+        ${renderArrayDropdown(`ec::${badge}::${idx}`, "Engine Code (no /)", v.engineCode, [], "e.g. CFFB, K9K...")}
+        ${inp("hp", "Power (HP)", v.hp)}
+        ${inp("kw", "Power (kW)", v.kw)}
+        ${inp("cc", "Displacement (cc)", v.cc)}
+        ${inp("tq", "Torque (Nm)", v.tq)}
+        ${sel("fuel", "Fuel", OPTS.fuel, v.fuel)}
+        ${sel("cylinderLayout", "Cylinder Layout", OPTS.cylinderLayout, v.cylinderLayout)}
+        ${sel("numberOfCylinders", "Cylinders", OPTS.numberOfCylinders, v.numberOfCylinders)}
+        ${sel("valvesPerCylinder", "Valves / Cylinder", OPTS.valvesPerCylinder, vpcVal)}
+        ${sel("valvetrain", "Valvetrain", OPTS.valvetrain, v.valvetrain)}
+        ${sel("aspiration", "Aspiration", OPTS.aspiration, v.aspiration)}
+        ${sel("fsys", "Fuel System", OPTS.fsys, v.fsys)}
+        ${sel("euro", "Euro Norm", OPTS.euro, v.euro)}
+        ${sel("particulateFilter", "Particulate Filter", OPTS.particulateFilter, v.particulateFilter)}
+        ${sel("adBlue", "AdBlue", OPTS.adBlue, adVal)}
+      </div>
+    </div>
+    <div class="form-section dep">
+      <div class="form-section-title" style="justify-content:space-between;">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span>2. Body Style &amp; Gearbox Dependent</span>
+          <span class="muted-hint">(years, transmission, drivetrain, weight, tank, CO₂, performance &amp; consumption)</span>
+        </div>
+        <button type="button" class="btn btn-sm btn-danger" data-reset-dep="${b}" data-idx="${idx}" title="Clear all Body Style & Gearbox Dependent fields">Reset</button>
+      </div>
+      <div class="grid">
+        ${yearInp("y0", "Year From", v.y0)}
+        ${yearInp("y1", "Year To", v.y1)}
+        ${sel("gearboxType", "Gearbox Type", OPTS.gearboxType, v.gearboxType)}
+        ${sel("gears", "Gears (empty for CVT)", OPTS.gears, v.gears)}
+        ${sel("drv", "Drivetrain", OPTS.drv, v.drv)}
+        ${inp("weight", "Weight (kg)", v.weight)}
+        ${inp("tank", "Fuel Tank (L)", v.tank)}
+        ${inp("co2", "CO2 (g/km)", v.co2)}
+        ${inp("acc", "0–100 km/h (s)", v.acc)}
+        ${inp("top", "Top Speed (km/h)", v.top)}
+        ${inp("comb", "Combined (L/100km)", v.comb)}
+        ${inp("city", "City (L/100km)", v.city)}
+        ${inp("hwy", "Highway (L/100km)", v.hwy)}
+      </div>
     </div>
   </div>`;
 }
@@ -1087,6 +1523,7 @@ function bindArrayDropdowns(phase, bs) {
     btn.onclick = () => {
       const ref = getArrayRef(btn.dataset.arrRm, phase, bs);
       if (!ref) return;
+      pushUndo();
       ref.arr.splice(parseInt(btn.dataset.arrIdx, 10), 1);
       setDirty(true);
       renderMain();
@@ -1099,7 +1536,7 @@ function bindArrayDropdowns(phase, bs) {
     if (!trimmed) return;
     const val = ref.type === "int" ? parseInt(trimmed, 10) : trimmed;
     if (ref.type === "int" && isNaN(val)) { showToast("Please enter a valid number", true); return; }
-    if (!ref.arr.includes(val)) ref.arr.push(val);
+    if (!ref.arr.includes(val)) { pushUndo(); ref.arr.push(val); }
     openArrays.add(id);
     setDirty(true);
     renderMain();
@@ -1132,6 +1569,8 @@ function bindTopTabs() {
       curBodyIdx = 0;
       openVariants.clear();
       openArrays.clear();
+      selectedBadges.clear();
+      selectedVariants.clear();
       renderMain();
     };
   });
@@ -1140,6 +1579,7 @@ function bindTopTabs() {
     const name = prompt("Generation name (e.g. Mk4 (2020+)):");
     if (!name || !name.trim()) return;
     if (curData.generations[name.trim()]) { showToast("Generation already exists", true); return; }
+    pushUndo();
     curData.generations[name.trim()] = { phases: [emptyPhase("Pre-facelift", false)] };
     curGen = name.trim();
     curPhaseIdx = 0;
@@ -1151,6 +1591,7 @@ function bindTopTabs() {
   if (renameGenBtn) renameGenBtn.onclick = () => {
     const nw = prompt("New generation name:", curGen);
     if (!nw || !nw.trim() || nw.trim() === curGen) return;
+    pushUndo();
     const out = {};
     for (const [k, v] of Object.entries(curData.generations)) out[k === curGen ? nw.trim() : k] = v;
     curData.generations = out;
@@ -1161,6 +1602,7 @@ function bindTopTabs() {
   const delGenBtn = $("delGenBtn");
   if (delGenBtn) delGenBtn.onclick = () => {
     if (!confirm(`Delete generation "${curGen}"?`)) return;
+    pushUndo();
     delete curData.generations[curGen];
     curGen = Object.keys(curData.generations)[0] || null;
     curPhaseIdx = 0;
@@ -1177,6 +1619,8 @@ function bindPhaseTabs(gen) {
       curBodyIdx = 0;
       openVariants.clear();
       openArrays.clear();
+      selectedBadges.clear();
+      selectedVariants.clear();
       renderMain();
     };
   });
@@ -1186,6 +1630,7 @@ function bindPhaseTabs(gen) {
     const name = prompt("Phase name:", defName);
     if (!name || !name.trim()) return;
     const isFl = name.toLowerCase().includes("facelift") && !name.toLowerCase().includes("pre");
+    pushUndo();
     gen.phases.push(emptyPhase(name.trim(), isFl));
     curPhaseIdx = gen.phases.length - 1;
     curBodyIdx = 0;
@@ -1196,6 +1641,7 @@ function bindPhaseTabs(gen) {
   if (dupPhaseBtn) dupPhaseBtn.onclick = () => {
     const src = gen.phases[curPhaseIdx];
     if (!src) return;
+    pushUndo();
     const clone = deepClone(src);
     clone.name = src.facelift ? `${src.name} 2` : "Facelift";
     clone.facelift = true;
@@ -1207,35 +1653,74 @@ function bindPhaseTabs(gen) {
     renderMain();
     showToast(`Duplicated as "${clone.name}"`);
   };
+  const applyGenYear = (field, el) => {
+    const res = validateYearChange(el.value, field, gen.y0, gen.y1, "", "", "Generation");
+    if (!res.ok) {
+      showToast(res.error, true);
+      el.value = gen[field] || "";
+      return;
+    }
+    pushUndo();
+    gen[field] = res.val;
+    const newKey = updateGenKeyYears(curGen, gen.y0, gen.y1);
+    if (newKey !== curGen && !curData.generations[newKey]) {
+      const out = {};
+      for (const [k, v] of Object.entries(curData.generations)) out[k === curGen ? newKey : k] = v;
+      curData.generations = out;
+      curGen = newKey;
+    }
+    setDirty(true);
+    renderMain();
+  };
+  const genY0El = $("genY0");
+  if (genY0El) genY0El.onchange = (e) => applyGenYear("y0", e.target);
+  const genY1El = $("genY1");
+  if (genY1El) genY1El.onchange = (e) => applyGenYear("y1", e.target);
 }
 
-function bindPhaseAndSafety(phase) {
+function bindPhaseAndSafety(gen, phase) {
   const delPhaseBtn = $("delPhaseBtn");
   if (delPhaseBtn) delPhaseBtn.onclick = () => {
-    const gen = curData.generations[curGen];
     if (gen.phases.length <= 1) {
       if (!confirm("This is the last phase in the generation. Delete it anyway?")) return;
     } else if (!confirm(`Delete phase "${phase.name}"?`)) {
       return;
     }
+    pushUndo();
     gen.phases.splice(curPhaseIdx, 1);
     curPhaseIdx = Math.max(0, curPhaseIdx - 1);
     curBodyIdx = 0;
     setDirty(true);
     renderMain();
   };
-  $("phaseName").onchange = (e) => { phase.name = e.target.value; setDirty(true); renderMain(); };
-  $("phaseFacelift").onchange = (e) => { phase.facelift = e.target.value === "true"; setDirty(true); renderMain(); };
-  $("phaseY0").onchange = (e) => { phase.y0 = e.target.value; setDirty(true); };
-  $("phaseY1").onchange = (e) => { phase.y1 = e.target.value; setDirty(true); };
-  $("phasePos").onchange = (e) => { phase.enginePosition = e.target.value; setDirty(true); };
-  $("phaseLayout").onchange = (e) => { phase.engineLayout = e.target.value; setDirty(true); };
+  $("phaseName").onchange = (e) => { pushUndo(); phase.name = e.target.value; setDirty(true); renderMain(); };
+  $("phaseFacelift").onchange = (e) => { pushUndo(); phase.facelift = e.target.value === "true"; setDirty(true); renderMain(); };
+  $("phaseY0").onchange = (e) => {
+    const res = validateYearChange(e.target.value, "y0", phase.y0, phase.y1, gen.y0, gen.y1, `Generation ${rangeHint(gen.y0, gen.y1).trim()}`);
+    if (!res.ok) { showToast(res.error, true); e.target.value = phase.y0 || ""; return; }
+    pushUndo();
+    phase.y0 = res.val;
+    setDirty(true);
+    renderMain();
+  };
+  $("phaseY1").onchange = (e) => {
+    const res = validateYearChange(e.target.value, "y1", phase.y0, phase.y1, gen.y0, gen.y1, `Generation ${rangeHint(gen.y0, gen.y1).trim()}`);
+    if (!res.ok) { showToast(res.error, true); e.target.value = phase.y1 || ""; return; }
+    pushUndo();
+    phase.y1 = res.val;
+    setDirty(true);
+    renderMain();
+  };
+  $("phasePos").onchange = (e) => { pushUndo(); phase.enginePosition = e.target.value; setDirty(true); };
+  $("phaseLayout").onchange = (e) => { pushUndo(); phase.engineLayout = e.target.value; setDirty(true); };
   $("safetyStars").onchange = (e) => {
+    pushUndo();
     phase.safety.euroncapStars = e.target.value === "" ? null : parseInt(e.target.value, 10);
     setDirty(true);
   };
   document.querySelectorAll("[data-safety-key]").forEach(sel => {
     sel.onchange = () => {
+      pushUndo();
       const k = sel.dataset.safetyKey;
       phase.safety[k] = sel.value === "yes" ? true : sel.value === "no" ? false : null;
       setDirty(true);
@@ -1243,32 +1728,80 @@ function bindPhaseAndSafety(phase) {
   });
 }
 
-function bindBodyStyle(phase, bs) {
+function bindBodyStyle(gen, phase, bs) {
+  const effPhaseY0 = phase.y0 || gen.y0 || "";
+  const effPhaseY1 = phase.y1 || gen.y1 || "";
   document.querySelectorAll("[data-bs]").forEach(btn => {
-    btn.onclick = () => { curBodyIdx = parseInt(btn.dataset.bs, 10); openVariants.clear(); openArrays.clear(); renderMain(); };
+    btn.onclick = () => {
+      curBodyIdx = parseInt(btn.dataset.bs, 10);
+      openVariants.clear();
+      openArrays.clear();
+      selectedBadges.clear();
+      selectedVariants.clear();
+      renderMain();
+    };
   });
   $("addBsBtn").onclick = () => {
-    phase.bodyStyles.push(emptyBodyStyle());
+    pushUndo();
+    phase.bodyStyles.push(emptyBodyStyle(effPhaseY0, effPhaseY1));
     curBodyIdx = phase.bodyStyles.length - 1;
+    setDirty(true);
+    renderMain();
+  };
+  const bsY0El = $("bsY0");
+  if (bsY0El) bsY0El.onchange = (e) => {
+    const res = validateYearChange(e.target.value, "y0", bs.y0, bs.y1, effPhaseY0, effPhaseY1, `Generation/Phase ${rangeHint(effPhaseY0, effPhaseY1).trim()}`);
+    if (!res.ok) { showToast(res.error, true); e.target.value = bs.y0 || ""; return; }
+    pushUndo();
+    bs.y0 = res.val;
+    setDirty(true);
+    renderMain();
+  };
+  const bsY1El = $("bsY1");
+  if (bsY1El) bsY1El.onchange = (e) => {
+    const res = validateYearChange(e.target.value, "y1", bs.y0, bs.y1, effPhaseY0, effPhaseY1, `Generation/Phase ${rangeHint(effPhaseY0, effPhaseY1).trim()}`);
+    if (!res.ok) { showToast(res.error, true); e.target.value = bs.y1 || ""; return; }
+    pushUndo();
+    bs.y1 = res.val;
     setDirty(true);
     renderMain();
   };
   $("delBsBtn").onclick = () => {
     if (!confirm("Delete this body style?")) return;
+    pushUndo();
     phase.bodyStyles.splice(curBodyIdx, 1);
     curBodyIdx = 0;
     setDirty(true);
     renderMain();
   };
   document.querySelectorAll("[data-bs-field]").forEach(el => {
-    el.onchange = () => { bs[el.dataset.bsField] = el.value; setDirty(true); };
+    el.onchange = () => { pushUndo(); bs[el.dataset.bsField] = el.value; setDirty(true); };
   });
   document.querySelectorAll("[data-dim-field]").forEach(inp => {
-    inp.onchange = () => { bs.dimensions[inp.dataset.dimField] = inp.value; setDirty(true); };
+    inp.onchange = () => { pushUndo(); bs.dimensions[inp.dataset.dimField] = inp.value; setDirty(true); };
   });
   document.querySelectorAll("[data-ch-field]").forEach(inp => {
-    inp.onchange = () => { bs.chassis[inp.dataset.chField] = inp.value; setDirty(true); };
+    inp.onchange = () => { pushUndo(); bs.chassis[inp.dataset.chField] = inp.value; setDirty(true); };
   });
+
+  const copyTiresBtn = $("copyTiresBtn");
+  if (copyTiresBtn) copyTiresBtn.onclick = (e) => {
+    e.preventDefault();
+    tiresClipboard = deepClone(bs.chassis.tires || []);
+    renderMain();
+    showToast(`Copied ${tiresClipboard.length} tire size(s)`);
+  };
+  const pasteTiresBtn = $("pasteTiresBtn");
+  if (pasteTiresBtn) pasteTiresBtn.onclick = (e) => {
+    e.preventDefault();
+    if (!tiresClipboard) return;
+    pushUndo();
+    bs.chassis.tires = deepClone(tiresClipboard);
+    openArrays.add("bs::tires");
+    setDirty(true);
+    renderMain();
+    showToast(`Pasted ${tiresClipboard.length} tire size(s)`);
+  };
 
   const es = $("engineSearch");
   es.oninput = () => {
@@ -1284,10 +1817,144 @@ function bindBodyStyle(phase, bs) {
     const name = prompt("Engine badge (e.g. 1.4 TSI, 2.0 TDI):");
     if (!name || !name.trim()) return;
     if (bs.engines[name.trim()]) { showToast("Engine badge already exists", true); return; }
+    pushUndo();
     bs.engines[name.trim()] = [emptyVariant()];
     openVariants.add(`${name.trim()}::0`);
     setDirty(true);
     renderMain();
+  };
+
+  // Multi-select checkboxes (badge selects/deselects all its variants)
+  document.querySelectorAll("[data-sel-badge]").forEach(cb => {
+    cb.onclick = (e) => e.stopPropagation();
+    cb.onchange = () => {
+      const b = cb.dataset.selBadge;
+      const vs = bs.engines[b] || [];
+      if (cb.checked) {
+        selectedBadges.add(b);
+        vs.forEach((_, i) => selectedVariants.add(`${b}::${i}`));
+      } else {
+        selectedBadges.delete(b);
+        vs.forEach((_, i) => selectedVariants.delete(`${b}::${i}`));
+      }
+      renderMain();
+    };
+  });
+  document.querySelectorAll("[data-sel-var]").forEach(cb => {
+    cb.onclick = (e) => e.stopPropagation();
+    cb.onchange = () => {
+      const k = cb.dataset.selVar;
+      const sep = k.lastIndexOf("::");
+      const b = k.slice(0, sep);
+      const vs = bs.engines[b] || [];
+      if (cb.checked) {
+        selectedVariants.add(k);
+        if (vs.length > 0 && vs.every((_, i) => selectedVariants.has(`${b}::${i}`))) {
+          selectedBadges.add(b);
+        }
+      } else {
+        selectedVariants.delete(k);
+        selectedBadges.delete(b);
+      }
+      renderMain();
+    };
+  });
+  document.querySelectorAll("[data-reset-dep]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.resetDep;
+      const i = parseInt(btn.dataset.idx, 10);
+      if (!confirm("Reset all Body Style & Gearbox Dependent fields for this variant?")) return;
+      pushUndo();
+      const v = bs.engines[b][i];
+      for (const f of ["y0","y1","gearboxType","gears","drv","weight","tank","co2","acc","top","comb","city","hwy"]) {
+        v[f] = "";
+      }
+      setDirty(true);
+      renderMain();
+      showToast("Section 2 fields reset");
+    };
+  });
+  const clearSelBtn = $("clearSelectedBtn");
+  if (clearSelBtn) clearSelBtn.onclick = () => {
+    selectedBadges.clear();
+    selectedVariants.clear();
+    renderMain();
+  };
+  const delSelBtn = $("deleteSelectedBtn");
+  if (delSelBtn) delSelBtn.onclick = () => {
+    const badgeCount = selectedBadges.size;
+    const varEntries = [];
+    for (const key of selectedVariants) {
+      const sep = key.lastIndexOf("::");
+      const b = key.slice(0, sep);
+      const i = parseInt(key.slice(sep + 2), 10);
+      if (!selectedBadges.has(b)) varEntries.push({ b, i });
+    }
+    const totalVars = varEntries.length;
+    if (!badgeCount && !totalVars) return;
+    if (!confirm(`Delete ${badgeCount} engine badge(s) and ${totalVars} selected variant(s)?`)) return;
+    pushUndo();
+    for (const b of selectedBadges) {
+      delete bs.engines[b];
+    }
+    // Delete individual variants from highest index to lowest so indices stay valid
+    varEntries.sort((a, c) => c.i - a.i);
+    for (const { b, i } of varEntries) {
+      if (bs.engines[b]) {
+        bs.engines[b].splice(i, 1);
+        if (bs.engines[b].length === 0) delete bs.engines[b];
+      }
+    }
+    selectedBadges.clear();
+    selectedVariants.clear();
+    openVariants.clear();
+    setDirty(true);
+    renderMain();
+    showToast(`Deleted ${badgeCount} badge(s) and ${totalVars} variant(s)`);
+  };
+  const copySelBtn = $("copySelectedBtn");
+  if (copySelBtn) copySelBtn.onclick = () => {
+    const enginesCopy = {};
+    for (const b of selectedBadges) {
+      if (bs.engines[b]) enginesCopy[b] = deepClone(bs.engines[b]);
+    }
+    const variantsCopy = [];
+    for (const key of selectedVariants) {
+      const sep = key.lastIndexOf("::");
+      const b = key.slice(0, sep);
+      const i = parseInt(key.slice(sep + 2), 10);
+      // Skip individual variants whose whole badge is already copied
+      if (selectedBadges.has(b)) continue;
+      if (bs.engines[b] && bs.engines[b][i]) {
+        variantsCopy.push({ badge: b, data: deepClone(bs.engines[b][i]) });
+      }
+    }
+    engineClipboard = { type: "multi", engines: enginesCopy, variants: variantsCopy };
+    updateClipBadge();
+    renderMain();
+    showToast(`Copied ${Object.keys(enginesCopy).length} engine(s) + ${variantsCopy.length} variant(s)`);
+  };
+  const pasteMultiBtn = $("pasteMultiBtn");
+  if (pasteMultiBtn) pasteMultiBtn.onclick = () => {
+    if (!engineClipboard || engineClipboard.type !== "multi") return;
+    pushUndo();
+    let addedVars = 0;
+    let addedBadges = 0;
+    for (const [b, vs] of Object.entries(engineClipboard.engines || {})) {
+      if (!bs.engines[b]) { bs.engines[b] = []; addedBadges++; }
+      const cloned = deepClone(vs);
+      bs.engines[b].push(...cloned);
+      addedVars += cloned.length;
+    }
+    for (const item of (engineClipboard.variants || [])) {
+      const b = item.badge;
+      if (!bs.engines[b]) { bs.engines[b] = []; addedBadges++; }
+      bs.engines[b].push(deepClone(item.data));
+      addedVars++;
+    }
+    setDirty(true);
+    renderMain();
+    showToast(`Pasted ${addedVars} variant(s) (${addedBadges} new badge(s))`);
   };
 
   const pasteEngineBtn = $("pasteEngineBtn");
@@ -1296,6 +1963,7 @@ function bindBodyStyle(phase, bs) {
     const targetName = prompt("Paste engine badge as:", engineClipboard.badge);
     if (!targetName || !targetName.trim()) return;
     const k = targetName.trim();
+    pushUndo();
     const clonedVars = deepClone(engineClipboard.data);
     if (bs.engines[k]) {
       bs.engines[k].push(...clonedVars);
@@ -1314,6 +1982,7 @@ function bindBodyStyle(phase, bs) {
     const targetName = prompt("Paste variant into badge name:", engineClipboard.badge);
     if (!targetName || !targetName.trim()) return;
     const k = targetName.trim();
+    pushUndo();
     if (!bs.engines[k]) bs.engines[k] = [];
     bs.engines[k].push(deepClone(engineClipboard.data));
     openVariants.add(`${k}::${bs.engines[k].length - 1}`);
@@ -1336,6 +2005,7 @@ function bindBodyStyle(phase, bs) {
     btn.onclick = () => {
       if (!engineClipboard || engineClipboard.type !== "variant") return;
       const b = btn.dataset.pasteVar;
+      pushUndo();
       bs.engines[b].push(deepClone(engineClipboard.data));
       openVariants.add(`${b}::${bs.engines[b].length - 1}`);
       setDirty(true);
@@ -1349,6 +2019,7 @@ function bindBodyStyle(phase, bs) {
       const oldB = btn.dataset.renameBadge;
       const nw = prompt("New engine badge:", oldB);
       if (!nw || !nw.trim() || nw.trim() === oldB) return;
+      pushUndo();
       const out = {};
       for (const [k, v] of Object.entries(bs.engines)) out[k === oldB ? nw.trim() : k] = v;
       bs.engines = out;
@@ -1360,6 +2031,7 @@ function bindBodyStyle(phase, bs) {
     btn.onclick = () => {
       const b = btn.dataset.delBadge;
       if (!confirm(`Delete engine "${b}" and all its variants?`)) return;
+      pushUndo();
       delete bs.engines[b];
       setDirty(true);
       renderMain();
@@ -1368,6 +2040,7 @@ function bindBodyStyle(phase, bs) {
   document.querySelectorAll("[data-add-var]").forEach(btn => {
     btn.onclick = () => {
       const b = btn.dataset.addVar;
+      pushUndo();
       bs.engines[b].push(emptyVariant());
       openVariants.add(`${b}::${bs.engines[b].length - 1}`);
       setDirty(true);
@@ -1376,7 +2049,7 @@ function bindBodyStyle(phase, bs) {
   });
   document.querySelectorAll("[data-toggle-var]").forEach(el => {
     el.onclick = (e) => {
-      if (e.target.closest("button")) return;
+      if (e.target.closest("button") || e.target.closest("input[type='checkbox']")) return;
       const k = el.dataset.toggleVar;
       if (openVariants.has(k)) openVariants.delete(k); else openVariants.add(k);
       renderMain();
@@ -1398,6 +2071,7 @@ function bindBodyStyle(phase, bs) {
       e.stopPropagation();
       const b = btn.dataset.dupVar;
       const i = parseInt(btn.dataset.idx, 10);
+      pushUndo();
       const copy = deepClone(bs.engines[b][i]);
       bs.engines[b].splice(i + 1, 0, copy);
       openVariants.add(`${b}::${i + 1}`);
@@ -1411,6 +2085,7 @@ function bindBodyStyle(phase, bs) {
       const b = btn.dataset.delVar;
       const i = parseInt(btn.dataset.idx, 10);
       if (!confirm("Delete this variant?")) return;
+      pushUndo();
       bs.engines[b].splice(i, 1);
       setDirty(true);
       renderMain();
@@ -1420,11 +2095,28 @@ function bindBodyStyle(phase, bs) {
     el.onchange = () => {
       const v = bs.engines[el.dataset.vBadge][parseInt(el.dataset.vIdx, 10)];
       const f = el.dataset.vField;
-      if (f === "valvesPerCylinder") {
+      if (f === "y0" || f === "y1") {
+        const minY = bs.y0 || effPhaseY0;
+        const maxY = bs.y1 || effPhaseY1;
+        const res = validateYearChange(el.value, f, v.y0, v.y1, minY, maxY, `Body Style ${rangeHint(minY, maxY).trim()}`);
+        if (!res.ok) {
+          showToast(res.error, true);
+          el.value = v[f] || "";
+          return;
+        }
+        pushUndo();
+        v[f] = res.val;
+        setDirty(true);
+        renderMain();
+        return;
+      } else if (f === "valvesPerCylinder") {
+        pushUndo();
         v[f] = el.value === "" ? null : parseInt(el.value, 10);
       } else if (f === "adBlue") {
+        pushUndo();
         v[f] = el.value === "true" ? true : el.value === "false" ? false : null;
       } else {
+        pushUndo();
         v[f] = el.value;
       }
       setDirty(true);
@@ -1433,12 +2125,26 @@ function bindBodyStyle(phase, bs) {
 }
 
 $("sidebarSearch").oninput = renderSidebar;
+$("undoBtn").onclick = undo;
+$("redoBtn").onclick = redo;
 $("saveBtn").onclick = saveCar;
 $("reloadBtn").onclick = () => { if (curBrand && curModel) loadCar(curBrand, curModel); };
 document.addEventListener("keydown", (e) => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+  const key = e.key.toLowerCase();
+  if ((e.ctrlKey || e.metaKey) && key === "s") {
     e.preventDefault();
     if (!$("saveBtn").disabled) saveCar();
+    return;
+  }
+  const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+  const inInput = tag === "input" || tag === "textarea" || (e.target && e.target.isContentEditable);
+  if (inInput) return;
+  if ((e.ctrlKey || e.metaKey) && !e.shiftKey && key === "z") {
+    e.preventDefault();
+    undo();
+  } else if ((e.ctrlKey || e.metaKey) && (key === "y" || (e.shiftKey && key === "z"))) {
+    e.preventDefault();
+    redo();
   }
 });
 

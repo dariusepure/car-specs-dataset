@@ -31,6 +31,89 @@ def safe_logo_path(brand: str):
     return path
 
 
+def _parse_year(val):
+    if val is None:
+        return None
+    s = str(val).strip()
+    if s == "":
+        return None
+    if len(s) == 4 and s.isdigit():
+        return int(s)
+    return "INVALID"
+
+
+def _fmt_range(y0, y1):
+    a = "" if y0 is None else str(y0)
+    b = "" if y1 is None else str(y1)
+    if a and b:
+        return f"[{a}-{b}]"
+    if a:
+        return f"[{a}+]"
+    if b:
+        return f"[<={b}]"
+    return "[]"
+
+
+def validate_car_years(data):
+    errors = []
+    gens = data.get("generations") or {}
+    if not isinstance(gens, dict):
+        return ["'generations' must be an object"]
+
+    def check_pair(label, raw0, raw1, p0, p1, parent_label):
+        y0 = _parse_year(raw0)
+        y1 = _parse_year(raw1)
+        if y0 == "INVALID":
+            errors.append(f"{label}: invalid start year '{raw0}'")
+            y0 = None
+        if y1 == "INVALID":
+            errors.append(f"{label}: invalid end year '{raw1}'")
+            y1 = None
+        if y0 is not None and y1 is not None and y0 > y1:
+            errors.append(f"{label}: start year ({y0}) > end year ({y1})")
+        if parent_label:
+            if y0 is not None and p0 is not None and y0 < p0:
+                errors.append(f"{label}: start year {y0} is before {parent_label} {_fmt_range(p0, p1)}")
+            if y0 is not None and p1 is not None and y0 > p1:
+                errors.append(f"{label}: start year {y0} is after {parent_label} {_fmt_range(p0, p1)}")
+            if y1 is not None and p0 is not None and y1 < p0:
+                errors.append(f"{label}: end year {y1} is before {parent_label} {_fmt_range(p0, p1)}")
+            if y1 is not None and p1 is not None and y1 > p1:
+                errors.append(f"{label}: end year {y1} is after {parent_label} {_fmt_range(p0, p1)}")
+        return y0, y1
+
+    for gk, gen in gens.items():
+        if not isinstance(gen, dict):
+            continue
+        gy0, gy1 = check_pair(f"Gen '{gk}'", gen.get("y0"), gen.get("y1"), None, None, None)
+        for p_idx, phase in enumerate(gen.get("phases") or []):
+            if not isinstance(phase, dict):
+                continue
+            pname = phase.get("name") or f"Phase {p_idx + 1}"
+            p_label = f"Gen '{gk}' > Phase '{pname}'"
+            py0, py1 = check_pair(p_label, phase.get("y0"), phase.get("y1"), gy0, gy1, f"Gen '{gk}'")
+            eff_py0 = py0 if py0 is not None else gy0
+            eff_py1 = py1 if py1 is not None else gy1
+            for b_idx, bs in enumerate(phase.get("bodyStyles") or []):
+                if not isinstance(bs, dict):
+                    continue
+                bname = " ".join(x for x in (bs.get("type"), bs.get("name")) if x) or f"Body {b_idx + 1}"
+                b_label = f"{p_label} > Body '{bname}'"
+                by0, by1 = check_pair(b_label, bs.get("y0"), bs.get("y1"), eff_py0, eff_py1, f"Phase '{pname}'")
+                eff_by0 = by0 if by0 is not None else eff_py0
+                eff_by1 = by1 if by1 is not None else eff_py1
+                engines = bs.get("engines") or {}
+                if isinstance(engines, dict):
+                    for badge, variants in engines.items():
+                        for v_idx, v in enumerate(variants or []):
+                            if not isinstance(v, dict):
+                                continue
+                            hp = v.get("hp", "?")
+                            v_label = f"{b_label} > {badge} #{v_idx + 1} ({hp} HP)"
+                            check_pair(v_label, v.get("y0"), v.get("y1"), eff_by0, eff_by1, f"Body '{bname}'")
+    return errors
+
+
 def safe_car_path(brand: str, model: str):
     if not brand or not model:
         return None
@@ -145,6 +228,17 @@ class EditorHandler(BaseHTTPRequestHandler):
 
         if not isinstance(data, dict) or "generations" not in data:
             self._send_json(400, {"error": "JSON must be an object with 'generations'"})
+            return
+
+        year_errors = validate_car_years(data)
+        if year_errors:
+            preview = "; ".join(year_errors[:5])
+            if len(year_errors) > 5:
+                preview += f" (+{len(year_errors) - 5} more)"
+            self._send_json(400, {
+                "error": f"Year validation failed ({len(year_errors)} issue(s)): {preview}",
+                "yearErrors": year_errors
+            })
             return
 
         os.makedirs(os.path.dirname(path), exist_ok=True)

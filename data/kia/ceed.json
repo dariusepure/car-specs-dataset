@@ -355,7 +355,9 @@
                     "weight": "1260"
                   }
                 ]
-              }
+              },
+              "y0": "2018",
+              "y1": ""
             },
             {
               "type": "Estate",
@@ -675,11 +677,15 @@
                     "weight": "1260"
                   }
                 ]
-              }
+              },
+              "y0": "2018",
+              "y1": ""
             }
           ]
         }
-      ]
+      ],
+      "y0": "2018",
+      "y1": ""
     },
     "JD (Mk2) (2012-2018)": {
       "phases": [
@@ -948,7 +954,9 @@
                     "weight": "1179"
                   }
                 ]
-              }
+              },
+              "y0": "2012",
+              "y1": "2018"
             },
             {
               "type": "Estate",
@@ -1170,7 +1178,9 @@
                     "weight": "1179"
                   }
                 ]
-              }
+              },
+              "y0": "2012",
+              "y1": "2018"
             }
           ]
         },
@@ -1439,7 +1449,9 @@
                     "weight": "1179"
                   }
                 ]
-              }
+              },
+              "y0": "2015",
+              "y1": "2018"
             },
             {
               "type": "Estate",
@@ -1661,18 +1673,22 @@
                     "weight": "1179"
                   }
                 ]
-              }
+              },
+              "y0": "2015",
+              "y1": "2018"
             }
           ]
         }
-      ]
+      ],
+      "y0": "2012",
+      "y1": "2018"
     },
     "ED (Mk1) (2006-2012)": {
       "phases": [
         {
           "name": "Pre-facelift",
           "facelift": false,
-          "y0": "2007",
+          "y0": "2006",
           "y1": "2009",
           "manufacturingCountries": [
             "Slovakia"
@@ -1696,365 +1712,31 @@
           },
           "bodyStyles": [
             {
-              "type": "MPV",
+              "type": "Hatchback",
               "name": "",
-              "numberOfDoors": "",
+              "numberOfDoors": "5",
               "numberOfSeats": "5",
               "dimensions": {
-                "length": "4265",
-                "width": "1791",
-                "height": "1481",
-                "wheelbase": "2649",
+                "length": "4235",
+                "width": "1790",
+                "height": "1480",
+                "wheelbase": "2650",
                 "bootSpace": "340"
               },
               "chassis": {
                 "frontSuspension": "",
                 "rearSuspension": "",
-                "frontBrakes": "Ventilated Discs",
-                "rearBrakes": "Solid Discs",
-                "tires": [
-                  {
-                    "width": "195",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "195/65 R15"
-                  },
-                  {
-                    "width": "205",
-                    "aspectRatio": "55",
-                    "diameter": "16",
-                    "raw": "205/55 R16"
-                  },
-                  {
-                    "width": "185",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "185/65 R15"
-                  }
-                ]
-              },
-              "engines": {
-                "1.4 16V": [
-                  {
-                    "engineCode": [
-                      "G4FA"
-                    ],
-                    "hp": "109",
-                    "kw": "80",
-                    "cc": "1396",
-                    "tq": "137",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "5.8",
-                    "city": "7",
-                    "hwy": "5",
-                    "co2": "137",
-                    "top": "187",
-                    "acc": "11.6",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "1.6 16V": [
-                  {
-                    "engineCode": [
-                      "G4FC"
-                    ],
-                    "hp": "122",
-                    "kw": "90",
-                    "cc": "1591",
-                    "tq": "154",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7",
-                    "city": "9",
-                    "hwy": "5.8",
-                    "co2": "166",
-                    "top": "187",
-                    "acc": "11.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "G4FC"
-                    ],
-                    "hp": "122",
-                    "kw": "90",
-                    "cc": "1591",
-                    "tq": "154",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
-                    "top": "192",
-                    "acc": "10.8",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "1.6 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4FB"
-                    ],
-                    "hp": "90",
-                    "kw": "66",
-                    "cc": "1582",
-                    "tq": "235",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "4.5",
-                    "city": "5.4",
-                    "hwy": "4.1",
-                    "co2": "119",
-                    "top": "172",
-                    "acc": "14.1",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "D4FB"
-                    ],
-                    "hp": "116",
-                    "kw": "85",
-                    "cc": "1582",
-                    "tq": "255",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "126",
-                    "top": "188",
-                    "acc": "11.5",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.7",
-                    "city": "10.2",
-                    "hwy": "6.3",
-                    "co2": "184",
-                    "top": "195",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4EA"
-                    ],
-                    "hp": "140",
-                    "kw": "103",
-                    "cc": "1991",
-                    "tq": "304",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "SOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "5.6",
-                    "city": "7.5",
-                    "hwy": "4.5",
-                    "co2": "149",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0d": [
-                  {
-                    "engineCode": [],
-                    "hp": "142",
-                    "kw": "104",
-                    "cc": "1975",
-                    "tq": "305",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.7",
-                    "city": "",
-                    "hwy": "5.4",
-                    "co2": "184",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ]
-              }
-            },
-            {
-              "type": "Hatchback",
-              "name": "",
-              "numberOfDoors": "5",
-              "numberOfSeats": "",
-              "dimensions": {
-                "length": "",
-                "width": "",
-                "height": "",
-                "wheelbase": "",
-                "bootSpace": ""
-              },
-              "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
                 "frontBrakes": "",
                 "rearBrakes": "",
-                "tires": []
+                "tires": [
+                  "185/65 R15",
+                  "195/65 R15",
+                  "205/55 R16",
+                  "225/45 R17"
+                ]
               },
               "engines": {
-                "1.4 16V": [
+                "1.4 CVVT": [
                   {
                     "engineCode": [
                       "G4FA"
@@ -2068,27 +1750,27 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
-                    "y0": "2007",
+                    "y0": "2006",
                     "y1": "2009",
-                    "comb": "5.8",
-                    "city": "7",
-                    "hwy": "5",
-                    "co2": "137",
+                    "comb": "6.1",
+                    "city": "7.6",
+                    "hwy": "5.2",
+                    "co2": "145",
                     "top": "187",
                     "acc": "11.6",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1263"
                   }
                 ],
-                "1.6 16V": [
+                "1.6 CVVT": [
                   {
                     "engineCode": [
                       "G4FC"
@@ -2102,24 +1784,24 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
+                    "gearboxType": "Manual",
+                    "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
-                    "y0": "2007",
+                    "y0": "2006",
                     "y1": "2009",
-                    "comb": "7",
-                    "city": "9",
-                    "hwy": "5.8",
-                    "co2": "166",
-                    "top": "187",
-                    "acc": "11.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "comb": "6.4",
+                    "city": "8.0",
+                    "hwy": "5.4",
+                    "co2": "152",
+                    "top": "192",
+                    "acc": "10.8",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1288"
                   },
                   {
                     "engineCode": [
@@ -2134,7 +1816,41 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2006",
+                    "y1": "2009",
+                    "comb": "7.0",
+                    "city": "9.0",
+                    "hwy": "5.8",
+                    "co2": "166",
+                    "top": "187",
+                    "acc": "11.4",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1313"
+                  }
+                ],
+                "2.0 CVVT": [
+                  {
+                    "engineCode": [
+                      "G4GC"
+                    ],
+                    "hp": "143",
+                    "kw": "105",
+                    "cc": "1975",
+                    "tq": "186",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -2142,16 +1858,48 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
-                    "top": "192",
-                    "acc": "10.8",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "comb": "7.1",
+                    "city": "9.2",
+                    "hwy": "5.9",
+                    "co2": "170",
+                    "top": "205",
+                    "acc": "10.4",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1340"
+                  },
+                  {
+                    "engineCode": [
+                      "G4GC"
+                    ],
+                    "hp": "143",
+                    "kw": "105",
+                    "cc": "1975",
+                    "tq": "186",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2009",
+                    "comb": "7.7",
+                    "city": "10.2",
+                    "hwy": "6.3",
+                    "co2": "184",
+                    "top": "195",
+                    "acc": "10.7",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1365"
                   }
                 ],
                 "1.6 CRDi": [
@@ -2174,24 +1922,24 @@
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
-                    "y0": "2007",
+                    "y0": "2006",
                     "y1": "2009",
                     "comb": "4.5",
-                    "city": "5.4",
+                    "city": "5.6",
                     "hwy": "4.1",
-                    "co2": "119",
+                    "co2": "125",
                     "top": "172",
-                    "acc": "14.1",
-                    "tank": "53.0",
+                    "acc": "13.8",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1392"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
+                    "hp": "115",
                     "kw": "85",
                     "cc": "1582",
                     "tq": "255",
@@ -2206,7 +1954,7 @@
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
-                    "y0": "2007",
+                    "y0": "2006",
                     "y1": "2009",
                     "comb": "4.7",
                     "city": "5.7",
@@ -2214,76 +1962,42 @@
                     "co2": "126",
                     "top": "188",
                     "acc": "11.5",
-                    "tank": "53.0",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
+                    "weight": "1392"
+                  },
                   {
                     "engineCode": [
-                      "G4GC"
+                      "D4FB"
                     ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
+                    "hp": "115",
+                    "kw": "85",
+                    "cc": "1582",
+                    "tq": "255",
+                    "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "4",
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "7.7",
-                    "city": "10.2",
-                    "hwy": "6.3",
-                    "co2": "184",
-                    "top": "195",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "comb": "5.6",
+                    "city": "7.1",
+                    "hwy": "4.6",
+                    "co2": "147",
+                    "top": "180",
+                    "acc": "12.8",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1417"
                   }
                 ],
                 "2.0 CRDi": [
@@ -2294,12 +2008,12 @@
                     "hp": "140",
                     "kw": "103",
                     "cc": "1991",
-                    "tq": "304",
+                    "tq": "305",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
-                    "valvetrain": "SOHC",
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -2312,69 +2026,44 @@
                     "city": "7.5",
                     "hwy": "4.5",
                     "co2": "149",
-                    "top": "204",
+                    "top": "205",
                     "acc": "10.3",
-                    "tank": "53.0",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0d": [
-                  {
-                    "engineCode": [],
-                    "hp": "142",
-                    "kw": "104",
-                    "cc": "1975",
-                    "tq": "305",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.7",
-                    "city": "",
-                    "hwy": "5.4",
-                    "co2": "184",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1485"
                   }
                 ]
-              }
+              },
+              "y0": "2006",
+              "y1": "2009"
             },
             {
               "type": "Estate",
               "name": "SW",
               "numberOfDoors": "5",
-              "numberOfSeats": "",
+              "numberOfSeats": "5",
               "dimensions": {
-                "length": "",
-                "width": "",
-                "height": "",
-                "wheelbase": "",
-                "bootSpace": ""
+                "length": "4470",
+                "width": "1790",
+                "height": "1490",
+                "wheelbase": "2650",
+                "bootSpace": "534"
               },
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
-                "frontBrakes": "",
-                "rearBrakes": "",
-                "tires": []
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": [
+                  "185/65 R15",
+                  "195/65 R15",
+                  "205/55 R16",
+                  "225/45 R17"
+                ]
               },
               "engines": {
-                "1.4 16V": [
+                "1.4 CVVT": [
                   {
                     "engineCode": [
                       "G4FA"
@@ -2388,7 +2077,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -2396,19 +2085,19 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "5.8",
-                    "city": "7",
-                    "hwy": "5",
-                    "co2": "137",
+                    "comb": "6.3",
+                    "city": "7.9",
+                    "hwy": "5.4",
+                    "co2": "149",
                     "top": "187",
-                    "acc": "11.6",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "acc": "11.7",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1399"
                   }
                 ],
-                "1.6 16V": [
+                "1.6 CVVT": [
                   {
                     "engineCode": [
                       "G4FC"
@@ -2422,24 +2111,24 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
+                    "gearboxType": "Manual",
+                    "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "7",
-                    "city": "9",
-                    "hwy": "5.8",
-                    "co2": "166",
-                    "top": "187",
-                    "acc": "11.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "comb": "6.5",
+                    "city": "8.1",
+                    "hwy": "5.6",
+                    "co2": "154",
+                    "top": "192",
+                    "acc": "11.1",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1399"
                   },
                   {
                     "engineCode": [
@@ -2454,7 +2143,41 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2009",
+                    "comb": "6.9",
+                    "city": "8.9",
+                    "hwy": "5.9",
+                    "co2": "165",
+                    "top": "187",
+                    "acc": "11.7",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1417"
+                  }
+                ],
+                "2.0 CVVT": [
+                  {
+                    "engineCode": [
+                      "G4GC"
+                    ],
+                    "hp": "143",
+                    "kw": "105",
+                    "cc": "1975",
+                    "tq": "186",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -2462,16 +2185,48 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
-                    "top": "192",
-                    "acc": "10.8",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "comb": "7.3",
+                    "city": "9.7",
+                    "hwy": "5.9",
+                    "co2": "174",
+                    "top": "205",
+                    "acc": "10.7",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1458"
+                  },
+                  {
+                    "engineCode": [
+                      "G4GC"
+                    ],
+                    "hp": "143",
+                    "kw": "105",
+                    "cc": "1975",
+                    "tq": "186",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 4",
+                    "y0": "2007",
+                    "y1": "2009",
+                    "comb": "7.7",
+                    "city": "10.2",
+                    "hwy": "6.2",
+                    "co2": "183",
+                    "top": "195",
+                    "acc": "10.7",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1476"
                   }
                 ],
                 "1.6 CRDi": [
@@ -2496,22 +2251,22 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "4.5",
-                    "city": "5.4",
-                    "hwy": "4.1",
-                    "co2": "119",
+                    "comb": "4.9",
+                    "city": "5.9",
+                    "hwy": "4.3",
+                    "co2": "128",
                     "top": "172",
                     "acc": "14.1",
-                    "tank": "53.0",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1502"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
+                    "hp": "115",
                     "kw": "85",
                     "cc": "1582",
                     "tq": "255",
@@ -2528,82 +2283,16 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "126",
+                    "comb": "4.9",
+                    "city": "5.9",
+                    "hwy": "4.3",
+                    "co2": "128",
                     "top": "188",
-                    "acc": "11.5",
-                    "tank": "53.0",
+                    "acc": "11.7",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.7",
-                    "city": "10.2",
-                    "hwy": "6.3",
-                    "co2": "184",
-                    "top": "195",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1502"
                   }
                 ],
                 "2.0 CRDi": [
@@ -2614,12 +2303,12 @@
                     "hp": "140",
                     "kw": "103",
                     "cc": "1991",
-                    "tq": "304",
+                    "tq": "305",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
-                    "valvetrain": "SOHC",
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -2628,51 +2317,21 @@
                     "euro": "Euro 4",
                     "y0": "2007",
                     "y1": "2009",
-                    "comb": "5.6",
-                    "city": "7.5",
-                    "hwy": "4.5",
-                    "co2": "149",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "53.0",
+                    "comb": "5.8",
+                    "city": "7.7",
+                    "hwy": "4.7",
+                    "co2": "154",
+                    "top": "205",
+                    "acc": "10.5",
+                    "tank": "53",
                     "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0d": [
-                  {
-                    "engineCode": [],
-                    "hp": "142",
-                    "kw": "104",
-                    "cc": "1975",
-                    "tq": "305",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 4",
-                    "y0": "2007",
-                    "y1": "2009",
-                    "comb": "7.7",
-                    "city": "",
-                    "hwy": "5.4",
-                    "co2": "184",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "53.0",
-                    "particulateFilter": "",
-                    "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1572"
                   }
                 ]
-              }
+              },
+              "y0": "2006",
+              "y1": "2009"
             }
           ]
         },
@@ -2703,333 +2362,31 @@
           },
           "bodyStyles": [
             {
-              "type": "MPV",
-              "name": "",
-              "numberOfDoors": "",
-              "numberOfSeats": "5",
-              "dimensions": {
-                "length": "4265",
-                "width": "1791",
-                "height": "1481",
-                "wheelbase": "2649",
-                "bootSpace": "340"
-              },
-              "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
-                "frontBrakes": "Ventilated Discs",
-                "rearBrakes": "Solid Discs",
-                "tires": [
-                  {
-                    "width": "195",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "195/65 R15"
-                  },
-                  {
-                    "width": "205",
-                    "aspectRatio": "55",
-                    "diameter": "16",
-                    "raw": "205/55 R16"
-                  },
-                  {
-                    "width": "185",
-                    "aspectRatio": "65",
-                    "diameter": "15",
-                    "raw": "185/65 R15"
-                  }
-                ]
-              },
-              "engines": {
-                "1.4 16V": [
-                  {
-                    "engineCode": [
-                      "G4FA"
-                    ],
-                    "hp": "90",
-                    "kw": "66",
-                    "cc": "1396",
-                    "tq": "136",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "5.8",
-                    "city": "7.2",
-                    "hwy": "5.1",
-                    "co2": "139",
-                    "top": "180",
-                    "acc": "13",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "1.6 16V": [
-                  {
-                    "engineCode": [
-                      "G4FC"
-                    ],
-                    "hp": "122",
-                    "kw": "90",
-                    "cc": "1591",
-                    "tq": "155",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
-                    "top": "192",
-                    "acc": "10.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "G4FC"
-                    ],
-                    "hp": "122",
-                    "kw": "90",
-                    "cc": "1591",
-                    "tq": "155",
-                    "fuel": "Hybrid",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "CVT",
-                    "gears": "",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "4.8",
-                    "city": "",
-                    "hwy": "",
-                    "co2": "114",
-                    "top": "185",
-                    "acc": "11.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "1.6 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4FB"
-                    ],
-                    "hp": "90",
-                    "kw": "66",
-                    "cc": "1582",
-                    "tq": "235",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "125",
-                    "top": "172",
-                    "acc": "14",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "D4FB"
-                    ],
-                    "hp": "116",
-                    "kw": "85",
-                    "cc": "1582",
-                    "tq": "255",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Automatic",
-                    "gears": "4",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "5.6",
-                    "city": "6.9",
-                    "hwy": "4.9",
-                    "co2": "130",
-                    "top": "180",
-                    "acc": "12.8",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  },
-                  {
-                    "engineCode": [
-                      "D4FB"
-                    ],
-                    "hp": "116",
-                    "kw": "85",
-                    "cc": "1582",
-                    "tq": "255",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "126",
-                    "top": "188",
-                    "acc": "11.5",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4HA"
-                    ],
-                    "hp": "140",
-                    "kw": "103",
-                    "cc": "1991",
-                    "tq": "304",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "5.6",
-                    "city": "7.5",
-                    "hwy": "4.5",
-                    "co2": "149",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ]
-              }
-            },
-            {
               "type": "Hatchback",
               "name": "",
               "numberOfDoors": "5",
-              "numberOfSeats": "",
+              "numberOfSeats": "5",
               "dimensions": {
-                "length": "",
-                "width": "",
-                "height": "",
-                "wheelbase": "",
-                "bootSpace": ""
+                "length": "4260",
+                "width": "1790",
+                "height": "1480",
+                "wheelbase": "2650",
+                "bootSpace": "340"
               },
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
-                "frontBrakes": "",
-                "rearBrakes": "",
-                "tires": []
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": [
+                  "185/65 R15",
+                  "195/65 R15",
+                  "205/55 R16",
+                  "225/45 R17"
+                ]
               },
               "engines": {
-                "1.4 16V": [
+                "1.4 CVVT": [
                   {
                     "engineCode": [
                       "G4FA"
@@ -3037,13 +2394,13 @@
                     "hp": "90",
                     "kw": "66",
                     "cc": "1396",
-                    "tq": "136",
+                    "tq": "137",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -3056,28 +2413,26 @@
                     "hwy": "5.1",
                     "co2": "139",
                     "top": "180",
-                    "acc": "13",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "acc": "13.0",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "1.6 16V": [
+                    "weight": "1263"
+                  },
                   {
                     "engineCode": [
-                      "G4FC"
+                      "G4FA"
                     ],
-                    "hp": "122",
-                    "kw": "90",
-                    "cc": "1591",
-                    "tq": "155",
+                    "hp": "105",
+                    "kw": "77",
+                    "cc": "1396",
+                    "tq": "137",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -3085,48 +2440,82 @@
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
+                    "comb": "6.0",
+                    "city": "7.4",
+                    "hwy": "5.2",
+                    "co2": "142",
+                    "top": "187",
+                    "acc": "11.6",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1263"
+                  }
+                ],
+                "1.6 CVVT": [
+                  {
+                    "engineCode": [
+                      "G4FC"
+                    ],
+                    "hp": "126",
+                    "kw": "93",
+                    "cc": "1591",
+                    "tq": "154",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2012",
+                    "comb": "6.1",
+                    "city": "7.8",
+                    "hwy": "5.3",
+                    "co2": "145",
                     "top": "192",
                     "acc": "10.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1291"
                   },
                   {
                     "engineCode": [
                       "G4FC"
                     ],
-                    "hp": "122",
-                    "kw": "90",
+                    "hp": "126",
+                    "kw": "93",
                     "cc": "1591",
-                    "tq": "155",
-                    "fuel": "Hybrid",
+                    "tq": "154",
+                    "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
-                    "gearboxType": "CVT",
-                    "gears": "",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "4.8",
-                    "city": "",
-                    "hwy": "",
-                    "co2": "114",
-                    "top": "185",
-                    "acc": "11.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
+                    "comb": "6.6",
+                    "city": "8.3",
+                    "hwy": "5.7",
+                    "co2": "158",
+                    "top": "187",
+                    "acc": "10.9",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1316"
                   }
                 ],
                 "1.6 CRDi": [
@@ -3146,27 +2535,59 @@
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
-                    "gears": "5",
+                    "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "125",
+                    "comb": "4.3",
+                    "city": "4.9",
+                    "hwy": "4.0",
+                    "co2": "115",
                     "top": "172",
-                    "acc": "14",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
+                    "acc": "14.0",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1392"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
+                    "hp": "115",
+                    "kw": "85",
+                    "cc": "1582",
+                    "tq": "255",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2012",
+                    "comb": "4.5",
+                    "city": "5.2",
+                    "hwy": "4.1",
+                    "co2": "119",
+                    "top": "188",
+                    "acc": "11.5",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1392"
+                  },
+                  {
+                    "engineCode": [
+                      "D4FB"
+                    ],
+                    "hp": "115",
                     "kw": "85",
                     "cc": "1582",
                     "tq": "255",
@@ -3183,141 +2604,112 @@
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "5.6",
-                    "city": "6.9",
+                    "comb": "5.7",
+                    "city": "7.0",
                     "hwy": "4.9",
-                    "co2": "130",
+                    "co2": "149",
                     "top": "180",
                     "acc": "12.8",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1417"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
-                    "kw": "85",
+                    "hp": "128",
+                    "kw": "94",
                     "cc": "1582",
-                    "tq": "255",
+                    "tq": "260",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "126",
-                    "top": "188",
-                    "acc": "11.5",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4HA"
-                    ],
-                    "hp": "140",
-                    "kw": "103",
-                    "cc": "1991",
-                    "tq": "304",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
-                    "y0": "2009",
+                    "y0": "2010",
                     "y1": "2012",
-                    "comb": "5.6",
-                    "city": "7.5",
-                    "hwy": "4.5",
-                    "co2": "149",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
+                    "comb": "4.5",
+                    "city": "5.2",
+                    "hwy": "4.1",
+                    "co2": "119",
+                    "top": "197",
+                    "acc": "11.0",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1395"
+                  },
+                  {
+                    "engineCode": [
+                      "D4FB"
+                    ],
+                    "hp": "128",
+                    "kw": "94",
+                    "cc": "1582",
+                    "tq": "260",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2010",
+                    "y1": "2012",
+                    "comb": "5.7",
+                    "city": "7.0",
+                    "hwy": "4.9",
+                    "co2": "149",
+                    "top": "188",
+                    "acc": "12.3",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1420"
                   }
                 ]
-              }
+              },
+              "y0": "2009",
+              "y1": "2012"
             },
             {
               "type": "Estate",
               "name": "SW",
               "numberOfDoors": "5",
-              "numberOfSeats": "",
+              "numberOfSeats": "5",
               "dimensions": {
-                "length": "",
-                "width": "",
-                "height": "",
-                "wheelbase": "",
-                "bootSpace": ""
+                "length": "4490",
+                "width": "1790",
+                "height": "1490",
+                "wheelbase": "2650",
+                "bootSpace": "534"
               },
               "chassis": {
-                "frontSuspension": "",
-                "rearSuspension": "",
-                "frontBrakes": "",
-                "rearBrakes": "",
-                "tires": []
+                "frontSuspension": "MacPherson",
+                "rearSuspension": "Multi-link",
+                "frontBrakes": "Ventilated Discs",
+                "rearBrakes": "Solid Discs",
+                "tires": [
+                  "185/65 R15",
+                  "195/65 R15",
+                  "205/55 R16",
+                  "225/45 R17"
+                ]
               },
               "engines": {
-                "1.4 16V": [
+                "1.4 CVVT": [
                   {
                     "engineCode": [
                       "G4FA"
@@ -3325,13 +2717,13 @@
                     "hp": "90",
                     "kw": "66",
                     "cc": "1396",
-                    "tq": "136",
+                    "tq": "137",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -3339,82 +2731,114 @@
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "5.8",
-                    "city": "7.2",
-                    "hwy": "5.1",
-                    "co2": "139",
+                    "comb": "6.1",
+                    "city": "7.4",
+                    "hwy": "5.4",
+                    "co2": "144",
                     "top": "180",
-                    "acc": "13",
-                    "tank": "53.0",
-                    "particulateFilter": "None",
+                    "acc": "13.4",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1399"
+                  },
+                  {
+                    "engineCode": [
+                      "G4FA"
+                    ],
+                    "hp": "105",
+                    "kw": "77",
+                    "cc": "1396",
+                    "tq": "137",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Multi Point Injection",
+                    "gearboxType": "Manual",
+                    "gears": "5",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2012",
+                    "comb": "6.1",
+                    "city": "7.5",
+                    "hwy": "5.4",
+                    "co2": "145",
+                    "top": "187",
+                    "acc": "11.7",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1399"
                   }
                 ],
-                "1.6 16V": [
+                "1.6 CVVT": [
                   {
                     "engineCode": [
                       "G4FC"
                     ],
-                    "hp": "122",
-                    "kw": "90",
+                    "hp": "126",
+                    "kw": "93",
                     "cc": "1591",
-                    "tq": "155",
+                    "tq": "154",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
-                    "gears": "5",
+                    "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "6.4",
-                    "city": "8",
-                    "hwy": "5.4",
-                    "co2": "152",
+                    "comb": "6.2",
+                    "city": "7.9",
+                    "hwy": "5.3",
+                    "co2": "148",
                     "top": "192",
-                    "acc": "10.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
+                    "acc": "11.1",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1405"
                   },
                   {
                     "engineCode": [
                       "G4FC"
                     ],
-                    "hp": "122",
-                    "kw": "90",
+                    "hp": "126",
+                    "kw": "93",
                     "cc": "1591",
-                    "tq": "155",
-                    "fuel": "Hybrid",
+                    "tq": "154",
+                    "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
-                    "gearboxType": "CVT",
-                    "gears": "",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "4.8",
-                    "city": "",
-                    "hwy": "",
-                    "co2": "114",
-                    "top": "185",
-                    "acc": "11.8",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
+                    "comb": "6.6",
+                    "city": "8.3",
+                    "hwy": "5.7",
+                    "co2": "158",
+                    "top": "187",
+                    "acc": "12.2",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1420"
                   }
                 ],
                 "1.6 CRDi": [
@@ -3434,27 +2858,59 @@
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
-                    "gears": "5",
+                    "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "125",
+                    "comb": "4.5",
+                    "city": "5.2",
+                    "hwy": "4.1",
+                    "co2": "119",
                     "top": "172",
-                    "acc": "14",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
+                    "acc": "14.0",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1502"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
+                    "hp": "115",
+                    "kw": "85",
+                    "cc": "1582",
+                    "tq": "255",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2009",
+                    "y1": "2012",
+                    "comb": "4.5",
+                    "city": "5.0",
+                    "hwy": "4.2",
+                    "co2": "119",
+                    "top": "188",
+                    "acc": "11.7",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1502"
+                  },
+                  {
+                    "engineCode": [
+                      "D4FB"
+                    ],
+                    "hp": "115",
                     "kw": "85",
                     "cc": "1582",
                     "tq": "255",
@@ -3471,123 +2927,91 @@
                     "euro": "Euro 5",
                     "y0": "2009",
                     "y1": "2012",
-                    "comb": "5.6",
-                    "city": "6.9",
-                    "hwy": "4.9",
-                    "co2": "130",
+                    "comb": "5.7",
+                    "city": "7.0",
+                    "hwy": "5.0",
+                    "co2": "149",
                     "top": "180",
-                    "acc": "12.8",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
+                    "acc": "13.1",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1515"
                   },
                   {
                     "engineCode": [
                       "D4FB"
                     ],
-                    "hp": "116",
-                    "kw": "85",
+                    "hp": "128",
+                    "kw": "94",
                     "cc": "1582",
-                    "tq": "255",
+                    "tq": "260",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Common Rail",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "4.7",
-                    "city": "5.7",
-                    "hwy": "4.2",
-                    "co2": "126",
-                    "top": "188",
-                    "acc": "11.5",
-                    "tank": "53.0",
-                    "particulateFilter": "DPF",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 16V": [
-                  {
-                    "engineCode": [
-                      "G4GC"
-                    ],
-                    "hp": "143",
-                    "kw": "105",
-                    "cc": "1975",
-                    "tq": "186",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "Multi Point Injection",
-                    "gearboxType": "Manual",
-                    "gears": "5",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2009",
-                    "y1": "2012",
-                    "comb": "7.1",
-                    "city": "9.2",
-                    "hwy": "5.9",
-                    "co2": "170",
-                    "top": "205",
-                    "acc": "10.4",
-                    "tank": "54.9",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1163"
-                  }
-                ],
-                "2.0 CRDi": [
-                  {
-                    "engineCode": [
-                      "D4HA"
-                    ],
-                    "hp": "140",
-                    "kw": "103",
-                    "cc": "1991",
-                    "tq": "304",
-                    "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
-                    "y0": "2009",
+                    "y0": "2010",
                     "y1": "2012",
-                    "comb": "5.6",
-                    "city": "7.5",
-                    "hwy": "4.5",
-                    "co2": "149",
-                    "top": "204",
-                    "acc": "10.3",
-                    "tank": "54.9",
-                    "particulateFilter": "DPF",
+                    "comb": "4.6",
+                    "city": "5.3",
+                    "hwy": "4.2",
+                    "co2": "122",
+                    "top": "197",
+                    "acc": "11.2",
+                    "tank": "53",
+                    "particulateFilter": "",
                     "adBlue": false,
-                    "weight": "1163"
+                    "weight": "1505"
+                  },
+                  {
+                    "engineCode": [
+                      "D4FB"
+                    ],
+                    "hp": "128",
+                    "kw": "94",
+                    "cc": "1582",
+                    "tq": "260",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Automatic",
+                    "gears": "4",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2010",
+                    "y1": "2012",
+                    "comb": "5.7",
+                    "city": "7.0",
+                    "hwy": "5.0",
+                    "co2": "149",
+                    "top": "186",
+                    "acc": "12.6",
+                    "tank": "53",
+                    "particulateFilter": "",
+                    "adBlue": false,
+                    "weight": "1520"
                   }
                 ]
-              }
+              },
+              "y0": "2009",
+              "y1": "2012"
             }
           ]
         }
-      ]
+      ],
+      "y0": "2006",
+      "y1": "2012"
     }
   }
 }
