@@ -17,6 +17,7 @@
     --ok: #38c172;
     --warn: #f59e0b;
     --danger: #ef4444;
+    --fl: #fbbf24;
     --radius: 8px;
   }
   * { box-sizing: border-box; }
@@ -31,8 +32,8 @@
     font-size: 13px;
   }
   .sidebar {
-    width: 270px;
-    min-width: 240px;
+    width: 280px;
+    min-width: 245px;
     background: var(--panel);
     border-right: 1px solid var(--border);
     display: flex;
@@ -71,7 +72,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 8px 14px;
+    gap: 8px;
+    padding: 7px 14px;
     background: transparent;
     border: none;
     color: var(--text);
@@ -81,11 +83,34 @@
     text-align: left;
   }
   .brand-btn:hover { background: var(--panel-2); }
-  .brand-count { color: var(--muted); font-weight: 400; font-size: 11px; }
+  .brand-btn-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .brand-logo-wrap {
+    width: 26px;
+    height: 20px;
+    background: rgba(255,255,255,0.92);
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    flex-shrink: 0;
+  }
+  .brand-logo-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .brand-count { color: var(--muted); font-weight: 400; font-size: 11px; flex-shrink: 0; }
   .model-list { padding: 2px 0 6px 0; }
   .model-btn {
     width: 100%;
-    padding: 5px 14px 5px 26px;
+    padding: 5px 14px 5px 46px;
     background: transparent;
     border: none;
     color: var(--muted);
@@ -99,7 +124,7 @@
     color: #fff;
     background: rgba(91,140,255,0.2);
     border-left: 3px solid var(--accent);
-    padding-left: 23px;
+    padding-left: 43px;
   }
 
   .main {
@@ -117,8 +142,27 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    flex-wrap: wrap;
   }
   .title-wrap { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .topbar-logo-wrap {
+    height: 32px;
+    min-width: 38px;
+    max-width: 72px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 6px;
+    padding: 4px 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .topbar-logo-wrap img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+  }
   .car-title { font-size: 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .badge {
     font-size: 11px;
@@ -130,7 +174,26 @@
   }
   .badge.dirty { color: #111; background: var(--warn); border-color: var(--warn); font-weight: 600; }
   .badge.valves { color: #9ec1ff; background: rgba(91,140,255,0.14); border-color: rgba(91,140,255,0.4); font-weight: 600; }
-  .actions { display: flex; gap: 8px; }
+  .badge.clip {
+    color: #bbf7d0;
+    background: rgba(56,193,114,0.16);
+    border-color: rgba(56,193,114,0.45);
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .badge.clip button {
+    background: transparent;
+    border: none;
+    color: #bbf7d0;
+    cursor: pointer;
+    padding: 0;
+    font-size: 13px;
+    line-height: 1;
+  }
+  .badge.clip button:hover { color: #fff; }
+  .actions { display: flex; gap: 8px; align-items: center; }
   .btn {
     padding: 7px 12px;
     border-radius: 6px;
@@ -141,11 +204,14 @@
     font-weight: 600;
     cursor: pointer;
   }
-  .btn:hover { background: #262b3d; }
+  .btn:hover:not(:disabled) { background: #262b3d; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
   .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+  .btn-paste { color: #86efac; border-color: rgba(56,193,114,0.5); background: rgba(56,193,114,0.1); }
+  .btn-paste:hover:not(:disabled) { background: rgba(56,193,114,0.2); }
   .btn-danger { color: #fca5a5; border-color: rgba(239,68,68,0.4); }
-  .btn-danger:hover { background: rgba(239,68,68,0.18); }
+  .btn-danger:hover:not(:disabled) { background: rgba(239,68,68,0.18); }
   .btn-sm { padding: 4px 8px; font-size: 11.5px; }
 
   .content {
@@ -162,11 +228,19 @@
     font-size: 15px;
   }
 
+  .tabs-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-right: 4px;
+  }
   .tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     align-items: center;
   }
   .tab {
@@ -185,6 +259,15 @@
     border-color: var(--accent);
     color: #fff;
   }
+  .tab.phase-fl {
+    border-color: rgba(251,191,36,0.4);
+    color: #fde68a;
+  }
+  .tab.phase-fl.active {
+    background: #d97706;
+    border-color: #d97706;
+    color: #fff;
+  }
 
   .card {
     background: var(--panel);
@@ -199,8 +282,9 @@
     align-items: center;
     margin-bottom: 10px;
     gap: 8px;
+    flex-wrap: wrap;
   }
-  .card-title { font-size: 13.5px; font-weight: 700; color: #fff; }
+  .card-title { font-size: 13.5px; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 8px; }
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
@@ -225,7 +309,6 @@
   }
   .field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
 
-  /* Collapsible chip-dropdown for array [ ] fields */
   details.array-dd {
     background: var(--bg);
     border: 1px solid var(--border);
@@ -280,10 +363,7 @@
     line-height: 1;
   }
   .chip button:hover { color: var(--danger); }
-  .array-add-row {
-    display: flex;
-    gap: 5px;
-  }
+  .array-add-row { display: flex; gap: 5px; }
   .array-add-row input, .array-add-row select {
     flex: 1;
     padding: 4px 7px;
@@ -336,6 +416,7 @@
     background: rgba(15,17,23,0.45);
     border-bottom: 1px solid var(--border);
     gap: 8px;
+    flex-wrap: wrap;
   }
   .engine-badge-name { font-weight: 700; font-size: 13.5px; color: #fff; }
   .variant-card {
@@ -399,8 +480,12 @@
 <main class="main">
   <div class="topbar">
     <div class="title-wrap">
+      <span id="topbarLogoWrap" class="topbar-logo-wrap" style="display:none;">
+        <img id="topbarLogo" alt="">
+      </span>
       <div id="carTitle" class="car-title">Select a car</div>
       <span id="dirtyBadge" class="badge dirty" style="display:none;">Unsaved</span>
+      <span id="clipBadge" class="badge clip" style="display:none;"></span>
     </div>
     <div class="actions">
       <button id="reloadBtn" class="btn" disabled>Reload</button>
@@ -437,7 +522,7 @@ const OPTS = {
   euro: ["","Euro 1","Euro 2","Euro 3","Euro 4","Euro 5","Euro 6"],
   particulateFilter: ["","None","DPF","GPF"],
   adBlue: [["","—"],["false","No"],["true","Yes"]],
-  facelift: [["false","No"],["true","Yes"]],
+  facelift: [["false","No (Pre-facelift)"],["true","Yes (Facelift)"]],
   countries: ["Germany","France","Italy","Spain","United Kingdom","Romania","Czech Republic","Slovakia","Poland","Hungary","Sweden","Japan","South Korea","USA","China","Turkey","Belgium","Austria","Netherlands","Portugal","Slovenia","Mexico","Brazil","India"],
   airbags: ["2","4","6","7","8","9","10"]
 };
@@ -448,13 +533,22 @@ let curBrand = null;
 let curModel = null;
 let curData = null;
 let curGen = null;
+let curPhaseIdx = 0;
 let curBodyIdx = 0;
 let engineFilter = "";
 let openVariants = new Set();
 let openArrays = new Set();
 let dirty = false;
 
+// Cross-car / cross-phase / cross-generation clipboard
+// { type: "variant", badge: "...", data: {...} } OR { type: "engine", badge: "...", data: [...] }
+let engineClipboard = null;
+
 const $ = (id) => document.getElementById(id);
+
+function deepClone(obj) {
+  return JSON.parse(JSON.stringify(obj));
+}
 
 function showToast(msg, isError = false) {
   const t = $("toast");
@@ -467,6 +561,22 @@ function showToast(msg, isError = false) {
 function setDirty(val) {
   dirty = val;
   $("dirtyBadge").style.display = dirty ? "inline-block" : "none";
+}
+
+function updateClipBadge() {
+  const el = $("clipBadge");
+  if (!engineClipboard) {
+    el.style.display = "none";
+    el.innerHTML = "";
+    return;
+  }
+  const label = engineClipboard.type === "engine"
+    ? `Copied engine: ${engineClipboard.badge} (${engineClipboard.data.length})`
+    : `Copied variant: ${engineClipboard.badge} (${engineClipboard.data.hp || "?"} HP)`;
+  el.style.display = "inline-flex";
+  el.innerHTML = `<span>${esc(label)}</span><button type="button" id="clearClipBtn" title="Clear clipboard">×</button>`;
+  const cb = $("clearClipBtn");
+  if (cb) cb.onclick = () => { engineClipboard = null; updateClipBadge(); renderMain(); };
 }
 
 function esc(v) {
@@ -537,7 +647,10 @@ function renderSidebar() {
     const isOpen = q.length > 0 || expandedBrands.has(brand);
     html += `<div class="brand-item">
       <button class="brand-btn" data-brand="${esc(brand)}">
-        <span>${esc(brand.replace(/_/g, " "))}</span>
+        <span class="brand-btn-left">
+          <span class="brand-logo-wrap"><img src="/logos/${esc(brand)}.png" alt="" loading="lazy" onerror="this.parentElement.style.visibility='hidden'"></span>
+          <span>${esc(brand.replace(/_/g, " "))}</span>
+        </span>
         <span class="brand-count">${filteredModels.length}</span>
       </button>`;
     if (isOpen) {
@@ -563,6 +676,55 @@ function renderSidebar() {
   });
 }
 
+function emptyVariant() {
+  return {
+    engineCode: [], hp: "", kw: "", cc: "", tq: "",
+    fuel: "Petrol", cylinderLayout: "Inline", numberOfCylinders: "4",
+    valvesPerCylinder: null, valvetrain: "",
+    aspiration: "", fsys: "", gearboxType: "Manual", gears: "6", drv: "FWD",
+    euro: "", y0: "", y1: "", comb: "", city: "", hwy: "", co2: "",
+    top: "", acc: "", tank: "", particulateFilter: "", adBlue: false, weight: ""
+  };
+}
+
+function emptyBodyStyle() {
+  return {
+    type: "", name: "", numberOfDoors: "", numberOfSeats: "",
+    dimensions: { length: "", width: "", height: "", wheelbase: "", bootSpace: "" },
+    chassis: { frontSuspension: "", rearSuspension: "", frontBrakes: "", rearBrakes: "", tires: [] },
+    engines: {}
+  };
+}
+
+function emptySafety() {
+  return {
+    airbags: [], euroncapStars: null,
+    abs: null, esp: null, tractionControl: null, tpms: null,
+    isofix: null, laneAssist: null, aeb: null, blindSpot: null, adaptiveCruise: null
+  };
+}
+
+function emptyPhase(name = "Pre-facelift", facelift = false) {
+  return {
+    name,
+    facelift,
+    y0: "",
+    y1: "",
+    manufacturingCountries: [],
+    enginePosition: "Front",
+    engineLayout: "Transverse",
+    safety: emptySafety(),
+    bodyStyles: [emptyBodyStyle()]
+  };
+}
+
+function ensureGenPhases(gen) {
+  if (!Array.isArray(gen.phases)) {
+    gen.phases = [emptyPhase()];
+  }
+  return gen.phases;
+}
+
 async function loadCar(brand, model) {
   if (dirty && !confirm("You have unsaved changes. Load another model anyway?")) return;
   const res = await fetch(`/api/car?brand=${encodeURIComponent(brand)}&model=${encodeURIComponent(model)}`);
@@ -572,12 +734,18 @@ async function loadCar(brand, model) {
   curData = await res.json();
   const gens = Object.keys(curData.generations || {});
   curGen = gens[0] || null;
+  curPhaseIdx = 0;
   curBodyIdx = 0;
   openVariants.clear();
   openArrays.clear();
   engineFilter = "";
   setDirty(false);
   $("carTitle").textContent = `${brand.replace(/_/g, " ")} / ${curData.model || model}`;
+  const logoImg = $("topbarLogo");
+  const logoWrap = $("topbarLogoWrap");
+  logoWrap.style.display = "inline-flex";
+  logoImg.onerror = () => { logoWrap.style.display = "none"; };
+  logoImg.src = `/logos/${encodeURIComponent(brand)}.png`;
   $("saveBtn").disabled = false;
   $("reloadBtn").disabled = false;
   expandedBrands.add(brand);
@@ -601,27 +769,6 @@ async function saveCar() {
   showToast(`Saved: data/${curBrand}/${curModel}.json`);
 }
 
-function emptyVariant() {
-  return {
-    engineCode: [], hp: "", kw: "", cc: "", tq: "",
-    fuel: "Petrol", cylinderLayout: "Inline", numberOfCylinders: "4",
-    valvesPerCylinder: null, valvetrain: "",
-    aspiration: "", fsys: "", gearboxType: "Manual", gears: "6", drv: "FWD",
-    euro: "", y0: "", y1: "", comb: "", city: "", hwy: "", co2: "",
-    top: "", acc: "", tank: "", particulateFilter: "", adBlue: false,
-    facelift: false, faceliftName: "", weight: ""
-  };
-}
-
-function emptyBodyStyle() {
-  return {
-    type: "", name: "", numberOfDoors: "", numberOfSeats: "",
-    dimensions: { length: "", width: "", height: "", wheelbase: "", bootSpace: "" },
-    chassis: { frontSuspension: "", rearSuspension: "", frontBrakes: "", rearBrakes: "", tires: [] },
-    engines: {}
-  };
-}
-
 function renderMain() {
   const c = $("content");
   if (!curData) {
@@ -631,11 +778,15 @@ function renderMain() {
   const gens = Object.keys(curData.generations || {});
   if (!curGen || !curData.generations[curGen]) curGen = gens[0] || null;
 
-  let html = `<div class="tabs">`;
+  // Generation tabs
+  let html = `<div class="tabs"><span class="tabs-label">Gen</span>`;
   for (const g of gens) {
     html += `<button class="tab${g === curGen ? " active" : ""}" data-gen="${esc(g)}">${esc(g)}</button>`;
   }
-  html += `<button class="btn btn-sm" id="addGenBtn">+ Generation</button></div>`;
+  html += `<button class="btn btn-sm" id="addGenBtn">+ Generation</button>
+    ${curGen ? `<button class="btn btn-sm" id="renameGenBtn">Rename</button>
+    <button class="btn btn-sm btn-danger" id="delGenBtn">Delete Gen</button>` : ""}
+  </div>`;
 
   if (!curGen) {
     c.innerHTML = html + `<div class="card">No generations yet.</div>`;
@@ -644,43 +795,82 @@ function renderMain() {
   }
 
   const gen = curData.generations[curGen];
-  if (!Array.isArray(gen.manufacturingCountries)) gen.manufacturingCountries = [];
-  if (!gen.bodyStyles) gen.bodyStyles = [];
-  if (curBodyIdx >= gen.bodyStyles.length) curBodyIdx = 0;
-  const safety = gen.safety || (gen.safety = { airbags: [], euroncapStars: null });
-  if (!Array.isArray(safety.airbags)) safety.airbags = [];
-  const layoutKey = "engineLayout" in gen ? "engineLayout" : "engineOrientation";
+  const phases = ensureGenPhases(gen);
+  if (curPhaseIdx >= phases.length) curPhaseIdx = 0;
 
-  // Generation card
+  // Phase tabs (Pre-facelift / Facelift / custom)
+  html += `<div class="tabs"><span class="tabs-label">Phase</span>`;
+  phases.forEach((p, i) => {
+    const yrs = (p.y0 || p.y1) ? ` (${p.y0 || ""}–${p.y1 || ""})` : "";
+    const cls = (i === curPhaseIdx ? " active" : "") + (p.facelift ? " phase-fl" : "");
+    html += `<button class="tab${cls}" data-phase="${i}">${esc(p.name || `Phase ${i+1}`)}${esc(yrs)}</button>`;
+  });
+  html += `<button class="btn btn-sm" id="addPhaseBtn">+ Phase</button>
+    ${phases.length ? `<button class="btn btn-sm" id="dupPhaseBtn" title="Clone current phase into a new Facelift phase">Duplicate as Facelift</button>` : ""}
+  </div>`;
+
+  const phase = phases[curPhaseIdx];
+  if (!phase) {
+    c.innerHTML = html + `<div class="card">No phases yet.</div>`;
+    bindTopTabs();
+    bindPhaseTabs(gen);
+    return;
+  }
+
+  if (!Array.isArray(phase.manufacturingCountries)) phase.manufacturingCountries = [];
+  if (!Array.isArray(phase.bodyStyles)) phase.bodyStyles = [];
+  if (curBodyIdx >= phase.bodyStyles.length) curBodyIdx = 0;
+  const safety = phase.safety || (phase.safety = emptySafety());
+  if (!Array.isArray(safety.airbags)) safety.airbags = [];
+
+  // Phase card (all phase-specific identity & general specs)
   html += `<div class="card">
     <div class="card-header">
-      <div class="card-title">Generation: ${esc(curGen)}</div>
+      <div class="card-title">
+        <span>Phase: ${esc(phase.name)}</span>
+        ${phase.facelift ? `<span class="pill pill-fl">Facelift</span>` : `<span class="pill">Non-Facelift</span>`}
+      </div>
       <div style="display:flex;gap:6px;">
-        <button class="btn btn-sm" id="renameGenBtn">Rename</button>
-        <button class="btn btn-sm btn-danger" id="delGenBtn">Delete generation</button>
+        <button class="btn btn-sm btn-danger" id="delPhaseBtn">Delete phase</button>
       </div>
     </div>
     <div class="grid">
-      ${renderArrayDropdown("gen::countries", "Manufacturing Countries", gen.manufacturingCountries, OPTS.countries, "Type country...")}
+      <div class="field">
+        <label>Phase Name</label>
+        <input id="phaseName" value="${esc(phase.name)}" placeholder="Pre-facelift / Facelift">
+      </div>
+      <div class="field">
+        <label>Is Facelift?</label>
+        <select id="phaseFacelift">${makeSelectOptions(OPTS.facelift, phase.facelift ? "true" : "false")}</select>
+      </div>
+      <div class="field">
+        <label>Year From</label>
+        <input id="phaseY0" value="${esc(phase.y0)}" placeholder="2015">
+      </div>
+      <div class="field">
+        <label>Year To</label>
+        <input id="phaseY1" value="${esc(phase.y1)}" placeholder="2018">
+      </div>
+      ${renderArrayDropdown("ph::countries", "Manufacturing Countries", phase.manufacturingCountries, OPTS.countries, "Type country...")}
       <div class="field">
         <label>Engine Position</label>
-        <select id="genPos">${makeSelectOptions(OPTS.enginePosition, gen.enginePosition)}</select>
+        <select id="phasePos">${makeSelectOptions(OPTS.enginePosition, phase.enginePosition)}</select>
       </div>
       <div class="field">
         <label>Engine Layout</label>
-        <select id="genLayout">${makeSelectOptions(OPTS.engineLayout, gen[layoutKey])}</select>
+        <select id="phaseLayout">${makeSelectOptions(OPTS.engineLayout, phase.engineLayout)}</select>
       </div>
     </div>
   </div>`;
 
-  // Safety card
+  // Safety card (independent per phase)
   html += `<div class="card">
-    <div class="card-header"><div class="card-title">Safety</div></div>
+    <div class="card-header"><div class="card-title">Safety (${esc(phase.name)})</div></div>
     <div class="grid">
-      ${renderArrayDropdown("gen::airbags", "Airbags", safety.airbags, OPTS.airbags, "Add count (e.g. 6)...")}
+      ${renderArrayDropdown("ph::airbags", "Airbags", safety.airbags, OPTS.airbags, "Add count (e.g. 6)...")}
       <div class="field">
         <label>Euro NCAP Stars</label>
-        <select id="safetyStars">${makeSelectOptions([["","—"],["1","1 star"],["2","2 stars"],["3","3 stars"],["4","4 stars"],["5","5 stars"]], safety.euroncapStars == null ? "" : String(safety.euroncapStars))}</select>
+        <select id="safetyStars">${makeSelectOptions([["","—"],["0","0 stars"],["1","1 star"],["2","2 stars"],["3","3 stars"],["4","4 stars"],["5","5 stars"]], safety.euroncapStars == null ? "" : String(safety.euroncapStars))}</select>
       </div>
     </div>
     <div class="check-grid">
@@ -698,15 +888,15 @@ function renderMain() {
     </div>
   </div>`;
 
-  // Body style tabs
-  html += `<div class="tabs">`;
-  gen.bodyStyles.forEach((bs, i) => {
+  // Body style tabs (independent per phase)
+  html += `<div class="tabs"><span class="tabs-label">Body</span>`;
+  phase.bodyStyles.forEach((bs, i) => {
     const label = [bs.type, bs.name].filter(Boolean).join(" — ") || `Body Style ${i+1}`;
     html += `<button class="tab${i === curBodyIdx ? " active" : ""}" data-bs="${i}">${esc(label)}</button>`;
   });
   html += `<button class="btn btn-sm" id="addBsBtn">+ Body Style</button></div>`;
 
-  const bs = gen.bodyStyles[curBodyIdx];
+  const bs = phase.bodyStyles[curBodyIdx];
   if (bs) {
     const dim = bs.dimensions || (bs.dimensions = {});
     const ch = bs.chassis || (bs.chassis = {});
@@ -746,11 +936,16 @@ function renderMain() {
       );
     });
 
+    const canPasteEngine = engineClipboard && engineClipboard.type === "engine";
+    const canPasteVariant = engineClipboard && engineClipboard.type === "variant";
+
     html += `<div class="card">
       <div class="card-header">
         <div class="card-title">Engines (${Object.keys(engines).length} badges)</div>
-        <div style="display:flex;gap:8px;align-items:center;">
-          <input id="engineSearch" class="search" style="width:210px;" placeholder="Filter engine / code / HP..." value="${esc(engineFilter)}">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <input id="engineSearch" class="search" style="width:200px;" placeholder="Filter engine / code / HP..." value="${esc(engineFilter)}">
+          ${canPasteEngine ? `<button class="btn btn-sm btn-paste" id="pasteEngineBtn">Paste Engine: ${esc(engineClipboard.badge)}</button>` : ""}
+          ${canPasteVariant ? `<button class="btn btn-sm btn-paste" id="pasteVariantAsNewBtn">Paste as New Badge</button>` : ""}
           <button class="btn btn-sm btn-primary" id="addBadgeBtn">+ Engine</button>
         </div>
       </div>`;
@@ -760,7 +955,9 @@ function renderMain() {
       html += `<div class="engine-group">
         <div class="engine-group-head">
           <div class="engine-badge-name">${esc(badge)} <span class="badge">${vs.length}</span></div>
-          <div style="display:flex;gap:6px;">
+          <div style="display:flex;gap:5px;flex-wrap:wrap;">
+            <button class="btn btn-sm" data-copy-badge="${esc(badge)}" title="Copy entire engine badge + all variants">Copy</button>
+            ${canPasteVariant ? `<button class="btn btn-sm btn-paste" data-paste-var="${esc(badge)}" title="Paste copied variant into this badge">Paste Variant</button>` : ""}
             <button class="btn btn-sm" data-rename-badge="${esc(badge)}">Rename</button>
             <button class="btn btn-sm" data-add-var="${esc(badge)}">+ Variant</button>
             <button class="btn btn-sm btn-danger" data-del-badge="${esc(badge)}">Delete</button>
@@ -788,9 +985,9 @@ function renderMain() {
               ${v.valvetrain || tv ? `<span class="badge valves">${esc([tv, v.valvetrain].filter(Boolean).join(" "))}</span>` : ""}
               ${v.particulateFilter ? `<span class="pill">${esc(v.particulateFilter)}</span>` : ""}
               ${v.adBlue === true ? `<span class="pill">AdBlue</span>` : ""}
-              ${v.facelift ? `<span class="pill pill-fl">${esc(v.faceliftName || "Facelift")}</span>` : ""}
             </div>
             <div style="display:flex;gap:4px;">
+              <button class="btn btn-sm" data-copy-var="${esc(badge)}" data-idx="${idx}" title="Copy variant to clipboard">Copy</button>
               <button class="btn btn-sm" data-dup-var="${esc(badge)}" data-idx="${idx}">Duplicate</button>
               <button class="btn btn-sm btn-danger" data-del-var="${esc(badge)}" data-idx="${idx}">Delete</button>
             </div>
@@ -807,9 +1004,10 @@ function renderMain() {
 
   c.innerHTML = html;
   bindTopTabs();
-  bindGenAndSafety(gen, layoutKey);
-  if (bs) bindBodyStyle(gen, bs);
-  bindArrayDropdowns(gen, bs);
+  bindPhaseTabs(gen);
+  bindPhaseAndSafety(phase);
+  if (bs) bindBodyStyle(phase, bs);
+  bindArrayDropdowns(phase, bs);
 }
 
 function renderVariantForm(badge, idx, v) {
@@ -860,15 +1058,13 @@ function renderVariantForm(badge, idx, v) {
       ${inp("tank", "Fuel Tank (L)", v.tank)}
       ${sel("particulateFilter", "Particulate Filter", OPTS.particulateFilter, v.particulateFilter)}
       ${sel("adBlue", "AdBlue", OPTS.adBlue, adVal)}
-      ${sel("facelift", "Facelift", OPTS.facelift, v.facelift ? "true" : "false")}
-      ${inp("faceliftName", "Facelift Name", v.faceliftName)}
     </div>
   </div>`;
 }
 
-function getArrayRef(id, gen, bs) {
-  if (id === "gen::countries") return { arr: gen.manufacturingCountries, type: "str" };
-  if (id === "gen::airbags") return { arr: gen.safety.airbags, type: "int" };
+function getArrayRef(id, phase, bs) {
+  if (id === "ph::countries") return { arr: phase.manufacturingCountries, type: "str" };
+  if (id === "ph::airbags") return { arr: phase.safety.airbags, type: "int" };
   if (id === "bs::tires") return { arr: bs.chassis.tires, type: "str" };
   if (id.startsWith("ec::")) {
     const rest = id.slice(4);
@@ -880,7 +1076,7 @@ function getArrayRef(id, gen, bs) {
   return null;
 }
 
-function bindArrayDropdowns(gen, bs) {
+function bindArrayDropdowns(phase, bs) {
   document.querySelectorAll("[data-arr-dd]").forEach(el => {
     el.ontoggle = () => {
       const id = el.dataset.arrDd;
@@ -889,7 +1085,7 @@ function bindArrayDropdowns(gen, bs) {
   });
   document.querySelectorAll("[data-arr-rm]").forEach(btn => {
     btn.onclick = () => {
-      const ref = getArrayRef(btn.dataset.arrRm, gen, bs);
+      const ref = getArrayRef(btn.dataset.arrRm, phase, bs);
       if (!ref) return;
       ref.arr.splice(parseInt(btn.dataset.arrIdx, 10), 1);
       setDirty(true);
@@ -897,7 +1093,7 @@ function bindArrayDropdowns(gen, bs) {
     };
   });
   const addValue = (id, rawVal) => {
-    const ref = getArrayRef(id, gen, bs);
+    const ref = getArrayRef(id, phase, bs);
     if (!ref) return;
     const trimmed = String(rawVal || "").trim();
     if (!trimmed) return;
@@ -909,9 +1105,7 @@ function bindArrayDropdowns(gen, bs) {
     renderMain();
   };
   document.querySelectorAll("[data-arr-pick]").forEach(sel => {
-    sel.onchange = () => {
-      if (sel.value) addValue(sel.dataset.arrPick, sel.value);
-    };
+    sel.onchange = () => { if (sel.value) addValue(sel.dataset.arrPick, sel.value); };
   });
   document.querySelectorAll("[data-arr-add]").forEach(btn => {
     btn.onclick = () => {
@@ -932,29 +1126,29 @@ function bindArrayDropdowns(gen, bs) {
 
 function bindTopTabs() {
   document.querySelectorAll("[data-gen]").forEach(btn => {
-    btn.onclick = () => { curGen = btn.dataset.gen; curBodyIdx = 0; openVariants.clear(); openArrays.clear(); renderMain(); };
+    btn.onclick = () => {
+      curGen = btn.dataset.gen;
+      curPhaseIdx = 0;
+      curBodyIdx = 0;
+      openVariants.clear();
+      openArrays.clear();
+      renderMain();
+    };
   });
   const addGenBtn = $("addGenBtn");
   if (addGenBtn) addGenBtn.onclick = () => {
     const name = prompt("Generation name (e.g. Mk4 (2020+)):");
     if (!name || !name.trim()) return;
     if (curData.generations[name.trim()]) { showToast("Generation already exists", true); return; }
-    curData.generations[name.trim()] = {
-      manufacturingCountries: [],
-      enginePosition: "Front",
-      engineLayout: "Transverse",
-      bodyStyles: [emptyBodyStyle()],
-      safety: { airbags: [], euroncapStars: null }
-    };
+    curData.generations[name.trim()] = { phases: [emptyPhase("Pre-facelift", false)] };
     curGen = name.trim();
+    curPhaseIdx = 0;
     curBodyIdx = 0;
     setDirty(true);
     renderMain();
   };
-}
-
-function bindGenAndSafety(gen, layoutKey) {
-  $("renameGenBtn").onclick = () => {
+  const renameGenBtn = $("renameGenBtn");
+  if (renameGenBtn) renameGenBtn.onclick = () => {
     const nw = prompt("New generation name:", curGen);
     if (!nw || !nw.trim() || nw.trim() === curGen) return;
     const out = {};
@@ -964,47 +1158,104 @@ function bindGenAndSafety(gen, layoutKey) {
     setDirty(true);
     renderMain();
   };
-  $("delGenBtn").onclick = () => {
+  const delGenBtn = $("delGenBtn");
+  if (delGenBtn) delGenBtn.onclick = () => {
     if (!confirm(`Delete generation "${curGen}"?`)) return;
     delete curData.generations[curGen];
     curGen = Object.keys(curData.generations)[0] || null;
+    curPhaseIdx = 0;
     curBodyIdx = 0;
     setDirty(true);
     renderMain();
   };
-  $("genPos").onchange = (e) => { gen.enginePosition = e.target.value; setDirty(true); };
-  $("genLayout").onchange = (e) => {
-    gen[layoutKey] = e.target.value;
-    if ("engineOrientation" in gen) gen.engineOrientation = e.target.value;
-    if ("engineLayout" in gen) gen.engineLayout = e.target.value;
+}
+
+function bindPhaseTabs(gen) {
+  document.querySelectorAll("[data-phase]").forEach(btn => {
+    btn.onclick = () => {
+      curPhaseIdx = parseInt(btn.dataset.phase, 10);
+      curBodyIdx = 0;
+      openVariants.clear();
+      openArrays.clear();
+      renderMain();
+    };
+  });
+  const addPhaseBtn = $("addPhaseBtn");
+  if (addPhaseBtn) addPhaseBtn.onclick = () => {
+    const defName = gen.phases.some(p => !p.facelift) ? "Facelift" : "Pre-facelift";
+    const name = prompt("Phase name:", defName);
+    if (!name || !name.trim()) return;
+    const isFl = name.toLowerCase().includes("facelift") && !name.toLowerCase().includes("pre");
+    gen.phases.push(emptyPhase(name.trim(), isFl));
+    curPhaseIdx = gen.phases.length - 1;
+    curBodyIdx = 0;
     setDirty(true);
+    renderMain();
   };
+  const dupPhaseBtn = $("dupPhaseBtn");
+  if (dupPhaseBtn) dupPhaseBtn.onclick = () => {
+    const src = gen.phases[curPhaseIdx];
+    if (!src) return;
+    const clone = deepClone(src);
+    clone.name = src.facelift ? `${src.name} 2` : "Facelift";
+    clone.facelift = true;
+    gen.phases.splice(curPhaseIdx + 1, 0, clone);
+    curPhaseIdx = curPhaseIdx + 1;
+    curBodyIdx = 0;
+    openVariants.clear();
+    setDirty(true);
+    renderMain();
+    showToast(`Duplicated as "${clone.name}"`);
+  };
+}
+
+function bindPhaseAndSafety(phase) {
+  const delPhaseBtn = $("delPhaseBtn");
+  if (delPhaseBtn) delPhaseBtn.onclick = () => {
+    const gen = curData.generations[curGen];
+    if (gen.phases.length <= 1) {
+      if (!confirm("This is the last phase in the generation. Delete it anyway?")) return;
+    } else if (!confirm(`Delete phase "${phase.name}"?`)) {
+      return;
+    }
+    gen.phases.splice(curPhaseIdx, 1);
+    curPhaseIdx = Math.max(0, curPhaseIdx - 1);
+    curBodyIdx = 0;
+    setDirty(true);
+    renderMain();
+  };
+  $("phaseName").onchange = (e) => { phase.name = e.target.value; setDirty(true); renderMain(); };
+  $("phaseFacelift").onchange = (e) => { phase.facelift = e.target.value === "true"; setDirty(true); renderMain(); };
+  $("phaseY0").onchange = (e) => { phase.y0 = e.target.value; setDirty(true); };
+  $("phaseY1").onchange = (e) => { phase.y1 = e.target.value; setDirty(true); };
+  $("phasePos").onchange = (e) => { phase.enginePosition = e.target.value; setDirty(true); };
+  $("phaseLayout").onchange = (e) => { phase.engineLayout = e.target.value; setDirty(true); };
   $("safetyStars").onchange = (e) => {
-    gen.safety.euroncapStars = e.target.value === "" ? null : parseInt(e.target.value, 10);
+    phase.safety.euroncapStars = e.target.value === "" ? null : parseInt(e.target.value, 10);
     setDirty(true);
   };
   document.querySelectorAll("[data-safety-key]").forEach(sel => {
     sel.onchange = () => {
       const k = sel.dataset.safetyKey;
-      gen.safety[k] = sel.value === "yes" ? true : sel.value === "no" ? false : null;
+      phase.safety[k] = sel.value === "yes" ? true : sel.value === "no" ? false : null;
       setDirty(true);
     };
   });
 }
 
-function bindBodyStyle(gen, bs) {
+function bindBodyStyle(phase, bs) {
   document.querySelectorAll("[data-bs]").forEach(btn => {
     btn.onclick = () => { curBodyIdx = parseInt(btn.dataset.bs, 10); openVariants.clear(); openArrays.clear(); renderMain(); };
   });
   $("addBsBtn").onclick = () => {
-    gen.bodyStyles.push(emptyBodyStyle());
-    curBodyIdx = gen.bodyStyles.length - 1;
+    phase.bodyStyles.push(emptyBodyStyle());
+    curBodyIdx = phase.bodyStyles.length - 1;
     setDirty(true);
     renderMain();
   };
   $("delBsBtn").onclick = () => {
     if (!confirm("Delete this body style?")) return;
-    gen.bodyStyles.splice(curBodyIdx, 1);
+    phase.bodyStyles.splice(curBodyIdx, 1);
     curBodyIdx = 0;
     setDirty(true);
     renderMain();
@@ -1038,6 +1289,61 @@ function bindBodyStyle(gen, bs) {
     setDirty(true);
     renderMain();
   };
+
+  const pasteEngineBtn = $("pasteEngineBtn");
+  if (pasteEngineBtn) pasteEngineBtn.onclick = () => {
+    if (!engineClipboard || engineClipboard.type !== "engine") return;
+    const targetName = prompt("Paste engine badge as:", engineClipboard.badge);
+    if (!targetName || !targetName.trim()) return;
+    const k = targetName.trim();
+    const clonedVars = deepClone(engineClipboard.data);
+    if (bs.engines[k]) {
+      bs.engines[k].push(...clonedVars);
+      showToast(`Appended ${clonedVars.length} variant(s) into "${k}"`);
+    } else {
+      bs.engines[k] = clonedVars;
+      showToast(`Pasted engine "${k}" (${clonedVars.length} variant(s))`);
+    }
+    setDirty(true);
+    renderMain();
+  };
+
+  const pasteVariantAsNewBtn = $("pasteVariantAsNewBtn");
+  if (pasteVariantAsNewBtn) pasteVariantAsNewBtn.onclick = () => {
+    if (!engineClipboard || engineClipboard.type !== "variant") return;
+    const targetName = prompt("Paste variant into badge name:", engineClipboard.badge);
+    if (!targetName || !targetName.trim()) return;
+    const k = targetName.trim();
+    if (!bs.engines[k]) bs.engines[k] = [];
+    bs.engines[k].push(deepClone(engineClipboard.data));
+    openVariants.add(`${k}::${bs.engines[k].length - 1}`);
+    setDirty(true);
+    renderMain();
+    showToast(`Pasted variant into "${k}"`);
+  };
+
+  document.querySelectorAll("[data-copy-badge]").forEach(btn => {
+    btn.onclick = () => {
+      const b = btn.dataset.copyBadge;
+      engineClipboard = { type: "engine", badge: b, data: deepClone(bs.engines[b] || []) };
+      updateClipBadge();
+      renderMain();
+      showToast(`Copied engine "${b}" (${engineClipboard.data.length} variant(s))`);
+    };
+  });
+
+  document.querySelectorAll("[data-paste-var]").forEach(btn => {
+    btn.onclick = () => {
+      if (!engineClipboard || engineClipboard.type !== "variant") return;
+      const b = btn.dataset.pasteVar;
+      bs.engines[b].push(deepClone(engineClipboard.data));
+      openVariants.add(`${b}::${bs.engines[b].length - 1}`);
+      setDirty(true);
+      renderMain();
+      showToast(`Pasted variant into "${b}"`);
+    };
+  });
+
   document.querySelectorAll("[data-rename-badge]").forEach(btn => {
     btn.onclick = () => {
       const oldB = btn.dataset.renameBadge;
@@ -1076,12 +1382,23 @@ function bindBodyStyle(gen, bs) {
       renderMain();
     };
   });
+  document.querySelectorAll("[data-copy-var]").forEach(btn => {
+    btn.onclick = (e) => {
+      e.stopPropagation();
+      const b = btn.dataset.copyVar;
+      const i = parseInt(btn.dataset.idx, 10);
+      engineClipboard = { type: "variant", badge: b, data: deepClone(bs.engines[b][i]) };
+      updateClipBadge();
+      renderMain();
+      showToast(`Copied variant: ${b} (${engineClipboard.data.hp || "?"} HP)`);
+    };
+  });
   document.querySelectorAll("[data-dup-var]").forEach(btn => {
     btn.onclick = (e) => {
       e.stopPropagation();
       const b = btn.dataset.dupVar;
       const i = parseInt(btn.dataset.idx, 10);
-      const copy = JSON.parse(JSON.stringify(bs.engines[b][i]));
+      const copy = deepClone(bs.engines[b][i]);
       bs.engines[b].splice(i + 1, 0, copy);
       openVariants.add(`${b}::${i + 1}`);
       setDirty(true);
@@ -1107,8 +1424,6 @@ function bindBodyStyle(gen, bs) {
         v[f] = el.value === "" ? null : parseInt(el.value, 10);
       } else if (f === "adBlue") {
         v[f] = el.value === "true" ? true : el.value === "false" ? false : null;
-      } else if (f === "facelift") {
-        v[f] = el.value === "true";
       } else {
         v[f] = el.value;
       }

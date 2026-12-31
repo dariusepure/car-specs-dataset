@@ -3,84 +3,90 @@
   "model": "City",
   "generations": {
     "Mk7 (2019+)": {
-      "manufacturingCountries": [
-        "Thailand",
-        "Japan",
-        "Turkey"
-      ],
-      "enginePosition": "Front",
-      "engineLayout": "Transverse",
-      "bodyStyles": [
+      "phases": [
         {
-          "type": "",
-          "name": "",
-          "numberOfDoors": "",
-          "numberOfSeats": "",
-          "dimensions": {
-            "length": "",
-            "width": "",
-            "height": "",
-            "wheelbase": "",
-            "bootSpace": ""
+          "name": "Pre-facelift",
+          "facelift": false,
+          "y0": "2019",
+          "y1": "",
+          "manufacturingCountries": [
+            "Thailand",
+            "Japan",
+            "Turkey"
+          ],
+          "enginePosition": "Front",
+          "engineLayout": "Transverse",
+          "safety": {
+            "airbags": [],
+            "euroncapStars": null,
+            "abs": true,
+            "esp": true,
+            "tractionControl": true,
+            "tpms": true,
+            "isofix": true,
+            "laneAssist": null,
+            "aeb": null,
+            "blindSpot": null,
+            "adaptiveCruise": null
           },
-          "chassis": {
-            "frontSuspension": "",
-            "rearSuspension": "",
-            "frontBrakes": "",
-            "rearBrakes": "",
-            "tires": []
-          },
-          "engines": {
-            "1.5 i-VTEC": [
-              {
-                "engineCode": [],
-                "hp": "121",
-                "kw": "89",
-                "cc": "1498",
-                "tq": "145",
-                "fuel": "Petrol",
-                "cylinderLayout": "Inline",
-                "numberOfCylinders": "4",
-                "valvesPerCylinder": null,
-                "valvetrain": "",
-                "aspiration": "",
-                "fsys": "",
-                "gearboxType": "CVT",
-                "gears": "",
-                "drv": "FWD",
-                "euro": "Euro 6",
-                "y0": "2019",
-                "y1": "",
-                "comb": "",
-                "city": "",
-                "hwy": "",
-                "co2": "",
-                "top": "",
-                "acc": "",
-                "tank": "",
-                "particulateFilter": "None",
-                "adBlue": false,
-                "facelift": false,
-                "faceliftName": "",
-                "weight": ""
+          "bodyStyles": [
+            {
+              "type": "",
+              "name": "",
+              "numberOfDoors": "",
+              "numberOfSeats": "",
+              "dimensions": {
+                "length": "",
+                "width": "",
+                "height": "",
+                "wheelbase": "",
+                "bootSpace": ""
+              },
+              "chassis": {
+                "frontSuspension": "",
+                "rearSuspension": "",
+                "frontBrakes": "",
+                "rearBrakes": "",
+                "tires": []
+              },
+              "engines": {
+                "1.5 i-VTEC": [
+                  {
+                    "engineCode": [],
+                    "hp": "121",
+                    "kw": "89",
+                    "cc": "1498",
+                    "tq": "145",
+                    "fuel": "Petrol",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": null,
+                    "valvetrain": "",
+                    "aspiration": "",
+                    "fsys": "",
+                    "gearboxType": "CVT",
+                    "gears": "",
+                    "drv": "FWD",
+                    "euro": "Euro 6",
+                    "y0": "2019",
+                    "y1": "",
+                    "comb": "",
+                    "city": "",
+                    "hwy": "",
+                    "co2": "",
+                    "top": "",
+                    "acc": "",
+                    "tank": "",
+                    "particulateFilter": "None",
+                    "adBlue": false,
+                    "weight": ""
+                  }
+                ]
               }
-            ]
-          }
+            }
+          ]
         }
-      ],
-      "safety": {
-        "airbags": [],
-        "euroncapStars": null,
-        "abs": true,
-        "esp": true,
-        "tractionControl": true,
-        "tpms": true,
-        "isofix": true,
-        "laneAssist": null,
-        "aeb": null,
-        "blindSpot": null,
-        "adaptiveCruise": null
-      }
+      ]
     }
   }
 }

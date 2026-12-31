@@ -16,7 +16,19 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
+LOGOS_DIR = os.path.join(ROOT_DIR, "logos")
 HTML_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "editor.html")
+
+
+def safe_logo_path(brand: str):
+    if not brand or any(sep in brand for sep in ("/", "\\", "..")):
+        return None
+    if not brand.endswith(".png"):
+        return None
+    path = os.path.abspath(os.path.join(LOGOS_DIR, brand))
+    if not path.startswith(os.path.abspath(LOGOS_DIR) + os.sep):
+        return None
+    return path
 
 
 def safe_car_path(brand: str, model: str):
@@ -69,6 +81,23 @@ class EditorHandler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+
+        if parsed.path.startswith("/logos/"):
+            fname = urllib.parse.unquote(parsed.path[len("/logos/"):])
+            lpath = safe_logo_path(fname)
+            if not lpath or not os.path.isfile(lpath):
+                self.send_response(404)
+                self.end_headers()
+                return
+            with open(lpath, "rb") as f:
+                body = f.read()
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "public, max-age=3600")
             self.end_headers()
             self.wfile.write(body)
             return
