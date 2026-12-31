@@ -3,6 +3,8 @@
   "model": "25",
   "generations": {
     "Mk2 (1988-1992)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -127,7 +127,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -348,6 +348,8 @@
       "y1": "1992"
     },
     "Mk1 (1984-1988)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -357,8 +359,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -470,7 +470,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",

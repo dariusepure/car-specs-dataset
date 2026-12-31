@@ -3,6 +3,8 @@
   "model": "ix55",
   "generations": {
     "Mk1 (2009-2012)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "South Korea"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -66,8 +66,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -96,8 +96,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",

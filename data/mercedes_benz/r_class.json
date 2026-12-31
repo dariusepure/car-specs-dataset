@@ -3,6 +3,8 @@
   "model": "R-Class",
   "generations": {
     "W251 (2005-2013)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -204,8 +204,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -270,8 +270,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -306,7 +306,7 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",

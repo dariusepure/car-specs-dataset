@@ -3,6 +3,8 @@
   "model": "Fiorino",
   "generations": {
     "Mk3 (2008+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Turkey",
             "Brazil"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -60,10 +60,10 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",

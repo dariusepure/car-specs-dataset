@@ -3,6 +3,8 @@
   "model": "107",
   "generations": {
     "Mk1 (2005-2014)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Czechia"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -262,8 +262,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -294,8 +294,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",

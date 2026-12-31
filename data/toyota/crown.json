@@ -3,6 +3,8 @@
   "model": "Crown",
   "generations": {
     "Mk2 (2023+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -105,7 +105,7 @@
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -136,8 +136,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -168,8 +168,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -201,6 +201,8 @@
       "y1": ""
     },
     "Mk1 (1979-1983)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -210,8 +212,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -259,7 +259,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "4",

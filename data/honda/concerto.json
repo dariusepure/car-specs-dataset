@@ -3,6 +3,8 @@
   "model": "Concerto",
   "generations": {
     "Mk1 (1990-1994)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "United Kingdom",
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -99,8 +99,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "SOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",

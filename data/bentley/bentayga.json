@@ -3,6 +3,8 @@
   "model": "Bentayga",
   "generations": {
     "Mk1 (2015+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "United Kingdom",
             "Slovakia"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -67,8 +67,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -255,8 +255,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "W",
                     "numberOfCylinders": "12",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",

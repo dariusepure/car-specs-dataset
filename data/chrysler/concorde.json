@@ -3,6 +3,8 @@
   "model": "Concorde",
   "generations": {
     "Mk2 (1998-2004)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -199,6 +199,8 @@
       "y1": "2004"
     },
     "Mk1 (1993-1998)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -208,8 +210,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

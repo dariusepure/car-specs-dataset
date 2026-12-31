@@ -3,6 +3,8 @@
   "model": "Camry",
   "generations": {
     "Mk8 (2025+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -58,10 +58,10 @@
                     "cc": "2494",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -88,10 +88,10 @@
                     "cc": "2494",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -123,6 +123,8 @@
       "y1": ""
     },
     "Mk7 (2015-2020)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -133,8 +135,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -193,9 +193,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "6",
@@ -225,8 +225,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -257,8 +257,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
@@ -287,8 +287,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
@@ -439,8 +439,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -564,6 +564,8 @@
       "y1": "2020"
     },
     "Mk6 (2007-2014)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -574,8 +576,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -628,9 +628,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -789,6 +789,8 @@
       "y1": "2014"
     },
     "Mk5 (2001-2008)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -799,8 +801,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1048,6 +1048,8 @@
       "y1": "2008"
     },
     "Mk4 (1997-2001)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1058,8 +1060,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1207,6 +1207,8 @@
       "y1": "2001"
     },
     "Mk3 (1992-1997)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1217,8 +1219,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1372,6 +1372,8 @@
       "y1": "1997"
     },
     "Mk2 (1987-1991)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1382,8 +1384,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1588,6 +1588,8 @@
       "y1": "1991"
     },
     "Mk1 (1983-1987)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1598,8 +1600,6 @@
             "Japan",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1647,7 +1647,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1711,7 +1711,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",

@@ -3,6 +3,8 @@
   "model": "Colorado",
   "generations": {
     "Mk4 (2024+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -92,6 +92,8 @@
       "y1": ""
     },
     "Mk3 (2015-2024)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -101,8 +103,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -149,7 +149,7 @@
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -179,7 +179,7 @@
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -395,6 +395,8 @@
       "y1": "2024"
     },
     "Mk2 (2009-2012)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -404,8 +406,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -575,8 +575,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -605,8 +605,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -638,6 +638,8 @@
       "y1": "2012"
     },
     "Mk1 (2003-2008)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -647,8 +649,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

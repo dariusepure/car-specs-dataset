@@ -3,6 +3,8 @@
   "model": "Picnic",
   "generations": {
     "Mk1": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -130,7 +130,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",

@@ -3,6 +3,8 @@
   "model": "124 Spider",
   "generations": {
     "Mk1 (2016-2019)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -59,10 +59,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "RWD",
@@ -89,10 +89,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "6",
                     "drv": "RWD",

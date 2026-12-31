@@ -3,6 +3,8 @@
   "model": "12",
   "generations": {
     "Mk1 (1969-1980)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -85,7 +85,7 @@
                     "hp": "50",
                     "kw": "37",
                     "cc": "1289",
-                    "tq": "9",
+                    "tq": "90",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",

@@ -3,6 +3,8 @@
   "model": "QX80",
   "generations": {
     "Mk2 (2022+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -131,7 +131,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",
                     "drv": "AWD",
@@ -161,7 +161,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",
                     "drv": "RWD",
@@ -191,6 +191,8 @@
       "y1": ""
     },
     "Mk1 (2015-2021)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -200,8 +202,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

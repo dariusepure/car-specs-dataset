@@ -3,6 +3,8 @@
   "model": "GLE",
   "generations": {
     "V167 (2018+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -170,8 +170,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -202,8 +202,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -234,8 +234,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -268,8 +268,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -332,8 +332,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -428,8 +428,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -460,8 +460,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -493,6 +493,8 @@
       "y1": ""
     },
     "W166 (2015-2019)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -502,8 +504,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -776,8 +776,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",

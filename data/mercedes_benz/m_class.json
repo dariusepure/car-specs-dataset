@@ -3,6 +3,8 @@
   "model": "M-Class",
   "generations": {
     "W164 (2005-2011)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "United States",
             "Austria"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -65,7 +65,7 @@
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "7",
                     "drv": "AWD",

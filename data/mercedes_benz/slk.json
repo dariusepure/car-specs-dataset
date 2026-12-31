@@ -3,6 +3,8 @@
   "model": "SLK",
   "generations": {
     "R172 (2011-2016)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -355,6 +355,8 @@
       "y1": "2016"
     },
     "R171 (2004-2011)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -364,8 +366,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -448,8 +448,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -478,8 +478,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -508,8 +508,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -802,7 +802,7 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",
@@ -832,7 +832,7 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",
@@ -893,6 +893,8 @@
       "y1": "2011"
     },
     "R170 (1996-2004)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -902,8 +904,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -994,8 +994,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -1024,8 +1024,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -1056,8 +1056,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -1086,8 +1086,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Supercharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",

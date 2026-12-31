@@ -3,6 +3,8 @@
   "model": "Colt",
   "generations": {
     "Mk5 (2024+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -14,8 +16,6 @@
             "Netherlands",
             "Turkey"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -156,6 +156,8 @@
       "y1": ""
     },
     "Mk4 (2004-2012)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -167,8 +169,6 @@
             "Netherlands",
             "Turkey"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -425,8 +425,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -455,8 +455,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -485,8 +485,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -549,8 +549,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -611,8 +611,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -671,8 +671,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -794,6 +794,8 @@
       "y1": "2012"
     },
     "Mk3 (1996-2004)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -805,8 +807,6 @@
             "Netherlands",
             "Turkey"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -861,7 +861,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "4",
@@ -891,7 +891,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -984,6 +984,8 @@
       "y1": "2004"
     },
     "Mk2 (1992-1996)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -995,8 +997,6 @@
             "Netherlands",
             "Turkey"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1055,9 +1055,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 3,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1182,6 +1182,8 @@
       "y1": "1996"
     },
     "Mk1 (1988-1992)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1193,8 +1195,6 @@
             "Netherlands",
             "Turkey"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1369,8 +1369,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -1399,8 +1399,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",

@@ -3,6 +3,8 @@
   "model": "Vel Satis",
   "generations": {
     "Mk1 (2002-2009)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -166,8 +166,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -198,8 +198,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -230,8 +230,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -324,8 +324,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
@@ -356,8 +356,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",

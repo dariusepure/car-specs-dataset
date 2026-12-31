@@ -3,6 +3,8 @@
   "model": "LHS",
   "generations": {
     "Mk2 (1999-2001)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -62,7 +62,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "4",
                     "drv": "FWD",

@@ -3,6 +3,8 @@
   "model": "Hummer EV",
   "generations": {
     "Mk1 (2021+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -54,10 +54,10 @@
                     "engineCode": [],
                     "hp": "",
                     "kw": "",
-                    "cc": "1398",
+                    "cc": "",
                     "tq": "",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "fuel": "Electric",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

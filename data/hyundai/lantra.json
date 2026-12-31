@@ -3,6 +3,8 @@
   "model": "Lantra",
   "generations": {
     "Mk2 (1998-2001)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "South Korea"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -125,7 +125,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -157,7 +157,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -220,6 +220,8 @@
       "y1": "2001"
     },
     "Mk1 (1991-1998)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -229,8 +231,6 @@
           "manufacturingCountries": [
             "South Korea"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -567,7 +567,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -599,7 +599,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",

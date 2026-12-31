@@ -3,6 +3,8 @@
   "model": "Cortina",
   "generations": {
     "Mk4 (1976-1979)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -156,6 +156,8 @@
       "y1": "1979"
     },
     "Mk3 (1970-1976)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -165,8 +167,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -316,6 +316,8 @@
       "y1": "1976"
     },
     "Mk2 (1966-1970)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -325,8 +327,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -437,6 +437,8 @@
       "y1": "1970"
     },
     "Mk1 (1962-1966)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -446,8 +448,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -525,8 +525,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",

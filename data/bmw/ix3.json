@@ -3,6 +3,8 @@
   "model": "iX3",
   "generations": {
     "Mk1 (2020+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,7 +64,7 @@
                     "cc": "",
                     "tq": "400",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

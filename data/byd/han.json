@@ -3,6 +3,8 @@
   "model": "Han",
   "generations": {
     "Mk1 (2020+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -57,7 +57,7 @@
                     "cc": "",
                     "tq": "700",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

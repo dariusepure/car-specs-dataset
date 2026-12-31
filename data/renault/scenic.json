@@ -3,6 +3,8 @@
   "model": "Scenic",
   "generations": {
     "Mk5 (2023+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -57,7 +57,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -89,7 +89,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -124,6 +124,8 @@
       "y1": ""
     },
     "Mk4 (2016-2023)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -133,8 +135,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -187,8 +187,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -217,8 +217,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -538,6 +538,8 @@
       "y1": "2023"
     },
     "Mk3 (2009-2016)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -547,8 +549,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -649,8 +649,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -679,8 +679,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -709,8 +709,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -1033,7 +1033,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -1131,9 +1131,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -1161,9 +1161,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -1260,6 +1260,8 @@
       "y1": "2016"
     },
     "Mk2 (2003-2009)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1269,8 +1271,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -1320,7 +1320,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1420,7 +1420,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "4",
@@ -1452,7 +1452,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1615,6 +1615,8 @@
       "y1": "2009"
     },
     "Mk1 (1996-2003)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1624,8 +1626,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1688,7 +1688,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1752,8 +1752,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -1788,7 +1788,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1888,7 +1888,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -1920,7 +1920,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",

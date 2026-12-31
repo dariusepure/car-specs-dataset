@@ -3,6 +3,8 @@
   "model": "Challenger",
   "generations": {
     "Mk4 (2023+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -105,6 +105,8 @@
       "y1": ""
     },
     "Mk3 (2015-2023)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -114,8 +116,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -177,7 +177,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
                     "drv": "RWD",
@@ -423,7 +423,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "RWD",
@@ -453,7 +453,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
                     "drv": "RWD",
@@ -483,6 +483,8 @@
       "y1": "2023"
     },
     "Mk2 (2008-2015)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -492,8 +494,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -899,6 +899,8 @@
       "y1": "2015"
     },
     "Mk1 (1970-2008)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -908,8 +910,6 @@
           "manufacturingCountries": [
             "Canada"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

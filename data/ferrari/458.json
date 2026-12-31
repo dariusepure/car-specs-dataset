@@ -3,6 +3,8 @@
   "model": "458",
   "generations": {
     "Mk1 (2009+)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Italy"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -178,7 +178,7 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "7",

@@ -3,6 +3,8 @@
   "model": "C-HR",
   "generations": {
     "Mk3 (2024+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Turkey",
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,7 +64,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -94,9 +94,9 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -124,9 +124,9 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -157,6 +157,8 @@
       "y1": ""
     },
     "Mk2 (2020-2024)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -167,8 +169,6 @@
             "Turkey",
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -218,7 +218,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -250,7 +250,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -284,7 +284,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -346,8 +346,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
@@ -378,9 +378,9 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Direct Injection",
                     "gearboxType": "CVT",
                     "gears": "",
@@ -411,6 +411,8 @@
       "y1": "2024"
     },
     "Mk1 (2016-2019)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -421,8 +423,6 @@
             "Turkey",
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": 5,
@@ -538,7 +538,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",

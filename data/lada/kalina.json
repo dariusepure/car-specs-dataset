@@ -3,6 +3,8 @@
   "model": "Kalina",
   "generations": {
     "Mk1 (2006+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Russia"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -136,8 +136,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",

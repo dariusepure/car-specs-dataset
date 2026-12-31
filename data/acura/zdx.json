@@ -3,6 +3,8 @@
   "model": "ZDX",
   "generations": {
     "Mk2 (2024+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -71,7 +71,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -103,7 +103,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -138,6 +138,8 @@
       "y1": ""
     },
     "Mk1 (2009-2013)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -148,8 +150,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -202,9 +202,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "6",

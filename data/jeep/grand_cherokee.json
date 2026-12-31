@@ -3,6 +3,8 @@
   "model": "Grand Cherokee",
   "generations": {
     "Mk5 (2018+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -231,7 +231,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
                     "drv": "AWD",
@@ -293,6 +293,8 @@
       "y1": ""
     },
     "Mk4 (2010-2019)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -302,8 +304,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -370,7 +370,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -400,7 +400,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -494,7 +494,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -524,7 +524,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -803,6 +803,8 @@
       "y1": "2019"
     },
     "Mk3 (2003-2010)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -812,8 +814,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -880,7 +880,7 @@
                     "numberOfCylinders": "5",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -912,7 +912,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -1133,6 +1133,8 @@
       "y1": "2010"
     },
     "Mk2 (1999-2003)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1142,8 +1144,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1204,7 +1204,7 @@
                     "numberOfCylinders": "5",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -1236,7 +1236,7 @@
                     "numberOfCylinders": "5",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Automatic",
                     "gears": "4",
@@ -1391,6 +1391,8 @@
       "y1": "2003"
     },
     "Mk1 (1993-1999)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1400,8 +1402,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1462,7 +1462,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Automatic",
                     "gears": "4",

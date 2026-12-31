@@ -3,6 +3,8 @@
   "model": "Escalade",
   "generations": {
     "Mk5 (2025+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -57,7 +57,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -92,6 +92,8 @@
       "y1": ""
     },
     "Mk4 (2020-2025)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -101,8 +103,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -149,7 +149,7 @@
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -179,7 +179,7 @@
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -210,8 +210,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -240,8 +240,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -270,8 +270,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -300,8 +300,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -330,8 +330,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -363,6 +363,8 @@
       "y1": "2025"
     },
     "Mk3 (2014-2020)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -372,8 +374,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -579,6 +579,8 @@
       "y1": "2020"
     },
     "Mk2 (2006-2013)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -588,8 +590,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -730,6 +730,8 @@
       "y1": "2013"
     },
     "Mk1 (2000-2006)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -739,8 +741,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

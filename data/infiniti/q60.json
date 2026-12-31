@@ -3,6 +3,8 @@
   "model": "Q60",
   "generations": {
     "Mk1 (2013+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -538,7 +538,7 @@
                     "cc": "3696",
                     "tq": "370",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

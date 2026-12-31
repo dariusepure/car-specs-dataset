@@ -3,6 +3,8 @@
   "model": "H1",
   "generations": {
     "Mk1 (1992-2006)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -61,8 +61,8 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Automatic",
                     "gears": "4",
                     "drv": "AWD",
@@ -91,7 +91,7 @@
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Automatic",
                     "gears": "4",

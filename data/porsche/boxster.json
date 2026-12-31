@@ -3,6 +3,8 @@
   "model": "Boxster",
   "generations": {
     "Mk3 (2016+)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -72,8 +72,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Boxer",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -105,6 +105,8 @@
       "y1": ""
     },
     "Mk2 (2009-2016)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -114,8 +116,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -334,8 +334,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Boxer",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -364,8 +364,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Boxer",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "DCT",
@@ -394,8 +394,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Boxer",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -427,6 +427,8 @@
       "y1": "2016"
     },
     "Mk1 (1996-2009)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -437,8 +439,6 @@
             "Germany",
             "Finland"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

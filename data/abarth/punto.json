@@ -3,6 +3,8 @@
   "model": "Punto",
   "generations": {
     "Evo (2010-2015)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Italy"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -59,10 +59,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
@@ -89,10 +89,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
@@ -122,6 +122,8 @@
       "y1": "2015"
     },
     "Grande Punto (2007-2010)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -131,8 +133,6 @@
           "manufacturingCountries": [
             "Italy"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -178,10 +178,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
@@ -208,10 +208,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",

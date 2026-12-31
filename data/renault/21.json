@@ -3,6 +3,8 @@
   "model": "21",
   "generations": {
     "Mk1 (1986-1994)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -70,7 +70,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Single Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -166,7 +166,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "4",
@@ -198,7 +198,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -232,7 +232,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -450,7 +450,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -480,7 +480,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -512,7 +512,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",

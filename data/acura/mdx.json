@@ -3,6 +3,8 @@
   "model": "MDX",
   "generations": {
     "Mk4 (2022+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -69,7 +69,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "10",
@@ -99,7 +99,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "10",
@@ -130,6 +130,8 @@
       "y1": ""
     },
     "Mk3 (2016-2021)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -140,8 +142,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -256,7 +256,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "9",
@@ -286,7 +286,7 @@
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "9",
@@ -377,6 +377,8 @@
       "y1": "2021"
     },
     "Mk2 (2010-2013)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -387,8 +389,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -542,6 +542,8 @@
       "y1": "2013"
     },
     "Mk1 (2001-2009)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -552,8 +554,6 @@
             "Canada",
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

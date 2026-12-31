@@ -3,6 +3,8 @@
   "model": "Solenza",
   "generations": {
     "Mk1 (2003-2005)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Romania"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -70,7 +70,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -104,8 +104,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",

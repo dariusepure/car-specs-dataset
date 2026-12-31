@@ -3,6 +3,8 @@
   "model": "S90",
   "generations": {
     "Mk2 (2016+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Sweden",
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -103,7 +103,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -135,7 +135,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -169,7 +169,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -299,7 +299,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -525,8 +525,8 @@
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -558,6 +558,8 @@
       "y1": ""
     },
     "Mk1 (1997-1998)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -568,8 +570,6 @@
             "Sweden",
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -615,8 +615,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -645,8 +645,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",

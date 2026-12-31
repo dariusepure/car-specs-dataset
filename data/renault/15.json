@@ -3,6 +3,8 @@
   "model": "15",
   "generations": {
     "Mk1 (1971-1979)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -63,8 +63,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Carburetor",
                     "gearboxType": "Manual",
                     "gears": "4",
                     "drv": "FWD",

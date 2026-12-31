@@ -3,6 +3,8 @@
   "model": "Vigor",
   "generations": {
     "Mk1 (1991-1994)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -62,7 +62,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
-                    "fsys": "",
+                    "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",

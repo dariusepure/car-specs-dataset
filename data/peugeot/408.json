@@ -3,6 +3,8 @@
   "model": "408",
   "generations": {
     "Mk2 (2022+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "France",
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -79,12 +79,12 @@
                     "cc": "1598",
                     "tq": "250",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
                     "drv": "FWD",
@@ -113,12 +113,12 @@
                     "cc": "1598",
                     "tq": "250",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
                     "drv": "FWD",
@@ -147,8 +147,8 @@
                     "cc": "1199",
                     "tq": "250",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
@@ -182,6 +182,8 @@
       "y1": ""
     },
     "Mk1 (2010-2014)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -192,8 +194,6 @@
             "France",
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

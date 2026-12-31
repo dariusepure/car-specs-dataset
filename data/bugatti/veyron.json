@@ -3,6 +3,8 @@
   "model": "Veyron",
   "generations": {
     "Mk2 (2009-2015)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -100,7 +100,7 @@
                     "cc": "7993",
                     "tq": "1500",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "W",
                     "numberOfCylinders": "16",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -135,6 +135,8 @@
       "y1": "2015"
     },
     "Mk1 (2005-2010)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -144,8 +146,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

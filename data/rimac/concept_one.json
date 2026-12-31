@@ -3,6 +3,8 @@
   "model": "Concept One",
   "generations": {
     "Mk1 (2013-2016)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Croatia"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -57,7 +57,7 @@
                     "cc": "",
                     "tq": "1600",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

@@ -3,6 +3,8 @@
   "model": "Regal",
   "generations": {
     "Mk4 (2017+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -14,8 +16,6 @@
             "Canada",
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -186,6 +186,8 @@
       "y1": ""
     },
     "Mk3 (2010-2017)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -197,8 +199,6 @@
             "Canada",
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -447,7 +447,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "6",
@@ -510,6 +510,8 @@
       "y1": "2017"
     },
     "Mk2 (1997-2004)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -521,8 +523,6 @@
             "Canada",
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -646,6 +646,8 @@
       "y1": "2004"
     },
     "Mk1 (1988-1996)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -657,8 +659,6 @@
             "Canada",
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

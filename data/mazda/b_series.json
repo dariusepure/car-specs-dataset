@@ -3,6 +3,8 @@
   "model": "B-Series",
   "generations": {
     "B2500 (1999-2006)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -14,8 +16,6 @@
             "United States",
             "Thailand"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -63,8 +63,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "AWD",

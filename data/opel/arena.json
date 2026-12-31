@@ -3,6 +3,8 @@
   "model": "Arena",
   "generations": {
     "Mk1 (1997-2001)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -63,8 +63,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Naturally Aspirated",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",

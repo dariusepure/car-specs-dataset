@@ -3,6 +3,8 @@
   "model": "Fortwo",
   "generations": {
     "Mk2 (2010+)": {
+      "enginePosition": "Rear",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Rear",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -258,11 +258,11 @@
                     "cc": "999",
                     "tq": "146",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "AMT",
                     "gears": "5",
@@ -546,7 +546,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -634,7 +634,7 @@
                     "cc": "",
                     "tq": "160",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -669,6 +669,8 @@
       "y1": ""
     },
     "Mk1 (2003-2011)": {
+      "enginePosition": "Rear",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -678,8 +680,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Rear",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1128,7 +1128,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "5",
@@ -1158,7 +1158,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "",
                     "gears": "5",
@@ -1218,7 +1218,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",

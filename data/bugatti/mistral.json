@@ -3,6 +3,8 @@
   "model": "Mistral",
   "generations": {
     "Mk1 (2022+)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -61,8 +61,8 @@
                     "numberOfCylinders": "16",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Direct Injection",
                     "gearboxType": "",
                     "gears": "",
                     "drv": "",

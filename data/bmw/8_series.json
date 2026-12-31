@@ -3,6 +3,8 @@
   "model": "8 Series",
   "generations": {
     "G14/G15/G16 (2018+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -146,12 +146,12 @@
                     "cc": "2993",
                     "tq": "",
                     "fuel": "Diesel",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
                     "gearboxType": "",
                     "gears": "",
                     "drv": "",
@@ -180,8 +180,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "",
                     "gearboxType": "",
@@ -302,10 +302,10 @@
                     "cc": "2998",
                     "tq": "",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "",
                     "gearboxType": "",
@@ -336,8 +336,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -366,8 +366,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "8",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -399,6 +399,8 @@
       "y1": ""
     },
     "E31 (1989-1999)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -408,8 +410,6 @@
           "manufacturingCountries": [
             "Germany"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

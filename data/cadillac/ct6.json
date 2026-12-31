@@ -3,6 +3,8 @@
   "model": "CT6",
   "generations": {
     "Mk1 (2016+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -186,7 +186,7 @@
                     "tq": "",
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
-                    "numberOfCylinders": "",
+                    "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "Turbocharged",

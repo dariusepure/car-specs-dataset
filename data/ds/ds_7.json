@@ -3,6 +3,8 @@
   "model": "DS 7",
   "generations": {
     "Mk2 (2022+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -57,8 +57,8 @@
                     "cc": "1398",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -89,8 +89,8 @@
                     "cc": "1199",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -124,6 +124,8 @@
       "y1": ""
     },
     "Mk1 (2017-2022)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -133,8 +135,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -191,7 +191,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -223,7 +223,7 @@
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",
@@ -387,8 +387,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -455,7 +455,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
                     "gears": "8",

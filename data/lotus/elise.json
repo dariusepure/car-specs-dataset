@@ -3,6 +3,8 @@
   "model": "Elise",
   "generations": {
     "Mk4 (2016+)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -105,6 +105,8 @@
       "y1": ""
     },
     "Mk3 (2008-2016)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -114,8 +116,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -238,7 +238,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -395,6 +395,8 @@
       "y1": "2016"
     },
     "Mk2 (2001-2008)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -404,8 +406,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -580,7 +580,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -611,6 +611,8 @@
       "y1": "2008"
     },
     "Mk1 (1997-2001)": {
+      "enginePosition": "Middle",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -620,8 +622,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Middle",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

@@ -3,6 +3,8 @@
   "model": "A310",
   "generations": {
     "Mk1 (1971-1984)": {
+      "enginePosition": "Rear",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "France"
           ],
-          "enginePosition": "Rear",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

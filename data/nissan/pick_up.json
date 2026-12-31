@@ -3,6 +3,8 @@
   "model": "Pick Up",
   "generations": {
     "D22 (1998-2005)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Spain",
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -62,8 +62,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "AWD",

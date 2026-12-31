@@ -3,6 +3,8 @@
   "model": "One",
   "generations": {
     "F56 (2014+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,7 +64,7 @@
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",

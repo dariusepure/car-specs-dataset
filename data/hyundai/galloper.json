@@ -3,6 +3,8 @@
   "model": "Galloper",
   "generations": {
     "Mk2 (1998-2003)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "South Korea"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -61,8 +61,8 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
-                    "fsys": "",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Injection Pump",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "AWD",

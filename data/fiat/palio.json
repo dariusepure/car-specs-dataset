@@ -3,6 +3,8 @@
   "model": "Palio",
   "generations": {
     "Mk1 (2011-2019)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Italy"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -82,10 +82,10 @@
                     "cc": "1368",
                     "tq": "122",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -148,8 +148,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -178,7 +178,7 @@
                     "cc": "1598",
                     "tq": "159",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -210,7 +210,7 @@
                     "cc": "1598",
                     "tq": "159",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

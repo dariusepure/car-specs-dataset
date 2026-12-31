@@ -3,6 +3,8 @@
   "model": "Blazer",
   "generations": {
     "Mk2 (2019+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,7 +64,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -220,7 +220,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -314,8 +314,8 @@
                     "cc": "3600",
                     "tq": "366",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -344,8 +344,8 @@
                     "cc": "3600",
                     "tq": "366",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -376,7 +376,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -408,7 +408,7 @@
                     "cc": "",
                     "tq": "",
                     "fuel": "Electric",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Electric",
                     "numberOfCylinders": "",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -443,6 +443,8 @@
       "y1": ""
     },
     "Mk1 (1995-2005)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -452,8 +454,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

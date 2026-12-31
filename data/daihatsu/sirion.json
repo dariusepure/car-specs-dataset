@@ -3,6 +3,8 @@
   "model": "Sirion",
   "generations": {
     "Mk3 (2010+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,7 +64,7 @@
                     "cc": "998",
                     "tq": "94",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -99,6 +99,8 @@
       "y1": ""
     },
     "Mk2 (2005-2008)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -108,8 +110,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -233,6 +233,8 @@
       "y1": "2008"
     },
     "Mk1 (1998-2004)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -242,8 +244,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

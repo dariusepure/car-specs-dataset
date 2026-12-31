@@ -3,6 +3,8 @@
   "model": "Express",
   "generations": {
     "Mk1 (2021+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Morocco"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -71,7 +71,7 @@
                     "valvesPerCylinder": 2,
                     "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",

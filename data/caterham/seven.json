@@ -3,6 +3,8 @@
   "model": "Seven",
   "generations": {
     "Mk1 (2013+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United Kingdom"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -89,7 +89,7 @@
                     "cc": "1998",
                     "tq": "297",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",

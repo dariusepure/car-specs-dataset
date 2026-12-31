@@ -3,6 +3,8 @@
   "model": "Swift",
   "generations": {
     "Mk6 (2021+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -13,8 +15,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -58,8 +58,8 @@
                     "cc": "1200",
                     "tq": "107",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -125,6 +125,8 @@
       "y1": ""
     },
     "Mk5 (2014-2020)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -135,8 +137,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -634,6 +634,8 @@
       "y1": "2020"
     },
     "Mk4 (2010-2014)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -644,8 +646,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -831,6 +831,8 @@
       "y1": "2014"
     },
     "Mk3 (2005-2009)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -841,8 +843,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -909,7 +909,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -939,7 +939,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "4",
@@ -1156,6 +1156,8 @@
       "y1": "2009"
     },
     "Mk2 (1996-2003)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1166,8 +1168,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -1338,6 +1338,8 @@
       "y1": "2003"
     },
     "Mk1 (1991-1996)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -1348,8 +1350,6 @@
             "Japan",
             "Hungary"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

@@ -3,6 +3,8 @@
   "model": "DS 9",
   "generations": {
     "Mk1 (2020+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Transverse",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "China"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Transverse",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -96,10 +96,10 @@
                     "cc": "1598",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -126,10 +126,10 @@
                     "cc": "1598",
                     "tq": "",
                     "fuel": "Hybrid",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",
@@ -158,10 +158,10 @@
                     "cc": "1199",
                     "tq": "",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "3",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Automatic",

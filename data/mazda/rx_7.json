@@ -3,6 +3,8 @@
   "model": "RX-7",
   "generations": {
     "Mk3 (1992+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,8 +64,8 @@
                     "cc": "2616",
                     "tq": "296",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -94,8 +94,8 @@
                     "cc": "2616",
                     "tq": "296",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -124,8 +124,8 @@
                     "cc": "2616",
                     "tq": "296",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -159,6 +159,8 @@
       "y1": ""
     },
     "Mk2 (1985-1992)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -168,8 +170,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -213,8 +213,8 @@
                     "cc": "2354",
                     "tq": "183",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -243,8 +243,8 @@
                     "cc": "2354",
                     "tq": "245",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -278,6 +278,8 @@
       "y1": "1992"
     },
     "Mk1 (1978-1985)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -287,8 +289,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -332,8 +332,8 @@
                     "cc": "2292",
                     "tq": "144",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "Naturally Aspirated",
@@ -362,8 +362,8 @@
                     "cc": "2292",
                     "tq": "152",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "Naturally Aspirated",

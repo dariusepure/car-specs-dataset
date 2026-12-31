@@ -3,6 +3,8 @@
   "model": "Savana",
   "generations": {
     "Mk3 (2013+)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -57,7 +57,7 @@
                     "cc": "4293",
                     "tq": "353",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -89,7 +89,7 @@
                     "cc": "4752",
                     "tq": "400",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -119,7 +119,7 @@
                     "cc": "4752",
                     "tq": "353",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -151,7 +151,7 @@
                     "cc": "4293",
                     "tq": "353",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -181,7 +181,7 @@
                     "cc": "4293",
                     "tq": "353",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "6",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -213,7 +213,7 @@
                     "cc": "5998",
                     "tq": "434",
                     "fuel": "CNG",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -243,7 +243,7 @@
                     "cc": "5965",
                     "tq": "506",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -273,7 +273,7 @@
                     "cc": "5965",
                     "tq": "506",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -303,7 +303,7 @@
                     "cc": "5998",
                     "tq": "506",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
@@ -335,11 +335,11 @@
                     "cc": "6554",
                     "tq": "712",
                     "fuel": "Diesel",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
                     "gears": "6",
@@ -365,11 +365,11 @@
                     "cc": "6554",
                     "tq": "712",
                     "fuel": "Diesel",
-                    "cylinderLayout": "",
+                    "cylinderLayout": "V",
                     "numberOfCylinders": "8",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
-                    "aspiration": "",
+                    "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
                     "gears": "6",
@@ -400,6 +400,8 @@
       "y1": ""
     },
     "Mk2 (2003-2007)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -409,8 +411,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -489,6 +489,8 @@
       "y1": "2007"
     },
     "Mk1 (1995-2002)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -498,8 +500,6 @@
           "manufacturingCountries": [
             "United States"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,

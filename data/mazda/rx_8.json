@@ -3,6 +3,8 @@
   "model": "RX-8",
   "generations": {
     "Mk2 (2008-2012)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -12,8 +14,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -64,8 +64,8 @@
                     "cc": "1308",
                     "tq": "216",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -94,8 +94,8 @@
                     "cc": "1308",
                     "tq": "216",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -129,6 +129,8 @@
       "y1": "2012"
     },
     "Mk1 (2003-2008)": {
+      "enginePosition": "Front",
+      "engineLayout": "Longitudinal",
       "phases": [
         {
           "name": "Pre-facelift",
@@ -138,8 +140,6 @@
           "manufacturingCountries": [
             "Japan"
           ],
-          "enginePosition": "Front",
-          "engineLayout": "Longitudinal",
           "safety": {
             "airbags": [],
             "euroncapStars": null,
@@ -190,8 +190,8 @@
                     "cc": "1304",
                     "tq": "298",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
@@ -220,8 +220,8 @@
                     "cc": "1304",
                     "tq": "212",
                     "fuel": "Petrol",
-                    "cylinderLayout": "",
-                    "numberOfCylinders": "",
+                    "cylinderLayout": "Rotary",
+                    "numberOfCylinders": "2",
                     "valvesPerCylinder": null,
                     "valvetrain": "",
                     "aspiration": "",
