@@ -2,7 +2,7 @@
   "brand": "nissan",
   "model": "Cube",
   "generations": {
-    "Mk1 (2009+)": {
+    "Mk1 (2009-2019)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2009",
-          "y1": "",
+          "y1": "2019",
           "manufacturingCountries": [
             "Japan"
           ],
@@ -68,14 +68,14 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2019",
                     "comb": "5.8",
                     "city": "",
                     "hwy": "",
@@ -98,14 +98,14 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
                     "drv": "AWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2019",
                     "comb": "6.4",
                     "city": "",
                     "hwy": "",
@@ -126,16 +126,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "CVT",
                     "gears": "",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2019",
                     "comb": "6",
                     "city": "",
                     "hwy": "",
@@ -167,7 +167,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2019",
                     "comb": "6.6",
                     "city": "8.3",
                     "hwy": "5.6",
@@ -197,7 +197,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2019",
                     "comb": "6.6",
                     "city": "8.8",
                     "hwy": "5.9",
@@ -212,13 +212,13 @@
                 ]
               },
               "y0": "2009",
-              "y1": ""
+              "y1": "2019"
             }
           ]
         }
       ],
       "y0": "2009",
-      "y1": ""
+      "y1": "2019"
     }
   }
 }

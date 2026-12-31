@@ -2,7 +2,7 @@
   "brand": "fiat",
   "model": "Coupe",
   "generations": {
-    "Mk1 (1994+)": {
+    "Mk1 (1994-2000)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1994",
-          "y1": "",
+          "y1": "2000",
           "manufacturingCountries": [
             "Italy"
           ],
@@ -74,14 +74,14 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1994",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "8.6",
                     "city": "11.9",
                     "hwy": "6.8",
@@ -104,8 +104,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -113,7 +113,7 @@
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1994",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "9.7",
                     "city": "",
                     "hwy": "",
@@ -134,8 +134,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "5",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -143,7 +143,7 @@
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1994",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "10.1",
                     "city": "14.4",
                     "hwy": "7.6",
@@ -166,16 +166,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1994",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "9",
                     "city": "",
                     "hwy": "",
@@ -196,16 +196,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "5",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1994",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "9.8",
                     "city": "14",
                     "hwy": "7.3",
@@ -220,13 +220,13 @@
                 ]
               },
               "y0": "1994",
-              "y1": ""
+              "y1": "2000"
             }
           ]
         }
       ],
       "y0": "1994",
-      "y1": ""
+      "y1": "2000"
     }
   }
 }

@@ -2,7 +2,7 @@
   "brand": "renault",
   "model": "11",
   "generations": {
-    "Mk1 (1983+)": {
+    "Mk1 (1983-1989)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1983",
-          "y1": "",
+          "y1": "1989",
           "manufacturingCountries": [
             "France"
           ],
@@ -61,8 +61,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -93,8 +93,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -125,10 +125,10 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Turbocharged",
-                    "fsys": "Multi Point Injection",
+                    "fsys": "Carburetor",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
@@ -157,8 +157,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -187,8 +187,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -217,8 +217,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -226,7 +226,7 @@
                     "drv": "FWD",
                     "euro": "Non-Euro",
                     "y0": "1983",
-                    "y1": "",
+                    "y1": "1989",
                     "comb": "7",
                     "city": "8.8",
                     "hwy": "7.1",
@@ -249,8 +249,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Injection Pump",
                     "gearboxType": "Manual",
@@ -307,13 +307,13 @@
                 ]
               },
               "y0": "1983",
-              "y1": ""
+              "y1": "1989"
             }
           ]
         }
       ],
       "y0": "1983",
-      "y1": ""
+      "y1": "1989"
     }
   }
 }

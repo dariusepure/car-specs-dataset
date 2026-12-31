@@ -2,7 +2,7 @@
   "brand": "dacia",
   "model": "1100",
   "generations": {
-    "Mk1 (1968+)": {
+    "Mk1 (1968-1971)": {
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1968",
-          "y1": "",
+          "y1": "1971",
           "manufacturingCountries": [
             "Romania"
           ],
@@ -61,8 +61,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -70,7 +70,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1968",
-                    "y1": "",
+                    "y1": "1971",
                     "comb": "6.8",
                     "city": "7.5",
                     "hwy": "6.1",
@@ -93,8 +93,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -102,7 +102,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1968",
-                    "y1": "",
+                    "y1": "1971",
                     "comb": "7",
                     "city": "8.2",
                     "hwy": "6.6",
@@ -117,13 +117,13 @@
                 ]
               },
               "y0": "1968",
-              "y1": ""
+              "y1": "1971"
             }
           ]
         }
       ],
       "y0": "1968",
-      "y1": ""
+      "y1": "1971"
     }
   }
 }

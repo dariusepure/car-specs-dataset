@@ -2,7 +2,7 @@
   "brand": "dacia",
   "model": "500 Lăstun",
   "generations": {
-    "Mk1 (1985+)": {
+    "Mk1 (1985-1991)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1985",
-          "y1": "",
+          "y1": "1991",
           "manufacturingCountries": [
             "Romania"
           ],
@@ -59,8 +59,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "2",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -68,7 +68,7 @@
                     "drv": "FWD",
                     "euro": "Non-Euro",
                     "y0": "1985",
-                    "y1": "",
+                    "y1": "1991",
                     "comb": "3.3",
                     "city": "",
                     "hwy": "",
@@ -83,13 +83,13 @@
                 ]
               },
               "y0": "1985",
-              "y1": ""
+              "y1": "1991"
             }
           ]
         }
       ],
       "y0": "1985",
-      "y1": ""
+      "y1": "1991"
     }
   }
 }

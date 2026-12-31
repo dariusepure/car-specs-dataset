@@ -2,7 +2,7 @@
   "brand": "ford",
   "model": "B-Max",
   "generations": {
-    "Mk1 (2012+)": {
+    "Mk1 (2012-2017)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2012",
-          "y1": "",
+          "y1": "2017",
           "manufacturingCountries": [
             "Romania"
           ],
@@ -65,10 +65,10 @@
                 "1.0 EcoBoost": [
                   {
                     "engineCode": [],
-                    "hp": "101",
+                    "hp": "100",
                     "kw": "74",
                     "cc": "999",
-                    "tq": "169",
+                    "tq": "170",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "3",
@@ -81,7 +81,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "4.9",
                     "city": "6",
                     "hwy": "4.3",
@@ -111,7 +111,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "4.9",
                     "city": "6",
                     "hwy": "4.3",
@@ -134,16 +134,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "6",
                     "city": "7.8",
                     "hwy": "4.9",
@@ -175,7 +175,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "4.1",
                     "city": "4.8",
                     "hwy": "3.8",
@@ -225,21 +225,21 @@
                     "engineCode": [],
                     "hp": "105",
                     "kw": "77",
-                    "cc": "1388",
+                    "cc": "1596",
                     "tq": "150",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Automatic",
                     "gears": "6",
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "6.4",
                     "city": "8.7",
                     "hwy": "5.1",
@@ -271,7 +271,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2012",
-                    "y1": "",
+                    "y1": "2017",
                     "comb": "4",
                     "city": "4.7",
                     "hwy": "3.6",
@@ -286,13 +286,13 @@
                 ]
               },
               "y0": "2012",
-              "y1": ""
+              "y1": "2017"
             }
           ]
         }
       ],
       "y0": "2012",
-      "y1": ""
+      "y1": "2017"
     }
   }
 }

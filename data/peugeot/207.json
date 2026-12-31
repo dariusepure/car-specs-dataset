@@ -2,7 +2,7 @@
   "brand": "peugeot",
   "model": "207",
   "generations": {
-    "Mk1 (2006+)": {
+    "Mk1 (2006-2015)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2006",
-          "y1": "",
+          "y1": "2015",
           "manufacturingCountries": [
             "France",
             "Spain",
@@ -87,7 +87,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -110,21 +110,21 @@
                     "engineCode": [],
                     "hp": "95",
                     "kw": "70",
-                    "cc": "1360",
+                    "cc": "1397",
                     "tq": "136",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "6.3",
                     "city": "8.2",
                     "hwy": "5.2",
@@ -281,9 +281,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -322,7 +322,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "6.5",
                     "city": "8.8",
                     "hwy": "5.3",
@@ -340,7 +340,7 @@
                     "engineCode": [
                       "DV6TED4"
                     ],
-                    "hp": "109",
+                    "hp": "110",
                     "kw": "80",
                     "cc": "1560",
                     "tq": "240",
@@ -356,7 +356,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "5",
                     "city": "6.1",
                     "hwy": "4.4",
@@ -372,7 +372,7 @@
                     "engineCode": [
                       "TU5JP4"
                     ],
-                    "hp": "109",
+                    "hp": "110",
                     "kw": "80",
                     "cc": "1587",
                     "tq": "147",
@@ -582,7 +582,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2007",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "5",
                     "city": "6.1",
                     "hwy": "4.4",
@@ -598,7 +598,7 @@
                     "engineCode": [
                       "DV6TED4"
                     ],
-                    "hp": "109",
+                    "hp": "110",
                     "kw": "80",
                     "cc": "1560",
                     "tq": "240",
@@ -764,7 +764,7 @@
                     "engineCode": [
                       "DV6TED4"
                     ],
-                    "hp": "109",
+                    "hp": "110",
                     "kw": "80",
                     "cc": "1560",
                     "tq": "240",
@@ -829,7 +829,7 @@
                 ]
               },
               "y0": "2006",
-              "y1": ""
+              "y1": "2015"
             }
           ]
         },
@@ -837,7 +837,7 @@
           "name": "Facelift",
           "facelift": true,
           "y0": "2009",
-          "y1": "",
+          "y1": "2015",
           "manufacturingCountries": [
             "France",
             "Spain",
@@ -989,7 +989,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "6.4",
                     "city": "8.7",
                     "hwy": "4.9",
@@ -1217,7 +1217,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2009",
-                    "y1": "",
+                    "y1": "2015",
                     "comb": "7",
                     "city": "9.3",
                     "hwy": "5.6",
@@ -1298,13 +1298,13 @@
                 ]
               },
               "y0": "2009",
-              "y1": ""
+              "y1": "2015"
             }
           ]
         }
       ],
       "y0": "2006",
-      "y1": ""
+      "y1": "2015"
     }
   }
 }

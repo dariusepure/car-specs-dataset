@@ -2,7 +2,7 @@
   "brand": "fiat",
   "model": "850",
   "generations": {
-    "Mk1 (1964+)": {
+    "Mk1 (1964-1973)": {
       "enginePosition": "Rear",
       "engineLayout": "Longitudinal",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1964",
-          "y1": "",
+          "y1": "1973",
           "manufacturingCountries": [
             "Italy"
           ],
@@ -59,8 +59,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -68,7 +68,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1964",
-                    "y1": "",
+                    "y1": "1973",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -89,8 +89,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -98,7 +98,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1965",
-                    "y1": "",
+                    "y1": "1973",
                     "comb": "7",
                     "city": "8.1",
                     "hwy": "6.9",
@@ -121,8 +121,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -130,7 +130,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1968",
-                    "y1": "",
+                    "y1": "1973",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -145,13 +145,13 @@
                 ]
               },
               "y0": "1964",
-              "y1": ""
+              "y1": "1973"
             }
           ]
         }
       ],
       "y0": "1964",
-      "y1": ""
+      "y1": "1973"
     }
   }
 }

@@ -2,7 +2,7 @@
   "brand": "fiat",
   "model": "Albea",
   "generations": {
-    "Mk1 (2005+)": {
+    "Mk1 (2005-2012)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2005",
-          "y1": "",
+          "y1": "2012",
           "manufacturingCountries": [
             "Turkey"
           ],
@@ -72,16 +72,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "7.1",
                     "city": "9.1",
                     "hwy": "6",
@@ -115,7 +115,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "4.7",
                     "city": "6",
                     "hwy": "3.9",
@@ -140,16 +140,16 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "6.2",
                     "city": "8.2",
                     "hwy": "5",
@@ -172,8 +172,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
@@ -181,7 +181,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "8.3",
                     "city": "11.5",
                     "hwy": "6.5",
@@ -196,13 +196,13 @@
                 ]
               },
               "y0": "2005",
-              "y1": ""
+              "y1": "2012"
             }
           ]
         }
       ],
       "y0": "2005",
-      "y1": ""
+      "y1": "2012"
     }
   }
 }

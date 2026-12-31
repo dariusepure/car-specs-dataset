@@ -2,7 +2,7 @@
   "brand": "dacia",
   "model": "1300",
   "generations": {
-    "Mk1 (1969+)": {
+    "Mk1 (1969-1984)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1969",
-          "y1": "",
+          "y1": "1984",
           "manufacturingCountries": [
             "Romania"
           ],
@@ -68,8 +68,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -92,13 +92,13 @@
                 ]
               },
               "y0": "1969",
-              "y1": ""
+              "y1": "1984"
             }
           ]
         }
       ],
       "y0": "1969",
-      "y1": ""
+      "y1": "1984"
     }
   }
 }

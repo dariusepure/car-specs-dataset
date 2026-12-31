@@ -2,7 +2,7 @@
   "brand": "nissan",
   "model": "Pulsar",
   "generations": {
-    "Mk1 (2014+)": {
+    "Mk1 (2014-2018)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2014",
-          "y1": "",
+          "y1": "2018",
           "manufacturingCountries": [
             "Spain",
             "Japan"
@@ -78,7 +78,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2014",
-                    "y1": "",
+                    "y1": "2018",
                     "comb": "5",
                     "city": "6.3",
                     "hwy": "4.3",
@@ -110,7 +110,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2014",
-                    "y1": "",
+                    "y1": "2018",
                     "comb": "5.1",
                     "city": "6.4",
                     "hwy": "4.4",
@@ -144,7 +144,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2014",
-                    "y1": "",
+                    "y1": "2018",
                     "comb": "3.6",
                     "city": "4.1",
                     "hwy": "3.3",
@@ -167,8 +167,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Direct Injection",
                     "gearboxType": "Manual",
@@ -176,7 +176,7 @@
                     "drv": "FWD",
                     "euro": "Euro 5",
                     "y0": "2014",
-                    "y1": "",
+                    "y1": "2018",
                     "comb": "5.9",
                     "city": "7.7",
                     "hwy": "4.8",
@@ -191,13 +191,13 @@
                 ]
               },
               "y0": "2014",
-              "y1": ""
+              "y1": "2018"
             }
           ]
         }
       ],
       "y0": "2014",
-      "y1": ""
+      "y1": "2018"
     }
   }
 }

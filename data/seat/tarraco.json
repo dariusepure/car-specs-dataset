@@ -67,7 +67,7 @@
                     "engineCode": [],
                     "hp": "245",
                     "kw": "180",
-                    "cc": "1398",
+                    "cc": "1395",
                     "tq": "",
                     "fuel": "Hybrid",
                     "cylinderLayout": "Inline",
@@ -216,9 +216,7 @@
                     "particulateFilter": "GPF",
                     "adBlue": false,
                     "weight": "1559"
-                  }
-                ],
-                "2.0 TDl": [
+                  },
                   {
                     "engineCode": [],
                     "hp": "150",
@@ -257,13 +255,13 @@
                     "kw": "140",
                     "cc": "1968",
                     "tq": "400",
-                    "fuel": "Petrol",
+                    "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "Direct Injection",
+                    "fsys": "Common Rail",
                     "gearboxType": "DCT",
                     "gears": "7",
                     "drv": "AWD",

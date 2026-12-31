@@ -2,7 +2,7 @@
   "brand": "volkswagen",
   "model": "Golf Sportsvan",
   "generations": {
-    "Mk1 (2014+)": {
+    "Mk1 (2014-2020)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2014",
-          "y1": "",
+          "y1": "2020",
           "manufacturingCountries": [
             "Germany"
           ],
@@ -81,7 +81,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5",
                     "city": "6.1",
                     "hwy": "4.4",
@@ -111,7 +111,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5.1",
                     "city": "6.1",
                     "hwy": "4.5",
@@ -141,7 +141,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5.1",
                     "city": "6",
                     "hwy": "4.6",
@@ -157,7 +157,7 @@
                 "1.2 TSI": [
                   {
                     "engineCode": [],
-                    "hp": "86",
+                    "hp": "85",
                     "kw": "63",
                     "cc": "1197",
                     "tq": "160",
@@ -224,7 +224,7 @@
                     "hp": "125",
                     "kw": "92",
                     "cc": "1395",
-                    "tq": "201",
+                    "tq": "200",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -256,7 +256,7 @@
                     "hp": "125",
                     "kw": "92",
                     "cc": "1395",
-                    "tq": "201",
+                    "tq": "200",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -286,7 +286,7 @@
                     "hp": "150",
                     "kw": "110",
                     "cc": "1395",
-                    "tq": "249",
+                    "tq": "250",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -316,7 +316,7 @@
                     "hp": "150",
                     "kw": "110",
                     "cc": "1395",
-                    "tq": "249",
+                    "tq": "250",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -363,7 +363,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5.2",
                     "city": "6.5",
                     "hwy": "4.4",
@@ -395,7 +395,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5.2",
                     "city": "6.4",
                     "hwy": "4.5",
@@ -425,7 +425,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2017",
-                    "y1": "",
+                    "y1": "2020",
                     "comb": "5.2",
                     "city": "6.3",
                     "hwy": "4.5",
@@ -564,13 +564,13 @@
                 ]
               },
               "y0": "2014",
-              "y1": ""
+              "y1": "2020"
             }
           ]
         }
       ],
       "y0": "2014",
-      "y1": ""
+      "y1": "2020"
     }
   }
 }

@@ -108,7 +108,7 @@
                     "engineCode": [
                       "EP6FDT"
                     ],
-                    "hp": "179",
+                    "hp": "180",
                     "kw": "132",
                     "cc": "1598",
                     "tq": "250",
@@ -142,7 +142,7 @@
                     "engineCode": [
                       "EB2DTS"
                     ],
-                    "hp": "131",
+                    "hp": "130",
                     "kw": "96",
                     "cc": "1199",
                     "tq": "250",
@@ -239,15 +239,15 @@
                 "1.6 HDi": [
                   {
                     "engineCode": [],
-                    "hp": "145",
-                    "kw": "107",
+                    "hp": "110",
+                    "kw": "80",
                     "cc": "1560",
                     "tq": "240",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -283,7 +283,7 @@
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
-                    "fsys": "",
+                    "fsys": "Direct Injection",
                     "gearboxType": "Manual",
                     "gears": "6",
                     "drv": "FWD",
@@ -307,7 +307,7 @@
                     "engineCode": [
                       "TU5JP4"
                     ],
-                    "hp": "109",
+                    "hp": "110",
                     "kw": "80",
                     "cc": "1587",
                     "tq": "146",
@@ -316,7 +316,7 @@
                     "numberOfCylinders": "4",
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
@@ -346,9 +346,9 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "Turbocharged",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",

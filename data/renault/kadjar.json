@@ -2,7 +2,7 @@
   "brand": "renault",
   "model": "Kadjar",
   "generations": {
-    "Mk1 (2015+)": {
+    "Mk1 (2015-2022)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -102,8 +102,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "DCT",
@@ -132,8 +132,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -230,7 +230,7 @@
           "name": "Phase 2",
           "facelift": true,
           "y0": "2018",
-          "y1": "",
+          "y1": "2022",
           "manufacturingCountries": [
             "Spain"
           ],
@@ -299,7 +299,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -331,7 +331,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -365,7 +365,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -397,7 +397,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -422,8 +422,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -431,7 +431,7 @@
                     "drv": "AWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -454,8 +454,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Manual",
@@ -463,7 +463,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -497,7 +497,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -529,7 +529,7 @@
                     "drv": "FWD",
                     "euro": "Euro 6",
                     "y0": "2018",
-                    "y1": "",
+                    "y1": "2022",
                     "comb": "",
                     "city": "",
                     "hwy": "",
@@ -544,13 +544,13 @@
                 ]
               },
               "y0": "2018",
-              "y1": ""
+              "y1": "2022"
             }
           ]
         }
       ],
       "y0": "2015",
-      "y1": ""
+      "y1": "2022"
     }
   }
 }

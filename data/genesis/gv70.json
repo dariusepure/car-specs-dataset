@@ -66,8 +66,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -96,8 +96,8 @@
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -118,7 +118,7 @@
                     "weight": ""
                   }
                 ],
-                "2.5 T-GDI V6": [
+                "2.5 T-GDI": [
                   {
                     "engineCode": [],
                     "hp": "304",
@@ -189,7 +189,7 @@
                     "tq": "530",
                     "fuel": "Petrol",
                     "cylinderLayout": "V",
-                    "numberOfCylinders": "6",
+                    "numberOfCylinders": 6,
                     "valvesPerCylinder": 4,
                     "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",

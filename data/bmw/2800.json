@@ -2,7 +2,7 @@
   "brand": "bmw",
   "model": "2800",
   "generations": {
-    "Mk1 (1968+)": {
+    "Mk1 (1968-1977)": {
       "enginePosition": "Front",
       "engineLayout": "Longitudinal",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1968",
-          "y1": "",
+          "y1": "1977",
           "manufacturingCountries": [
             "Germany"
           ],
@@ -59,8 +59,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Automatic",
@@ -68,7 +68,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1968",
-                    "y1": "",
+                    "y1": "1977",
                     "comb": "13.6",
                     "city": "",
                     "hwy": "",
@@ -89,8 +89,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -98,7 +98,7 @@
                     "drv": "RWD",
                     "euro": "Non-Euro",
                     "y0": "1968",
-                    "y1": "",
+                    "y1": "1977",
                     "comb": "11",
                     "city": "",
                     "hwy": "",
@@ -113,13 +113,13 @@
                 ]
               },
               "y0": "1968",
-              "y1": ""
+              "y1": "1977"
             }
           ]
         }
       ],
       "y0": "1968",
-      "y1": ""
+      "y1": "1977"
     }
   }
 }

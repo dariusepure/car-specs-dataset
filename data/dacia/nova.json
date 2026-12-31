@@ -2,7 +2,7 @@
   "brand": "dacia",
   "model": "Nova",
   "generations": {
-    "Mk1 (1995+)": {
+    "Mk1 (1995-2000)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1995",
-          "y1": "",
+          "y1": "2000",
           "manufacturingCountries": [
             "Romania"
           ],
@@ -81,7 +81,7 @@
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1995",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "7.9",
                     "city": "",
                     "hwy": "",
@@ -100,12 +100,12 @@
                     "hp": "62",
                     "kw": "46",
                     "cc": "1397",
-                    "tq": "99",
+                    "tq": "100",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -113,7 +113,7 @@
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1995",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "7.1",
                     "city": "",
                     "hwy": "",
@@ -136,8 +136,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Manual",
@@ -145,7 +145,7 @@
                     "drv": "FWD",
                     "euro": "Euro 1",
                     "y0": "1995",
-                    "y1": "",
+                    "y1": "2000",
                     "comb": "7.9",
                     "city": "",
                     "hwy": "",
@@ -160,13 +160,13 @@
                 ]
               },
               "y0": "1995",
-              "y1": ""
+              "y1": "2000"
             }
           ]
         }
       ],
       "y0": "1995",
-      "y1": ""
+      "y1": "2000"
     }
   }
 }

@@ -2,7 +2,7 @@
   "brand": "citroen",
   "model": "C6",
   "generations": {
-    "Mk1 (2005+)": {
+    "Mk1 (2005-2012)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "2005",
-          "y1": "",
+          "y1": "2012",
           "manufacturingCountries": [
             "France"
           ],
@@ -83,7 +83,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "6.6",
                     "city": "8.7",
                     "hwy": "5.4",
@@ -104,10 +104,10 @@
                     "cc": "2720",
                     "tq": "440",
                     "fuel": "Diesel",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "cylinderLayout": "V",
+                    "numberOfCylinders": "6",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -115,7 +115,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "8.7",
                     "city": "12",
                     "hwy": "6.8",
@@ -133,7 +133,7 @@
                     "engineCode": [
                       "ES9J4S"
                     ],
-                    "hp": "211",
+                    "hp": "210",
                     "kw": "155",
                     "cc": "2946",
                     "tq": "290",
@@ -149,7 +149,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "11.2",
                     "city": "16.3",
                     "hwy": "8.2",
@@ -163,15 +163,15 @@
                   },
                   {
                     "engineCode": [],
-                    "hp": "241",
+                    "hp": "240",
                     "kw": "177",
                     "cc": "2993",
                     "tq": "450",
                     "fuel": "Diesel",
                     "cylinderLayout": "V",
                     "numberOfCylinders": "6",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
                     "aspiration": "Turbocharged",
                     "fsys": "Common Rail",
                     "gearboxType": "Automatic",
@@ -179,7 +179,7 @@
                     "drv": "FWD",
                     "euro": "Euro 4",
                     "y0": "2005",
-                    "y1": "",
+                    "y1": "2012",
                     "comb": "7.4",
                     "city": "10.2",
                     "hwy": "5.8",
@@ -194,13 +194,13 @@
                 ]
               },
               "y0": "2005",
-              "y1": ""
+              "y1": "2012"
             }
           ]
         }
       ],
       "y0": "2005",
-      "y1": ""
+      "y1": "2012"
     }
   }
 }

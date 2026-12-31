@@ -2,7 +2,7 @@
   "brand": "fiat",
   "model": "Cinquecento",
   "generations": {
-    "Mk1 (1991+)": {
+    "Mk1 (1991-1998)": {
       "enginePosition": "Front",
       "engineLayout": "Transverse",
       "phases": [
@@ -10,7 +10,7 @@
           "name": "Pre-facelift",
           "facelift": false,
           "y0": "1991",
-          "y1": "",
+          "y1": "1998",
           "manufacturingCountries": [
             "Poland"
           ],
@@ -66,8 +66,8 @@
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "2",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
                     "aspiration": "Naturally Aspirated",
                     "fsys": "Carburetor",
                     "gearboxType": "Automatic",
@@ -75,7 +75,7 @@
                     "drv": "FWD",
                     "euro": "Non-Euro",
                     "y0": "1991",
-                    "y1": "",
+                    "y1": "1998",
                     "comb": "5.2",
                     "city": "6",
                     "hwy": "4.2",
@@ -91,23 +91,23 @@
                 "0.9L": [
                   {
                     "engineCode": [],
-                    "hp": "39",
+                    "hp": "40",
                     "kw": "29",
                     "cc": "899",
                     "tq": "65",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "OHV",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Multi Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Non-Euro",
                     "y0": "1991",
-                    "y1": "",
+                    "y1": "1998",
                     "comb": "6.1",
                     "city": "7.9",
                     "hwy": "5.1",
@@ -128,20 +128,20 @@
                     "hp": "54",
                     "kw": "40",
                     "cc": "1108",
-                    "tq": "86",
+                    "tq": "85",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
-                    "valvesPerCylinder": null,
-                    "valvetrain": "",
-                    "aspiration": "",
+                    "valvesPerCylinder": 2,
+                    "valvetrain": "SOHC",
+                    "aspiration": "Naturally Aspirated",
                     "fsys": "Single Point Injection",
                     "gearboxType": "Manual",
                     "gears": "5",
                     "drv": "FWD",
                     "euro": "Non-Euro",
                     "y0": "1991",
-                    "y1": "",
+                    "y1": "1998",
                     "comb": "6.2",
                     "city": "8.5",
                     "hwy": "4.9",
@@ -156,13 +156,13 @@
                 ]
               },
               "y0": "1991",
-              "y1": ""
+              "y1": "1998"
             }
           ]
         }
       ],
       "y0": "1991",
-      "y1": ""
+      "y1": "1998"
     }
   }
 }
