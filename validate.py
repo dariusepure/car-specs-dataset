@@ -36,6 +36,13 @@ DISP_BADGE_ALLOWLIST = {
     ("saab", "1.8t BioPower"),
 }
 
+# Canonical body types from auto-analytics-android CarOptions.kt (+ Chassis Cab)
+ALLOWED_BODY_TYPES = {
+    "Saloon", "Estate", "Hatchback", "Liftback", "MPV", "SUV", "Crossover",
+    "Coupe", "Convertible", "Van", "Pickup", "Fastback", "Targa", "Roadster",
+    "Spider", "Coupe-Cabriolet", "Shooting Brake", "Minivan", "Chassis Cab",
+}
+
 
 def parse_badge_liters(badge, brand=None):
     b = str(badge or "").strip()
@@ -135,6 +142,11 @@ def main():
                 plabel = f"{glabel} > {pname}"
                 py0, py1 = check_interval(cats["YEAR_INCLUSION"], plabel, ph.get("y0"), ph.get("y1"), gy0, gy1, f"Gen({gy0 or ''}-{gy1 or ''})")
                 for b_idx, bs in enumerate(ph.get("bodyStyles") or []):
+                    btype = str(bs.get("type") or "").strip()
+                    if btype and btype not in ALLOWED_BODY_TYPES:
+                        cats["BODY_TYPE"].append(f"[BODY_TYPE] {blabel}: unknown type '{btype}'")
+                    if not btype:
+                        missing_ne["bodyType"] += 1
                     bname = " ".join(x for x in (bs.get("type"), bs.get("name")) if x) or f"Body {b_idx + 1}"
                     blabel = f"{plabel} > {bname}"
                     by0, by1 = check_interval(cats["YEAR_INCLUSION"], blabel, bs.get("y0"), bs.get("y1"), py0, py1, f"Phase({py0 or ''}-{py1 or ''})")
@@ -190,6 +202,7 @@ def main():
                                 str(v.get("tq") or ""), str(v.get("euro") or ""),
                                 str(v.get("gearboxType") or ""), str(v.get("gears") or ""),
                                 str(v.get("drv") or ""), str(v.get("y0") or ""), str(v.get("y1") or ""),
+                                tuple(v.get("engineCode") or []), str(v.get("particulateFilter") or ""),
                             )
                             if sig in seen:
                                 cats["DUP"].append(f"[DUP] {vlabel}: exact duplicate variant")
@@ -197,10 +210,10 @@ def main():
                                 seen.add(sig)
 
     print(f"Scanned {len(files)} files, {total_variants} variants ({total_ne} non-electric)")
-    print("Missing non-electric fields:", {k: missing_ne[k] for k in ("fsys", "aspiration", "valvesPerCylinder", "valvetrain", "euro", "gearboxType")})
+    print("Missing non-electric fields:", {k: missing_ne[k] for k in ("fsys", "aspiration", "valvesPerCylinder", "valvetrain", "euro", "gearboxType", "bodyType")})
 
     total_errors = 0
-    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "ELECTRIC", "DUP"):
+    for cat in ("JSON", "SCHEMA", "BODY_TYPE", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "ELECTRIC", "DUP"):
         items = cats[cat]
         total_errors += len(items)
         print(f"\n[{cat}] {len(items)} issue(s)")

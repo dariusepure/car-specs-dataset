@@ -29,7 +29,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "",
               "numberOfSeats": "",
@@ -259,7 +259,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "5",
               "numberOfSeats": "",
@@ -339,7 +339,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1115"
                   }
                 ],
                 "1.4 TFSI": [
@@ -373,7 +373,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1155"
                   },
                   {
                     "engineCode": [
@@ -405,7 +405,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1185"
                   },
                   {
                     "engineCode": [
@@ -437,7 +437,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1185"
                   },
                   {
                     "engineCode": [
@@ -446,7 +446,7 @@
                     "hp": "140",
                     "kw": "103",
                     "cc": "1395",
-                    "tq": "249",
+                    "tq": "250",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -469,39 +469,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
-                  },
-                  {
-                    "engineCode": [
-                      "BMY"
-                    ],
-                    "hp": "140",
-                    "kw": "103",
-                    "cc": "1390",
-                    "tq": "249",
-                    "fuel": "Petrol",
-                    "cylinderLayout": "Inline",
-                    "numberOfCylinders": "4",
-                    "valvesPerCylinder": 4,
-                    "valvetrain": "DOHC",
-                    "aspiration": "Turbocharged",
-                    "fsys": "Direct Injection",
-                    "gearboxType": "Manual",
-                    "gears": "6",
-                    "drv": "FWD",
-                    "euro": "Euro 5",
-                    "y0": "2010",
-                    "y1": "2018",
-                    "comb": "4.7",
-                    "city": "5.8",
-                    "hwy": "4.1",
-                    "co2": "109",
-                    "top": "212",
-                    "acc": "7.9",
-                    "tank": "45.0",
-                    "particulateFilter": "None",
-                    "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1185"
                   },
                   {
                     "engineCode": [
@@ -510,7 +478,7 @@
                     "hp": "140",
                     "kw": "103",
                     "cc": "1395",
-                    "tq": "249",
+                    "tq": "250",
                     "fuel": "Petrol",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -533,7 +501,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1210"
                   },
                   {
                     "engineCode": [],
@@ -563,7 +531,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1290"
                   }
                 ],
                 "1.6 TDI": [
@@ -597,7 +565,7 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1260"
                   },
                   {
                     "engineCode": [
@@ -629,7 +597,7 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1275"
                   },
                   {
                     "engineCode": [
@@ -638,7 +606,7 @@
                     "hp": "105",
                     "kw": "77",
                     "cc": "1598",
-                    "tq": "249",
+                    "tq": "250",
                     "fuel": "Diesel",
                     "cylinderLayout": "Inline",
                     "numberOfCylinders": "4",
@@ -661,12 +629,14 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1260"
                   }
                 ],
                 "2.0 TDI": [
                   {
-                    "engineCode": [],
+                    "engineCode": [
+                      "CFHD"
+                    ],
                     "hp": "143",
                     "kw": "105",
                     "cc": "1968",
@@ -693,7 +663,39 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1265"
+                  },
+                  {
+                    "engineCode": [
+                      "CFHB"
+                    ],
+                    "hp": "136",
+                    "kw": "100",
+                    "cc": "1968",
+                    "tq": "320",
+                    "fuel": "Diesel",
+                    "cylinderLayout": "Inline",
+                    "numberOfCylinders": "4",
+                    "valvesPerCylinder": 4,
+                    "valvetrain": "DOHC",
+                    "aspiration": "Turbocharged",
+                    "fsys": "Common Rail",
+                    "gearboxType": "Manual",
+                    "gears": "6",
+                    "drv": "FWD",
+                    "euro": "Euro 5",
+                    "y0": "2012",
+                    "y1": "2015",
+                    "comb": "4.1",
+                    "city": "5",
+                    "hwy": "3.6",
+                    "co2": "108",
+                    "top": "217",
+                    "acc": "8.3",
+                    "tank": "45.0",
+                    "particulateFilter": "DPF",
+                    "adBlue": false,
+                    "weight": "1265"
                   }
                 ],
                 "2.0 TSI": [
@@ -757,7 +759,7 @@
           },
           "bodyStyles": [
             {
-              "type": "",
+              "type": "Hatchback",
               "name": "",
               "numberOfDoors": "5",
               "numberOfSeats": "",
@@ -837,7 +839,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1035"
                   },
                   {
                     "engineCode": [],
@@ -867,7 +869,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1065"
                   }
                 ],
                 "1.4 TFSI": [
@@ -901,7 +903,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1155"
                   },
                   {
                     "engineCode": [
@@ -924,8 +926,8 @@
                     "euro": "Euro 6",
                     "y0": "2015",
                     "y1": "2018",
-                    "comb": "4.7",
-                    "city": "6.2",
+                    "comb": "",
+                    "city": "",
                     "hwy": "",
                     "co2": "112",
                     "top": "204",
@@ -933,7 +935,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1185"
                   },
                   {
                     "engineCode": [],
@@ -963,7 +965,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1185"
                   },
                   {
                     "engineCode": [],
@@ -993,7 +995,7 @@
                     "tank": "45.0",
                     "particulateFilter": "None",
                     "adBlue": false,
-                    "weight": "1120"
+                    "weight": "1210"
                   }
                 ],
                 "1.6 TDI": [
@@ -1025,7 +1027,7 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": null,
-                    "weight": "1120"
+                    "weight": "1260"
                   },
                   {
                     "engineCode": [],
@@ -1055,7 +1057,7 @@
                     "tank": "45.0",
                     "particulateFilter": "DPF",
                     "adBlue": null,
-                    "weight": "1120"
+                    "weight": "1275"
                   }
                 ],
                 "1.8 TFSI": [
