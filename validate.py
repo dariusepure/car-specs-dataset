@@ -212,6 +212,9 @@ def main():
 
                             if tq is not None and (tq > 1800 or (fuel != "Electric" and 0 < tq < 20)):
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: absurd torque tq={tq} Nm")
+                            if fuel != "Electric" and fuel != "Hybrid" and cc is not None and tq is not None:
+                                if cc <= 2100 and tq > 600:
+                                    cats["VALUE"].append(f"[VALUE] {vlabel}: absurd torque tq={tq} Nm for {int(cc)} cc")
                             if hp is not None and (hp > 2200 or (0 < hp < 5)):
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: absurd power hp={hp}")
                             if fuel != "Electric" and cc is not None and (cc < 350 or cc > 9000):
@@ -227,6 +230,12 @@ def main():
                                         )
                             if hp and kw and hp > 20 and abs(kw - hp * 0.7355) > max(12, hp * 0.15):
                                 cats["VALUE"].append(f"[VALUE] {vlabel}: hp/kw mismatch (hp={hp}, kw={kw})")
+
+                            # Exact single-value check for hp, kw, tq (no slashes, ranges, or multiple values)
+                            for exact_k in ("hp", "kw", "tq"):
+                                raw_ex = str(v.get(exact_k) if v.get(exact_k) is not None else "").strip()
+                                if raw_ex and not raw_ex.isdigit():
+                                    cats["VALUE"].append(f"[VALUE] {vlabel}: non-exact {exact_k}='{raw_ex}' (must be a single integer, no '/' or range)")
 
                             # Integer check for hp, kw, cc, co2
                             for int_k in ("hp", "kw", "cc", "co2"):
