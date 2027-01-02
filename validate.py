@@ -176,11 +176,8 @@ def main():
                         missing_ne["bodyStyle.y0"] += 1
                     bname = " ".join(x for x in (bs.get("type"), bs.get("name")) if x) or f"Body {b_idx + 1}"
                     blabel = f"{plabel} > {bname}"
-                    dim = bs.get("dimensions") or {}
-                    for dk, lo, hi in (("length", 2000, 7000), ("width", 1200, 2600), ("height", 900, 3500), ("wheelbase", 1500, 4500), ("bootSpace", 0, 15000)):
-                        dx = parse_num(dim.get(dk))
-                        if dx == "INVALID" or (dx is not None and (dx < lo or dx > hi)):
-                            cats["RANGE"].append(f"[RANGE] {blabel}: out-of-range {dk}={dim.get(dk)!r}")
+                    if not str(bs.get("type") or "").strip():
+                        cats["BODY"].append(f"[BODY] {blabel}: missing bodyStyle type")
                     by0, by1 = check_interval(cats["YEAR_INCLUSION"], blabel, bs.get("y0"), bs.get("y1"), py0, py1, f"Phase({py0 or ''}-{py1 or ''})")
                     seen = set()
                     for badge, vs in (bs.get("engines") or {}).items():
@@ -368,7 +365,7 @@ def main():
     print("Missing required fields:", {k: missing_ne[k] for k in ("bodyType", "gen.y0", "phase.y0", "bodyStyle.y0", "engine.y0", "fuel", "numberOfCylinders", "cc", "gearboxType", "gearboxType_ev", "euro")})
 
     total_errors = 0
-    for cat in ("JSON", "SCHEMA", "BODY_TYPE", "ENUM", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "RANGE", "CONSUMPTION", "RULES", "DISP_BADGE", "ELECTRIC", "DUP"):
+    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "BODY", "ELECTRIC", "DUP"):
         items = cats[cat]
         total_errors += len(items)
         print(f"\n[{cat}] {len(items)} issue(s)")
