@@ -53,6 +53,8 @@ ALLOWED_EURO = {"Non-Euro", "Euro 1", "Euro 2", "Euro 3", "Euro 4", "Euro 5", "E
 ALLOWED_GB = {"Manual", "Automatic", "CVT", "DCT", "AMT", ""}
 ALLOWED_DRV = {"FWD", "RWD", "AWD", ""}
 ALLOWED_PF = {"None", "DPF", "GPF", ""}
+ALLOWED_FRONT_SUSPENSION = {"MacPherson", "Double Wishbone", "Multi-link", ""}
+ALLOWED_REAR_SUSPENSION = {"Torsion Beam", "Multi-link", "Solid Axle", ""}
 ALLOWED_VPC = {0, 2, 3, 4, 5, None}
 VAG_BRANDS = {"volkswagen", "audi", "skoda", "seat"}
 
@@ -178,6 +180,13 @@ def main():
                     blabel = f"{plabel} > {bname}"
                     if not str(bs.get("type") or "").strip():
                         cats["BODY"].append(f"[BODY] {blabel}: missing bodyStyle type")
+                    ch = bs.get("chassis") or {}
+                    fsusp = str(ch.get("frontSuspension") or "").strip()
+                    rsusp = str(ch.get("rearSuspension") or "").strip()
+                    if fsusp not in ALLOWED_FRONT_SUSPENSION:
+                        cats["SUSPENSION"].append(f"[SUSPENSION] {blabel}: invalid frontSuspension '{fsusp}'")
+                    if rsusp not in ALLOWED_REAR_SUSPENSION:
+                        cats["SUSPENSION"].append(f"[SUSPENSION] {blabel}: invalid rearSuspension '{rsusp}'")
                     by0, by1 = check_interval(cats["YEAR_INCLUSION"], blabel, bs.get("y0"), bs.get("y1"), py0, py1, f"Phase({py0 or ''}-{py1 or ''})")
                     seen = set()
                     for badge, vs in (bs.get("engines") or {}).items():
@@ -374,7 +383,7 @@ def main():
     print("Missing required fields:", {k: missing_ne[k] for k in ("bodyType", "gen.y0", "phase.y0", "bodyStyle.y0", "engine.y0", "fuel", "numberOfCylinders", "cc", "gearboxType", "gearboxType_ev", "euro")})
 
     total_errors = 0
-    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "BODY", "ELECTRIC", "DUP"):
+    for cat in ("JSON", "SCHEMA", "YEAR_GEN", "YEAR_INCLUSION", "VALUE", "DISP_BADGE", "BODY", "SUSPENSION", "ELECTRIC", "DUP"):
         items = cats[cat]
         total_errors += len(items)
         print(f"\n[{cat}] {len(items)} issue(s)")
